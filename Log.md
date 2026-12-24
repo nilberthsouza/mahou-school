@@ -61,3 +61,11 @@
 - Verificado no navegador: 22 cartas listadas, busca (xiii, zzz), troca de aba de escola, carta inexistente, sem erros de console; 375px sem rolagem horizontal e abas com 44px de altura.
 - Decisão: as páginas de carta ficam acessíveis mesmo com o Cap. 4 `planned` (material de consulta, não substitui o capítulo nem conta para progressão). Não simula disciplina completa: o índice declara "22 de 22 Maiores; Menores em capítulos futuros".
 - Pendente: aulas do Cap. 4 usando `cardsheet`, 40 questões, prática e ativação do capítulo; teclado/leitor de tela nas abas ainda sem teste dedicado (passe de acessibilidade no M6).
+
+## 2026-12-24 (8) — Cap. 4, aulas
+- TDD: `tests/ch04-lessons.test.mjs` (6 testes) antes do conteúdo; 57 testes passando.
+- `content/lessons/tarot-chapter-04.json`: l1 Introdução (22 trunfos, numeração por sistema, como ler uma ficha, Jornada do Louco como recurso moderno, alegação sem comprovação), l2 Cartas 0–VII, l3 VIII–XIV, l4 XV–XXI. Cada aula tem objetivos, blocos `cardsheet`, notas fato/doutrina/interpretação/prática/alegação e 4–5 exercícios obrigatórios (match, mcq, order). Cada Maior aparece uma única vez, na ordem certa (teste).
+- Decisão: o arquivo de aulas NÃO foi ligado ao capítulo em `tarot.json`, porque o teste "planned não carrega aulas" e a regra 4 exigem que o capítulo só receba aulas ao ser publicado inteiro (aulas + 40 questões + prática). A ligação e o status `ready` ficam para o fim.
+- Verificação no navegador: renderização com o mesmo código da UI (8/7/7 fichas, exercícios por aula conforme o arquivo), sem erros de console. O fluxo completo de estudo (concluir aula, desbloqueio) será testado na ativação.
+- Cuidados: exercícios de leitura (Enamorados, Justiça, Diabo) reforçam que a carta não prevê, não diagnostica e não substitui profissional.
+- A conferir em fonte impressa: Temperança XIIII em baralhos antigos; Thoth: Ajuste, Luxúria, Arte, Éon, Universo; Crowley liga O Diabo a Pan.

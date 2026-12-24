@@ -1,0 +1,201 @@
+{
+  "lessons": {
+    "l1": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Explicar o que são os Arcanos Maiores e por que a numeração varia entre sistemas.",
+          "Distinguir, em uma ficha de carta, o que é descrição da imagem, interpretação e doutrina de uma tradição.",
+          "Usar as fichas do capítulo sem tratá-las como previsões."
+        ] },
+        { "type": "h", "text": "As 22 cartas de trunfo" },
+        { "type": "p", "text": "Os Arcanos Maiores são as 22 cartas numeradas de 0 (ou sem número, como O Louco em Marselha) a XXI. Nos baralhos de trionfi do século XV já havia cartas de trunfo ilustradas, mas o conjunto, os nomes e a ordem variaram entre regiões e épocas. O conjunto sobrevivente do Visconti-Sforza, por exemplo, é incompleto (faltam, entre outras, O Diabo e A Torre)." },
+        { "type": "note", "kind": "fact", "text": "O vocabulário \"Arcanos Maiores e Menores\" é moderno e está ligado ao ocultismo francês do século XIX. Os baralhos de trionfi do século XV não usavam essa divisão." },
+        { "type": "h", "text": "Numeração: o que muda de um sistema para outro" },
+        { "type": "table", "head": ["Carta", "Marselha e Thoth", "Rider-Waite-Smith (RWS)"], "rows": [
+          ["A Justiça", "VIII (no Thoth, \"Ajuste\")", "XI"],
+          ["A Força", "XI (no Thoth, \"Luxúria\")", "VIII"],
+          ["O Louco", "Sem número (Le Mat)", "0"],
+          ["A Morte", "XIII, em muitos baralhos sem título", "XIII, com título"],
+          ["A Temperança", "XIIII em muitos baralhos antigos", "XIV"]
+        ] },
+        { "type": "note", "kind": "fact", "text": "Nas fichas deste curso, o número exibido segue Marselha e Thoth (Justiça VIII, Força XI). Cada ficha informa a numeração do RWS na descrição visual ou na comparação entre escolas." },
+        { "type": "note", "kind": "doctrine", "text": "A Golden Dawn associou cada Arcano Maior a uma letra hebraica e a um planeta, signo ou elemento. Essas atribuições são doutrina dessa tradição, não fato histórico sobre a origem das cartas. Crowley modificou algumas (por exemplo, O Imperador e A Estrela trocam Heh e Tzaddi no Thoth)." },
+        { "type": "h", "text": "Como ler uma ficha" },
+        { "type": "list", "items": [
+          "Representação visual e elementos: o que se vê na imagem. É o campo mais próximo de um fato observável, mas depende do baralho (RWS e Marselha diferem).",
+          "Simbologia, interpretação tradicional, psicológica e espiritual: interpretações. Cada uma é uma leitura possível, e os selos da ficha indicam a natureza do campo.",
+          "Posição normal e invertida: o sentido tradicional da carta. Muitos leitores de Marselha não usam cartas invertidas.",
+          "Amor, trabalho, finanças e desenvolvimento pessoal: aplicações simbólicas, e não previsões. Questões jurídicas, financeiras, médicas ou psicológicas exigem profissionais.",
+          "Combinações e exemplos: como a carta se comporta ao lado de outras.",
+          "Comparação entre escolas: como Marselha, RWS e Thoth tratam a mesma carta."
+        ] },
+        { "type": "note", "kind": "interpretation", "text": "A \"Jornada do Louco\", que lê os Maiores como uma trajetória de 0 a XXI, é um recurso didático moderno e não uma doutrina antiga do Tarot. Ela ajuda a memorizar a sequência, mas não é a única leitura possível." },
+        { "type": "note", "kind": "claim", "text": "A ideia de que as cartas revelam o futuro é uma alegação sem comprovação científica. Neste curso, as leituras são tratadas como exercício simbólico, de reflexão e de narrativa." },
+        { "type": "note", "kind": "practice", "text": "Estude uma carta por vez: observe a imagem por um minuto, escreva o que vê e só depois leia a ficha. Isso separa a observação da interpretação." },
+        { "type": "flashcards", "id": "fc1", "cards": [
+          ["Arcanos Maiores", "As 22 cartas de trunfo, de 0 (ou sem número) a XXI."],
+          ["Trionfi", "Baralhos italianos do século XV com cartas de trunfo ilustradas."],
+          ["Jornada do Louco", "Leitura didática moderna dos Maiores como trajetória; não é doutrina antiga."],
+          ["Numeração", "Justiça e Força trocam de lugar (VIII e XI) entre Marselha/Thoth e RWS."]
+        ] },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe a carta à sua numeração:", "pairs": [
+          ["A Justiça no RWS", "XI"],
+          ["A Justiça em Marselha", "VIII"],
+          ["A Força no RWS", "VIII"],
+          ["A Força em Marselha", "XI"]
+        ], "e": "Justiça e Força trocam de lugar entre Marselha/Thoth e RWS, que segue a ordem da Golden Dawn." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "O que é a \"Jornada do Louco\"?", "o": [
+          "Doutrina medieval transmitida junto com os trionfi",
+          "Recurso didático moderno que lê os Maiores como uma trajetória",
+          "Regra oficial de tiragem do Tarot de Marselha",
+          "Prova de que as cartas preveem o futuro",
+          "Nome de um baralho de Crowley"
+        ], "a": 1, "e": "É uma leitura contemporânea útil para estudo, sem origem antiga documentada." },
+        { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Qual campo da ficha está mais próximo de um fato observável?", "o": [
+          "Interpretação espiritual",
+          "Interpretação psicológica",
+          "Amor",
+          "Representação visual e elementos",
+          "Combinações relevantes"
+        ], "a": 3, "e": "A representação visual descreve a imagem; os demais campos são interpretações ou aplicações." },
+        { "type": "exercise", "id": "e4", "ex": "order", "required": true, "q": "Ordene estes Arcanos Maiores pela numeração (do menor ao maior):", "items": ["A Sacerdotisa", "O Hierofante", "A Roda da Fortuna", "O Sol", "O Mundo"], "e": "II Sacerdotisa, V Hierofante, X Roda da Fortuna, XIX Sol, XXI Mundo." }
+      ]
+    },
+    "l2": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Descrever a imagem e o simbolismo das cartas 0 a VII.",
+          "Comparar como Marselha, RWS e Thoth tratam cada uma.",
+          "Aplicar as cartas a um contexto sem transformá-las em previsões."
+        ] },
+        { "type": "p", "text": "Este grupo reúne o Louco, as figuras de poder e autoridade (Imperatriz, Imperador, Hierofante) e as cartas de início e escolha. Leia cada ficha, alternando a aba de escola para ver como a imagem muda." },
+        { "type": "cardsheet", "card": "maj-00" },
+        { "type": "cardsheet", "card": "maj-01" },
+        { "type": "cardsheet", "card": "maj-02" },
+        { "type": "cardsheet", "card": "maj-03" },
+        { "type": "cardsheet", "card": "maj-04" },
+        { "type": "cardsheet", "card": "maj-05" },
+        { "type": "cardsheet", "card": "maj-06" },
+        { "type": "cardsheet", "card": "maj-07" },
+        { "type": "note", "kind": "fact", "text": "Em Marselha, O Carro tem dois cavalos; no RWS, esfinges sem rédeas. A mesma carta mostra imagens diferentes conforme o baralho, e isso é diferença de iconografia, não erro." },
+        { "type": "note", "kind": "doctrine", "text": "A ligação de O Mago a Mercúrio e Beth, ou de A Sacerdotisa a Gimel e à Lua, vem da Golden Dawn. Outras tradições atribuem de modo diferente." },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe a carta ao elemento da imagem no RWS:", "pairs": [
+          ["O Mago", "Mesa com os símbolos dos quatro naipes"],
+          ["A Sacerdotisa", "Colunas preta e branca marcadas B e J"],
+          ["A Imperatriz", "Coroa de doze estrelas e campo de trigo"],
+          ["O Imperador", "Trono com cabeças de carneiro"]
+        ], "e": "São elementos recorrentes da iconografia RWS de cada carta." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "No RWS, o que caracteriza a imagem de O Carro?", "o": [
+          "Condutor com dois cavalos e rédeas firmes",
+          "Condutor armado em um carro com duas esfinges e sem rédeas",
+          "Mulher entre colunas com um véu de romãs",
+          "Casal nu sob um anjo",
+          "Figura de bode com dois acorrentados"
+        ], "a": 1, "e": "Os cavalos aparecem em Marselha; no RWS são esfinges, e a ausência de rédeas sugere controle pela vontade." },
+        { "type": "exercise", "id": "e3", "ex": "order", "required": true, "q": "Ordene pela numeração (do menor ao maior):", "items": ["O Mago", "A Imperatriz", "O Hierofante", "Os Enamorados", "O Carro"], "e": "I Mago, III Imperatriz, V Hierofante, VI Enamorados, VII Carro." },
+        { "type": "exercise", "id": "e4", "ex": "mcq", "required": true, "q": "A atribuição de A Sacerdotisa a Gimel e à Lua é:", "o": [
+          "Fato histórico sobre a origem do baralho",
+          "Doutrina da Golden Dawn",
+          "Prova científica",
+          "Regra de todos os baralhos",
+          "Invenção da Edição Grimaud"
+        ], "a": 1, "e": "É uma atribuição doutrinária de uma tradição específica, não um fato histórico." },
+        { "type": "exercise", "id": "e5", "ex": "mcq", "required": true, "q": "Alguém hesita entre duas ofertas de emprego e Os Enamorados aparece. Qual leitura é coerente com a ficha?", "o": [
+          "A carta mostra qual oferta dará certo",
+          "A carta garante sucesso com a escolha mais rápida",
+          "A carta convida a decidir pelos valores, sem prever o resultado",
+          "A carta proíbe qualquer escolha",
+          "A carta só vale para relacionamentos afetivos"
+        ], "a": 2, "e": "A ficha trata a carta como tema de escolha e valores; ela não prevê o desfecho." }
+      ]
+    },
+    "l3": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Descrever a imagem e o simbolismo das cartas VIII a XIV.",
+          "Reconhecer as diferenças de numeração e de nome entre os sistemas.",
+          "Tratar cartas sensíveis (A Morte, A Justiça) sem exageros e sem substituir orientação profissional."
+        ] },
+        { "type": "p", "text": "Este grupo trata de equilíbrio, ciclos, pausa e transformação. Atenção à numeração: as fichas seguem Marselha (Justiça VIII, Força XI); no RWS, essas duas cartas trocam de lugar." },
+        { "type": "cardsheet", "card": "maj-08" },
+        { "type": "cardsheet", "card": "maj-09" },
+        { "type": "cardsheet", "card": "maj-10" },
+        { "type": "cardsheet", "card": "maj-11" },
+        { "type": "cardsheet", "card": "maj-12" },
+        { "type": "cardsheet", "card": "maj-13" },
+        { "type": "cardsheet", "card": "maj-14" },
+        { "type": "note", "kind": "fact", "text": "A Morte aparece em quase todos os baralhos tradicionais como esqueleto. Em muitos baralhos de Marselha a carta XIII não tem título, e isso é uma característica documentada da tradição visual." },
+        { "type": "note", "kind": "interpretation", "text": "A leitura de A Morte como fim de ciclo e transformação é interpretativa e se tornou dominante entre leitores contemporâneos. Ela não indica morte física, e uma leitura responsável não a usa para assustar o consulente." },
+        { "type": "note", "kind": "practice", "text": "Em leituras sobre contratos, dívidas, saúde ou luto, use as cartas apenas como apoio à reflexão e recomende, quando for o caso, advogado, contador, médico ou psicólogo." },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe a carta ao elemento da imagem no RWS:", "pairs": [
+          ["O Eremita", "Lanterna com estrela de seis pontas"],
+          ["A Roda da Fortuna", "Esfinge com espada no alto e quatro seres alados"],
+          ["O Enforcado", "Homem de cabeça para baixo com auréola"],
+          ["A Temperança", "Anjo com um pé na água e outro na terra"]
+        ], "e": "São elementos centrais da iconografia RWS de cada carta." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "Como se chama A Justiça no Tarot de Thoth?", "o": ["Ajuste", "Luxúria", "Arte", "Éon", "Universo"], "a": 0, "e": "No Thoth, a Justiça é \"Ajuste\" (VIII), A Força é \"Luxúria\" (XI) e A Temperança é \"Arte\" (XIV)." },
+        { "type": "exercise", "id": "e3", "ex": "order", "required": true, "q": "Ordene pela numeração de Marselha (do menor ao maior):", "items": ["A Justiça", "O Eremita", "A Roda da Fortuna", "A Força", "O Enforcado"], "e": "VIII Justiça, IX Eremita, X Roda da Fortuna, XI Força, XII Enforcado." },
+        { "type": "exercise", "id": "e4", "ex": "mcq", "required": true, "q": "Qual é a leitura tradicional mais comum de A Morte?", "o": [
+          "Previsão de morte física",
+          "Sinal de azar inevitável",
+          "Fim de um ciclo e transformação",
+          "Ausência de qualquer mudança",
+          "Cura de uma doença"
+        ], "a": 2, "e": "A ficha a descreve como fim de ciclo e transição, e não como previsão de morte." },
+        { "type": "exercise", "id": "e5", "ex": "mcq", "required": true, "q": "Um consulente vai assinar um contrato e A Justiça aparece. Qual é a postura adequada?", "o": [
+          "Afirmar que o contrato é justo e deve ser assinado",
+          "Afirmar que o contrato é fraudulento",
+          "Sugerir leitura atenta e equilíbrio entre as partes, sem substituir um profissional",
+          "Dizer que a carta decide o resultado judicial",
+          "Recusar-se a conversar sobre o assunto"
+        ], "a": 2, "e": "A ficha trata a carta como tema de critério e equilíbrio, e lembra que ela não substitui orientação jurídica." }
+      ]
+    },
+    "l4": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Descrever a imagem e o simbolismo das cartas XV a XXI.",
+          "Distinguir leituras de sombra, ruptura, esperança e conclusão.",
+          "Conduzir leituras de temas delicados (dependência, ansiedade) com cuidado e sem diagnóstico."
+        ] },
+        { "type": "p", "text": "O último grupo percorre a sombra, a ruptura, a renovação e a conclusão. A ordem não é uma narrativa obrigatória: serve para organizar o estudo." },
+        { "type": "cardsheet", "card": "maj-15" },
+        { "type": "cardsheet", "card": "maj-16" },
+        { "type": "cardsheet", "card": "maj-17" },
+        { "type": "cardsheet", "card": "maj-18" },
+        { "type": "cardsheet", "card": "maj-19" },
+        { "type": "cardsheet", "card": "maj-20" },
+        { "type": "cardsheet", "card": "maj-21" },
+        { "type": "note", "kind": "doctrine", "text": "A troca entre Heh e Tzaddi para O Imperador e A Estrela é uma modificação de Crowley no Thoth. Na Golden Dawn, O Imperador é Heh e A Estrela é Tzaddi." },
+        { "type": "note", "kind": "interpretation", "text": "A leitura de O Diabo como sombra psicológica é uma interpretação moderna. Em Thoth, Crowley o associa a Pan e valoriza a energia vital, o que contrasta com a leitura moralizante comum." },
+        { "type": "note", "kind": "claim", "text": "Nenhuma carta diagnostica ansiedade, dependência ou qualquer condição de saúde. Em casos assim, as cartas servem apenas de apoio à reflexão e a orientação profissional é o caminho adequado." },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe a carta ao elemento da imagem no RWS:", "pairs": [
+          ["O Diabo", "Pentagrama invertido e dois acorrentados com correntes frouxas"],
+          ["A Torre", "Raio que derruba a coroa do topo"],
+          ["A Estrela", "Mulher nua com dois jarros sob uma estrela de oito pontas"],
+          ["A Lua", "Cão e lobo uivando e um lagostim saindo da água"]
+        ], "e": "São elementos centrais da iconografia RWS de cada carta." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "Qual atribuição hebraica a ficha dá a A Estrela?", "o": [
+          "Heh na Golden Dawn e Tzaddi no Thoth",
+          "Tzaddi na Golden Dawn e Heh no Thoth",
+          "Aleph em ambos",
+          "Tav em ambos",
+          "Nenhuma atribuição"
+        ], "a": 1, "e": "A Estrela é Tzaddi na Golden Dawn e Heh no Thoth, enquanto O Imperador faz o movimento inverso." },
+        { "type": "exercise", "id": "e3", "ex": "order", "required": true, "q": "Ordene pela numeração (do menor ao maior):", "items": ["O Diabo", "A Estrela", "O Sol", "O Julgamento", "O Mundo"], "e": "XV Diabo, XVII Estrela, XIX Sol, XX Julgamento, XXI Mundo." },
+        { "type": "exercise", "id": "e4", "ex": "mcq", "required": true, "q": "Como se chama O Julgamento no Tarot de Thoth?", "o": ["Ajuste", "Luxúria", "Arte", "Universo", "Éon"], "a": 4, "e": "No Thoth, a carta XX é \"Éon\", e a carta XXI é \"Universo\"." },
+        { "type": "exercise", "id": "e5", "ex": "mcq", "required": true, "q": "Um consulente diz que não consegue sair de uma relação e O Diabo aparece. Qual leitura é adequada?", "o": [
+          "A carta prova que o parceiro é mau",
+          "A carta diagnostica dependência emocional",
+          "A carta descreve um tema de apego e convida a refletir, com apoio profissional se houver sofrimento intenso",
+          "A carta ordena terminar a relação",
+          "A carta garante que a relação vai melhorar"
+        ], "a": 2, "e": "A ficha usa a carta para descrever um padrão simbólico, sem diagnóstico nem ordem de ação." }
+      ]
+    }
+  }
+}
