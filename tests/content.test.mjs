@@ -24,6 +24,8 @@ test('AT-CNT-03 78 cartas válidas', () => {
   assert.deepEqual(V.validateCards(j('content/data/tarot-cards.json')), []);
 });
 
+const sheetIds = new Set(j('content/data/tarot-major-arcana.json').sheets.map(s => s.id));
+
 test('AT-CNT-02/04 disciplinas ready: arquivos existem e passam na validação', () => {
   const idx = j('content/index.json');
   const ready = [];
@@ -36,7 +38,7 @@ test('AT-CNT-02/04 disciplinas ready: arquivos existem e passam na validação',
     for (const ch of course.chapters.filter(c => c.status === 'ready')) {
       for (const k of ['lessonsFile', 'questionsFile', 'practicalFile']) assert.ok(exists(ch[k]), ch[k]);
       assert.deepEqual(V.validateQuestions(j(ch.questionsFile).questions, { min: 40 }), []);
-      assert.deepEqual(V.validateLessons(ch, j(ch.lessonsFile)), []);
+      assert.deepEqual(V.validateLessons(ch, j(ch.lessonsFile), { sheetIds }), []);
       assert.deepEqual(V.validatePractical(j(ch.practicalFile)), []);
     }
   }

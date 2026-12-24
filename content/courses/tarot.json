@@ -105,9 +105,33 @@
     {
       "id": "ch04",
       "title": "Arcanos Maiores",
-      "status": "planned",
+      "status": "ready",
       "summary": "As 22 cartas, uma a uma, com simbologia, leituras por escola e contextos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Os 22 trunfos e como ler uma ficha",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Cartas 0 a VII: do Louco ao Carro",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Cartas VIII a XIV: da Justiça à Temperança",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Cartas XV a XXI: do Diabo ao Mundo",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/tarot-chapter-04.json",
+      "questionsFile": "content/questions/tarot-chapter-04.json",
+      "practicalFile": "content/practical-exams/tarot-chapter-04-classify.json"
     },
     {
       "id": "ch05",

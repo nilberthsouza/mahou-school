@@ -1,0 +1,328 @@
+{
+ "kind": "classify",
+ "title": "Prática: reconhecer os Arcanos Maiores",
+ "instructions": "Para cada descrição, indique a carta correspondente. As perguntas usam a imagem do Rider-Waite-Smith, os nomes do Tarot de Thoth e as atribuições da Golden Dawn.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "card": "maj-01",
+   "kind": "image",
+   "src": "Mesa com bastão, cálice, espada e pentáculo",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Mesa com bastão, cálice, espada e pentáculo\"?",
+   "o": [
+    "O Mago",
+    "A Sacerdotisa",
+    "O Hierofante",
+    "O Carro",
+    "A Morte"
+   ],
+   "a": 0,
+   "e": "O Mago: no RWS aparece \"Mesa com bastão, cálice, espada e pentáculo\"."
+  },
+  {
+   "id": "p02",
+   "card": "maj-02",
+   "kind": "image",
+   "src": "Colunas preta e branca (B e J)",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Colunas preta e branca (B e J)\"?",
+   "o": [
+    "A Imperatriz",
+    "O Imperador",
+    "A Roda da Fortuna",
+    "A Sacerdotisa",
+    "A Estrela"
+   ],
+   "a": 3,
+   "e": "A Sacerdotisa: no RWS aparece \"Colunas preta e branca (B e J)\"."
+  },
+  {
+   "id": "p03",
+   "card": "maj-04",
+   "kind": "image",
+   "src": "Trono de pedra com cabeças de carneiro",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Trono de pedra com cabeças de carneiro\"?",
+   "o": [
+    "A Imperatriz",
+    "O Imperador",
+    "O Hierofante",
+    "O Carro",
+    "O Diabo"
+   ],
+   "a": 1,
+   "e": "O Imperador: no RWS aparece \"Trono de pedra com cabeças de carneiro\"."
+  },
+  {
+   "id": "p04",
+   "card": "maj-05",
+   "kind": "image",
+   "src": "Chaves cruzadas",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Chaves cruzadas\"?",
+   "o": [
+    "O Mago",
+    "A Sacerdotisa",
+    "Os Enamorados",
+    "O Julgamento",
+    "O Hierofante"
+   ],
+   "a": 4,
+   "e": "O Hierofante: no RWS aparece \"Chaves cruzadas\"."
+  },
+  {
+   "id": "p05",
+   "card": "maj-07",
+   "kind": "image",
+   "src": "Duas esfinges (preta e branca)",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Duas esfinges (preta e branca)\"?",
+   "o": [
+    "A Roda da Fortuna",
+    "A Força",
+    "O Carro",
+    "Os Enamorados",
+    "O Mundo"
+   ],
+   "a": 2,
+   "e": "O Carro: no RWS aparece \"Duas esfinges (preta e branca)\"."
+  },
+  {
+   "id": "p06",
+   "card": "maj-09",
+   "kind": "image",
+   "src": "Lanterna com estrela de seis pontas",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Lanterna com estrela de seis pontas\"?",
+   "o": [
+    "O Enforcado",
+    "A Estrela",
+    "O Eremita",
+    "A Lua",
+    "A Temperança"
+   ],
+   "a": 2,
+   "e": "O Eremita: no RWS aparece \"Lanterna com estrela de seis pontas\"."
+  },
+  {
+   "id": "p07",
+   "card": "maj-12",
+   "kind": "image",
+   "src": "Estrutura em T de madeira viva",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Estrutura em T de madeira viva\"?",
+   "o": [
+    "O Eremita",
+    "A Morte",
+    "A Torre",
+    "A Justiça",
+    "O Enforcado"
+   ],
+   "a": 4,
+   "e": "O Enforcado: no RWS aparece \"Estrutura em T de madeira viva\"."
+  },
+  {
+   "id": "p08",
+   "card": "maj-13",
+   "kind": "image",
+   "src": "Bandeira negra com rosa branca",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Bandeira negra com rosa branca\"?",
+   "o": [
+    "A Morte",
+    "O Diabo",
+    "A Torre",
+    "O Enforcado",
+    "A Lua"
+   ],
+   "a": 0,
+   "e": "A Morte: no RWS aparece \"Bandeira negra com rosa branca\"."
+  },
+  {
+   "id": "p09",
+   "card": "maj-15",
+   "kind": "image",
+   "src": "Pentagrama invertido",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Pentagrama invertido\"?",
+   "o": [
+    "A Torre",
+    "A Morte",
+    "Os Enamorados",
+    "O Diabo",
+    "O Julgamento"
+   ],
+   "a": 3,
+   "e": "O Diabo: no RWS aparece \"Pentagrama invertido\"."
+  },
+  {
+   "id": "p10",
+   "card": "maj-16",
+   "kind": "image",
+   "src": "Coroa derrubada",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Coroa derrubada\"?",
+   "o": [
+    "O Sol",
+    "A Torre",
+    "O Mundo",
+    "A Temperança",
+    "A Lua"
+   ],
+   "a": 1,
+   "e": "A Torre: no RWS aparece \"Coroa derrubada\"."
+  },
+  {
+   "id": "p11",
+   "card": "maj-18",
+   "kind": "image",
+   "src": "Lagostim saindo da água",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Lagostim saindo da água\"?",
+   "o": [
+    "A Estrela",
+    "A Lua",
+    "O Sol",
+    "O Enforcado",
+    "A Temperança"
+   ],
+   "a": 1,
+   "e": "A Lua: no RWS aparece \"Lagostim saindo da água\"."
+  },
+  {
+   "id": "p12",
+   "card": "maj-19",
+   "kind": "image",
+   "src": "Girassóis",
+   "q": "No Rider-Waite-Smith, qual carta tem este elemento na imagem: \"Girassóis\"?",
+   "o": [
+    "O Sol",
+    "A Estrela",
+    "O Mundo",
+    "O Louco",
+    "A Imperatriz"
+   ],
+   "a": 0,
+   "e": "O Sol: no RWS aparece \"Girassóis\"."
+  },
+  {
+   "id": "p13",
+   "card": "maj-08",
+   "kind": "thoth",
+   "src": "Ajuste",
+   "q": "No Tarot de Thoth, qual carta se chama \"Ajuste\"?",
+   "o": [
+    "A Força",
+    "A Temperança",
+    "O Julgamento",
+    "O Mundo",
+    "A Justiça"
+   ],
+   "a": 4,
+   "e": "No Thoth, A Justiça chama-se \"Ajuste\"."
+  },
+  {
+   "id": "p14",
+   "card": "maj-11",
+   "kind": "thoth",
+   "src": "Luxúria",
+   "q": "No Tarot de Thoth, qual carta se chama \"Luxúria\"?",
+   "o": [
+    "A Justiça",
+    "A Temperança",
+    "A Força",
+    "O Julgamento",
+    "A Roda da Fortuna"
+   ],
+   "a": 2,
+   "e": "No Thoth, A Força chama-se \"Luxúria\"."
+  },
+  {
+   "id": "p15",
+   "card": "maj-14",
+   "kind": "thoth",
+   "src": "Arte",
+   "q": "No Tarot de Thoth, qual carta se chama \"Arte\"?",
+   "o": [
+    "A Justiça",
+    "A Força",
+    "O Julgamento",
+    "A Temperança",
+    "O Mundo"
+   ],
+   "a": 3,
+   "e": "No Thoth, A Temperança chama-se \"Arte\"."
+  },
+  {
+   "id": "p16",
+   "card": "maj-20",
+   "kind": "thoth",
+   "src": "Éon",
+   "q": "No Tarot de Thoth, qual carta se chama \"Éon\"?",
+   "o": [
+    "O Mundo",
+    "A Temperança",
+    "A Justiça",
+    "O Julgamento",
+    "A Força"
+   ],
+   "a": 3,
+   "e": "No Thoth, O Julgamento chama-se \"Éon\"."
+  },
+  {
+   "id": "p17",
+   "card": "maj-04",
+   "kind": "doctrine",
+   "src": "Áries",
+   "q": "Na doutrina da Golden Dawn, qual carta se associa ao signo de Áries?",
+   "o": [
+    "A Imperatriz",
+    "O Carro",
+    "O Imperador",
+    "A Força",
+    "A Morte"
+   ],
+   "a": 2,
+   "e": "Na Golden Dawn, O Imperador liga-se a Áries (doutrina dessa tradição)."
+  },
+  {
+   "id": "p18",
+   "card": "maj-17",
+   "kind": "doctrine",
+   "src": "Aquário",
+   "q": "Na doutrina da Golden Dawn, qual carta se associa ao signo de Aquário?",
+   "o": [
+    "A Estrela",
+    "Os Enamorados",
+    "A Justiça",
+    "O Diabo",
+    "O Hierofante"
+   ],
+   "a": 0,
+   "e": "Na Golden Dawn, A Estrela liga-se a Aquário (doutrina dessa tradição)."
+  },
+  {
+   "id": "p19",
+   "card": "maj-18",
+   "kind": "doctrine",
+   "src": "Peixes",
+   "q": "Na doutrina da Golden Dawn, qual carta se associa ao signo de Peixes?",
+   "o": [
+    "A Morte",
+    "A Lua",
+    "O Eremita",
+    "A Força",
+    "A Torre"
+   ],
+   "a": 1,
+   "e": "Na Golden Dawn, A Lua liga-se a Peixes (doutrina dessa tradição)."
+  },
+  {
+   "id": "p20",
+   "card": "maj-21",
+   "kind": "doctrine",
+   "src": "Saturno",
+   "q": "Na doutrina da Golden Dawn, qual carta se associa ao planeta Saturno?",
+   "o": [
+    "A Imperatriz",
+    "A Roda da Fortuna",
+    "O Mago",
+    "O Sol",
+    "O Mundo"
+   ],
+   "a": 4,
+   "e": "Na Golden Dawn, O Mundo liga-se a Saturno (doutrina dessa tradição)."
+  }
+ ]
+}

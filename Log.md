@@ -31,3 +31,63 @@
 - Fato conferido: o Thoth usa a numeração de Marselha (Ajuste VIII, Luxúria XI), ao contrário de Golden Dawn/RWS (Força VIII, Justiça XI). Suavizada a frase sobre Waite "ocultar" doutrina para "segundo comentadores, deixou parte implícita".
 - Verificado no navegador: prova bloqueada antes das aulas; teórica 50% reprova e mantém o capítulo em andamento; prática 100% aprova; nova teórica 100% conclui o Cap. 3; Cap. 4 segue bloqueado (planned).
 - Próximo: Cap. 4 — Arcanos Maiores (ficha completa das 22 cartas: exige redigir ~22 fichas com 16 campos cada; revisar fatos e diferenciar escolas).
+
+## 2026-12-24 (4) — Git e Cap. 4, fichas 0–7
+- Git: repositório local privado (branch `main`), sem remoto e sem CI (o usuário não usa CI). Regra do usuário registrada em CLAUDE.md: nunca incluir Claude como autor/coautor; commits em nome do usuário. Trabalho do Cap. 4 na branch `feat/tarot-ch04-fichas`.
+- Decisão de arquitetura: o Cap. 4 só pode ser `ready` com as 22 cartas (regra 4). As fichas entram antes como dados em `content/data/tarot-major-arcana.json`, validados por `tests/major-arcana.test.mjs` (campos exigidos, ordem, referências a cartas existentes, e teste que mantém o Cap. 4 `planned` enquanto faltarem fichas).
+- Fichas 0–7 (O Louco a O Carro) com os 16 campos da especificação e a diferenciação Marselha/RWS/Thoth. O campo `notes` declara o que é iconografia, interpretação, doutrina e aplicação.
+- Fatos a conferir em fonte impressa antes de publicar o capítulo (escritos de memória, sem acesso a fonte): imagem do Graal no Carro do Thoth; atribuições hebraicas de Crowley (Imperador = Tzaddi).
+- Pendente: fichas 8–21; bloco `cardsheet` na UI para renderizar as fichas nas aulas; aulas, 40 questões e prática do Cap. 4.
+
+## 2026-12-24 (5) — Cap. 4, fichas 8–14
+- Fichas A Justiça, O Eremita, A Roda da Fortuna, A Força, O Enforcado, A Morte e A Temperança, com os 16 campos e a diferenciação Marselha/RWS/Thoth. 42 testes passando (15 de 22 fichas).
+- Consistência com capítulos anteriores: Justiça VIII em Marselha/Thoth (Ajuste) e XI em RWS; Força XI em Marselha/Thoth (Luxúria) e VIII em RWS; Temperança XIIII em muitos baralhos de Marselha.
+- Limites jurídico/financeiro: campos de trabalho e finanças da Justiça avisam que não substituem orientação profissional; campo de crescimento da Temperança idem para saúde emocional (antecipa o Cap. 10).
+- A conferir em fonte impressa antes de publicar o capítulo: Luxúria do Thoth associada a Babalon e ao Graal; símbolos exatos da Roda (letras T-A-R-O e hebraicas); descrição do Pendu de Marselha (galhos cortados); atribuição de Mem/Água e Nun/Escorpião.
+
+## 2026-12-24 (6) — Cap. 4, fichas 15–21 (conjunto completo)
+- Fichas O Diabo, A Torre, A Estrela, A Lua, O Sol, O Julgamento e O Mundo. Os 22 Arcanos Maiores têm ficha com os 16 campos e a diferenciação Marselha/RWS/Thoth. 42 testes passando.
+- Cuidados de limite: O Diabo (dependência e endividamento) e A Lua (ansiedade) avisam que a leitura não substitui apoio profissional.
+- Consistência: Estrela = Tzaddi (Golden Dawn) e Heh (Thoth), espelhando a ficha do Imperador (Heh na Golden Dawn, Tzaddi no Thoth).
+- O Cap. 4 continua `planned`: os dados existem, mas faltam aula(s) que os apresentem, 40 questões e a prática.
+- A conferir em fonte impressa antes de publicar: Crowley associa O Diabo ao deus Pan; Éon com Nuit, Hadit e Horus; detalhes das figuras de Marselha (Le Soleil com duas crianças; Le Jugement; Le Monde); letras hebraicas (Ayin, Peh, Tzaddi/Heh, Qoph, Resh, Shin, Tav).
+- Próximo: (1) bloco `cardsheet` em js/ui/blocks.js lendo tarot-major-arcana.json; (2) aulas do Cap. 4 (introdução + 3 grupos de cartas); (3) 40 questões e prática; (4) ativar o capítulo.
+
+## 2026-12-24 (7) — Cap. 4, fichas na interface
+- TDD: `tests/cardsheet.test.mjs` (9 testes) antes do código. 51 testes passando.
+- `js/ui/cardsheet.js` (puro): `renderCardSheet`, `filterCards` (busca sem acento por nome, número ou romano), `roman`. Bloco `cardsheet` em `renderBlocks` recebe `{cards, sheets}`; `validateLessons` rejeita `cardsheet` sem ficha (opção `sheetIds`).
+- Rotas novas: `#/cards` (índice com busca) e `#/card/:id` (ficha, anterior/próxima, abas Marselha/RWS/Thoth). Item de menu "Cartas do Tarot". Só as 22 fichas dos Maiores existem; carta sem ficha mostra "Ficha indisponível".
+- Cada seção da ficha traz selo epistêmico (descrição / interpretação / doutrina da tradição) e a ficha exibe o aviso de que amor/trabalho/finanças/crescimento não são previsões nem aconselhamento profissional.
+- Verificado no navegador: 22 cartas listadas, busca (xiii, zzz), troca de aba de escola, carta inexistente, sem erros de console; 375px sem rolagem horizontal e abas com 44px de altura.
+- Decisão: as páginas de carta ficam acessíveis mesmo com o Cap. 4 `planned` (material de consulta, não substitui o capítulo nem conta para progressão). Não simula disciplina completa: o índice declara "22 de 22 Maiores; Menores em capítulos futuros".
+- Pendente: aulas do Cap. 4 usando `cardsheet`, 40 questões, prática e ativação do capítulo; teclado/leitor de tela nas abas ainda sem teste dedicado (passe de acessibilidade no M6).
+
+## 2026-12-24 (8) — Cap. 4, aulas
+- TDD: `tests/ch04-lessons.test.mjs` (6 testes) antes do conteúdo; 57 testes passando.
+- `content/lessons/tarot-chapter-04.json`: l1 Introdução (22 trunfos, numeração por sistema, como ler uma ficha, Jornada do Louco como recurso moderno, alegação sem comprovação), l2 Cartas 0–VII, l3 VIII–XIV, l4 XV–XXI. Cada aula tem objetivos, blocos `cardsheet`, notas fato/doutrina/interpretação/prática/alegação e 4–5 exercícios obrigatórios (match, mcq, order). Cada Maior aparece uma única vez, na ordem certa (teste).
+- Decisão: o arquivo de aulas NÃO foi ligado ao capítulo em `tarot.json`, porque o teste "planned não carrega aulas" e a regra 4 exigem que o capítulo só receba aulas ao ser publicado inteiro (aulas + 40 questões + prática). A ligação e o status `ready` ficam para o fim.
+- Verificação no navegador: renderização com o mesmo código da UI (8/7/7 fichas, exercícios por aula conforme o arquivo), sem erros de console. O fluxo completo de estudo (concluir aula, desbloqueio) será testado na ativação.
+- Cuidados: exercícios de leitura (Enamorados, Justiça, Diabo) reforçam que a carta não prevê, não diagnostica e não substitui profissional.
+- A conferir em fonte impressa: Temperança XIIII em baralhos antigos; Thoth: Ajuste, Luxúria, Arte, Éon, Universo; Crowley liga O Diabo a Pan.
+
+## 2026-12-24 (9) — Cap. 4, 40 questões da prova teórica
+- TDD: `tests/ch04-questions.test.mjs` (6 testes) antes do banco; 63 testes passando.
+- `content/questions/tarot-chapter-04.json`: 40 questões (5 alternativas, explicação em todas), ids t04-01..40. Distribuição: 8 sobre fundamentos (aula 1), 11 sobre cartas 0–VII, 11 sobre VIII–XIV e 10 sobre XV–XXI; os 22 Maiores aparecem ao menos uma vez (teste). Posição da correta: 8/8/8/7/9 (limite do teste: 40%).
+- Conteúdo: iconografia RWS, numeração por sistema, nomes de Marselha e Thoth, atribuições da Golden Dawn (marcadas como doutrina) e 4 questões de postura responsável (Morte/luto, Justiça/contrato, Diabo/relacionamento, Lua/ansiedade). Nenhuma correta usa "sempre/nunca/garante" (teste).
+- Não ligado ao capítulo (ver decisão da entrada 8). O motor de prova (embaralhamento por tentativa) já existe e é o mesmo dos Caps. 1–3.
+- Risco registrado: as questões dependem das mesmas atribuições que as fichas (a conferir em fonte impressa antes de publicar; ver entradas 4–8). Corrigir ficha e questão juntas se algum item mudar.
+- Próximo: prática de classificação do Cap. 4 (22 cartas ↔ atributo), depois ligar tudo em `tarot.json`, rodar o fluxo completo no navegador e marcar `ready`.
+
+## 2026-12-24 (10) — Cap. 4, prova prática
+- TDD: `tests/ch04-practical.test.mjs` (4 testes) antes do conteúdo; 67 testes passando.
+- `content/practical-exams/tarot-chapter-04-classify.json`: kind `classify`, 10 itens por tentativa sorteados de um banco de 20 (nota mínima 70% = 7 acertos). Tipos: 12 por elemento da imagem RWS, 4 por nome no Thoth (Ajuste, Luxúria, Arte, Éon), 4 por atribuição da Golden Dawn (Áries, Aquário, Peixes, Saturno). 16 cartas distintas.
+- Cada item guarda `card`, `kind` e `src` (o trecho da ficha em que se baseia). O teste verifica que `src` consta na ficha da carta certa e que NENHUMA alternativa errada também satisfaz o enunciado (evita questões com duas respostas). Prática e fichas ficam, assim, sincronizadas: mudar a ficha sem mudar o item quebra o teste.
+- Decisão: a prática oficial deste capítulo é objetiva (classificação). A prática de leitura com rubrica continua no Laboratório; incluí-la como avaliação oficial fica como melhoria futura, para não alterar as regras de aprovação dos Caps. 1–3.
+- Próximo: ligar aulas, questões e prática em `tarot.json` (ch04 `ready`), rodar o fluxo completo no navegador (aulas → teórica → prática → desbloqueio do Cap. 5), atualizar a mensagem "Estado atual do currículo" em Sobre e revisar fontes pendentes.
+
+## 2026-12-24 (11) — Cap. 4 ativado
+- `tarot.json`: ch04 `ready` com 4 aulas, `questionsFile` e `practicalFile`. `tests/content.test.mjs` agora valida `cardsheet` contra as fichas. Página Sobre passou a calcular "N de 12 capítulos disponíveis" a partir do curso (antes era texto fixo).
+- 67 testes passando. Fluxo completo verificado no navegador, sobre o estado do Cap. 3 já concluído: concluir aula bloqueado até resolver os exercícios; resposta errada não resolve; 4 aulas concluídas (4+5+5+5 exercícios); prova teórica de 40 questões (embaralhada, navegação por questão, confirmação de entrega) 100% aprovada; prática 100% aprovada; "Capítulo concluído" registrado no histórico; dashboard 4 de 12 após recarregar; Cap. 5 segue `planned`; sem erros de console.
+- Não exercitado desta vez: reprovação na teórica do Cap. 4 (a tentativa de 50% do script não foi entregue por falha do script, não do app). O mesmo motor foi testado com reprovação nos Caps. 1 e 3.
+- Pendências de conteúdo antes de divulgar o Cap. 4: conferência em fonte impressa (entradas 4–9). Ficha, aula, questão e prática compartilham as mesmas atribuições; corrigir juntas.
+- Próximo marco: Cap. 5 (Arcanos Menores: 56 cartas). Sugere-se dividir por naipe (Paus, Copas, Espadas, Ouros) e criar dados `tarot-minor-arcana.json` com o mesmo método de esquema + testes antes.

@@ -1,0 +1,927 @@
+{
+  "notes": "Natureza dos campos: 'visual' e 'elements' descrevem a iconografia (fato observável, com base no Rider-Waite-Smith e em Marselha); 'symbolism', 'traditional', 'psychological' e 'spiritual' são interpretações; atribuições a letras hebraicas, planetas e signos são doutrina da Golden Dawn (a menos que indicado); 'love', 'work', 'money' e 'growth' são leituras de aplicação, não previsões. 'schools' diferencia Marselha, RWS e Thoth. Nenhum campo constitui evidência científica de predição.",
+  "sheets": [
+    {
+      "id": "maj-00",
+      "visual": "RWS: jovem à beira de um precipício, com a cabeça erguida, trouxa ao ombro presa a um bastão, rosa branca na mão e um cão branco a seus pés, sob um sol claro.",
+      "elements": [
+        "Precipício",
+        "Cão branco",
+        "Rosa branca",
+        "Trouxa presa a um bastão",
+        "Sol",
+        "Montanhas ao fundo",
+        "Pena no chapéu"
+      ],
+      "symbolism": "O precipício é o limite do conhecido; a trouxa leva pouco, o cão sugere o instinto que acompanha ou alerta, e o sol indica abertura. O número 0 expressa o potencial ainda sem forma.",
+      "traditional": "Começo, espontaneidade, confiança no desconhecido e liberdade; também descuido, quando a ousadia ignora o risco.",
+      "psychological": "A disposição de arriscar e de aprender sem a máscara do especialista; o lado ingênuo ou impulsivo que precisa de atenção para não virar imprudência.",
+      "spiritual": "Na Golden Dawn, liga-se à letra Aleph e ao Ar; na leitura iniciática, é o espírito antes de entrar na matéria e o ponto de partida do percurso dos Maiores.",
+      "upright": "Posição normal: novo começo, abertura, confiança, ousadia, leveza e curiosidade diante do que ainda não se conhece.",
+      "reversed": "Invertida: imprudência, hesitação, ingenuidade excessiva, ou o medo que impede de dar o primeiro passo.",
+      "love": "Amor: abertura para conhecer alguém ou viver uma relação nova sem expectativas rígidas; invertida, pode indicar impulsividade ou medo de compromisso.",
+      "work": "Trabalho: início de um projeto, mudança de área ou empreendimento com risco; pede ao menos um planejamento básico antes do salto.",
+      "money": "Finanças: decisão que envolve risco; convém evitar gastos impulsivos e investimentos feitos sem informação suficiente.",
+      "growth": "Desenvolvimento pessoal: soltar o controle excessivo, experimentar e aprender com os erros, sem fugir de responsabilidades.",
+      "combinations": [
+        {
+          "with": "maj-01",
+          "text": "O Louco com O Mago: o impulso encontra os meios; uma ideia que passa a se tornar ação."
+        },
+        {
+          "with": "maj-16",
+          "text": "O Louco com A Torre: salto imprudente que provoca ruptura, ou liberdade que surge depois de um colapso."
+        }
+      ],
+      "examples": [
+        "Consulente pergunta se deve aceitar um convite para trabalhar em outro país: O Louco sugere coragem de começar, mas pede que avalie o próprio preparo.",
+        "Em uma tiragem sobre estudos, O Louco invertido pode apontar medo de iniciar o curso ou impulsividade ao abandonar o atual."
+      ],
+      "schools": {
+        "marseille": "Em Marselha, Le Mat não tem número; é um viajante de roupas rasgadas com uma criatura que lhe morde as pernas. Muitos leitores veem aí a loucura, o instinto ou a liberdade, numa imagem menos ingênua que a do RWS.",
+        "rws": "No RWS, a imagem é leve e luminosa: juventude à beira do abismo, sol e cão protetor; a leitura enfatiza confiança e o salto.",
+        "thoth": "No Thoth, mantém-se a ligação com Aleph e o Ar, com ênfase na energia vital primordial e na inocência radical, dentro da doutrina thelêmica."
+      }
+    },
+    {
+      "id": "maj-01",
+      "visual": "RWS: figura de pé, com túnica vermelha sobre veste branca, uma mão erguida com um bastão e a outra apontando para a terra; sobre a mesa, os símbolos dos quatro naipes; acima da cabeça, o signo do infinito.",
+      "elements": [
+        "Bastão erguido",
+        "Mão apontando para baixo",
+        "Mesa com bastão, cálice, espada e pentáculo",
+        "Lemniscata (infinito) sobre a cabeça",
+        "Rosas vermelhas e lírios brancos",
+        "Serpente mordendo a própria cauda no cinto"
+      ],
+      "symbolism": "A mão que liga o alto ao baixo expressa a ideia de conduzir ao plano concreto o que vem de cima; os quatro naipes mostram domínio dos recursos; o infinito sugere potencial ilimitado.",
+      "traditional": "Vontade, iniciativa, habilidade, concentração e comunicação: a capacidade de transformar intenção em ação.",
+      "psychological": "A consciência ativa e o uso deliberado dos próprios recursos; o ego saudável que age com intenção.",
+      "spiritual": "Na Golden Dawn, liga-se a Beth e a Mercúrio, o mensageiro; é o iniciado que opera pela Vontade e pela palavra criadora.",
+      "upright": "Posição normal: iniciativa, habilidade, recursos à mão, foco e comunicação eficaz.",
+      "reversed": "Invertida: manipulação, dispersão, talento desperdiçado, falta de ética ou promessas sem execução.",
+      "love": "Amor: capacidade de seduzir, comunicar e tomar a iniciativa; invertida, alerta para jogos de aparência ou palavras sem sinceridade.",
+      "work": "Trabalho: bom momento para iniciar, apresentar ideias e usar a competência; pede coerência entre o que se promete e o que se entrega.",
+      "money": "Finanças: uso hábil dos recursos disponíveis; atenção a propostas que prometem mais do que mostram.",
+      "growth": "Desenvolvimento pessoal: concentrar a energia em um objetivo e assumir autoria sobre as próprias escolhas.",
+      "combinations": [
+        {
+          "with": "maj-00",
+          "text": "O Mago com O Louco: os meios encontram a coragem de começar; planejamento aliado à ousadia."
+        },
+        {
+          "with": "maj-02",
+          "text": "O Mago com A Sacerdotisa: ação consciente e saber intuitivo, o fazer e o silêncio que o orienta."
+        }
+      ],
+      "examples": [
+        "Consulente quer lançar um serviço próprio: O Mago aponta que já reúne habilidades e recursos, e pede objetividade no primeiro passo.",
+        "Em uma tiragem sobre uma negociação, O Mago invertido sugere cuidado com informações distorcidas ou com a própria tentação de manipular."
+      ],
+      "schools": {
+        "marseille": "Le Bateleur é um artesão ou ilusionista de rua, de chapéu largo, diante de uma mesa com objetos; a leitura costuma enfatizar o começo, o aprendiz ainda em formação e o jogo de aparências.",
+        "rws": "No RWS, é um operador mais claramente cerimonial, com os quatro naipes à vista e um gesto que remete ao axioma hermético segundo o qual o que está em cima é como o que está embaixo.",
+        "thoth": "No Thoth, chama-se Magus, associado a Mercúrio e à palavra criadora (Logos), com imagem dinâmica de muitos símbolos e um aspecto de engano, além de habilidade."
+      }
+    },
+    {
+      "id": "maj-02",
+      "visual": "RWS: mulher sentada entre duas colunas, uma preta e outra branca, marcadas com as letras B e J; atrás dela, um véu com romãs; um rolo parcialmente oculto sob o manto; lua crescente aos pés e cruz solar no peito.",
+      "elements": [
+        "Colunas preta e branca (B e J)",
+        "Véu com romãs",
+        "Rolo parcialmente escondido",
+        "Lua crescente aos pés",
+        "Cruz solar no peito",
+        "Manto azul",
+        "Coroa lunar"
+      ],
+      "symbolism": "As colunas lembram Boaz e Jaquin, do Templo de Salomão, e representam os opostos; o véu esconde e revela; a lua indica ciclos e inconsciente; o rolo sugere um saber só parcialmente acessível.",
+      "traditional": "Intuição, mistério, silêncio, conhecimento oculto e interioridade.",
+      "psychological": "O inconsciente e a escuta interior; aquilo que se sabe sem ainda conseguir dizer.",
+      "spiritual": "Na Golden Dawn, liga-se a Gimel e à Lua, no caminho entre Tiphareth e Kether; é a guardiã do limiar do conhecimento, mediadora entre mundos.",
+      "upright": "Posição normal: intuição, reserva, segredo, sabedoria interior e espera antes de agir.",
+      "reversed": "Invertida: segredos que pesam, desconexão da intuição, superficialidade ou informações ocultas que vêm à tona.",
+      "love": "Amor: relação ainda cheia de silêncio ou mistério; pede escuta e paciência; invertida, comunicação bloqueada ou omissões.",
+      "work": "Trabalho: momento de observar, estudar e coletar informação antes de decidir; atividade que envolve pesquisa ou discrição.",
+      "money": "Finanças: não é hora de decisões apressadas; convém reunir dados e confiar na análise cuidadosa.",
+      "growth": "Desenvolvimento pessoal: praticar silêncio, diário, meditação e atenção aos sinais internos.",
+      "combinations": [
+        {
+          "with": "maj-01",
+          "text": "A Sacerdotisa com O Mago: o saber reservado orienta a ação; preparar antes de agir."
+        },
+        {
+          "with": "maj-18",
+          "text": "A Sacerdotisa com A Lua: ênfase no inconsciente e no que está oculto; atenção a ilusões e à intuição mal compreendida."
+        }
+      ],
+      "examples": [
+        "Consulente pergunta se deve revelar uma decisão à família: A Sacerdotisa sugere esperar e organizar o pensamento antes de falar.",
+        "Em uma tiragem sobre estudos, A Sacerdotisa aponta aprofundamento solitário, leitura e pesquisa."
+      ],
+      "schools": {
+        "marseille": "La Papesse usa tiara e véu, com um livro no colo, sem colunas nem lua; a imagem de uma mulher com atributos papais gera leituras sobre sabedoria, estudo e autoridade espiritual feminina.",
+        "rws": "No RWS, a cena é mais cerimonial e simbólica, com colunas, véu de romãs e lua, o que reforça o tema do limiar entre o visível e o oculto.",
+        "thoth": "No Thoth, mantém-se a ligação com Gimel e a Lua, com acento no mistério do inconsciente e no caminho que liga o centro da Árvore da Vida à Coroa."
+      }
+    },
+    {
+      "id": "maj-03",
+      "visual": "RWS: mulher coroada com doze estrelas, sentada em almofadas em um campo de trigo; vestido com padrão de romãs; escudo em forma de coração com o símbolo de Vênus; cetro; cascata e bosque ao fundo.",
+      "elements": [
+        "Coroa de doze estrelas",
+        "Campo de trigo",
+        "Escudo em forma de coração com o símbolo de Vênus",
+        "Cetro",
+        "Vestido de romãs",
+        "Cascata e bosque"
+      ],
+      "symbolism": "O trigo e a paisagem exuberante remetem a fertilidade e abundância; Vênus indica amor e atração; as doze estrelas são lidas por muitos como o ciclo do ano.",
+      "traditional": "Fertilidade, criatividade, nutrição, beleza, abundância e vínculo com a natureza.",
+      "psychological": "O princípio maternal e acolhedor e a capacidade de nutrir pessoas, ideias e a si mesmo; o corpo e os sentidos.",
+      "spiritual": "Na Golden Dawn, liga-se a Daleth e a Vênus; é a natureza criadora, a Grande Mãe das tradições simbólicas.",
+      "upright": "Posição normal: abundância, criação, cuidado, prazer, crescimento e fertilidade em sentido amplo.",
+      "reversed": "Invertida: dependência, estagnação criativa, excesso (de cuidado ou de prazer) ou descuido de si.",
+      "love": "Amor: afeto, sensualidade e acolhimento; possível gravidez no sentido literal ou simbólico de algo que cresce; invertida, ciúme ou sufocamento.",
+      "work": "Trabalho: projetos criativos que florescem, cuidado com equipes, atividades ligadas a arte, alimentação e bem-estar.",
+      "money": "Finanças: período de abundância ou crescimento gradual; atenção ao excesso de gastos com conforto.",
+      "growth": "Desenvolvimento pessoal: cuidar do corpo e dos vínculos, permitir-se criar e receber.",
+      "combinations": [
+        {
+          "with": "maj-04",
+          "text": "A Imperatriz com O Imperador: criação e estrutura; o fluxo da natureza encontra a organização."
+        },
+        {
+          "with": "maj-17",
+          "text": "A Imperatriz com A Estrela: abundância com renovação e esperança; cuidado que traz recuperação."
+        }
+      ],
+      "examples": [
+        "Consulente começa um projeto artístico: A Imperatriz indica boa fase de criação e crescimento gradual, desde que haja cuidado contínuo.",
+        "Em uma tiragem sobre relacionamento, A Imperatriz invertida pode apontar dependência afetiva ou excesso de zelo."
+      ],
+      "schools": {
+        "marseille": "L'Impératrice porta coroa, cetro com globo e escudo com águia; a imagem é mais heráldica e menos pastoral que a do RWS, e muitos leitores enfatizam autoridade e fecundidade.",
+        "rws": "No RWS, a natureza luxuriante, o trigo e a cascata reforçam a leitura de fertilidade e abundância.",
+        "thoth": "No Thoth, mantém Daleth e Vênus, com ênfase na energia criadora e sensual e na ideia de fertilidade que se renova."
+      }
+    },
+    {
+      "id": "maj-04",
+      "visual": "RWS: figura barbada em um trono de pedra com cabeças de carneiro, armadura sob manto vermelho, um cetro em forma de cruz ansata em uma mão e um orbe na outra; ao fundo, montanhas áridas e um rio.",
+      "elements": [
+        "Trono de pedra com cabeças de carneiro",
+        "Armadura sob manto vermelho",
+        "Cetro em forma de cruz ansata",
+        "Orbe",
+        "Barba longa",
+        "Montanhas áridas",
+        "Rio"
+      ],
+      "symbolism": "O carneiro remete a Áries e à iniciativa; a pedra e a armadura expressam firmeza; a paisagem árida sugere que a ordem exige trabalho e disciplina.",
+      "traditional": "Autoridade, estrutura, estabilidade, liderança e proteção.",
+      "psychological": "O princípio paterno e organizador: limites, regras, responsabilidade e capacidade de tomar decisões.",
+      "spiritual": "Na Golden Dawn, liga-se a Heh e a Áries; em Crowley, a letra é Tzaddi, mas o signo permanece Áries. É a ordem aplicada ao mundo.",
+      "upright": "Posição normal: ordem, firmeza, planejamento, liderança, estabilidade e proteção.",
+      "reversed": "Invertida: rigidez, autoritarismo, abuso de poder, descontrole ou falta de disciplina.",
+      "love": "Amor: relação estável, com compromisso e proteção; invertida, controle, dominação ou frieza.",
+      "work": "Trabalho: liderança, gestão, organização e processos; invertida, chefia autoritária ou desorganização.",
+      "money": "Finanças: planejamento, orçamento e segurança; invertida, rigidez excessiva ou descontrole.",
+      "growth": "Desenvolvimento pessoal: criar rotina e limites saudáveis, assumir responsabilidade sem se tornar inflexível.",
+      "combinations": [
+        {
+          "with": "maj-03",
+          "text": "O Imperador com A Imperatriz: estrutura e fertilidade; a ordem que sustenta o crescimento."
+        },
+        {
+          "with": "maj-05",
+          "text": "O Imperador com O Hierofante: autoridade civil e autoridade espiritual; atenção a regras institucionais e tradições."
+        }
+      ],
+      "examples": [
+        "Consulente assume a coordenação de uma equipe: O Imperador aponta que precisa de estrutura e clareza, e pede cuidado para não se tornar rígido.",
+        "Em uma tiragem sobre família, O Imperador invertido pode indicar conflito com figuras de autoridade."
+      ],
+      "schools": {
+        "marseille": "L'Empereur aparece sentado de perfil, de pernas cruzadas, com cetro e escudo com águia; a imagem é mais contida, e muitos leitores enfatizam o poder político e a estabilidade.",
+        "rws": "No RWS, a figura mais frontal, os carneiros e o ambiente rochoso reforçam firmeza e autoridade.",
+        "thoth": "No Thoth, mantém-se Áries, e a atribuição hebraica difere da Golden Dawn (Tzaddi no lugar de Heh), consequência da troca de A Estrela e O Imperador feita por Crowley."
+      }
+    },
+    {
+      "id": "maj-05",
+      "visual": "RWS: figura sentada entre duas colunas, com tríplice coroa, uma mão em gesto de bênção e a outra segurando um cetro de três barras; aos pés, duas chaves cruzadas e dois acólitos ajoelhados.",
+      "elements": [
+        "Tríplice coroa",
+        "Gesto de bênção",
+        "Cetro de três barras",
+        "Chaves cruzadas",
+        "Dois acólitos ajoelhados",
+        "Colunas",
+        "Vestes vermelha e azul"
+      ],
+      "symbolism": "As chaves sugerem o acesso ao saber ou à salvação mediado por uma instituição; os acólitos indicam transmissão de ensino; as colunas e o gesto reforçam a ideia de tradição e ordem.",
+      "traditional": "Tradição, instrução, ensino, conformidade a normas, instituições e rituais.",
+      "psychological": "O superego e os valores herdados; a necessidade de pertencer e de aprender com quem veio antes, e o conflito com essas regras.",
+      "spiritual": "Na Golden Dawn, liga-se a Vav e a Touro; é o mestre ou a instituição que transmite uma tradição espiritual.",
+      "upright": "Posição normal: ensino, tradição, aconselhamento, ritual, instituição e conformidade a valores compartilhados.",
+      "reversed": "Invertida: dogmatismo, rebeldia, questionamento da autoridade ou desejo de fazer um caminho próprio.",
+      "love": "Amor: relação formalizada, como casamento ou compromisso reconhecido; invertida, rejeição de convenções ou conflito com expectativas familiares.",
+      "work": "Trabalho: ambiente institucional, estudo formal, mentoria, normas; invertida, burocracia ou conflito com regras.",
+      "money": "Finanças: caminhos convencionais e seguros; busque orientação profissional confiável.",
+      "growth": "Desenvolvimento pessoal: estudar com um mestre ou tradição e depois avaliar criticamente o que aprendeu.",
+      "combinations": [
+        {
+          "with": "maj-04",
+          "text": "O Hierofante com O Imperador: ordem social e espiritual; estrutura que sustenta valores."
+        },
+        {
+          "with": "maj-02",
+          "text": "O Hierofante com A Sacerdotisa: ensino público e saber reservado, norma e intuição em diálogo."
+        }
+      ],
+      "examples": [
+        "Consulente pensa em fazer uma pós-graduação formal: O Hierofante sustenta a escolha por um caminho institucional e orientado.",
+        "Em uma tiragem sobre religião, O Hierofante invertido pode indicar dúvida sobre dogmas e desejo de uma prática pessoal."
+      ],
+      "schools": {
+        "marseille": "Le Pape mostra um pontífice com tríplice coroa e cruz de três barras, com dois acólitos; a leitura costuma enfatizar ensino e autoridade religiosa, sem o apelo cerimonial do RWS.",
+        "rws": "No RWS, as chaves cruzadas e as colunas dão uma leitura mais explícita de transmissão iniciática.",
+        "thoth": "No Thoth, mantêm-se Vav e Touro, com o simbolismo reinterpretado segundo Thelema, sem pressupor a ortodoxia institucional da imagem papal."
+      }
+    },
+    {
+      "id": "maj-06",
+      "visual": "RWS: um homem e uma mulher nus diante de duas árvores, sob um anjo de braços abertos, com o sol atrás; uma árvore com serpente atrás da mulher e outra com chamas atrás do homem; ao fundo, uma montanha.",
+      "elements": [
+        "Homem e mulher nus",
+        "Anjo alado",
+        "Sol",
+        "Árvore com serpente",
+        "Árvore com chamas",
+        "Montanha",
+        "Céu azul"
+      ],
+      "symbolism": "A cena evoca Adão e Eva e a escolha moral; o anjo sugere bênção ou consciência superior; as duas árvores indicam desejo e conhecimento; a montanha, o caminho a percorrer.",
+      "traditional": "Escolha, união, amor, valores e compromisso.",
+      "psychological": "Decisões que exigem alinhamento com os próprios valores; a integração de aspectos opostos de si.",
+      "spiritual": "Na Golden Dawn, liga-se a Zayin e a Gêmeos; na leitura alquímica, a união dos opostos.",
+      "upright": "Posição normal: escolha consciente, união, harmonia, atração e compromisso.",
+      "reversed": "Invertida: desarmonia, indecisão, desalinhamento de valores ou escolha adiada.",
+      "love": "Amor: encontro significativo, compromisso e escolha mútua; invertida, conflito de valores ou triângulos.",
+      "work": "Trabalho: parceria, sociedade ou decisão entre duas oportunidades; invertida, conflito entre trabalho e valores.",
+      "money": "Finanças: decisões compartilhadas ou escolhas entre alternativas; exige alinhar valores e objetivos.",
+      "growth": "Desenvolvimento pessoal: escolher com consciência e assumir as consequências, integrando razão e desejo.",
+      "combinations": [
+        {
+          "with": "maj-07",
+          "text": "Os Enamorados com O Carro: a escolha dá direção ao movimento; decisão seguida de ação."
+        },
+        {
+          "with": "maj-15",
+          "text": "Os Enamorados com O Diabo: o contraste entre escolha livre e apego; relação que pede análise de dependência."
+        }
+      ],
+      "examples": [
+        "Consulente hesita entre duas ofertas de emprego: Os Enamorados sugerem decidir pelos valores, não apenas pela vantagem imediata.",
+        "Em uma tiragem de relacionamento, Os Enamorados invertidos apontam falta de alinhamento ou decisões adiadas."
+      ],
+      "schools": {
+        "marseille": "L'Amoureux mostra um homem entre duas mulheres, com um Cupido acima apontando o arco; a leitura clássica é a de dilema e escolha, mais que a de união plena.",
+        "rws": "No RWS, a cena de Adão e Eva sob um anjo desloca a leitura para a escolha moral e a união consciente.",
+        "thoth": "No Thoth, mantém-se Zayin e Gêmeos, com ênfase na união alquímica dos opostos."
+      }
+    },
+    {
+      "id": "maj-07",
+      "visual": "RWS: figura armada em um carro com dossel estrelado, sem rédeas, puxado por duas esfinges, uma preta e outra branca; luas crescentes nas ombreiras, cidade e rio ao fundo.",
+      "elements": [
+        "Condutor armado",
+        "Dossel de estrelas",
+        "Duas esfinges (preta e branca)",
+        "Luas crescentes nas ombreiras",
+        "Muralhas da cidade",
+        "Rio",
+        "Cetro"
+      ],
+      "symbolism": "A ausência de rédeas sugere que o controle vem da vontade e não da força; as esfinges representam forças opostas que o condutor deve unir; a cidade, o ponto de partida.",
+      "traditional": "Determinação, avanço, controle, vitória e direção.",
+      "psychological": "A vontade que integra impulsos contrários e mantém o foco para alcançar um objetivo.",
+      "spiritual": "Na Golden Dawn, liga-se a Cheth e a Câncer; na leitura iniciática, o veículo da consciência em movimento.",
+      "upright": "Posição normal: determinação, avanço, domínio de si, êxito por esforço e direção clara.",
+      "reversed": "Invertida: descontrole, estagnação, agressividade ou falta de direção.",
+      "love": "Amor: conquista, iniciativa e avanço na relação; invertida, disputa de poder ou falta de rumo comum.",
+      "work": "Trabalho: avanço de carreira, viagem profissional, meta alcançada com esforço; invertida, desorganização ou competitividade excessiva.",
+      "money": "Finanças: progresso por esforço; atenção ao ritmo para não correr riscos excessivos.",
+      "growth": "Desenvolvimento pessoal: disciplina, foco e capacidade de conciliar forças internas opostas.",
+      "combinations": [
+        {
+          "with": "maj-06",
+          "text": "O Carro com Os Enamorados: a escolha feita e posta em marcha; decisão seguida de ação."
+        },
+        {
+          "with": "maj-08",
+          "text": "O Carro com A Justiça: avanço regulado por responsabilidade; impulso equilibrado por critérios."
+        }
+      ],
+      "examples": [
+        "Consulente se prepara para uma prova importante: O Carro aponta foco, disciplina e avanço, com a vitória dependente da constância.",
+        "Em uma tiragem sobre viagem, O Carro invertido pode indicar atraso ou pressa mal orientada."
+      ],
+      "schools": {
+        "marseille": "Le Chariot mostra um príncipe coroado em um carro puxado por dois cavalos; a leitura costuma enfatizar triunfo, domínio e movimento.",
+        "rws": "No RWS, as esfinges, o dossel de estrelas e a ausência de rédeas deslocam a leitura para a vontade e a integração de opostos.",
+        "thoth": "No Thoth, mantêm-se Cheth e Câncer, com a imagem do Graal e ênfase na união do condutor com algo maior que o ego."
+      }
+    },
+    {
+      "id": "maj-08",
+      "visual": "RWS (numerada XI): figura sentada entre duas colunas, com véu púrpura ao fundo, coroa, manto vermelho com capa verde, uma espada erguida na mão direita e uma balança na esquerda.",
+      "elements": [
+        "Espada erguida",
+        "Balança",
+        "Colunas",
+        "Véu púrpura",
+        "Coroa com joia quadrada",
+        "Manto vermelho e capa verde",
+        "Pés discretamente à mostra"
+      ],
+      "symbolism": "A balança representa a ponderação e o equilíbrio; a espada, o discernimento e a consequência; as colunas e o véu reforçam a ideia de lei e de limite do que se vê.",
+      "traditional": "Justiça, equilíbrio, verdade, responsabilidade, causa e efeito.",
+      "psychological": "A consciência ética e a capacidade de avaliar os próprios atos com honestidade, assumindo suas consequências.",
+      "spiritual": "Na Golden Dawn, liga-se a Lamed e a Libra; é a lei do equilíbrio que organiza a experiência e devolve a cada ação o seu efeito.",
+      "upright": "Posição normal: equilíbrio, imparcialidade, honestidade, decisões ponderadas e responsabilidade pelas consequências.",
+      "reversed": "Invertida: injustiça, desonestidade, evasão de responsabilidade, parcialidade ou decisão distorcida.",
+      "love": "Amor: relação baseada em reciprocidade e franqueza; é hora de conversas honestas; invertida, desequilíbrio ou injustiça entre as partes.",
+      "work": "Trabalho: contratos, regras, avaliação e processos justos; a carta fala de critérios e não substitui orientação jurídica profissional.",
+      "money": "Finanças: balanço, acordos e dívidas; pede clareza e documentos em ordem; não substitui assessoria contábil ou jurídica.",
+      "growth": "Desenvolvimento pessoal: examinar com honestidade as próprias escolhas e agir de acordo com os próprios valores.",
+      "combinations": [
+        {
+          "with": "maj-07",
+          "text": "A Justiça com O Carro: avanço regulado por critérios; ação que respeita limites e responsabilidades."
+        },
+        {
+          "with": "maj-12",
+          "text": "A Justiça com O Enforcado: pausa para reavaliar antes de decidir; mudança de perspectiva que afeta o julgamento."
+        }
+      ],
+      "examples": [
+        "Consulente vai assinar um contrato: A Justiça sugere ler tudo com atenção e buscar equilíbrio entre as partes, sem dispensar um profissional da área.",
+        "Em uma tiragem sobre um conflito familiar, A Justiça invertida pode indicar sensação de injustiça ou dificuldade de reconhecer a própria parte."
+      ],
+      "schools": {
+        "marseille": "La Justice é a carta VIII, uma figura coroada e sentada com espada e balança; a numeração difere da Golden Dawn e do RWS, onde é a carta XI.",
+        "rws": "No RWS, é a carta XI (ordem da Golden Dawn), com o véu e as colunas reforçando o tema da lei e do limite entre o visível e o oculto.",
+        "thoth": "No Thoth chama-se Ajuste (Adjustment), carta VIII, ligada a Libra e a Lamed, com ênfase em um equilíbrio dinâmico de forças mais que em julgamento moral."
+      }
+    },
+    {
+      "id": "maj-09",
+      "visual": "RWS: ancião de barba, de capuz e manto cinza, em um cume nevado, com uma lanterna que contém uma estrela de seis pontas em uma mão e um cajado na outra.",
+      "elements": [
+        "Lanterna com estrela de seis pontas",
+        "Cajado",
+        "Manto cinza com capuz",
+        "Cume nevado",
+        "Barba branca",
+        "Céu cinzento"
+      ],
+      "symbolism": "A lanterna ilumina apenas o próximo passo, indicando busca guiada por uma luz interior; o cume simboliza o isolamento voluntário e a perspectiva; o cajado sugere experiência de caminhada.",
+      "traditional": "Introspecção, busca, prudência, solidão escolhida e sabedoria da experiência.",
+      "psychological": "O movimento de recolhimento para olhar para dentro; a reflexão que permite integrar a experiência e reorientar a vida.",
+      "spiritual": "Na Golden Dawn, liga-se a Yod e a Virgem; é o mestre interior ou o buscador que se retira para encontrar um sentido.",
+      "upright": "Posição normal: introspecção, orientação interior, prudência, estudo, e um tempo necessário de reserva.",
+      "reversed": "Invertida: isolamento excessivo, recusa de ajuda, solidão que paralisa ou fuga de olhar para dentro.",
+      "love": "Amor: tempo de reflexão sobre o que se deseja numa relação; invertida, isolamento afetivo ou medo de intimidade.",
+      "work": "Trabalho: atividade solitária, estudo, pesquisa ou consultoria; pausa para reavaliar a carreira.",
+      "money": "Finanças: prudência, contenção e análise cuidadosa antes de decidir.",
+      "growth": "Desenvolvimento pessoal: introspecção, meditação e orientação de um mestre, equilibrando recolhimento e convívio.",
+      "combinations": [
+        {
+          "with": "maj-02",
+          "text": "O Eremita com A Sacerdotisa: recolhimento e intuição; um período de escuta interior e estudo."
+        },
+        {
+          "with": "maj-17",
+          "text": "O Eremita com A Estrela: a busca solitária aponta esperança e renovação; clareza que nasce do silêncio."
+        }
+      ],
+      "examples": [
+        "Consulente atravessa uma fase de dúvida profissional: O Eremita sugere um tempo de reflexão e consulta a pessoas experientes antes de mudar de rumo.",
+        "Em uma tiragem sobre sociabilidade, O Eremita invertido pode indicar isolamento mantido além do necessário."
+      ],
+      "schools": {
+        "marseille": "L'Hermite mostra um velho com cajado e uma lanterna parcialmente coberta pelo manto; a leitura costuma enfatizar a luz que se guarda e a discrição.",
+        "rws": "No RWS, a lanterna com a estrela de seis pontas e o cume nevado reforçam a imagem do guia que ilumina o caminho.",
+        "thoth": "No Thoth, mantêm-se Yod e Virgem, com ênfase na luz interior como semente da qual brota o desenvolvimento."
+      }
+    },
+    {
+      "id": "maj-10",
+      "visual": "RWS: grande roda no céu, com letras hebraicas e as letras T, A, R, O; sobre ela, uma esfinge com espada; à esquerda, uma serpente que desce; à direita, uma figura de cabeça de chacal que sobe; nos cantos, quatro seres alados (homem, águia, touro e leão) com livros.",
+      "elements": [
+        "Roda com letras",
+        "Esfinge com espada",
+        "Serpente descendo",
+        "Figura de chacal subindo",
+        "Quatro seres alados",
+        "Nuvens",
+        "Livros nas mãos dos seres alados"
+      ],
+      "symbolism": "A roda expressa a alternância de subidas e descidas; a esfinge no topo sugere o ponto de equilíbrio; os quatro seres evocam os quatro evangelistas e os signos fixos, ligados a estabilidade em meio à mudança.",
+      "traditional": "Ciclos, mudança, destino, oportunidade e inevitabilidade da transformação.",
+      "psychological": "A experiência de que há coisas fora do controle e a necessidade de se adaptar às fases da vida.",
+      "spiritual": "Na Golden Dawn, liga-se a Kaph e a Júpiter; é a lei dos ciclos, a ordem que sustenta a mudança.",
+      "upright": "Posição normal: mudança favorável, virada, destino, oportunidade e movimento de ciclo.",
+      "reversed": "Invertida: resistência à mudança, azar passageiro, estagnação ou repetição de padrões.",
+      "love": "Amor: encontro inesperado ou virada na relação; invertida, repetição de padrões ou ciclos que se arrastam.",
+      "work": "Trabalho: mudanças de função ou de mercado; oportunidade que surge; invertida, instabilidade ou resistência a mudar.",
+      "money": "Finanças: períodos de alta e baixa; convém prever reservas para os ciclos.",
+      "growth": "Desenvolvimento pessoal: aceitar o que não depende de si e agir sobre o que depende, adaptando-se aos ciclos.",
+      "combinations": [
+        {
+          "with": "maj-13",
+          "text": "A Roda da Fortuna com A Morte: o ciclo chega ao fim e vira; mudança inevitável e renovadora."
+        },
+        {
+          "with": "maj-21",
+          "text": "A Roda da Fortuna com O Mundo: o ciclo que se completa; encerramento e integração."
+        }
+      ],
+      "examples": [
+        "Consulente passou por um período de instabilidade: A Roda da Fortuna indica que a situação tende a mudar, e pede que ele se prepare para aproveitar a virada.",
+        "Em uma tiragem sobre rotina, A Roda da Fortuna invertida pode apontar repetição de um padrão que pede uma atitude nova."
+      ],
+      "schools": {
+        "marseille": "La Roue de Fortune é carta X, com uma roda sustentada por uma manivela e três figuras animais ou híbridas, uma subindo, uma descendo e uma no topo; a leitura costuma enfatizar a alternância de sorte.",
+        "rws": "No RWS, a roda com letras e símbolos cabalísticos e alquímicos, a esfinge e os quatro seres alados dão à carta uma leitura mais explicitamente ocultista.",
+        "thoth": "No Thoth, chama-se Fortuna e mantém Kaph e Júpiter, com figuras como a esfinge, Tifão e Hermanubis, em uma representação dinâmica de forças em jogo."
+      }
+    },
+    {
+      "id": "maj-11",
+      "visual": "RWS (numerada VIII): mulher de vestes brancas com o signo do infinito sobre a cabeça, que acaricia e fecha com suavidade a boca de um leão; guirlanda de flores na cintura; montanhas ao fundo.",
+      "elements": [
+        "Mulher de branco",
+        "Leão",
+        "Lemniscata sobre a cabeça",
+        "Guirlanda de flores",
+        "Montanhas",
+        "Céu amarelo",
+        "Mão sobre a boca do leão"
+      ],
+      "symbolism": "A cena mostra domínio sem violência: a mulher conduz o leão pela suavidade, o que expressa coragem, paciência e integração do instinto; o infinito sugere força espiritual.",
+      "traditional": "Coragem, paciência, força interior, domínio de si e compaixão.",
+      "psychological": "A integração entre instinto e consciência; força que vem da persistência e do autocontrole em vez da repressão.",
+      "spiritual": "Na Golden Dawn, liga-se a Teth e a Leão; é a vontade espiritual que governa a natureza animal.",
+      "upright": "Posição normal: coragem, paciência, firmeza gentil, confiança e domínio emocional.",
+      "reversed": "Invertida: fraqueza, insegurança, impulsividade, raiva ou dúvida sobre o próprio valor.",
+      "love": "Amor: afeto que enfrenta dificuldades com paciência; invertida, impulsividade, ciúme ou insegurança.",
+      "work": "Trabalho: persistência em tarefas difíceis, liderança que inspira; invertida, esgotamento ou perda de confiança.",
+      "money": "Finanças: controle de impulsos de gasto e perseverança em planos de longo prazo.",
+      "growth": "Desenvolvimento pessoal: trabalhar a autoestima e a regulação emocional com gentileza e persistência.",
+      "combinations": [
+        {
+          "with": "maj-07",
+          "text": "A Força com O Carro: domínio interior e avanço; vitória que combina vontade e gentileza."
+        },
+        {
+          "with": "maj-15",
+          "text": "A Força com O Diabo: o instinto e o apego em jogo; domínio dos impulsos diante de uma tentação."
+        }
+      ],
+      "examples": [
+        "Consulente lida com um conflito com um colega: A Força indica que a paciência e a firmeza serenas tendem a funcionar melhor que o confronto.",
+        "Em uma tiragem sobre autoestima, A Força invertida pode sinalizar insegurança ou medo de mostrar a própria capacidade."
+      ],
+      "schools": {
+        "marseille": "La Force é carta XI e mostra uma mulher de chapéu largo que abre ou fecha a boca de um leão; a leitura enfatiza a coragem e a relação entre humano e fera.",
+        "rws": "No RWS, é a carta VIII (ordem da Golden Dawn), com a lemniscata e a atmosfera mais suave, o que desloca a leitura para a força interior.",
+        "thoth": "No Thoth, chama-se Luxúria (Lust), carta XI, ligada a Teth e a Leão, com uma imagem de intensa energia que Crowley associa à figura thelêmica de Babalon e ao Graal."
+      }
+    },
+    {
+      "id": "maj-12",
+      "visual": "RWS: homem pendurado de cabeça para baixo por um pé em uma estrutura em forma de T, de madeira viva; auréola em volta da cabeça, expressão serena, braços atrás das costas e uma perna dobrada.",
+      "elements": [
+        "Homem de cabeça para baixo",
+        "Estrutura em T de madeira viva",
+        "Auréola",
+        "Expressão serena",
+        "Braços atrás das costas",
+        "Perna dobrada",
+        "Fundo claro"
+      ],
+      "symbolism": "A inversão sugere mudança de perspectiva; a serenidade e a auréola indicam que a suspensão é voluntária e produtiva; a madeira viva sugere vida em meio ao sacrifício.",
+      "traditional": "Suspensão, entrega, sacrifício voluntário, novo ponto de vista e espera.",
+      "psychological": "A pausa que permite ver um problema de outro ângulo; a aceitação de uma perda para ganhar compreensão.",
+      "spiritual": "Na Golden Dawn, liga-se a Mem e à Água; é o tema iniciático de morrer para uma visão antiga a fim de acessar outra.",
+      "upright": "Posição normal: pausa, entrega, mudança de ponto de vista, paciência e sacrifício com sentido.",
+      "reversed": "Invertida: estagnação, sacrifício inútil, resistência a soltar ou sensação de estar preso sem ganho.",
+      "love": "Amor: espera, pausa ou renúncia em nome da relação; invertida, ressentimento ou estagnação.",
+      "work": "Trabalho: projeto suspenso, tempo de espera, reavaliação; invertida, tempo perdido por indecisão.",
+      "money": "Finanças: decisão adiada ou necessidade de rever estratégia antes de agir.",
+      "growth": "Desenvolvimento pessoal: aprender a esperar, soltar o controle e testar outras perspectivas.",
+      "combinations": [
+        {
+          "with": "maj-09",
+          "text": "O Enforcado com O Eremita: pausa e recolhimento; tempo de revisão interior e mudança de visão."
+        },
+        {
+          "with": "maj-14",
+          "text": "O Enforcado com A Temperança: a espera se transforma em integração; paciência que reorganiza."
+        }
+      ],
+      "examples": [
+        "Consulente aguarda a resposta de um processo seletivo: O Enforcado sugere que a espera é inevitável e que pode ser usada para repensar prioridades.",
+        "Em uma tiragem sobre um sacrifício feito pela família, O Enforcado invertido pode questionar se o custo continua fazendo sentido."
+      ],
+      "schools": {
+        "marseille": "Le Pendu mostra um homem pendurado por um pé entre dois troncos de galhos cortados, com as mãos atrás das costas; a imagem é mais austera, e muitos leitores enfatizam o impasse ou a inversão de valores.",
+        "rws": "No RWS, a auréola e a serenidade tornam a leitura mais claramente iniciática e positiva.",
+        "thoth": "No Thoth, mantêm-se Mem e a Água, com ênfase no tema do sacrifício e da renovação de acordo com o simbolismo osiriano e da nova era de Crowley."
+      }
+    },
+    {
+      "id": "maj-13",
+      "visual": "RWS: esqueleto de armadura negra, montado em um cavalo branco, com uma bandeira negra ornada por uma rosa branca de cinco pétalas; diante dele, um rei caído, um bispo, uma moça e uma criança; ao fundo, o sol nascendo entre duas torres.",
+      "elements": [
+        "Esqueleto em armadura",
+        "Cavalo branco",
+        "Bandeira negra com rosa branca",
+        "Rei caído",
+        "Bispo com mãos postas",
+        "Moça e criança",
+        "Sol entre duas torres"
+      ],
+      "symbolism": "A morte alcança todas as posições sociais, do rei à criança; a rosa branca sugere pureza e renovação; o sol nascente entre as torres indica que o fim abre outro ciclo.",
+      "traditional": "Fim de um ciclo, transformação, transição e renovação; raramente indica morte física.",
+      "psychological": "O processo de luto por algo que acaba e a reorganização interior para continuar.",
+      "spiritual": "Na Golden Dawn, liga-se a Nun e a Escorpião; é o tema da dissolução necessária ao renascimento.",
+      "upright": "Posição normal: finais, transformação profunda, transição e libertação do que já cumpriu seu papel.",
+      "reversed": "Invertida: apego, estagnação, medo da mudança ou fim adiado que prolonga o sofrimento.",
+      "love": "Amor: fim de um ciclo na relação ou transformação profunda do vínculo; invertida, apego a algo que já acabou.",
+      "work": "Trabalho: encerramento de uma fase, demissão, mudança de área, reestruturação; abertura para novos começos.",
+      "money": "Finanças: fim de um modelo de gastos ou de investimento; necessidade de reorganização.",
+      "growth": "Desenvolvimento pessoal: aprender a deixar partir, fazer luto e abrir espaço para o novo.",
+      "combinations": [
+        {
+          "with": "maj-16",
+          "text": "A Morte com A Torre: mudança abrupta e inevitável; ruptura que força a renovação."
+        },
+        {
+          "with": "maj-20",
+          "text": "A Morte com O Julgamento: fim que leva a um chamado; renascimento após a transição."
+        }
+      ],
+      "examples": [
+        "Consulente encerra um ciclo de dez anos em uma empresa: A Morte aponta o fim de uma etapa e o convite a se reconstruir, e não um mau presságio.",
+        "Em uma tiragem sobre um luto, A Morte invertida pode sugerir dificuldade em aceitar a perda."
+      ],
+      "schools": {
+        "marseille": "Em muitos baralhos de Marselha, a carta XIII não tem título e mostra um esqueleto com uma foice que ceifa mãos, cabeças e ossos de um campo; a imagem é de ruptura, sem a narrativa social do RWS.",
+        "rws": "No RWS, a cena com rei, bispo, moça e criança e o sol nascente enfatiza a universalidade da morte e a renovação que se segue.",
+        "thoth": "No Thoth, a carta mantém Nun e Escorpião, com ênfase na transformação e na dissolução que antecedem a renovação."
+      }
+    },
+    {
+      "id": "maj-14",
+      "visual": "RWS: anjo alado, com um pé na água e outro na terra, que verte um líquido entre duas taças; um caminho conduz a montanhas e a uma luz ao fundo; íris ao lado; um triângulo dentro de um quadrado no peito e um sinal solar na testa.",
+      "elements": [
+        "Anjo alado",
+        "Duas taças",
+        "Um pé na água e outro na terra",
+        "Caminho até as montanhas",
+        "Luz ou coroa ao horizonte",
+        "Íris",
+        "Triângulo no quadrado no peito"
+      ],
+      "symbolism": "O fluxo entre as taças expressa mistura e equilíbrio; um pé em cada elemento indica ligação entre consciente e inconsciente; o caminho sugere um percurso gradual.",
+      "traditional": "Moderação, integração, paciência, equilíbrio entre opostos e cura gradual.",
+      "psychological": "A capacidade de combinar impulsos e valores, ajustando medidas e ritmos em vez de agir por extremos.",
+      "spiritual": "Na Golden Dawn, liga-se a Samekh e a Sagitário; na leitura alquímica, é a combinação paciente dos elementos que gera um terceiro estado.",
+      "upright": "Posição normal: moderação, integração, paciência, equilíbrio e harmonia gradual.",
+      "reversed": "Invertida: excesso, desequilíbrio, pressa ou desarmonia entre partes.",
+      "love": "Amor: harmonia, compreensão e ajuste de ritmos; invertida, desequilíbrio de entrega ou dificuldade em dosar.",
+      "work": "Trabalho: colaboração, gestão equilibrada de tempo e tarefas; invertida, sobrecarga ou falta de coordenação.",
+      "money": "Finanças: moderação e planejamento de longo prazo; invertida, excesso de gasto ou de economia.",
+      "growth": "Desenvolvimento pessoal: construir hábitos equilibrados, integrar razão e emoção e respeitar o próprio ritmo.",
+      "combinations": [
+        {
+          "with": "maj-17",
+          "text": "A Temperança com A Estrela: cura gradual e esperança; processo de recuperação com serenidade."
+        },
+        {
+          "with": "maj-13",
+          "text": "A Temperança com A Morte: depois da transformação, a reconstrução equilibrada; integração do que mudou."
+        }
+      ],
+      "examples": [
+        "Consulente retoma os estudos depois de um período difícil: A Temperança sugere ritmo gradual e sustentável, em vez de tentar compensar tudo de uma vez.",
+        "Em uma tiragem sobre saúde emocional, A Temperança invertida pode indicar excesso e pede moderação, sem substituir acompanhamento profissional."
+      ],
+      "schools": {
+        "marseille": "La Tempérance, numerada XIIII em muitos baralhos, mostra um anjo que passa líquido de um jarro a outro; a leitura enfatiza fluxo, medida e comunicação.",
+        "rws": "No RWS, o anjo com um pé em cada elemento, o caminho e a luz ao fundo reforçam a leitura de integração e de percurso espiritual.",
+        "thoth": "No Thoth, chama-se Arte, carta XIV, ligada a Samekh e a Sagitário, com uma leitura alquímica de dissolução e coagulação que gera uma nova combinação."
+      }
+    },
+    {
+      "id": "maj-15",
+      "visual": "RWS: figura híbrida de bode com asas de morcego, um pentagrama invertido na testa, sobre um pedestal negro; uma mão erguida e a outra segurando uma tocha voltada para baixo; um homem e uma mulher nus, com pequenos chifres e caudas, presos por correntes frouxas ao pedestal.",
+      "elements": [
+        "Figura de bode com asas de morcego",
+        "Pentagrama invertido",
+        "Tocha voltada para baixo",
+        "Pedestal negro",
+        "Homem e mulher acorrentados",
+        "Correntes frouxas",
+        "Caudas (uma em chama, outra com uvas)"
+      ],
+      "symbolism": "As correntes estão frouxas ao redor do pescoço, o que sugere que a prisão é, em parte, aceita ou mantida pelos próprios acorrentados; a figura híbrida personifica instintos, desejo e sombra; a tocha para baixo indica poder voltado à matéria.",
+      "traditional": "Apego, tentação, materialismo, instinto e dependência.",
+      "psychological": "A sombra, no sentido de impulsos e desejos negados ou compulsivos; o que domina por ser inconsciente.",
+      "spiritual": "Na Golden Dawn, liga-se a Ayin e a Capricórnio; na leitura iniciática, o poder da matéria e a ilusão de que ela basta.",
+      "upright": "Posição normal: apego, tentação, vínculos opressores, desejo intenso e materialismo.",
+      "reversed": "Invertida: libertação, rompimento de um padrão, tomada de consciência do que prende.",
+      "love": "Amor: atração intensa, possessividade ou relação baseada em dependência; invertida, saída de um vínculo que aprisiona.",
+      "work": "Trabalho: ambição, vínculo com cargos ou ganhos que cobram um preço; invertida, libertação de uma situação opressora.",
+      "money": "Finanças: apego ao dinheiro, consumo compulsivo ou dívidas; a carta descreve um padrão, e questões de dependência ou endividamento sério pedem apoio profissional.",
+      "growth": "Desenvolvimento pessoal: reconhecer padrões compulsivos e a parte de responsabilidade na própria prisão; a leitura não substitui apoio psicológico.",
+      "combinations": [
+        {
+          "with": "maj-06",
+          "text": "O Diabo com Os Enamorados: contraste entre escolha livre e apego; relação que pede análise de dependência."
+        },
+        {
+          "with": "maj-16",
+          "text": "O Diabo com A Torre: a estrutura de dependência se rompe; libertação abrupta de um padrão."
+        }
+      ],
+      "examples": [
+        "Consulente descreve uma relação em que sente que não consegue sair: O Diabo aponta um vínculo mantido por dependência ou medo, e sugere olhar para o que mantém a pessoa ali.",
+        "Em uma tiragem sobre hábitos, O Diabo invertido indica o início de um processo de desvinculação, que pode exigir apoio especializado."
+      ],
+      "schools": {
+        "marseille": "Le Diable mostra uma figura híbrida alada em um pedestal, com dois pequenos seres amarrados; a imagem é mais crua e menos teatral que a do RWS, e muitos leitores a leem como aviso sobre instintos e dependências.",
+        "rws": "No RWS, a figura de bode com o pentagrama invertido e os acorrentados nus, em paródia dos Enamorados, reforça a leitura de apego e escravidão voluntária.",
+        "thoth": "No Thoth, mantêm-se Ayin e Capricórnio, e Crowley associa a carta ao deus Pan, valorizando a energia vital e criativa mais que a ideia de mal."
+      }
+    },
+    {
+      "id": "maj-16",
+      "visual": "RWS: torre alta sobre um rochedo, atingida por um raio que derruba a coroa do topo; chamas saem das janelas e duas figuras caem; céu escuro com gotas em forma de chamas.",
+      "elements": [
+        "Torre sobre o rochedo",
+        "Raio",
+        "Coroa derrubada",
+        "Chamas nas janelas",
+        "Duas figuras caindo",
+        "Céu escuro",
+        "Gotas em forma de chamas"
+      ],
+      "symbolism": "A coroa derrubada sugere que uma estrutura baseada em soberba ou ilusão cai de repente; o raio simboliza revelação súbita; as figuras caindo expressam perda de controle.",
+      "traditional": "Ruptura, colapso, revelação, mudança súbita e libertação forçada.",
+      "psychological": "A crise que derruba defesas e identificações rígidas, abrindo espaço para uma reconstrução mais verdadeira.",
+      "spiritual": "Na Golden Dawn, liga-se a Peh e a Marte; é o tema da destruição de estruturas que impedem o crescimento.",
+      "upright": "Posição normal: ruptura súbita, revelação, choque e queda de estruturas frágeis.",
+      "reversed": "Invertida: evitar uma mudança inevitável, medo de ruptura, ou desastre adiado que se prolonga.",
+      "love": "Amor: crise ou revelação que abala o vínculo; invertida, resistência a encarar problemas conhecidos.",
+      "work": "Trabalho: reestruturação, demissão ou queda de um projeto; abertura de espaço para um recomeço.",
+      "money": "Finanças: perda ou imprevisto que obriga a reorganizar; convém manter reservas e buscar orientação.",
+      "growth": "Desenvolvimento pessoal: rever crenças rígidas e aceitar mudanças, aproveitando a crise como ponto de reconstrução.",
+      "combinations": [
+        {
+          "with": "maj-15",
+          "text": "A Torre com O Diabo: ruptura de uma estrutura de dependência; libertação que vem pela crise."
+        },
+        {
+          "with": "maj-17",
+          "text": "A Torre com A Estrela: depois do colapso, esperança e reconstrução; cura que segue a ruptura."
+        }
+      ],
+      "examples": [
+        "Consulente perde um emprego de forma inesperada: A Torre descreve o choque e sugere que a reconstrução começa pelo reconhecimento do que já não se sustentava.",
+        "Em uma tiragem sobre um relacionamento, A Torre invertida pode apontar tensões evitadas que tendem a explodir mais adiante."
+      ],
+      "schools": {
+        "marseille": "La Maison Dieu (XVI) mostra uma torre ou construção em chamas, atingida por um raio, com figuras caindo; algumas versões mostram uma porta e tijolos espalhados, e a leitura enfatiza a ruptura.",
+        "rws": "No RWS, a coroa derrubada e as gotas em forma de chamas reforçam a leitura de queda da soberba e de revelação súbita.",
+        "thoth": "No Thoth, mantêm-se Peh e Marte, com ênfase na destruição de estruturas rígidas como condição de renovação."
+      }
+    },
+    {
+      "id": "maj-17",
+      "visual": "RWS: mulher nua ajoelhada à beira de um lago, que despeja a água de dois jarros, um sobre a terra e outro na água; no céu, uma grande estrela de oito pontas cercada por sete estrelas menores; ao fundo, um pássaro em uma árvore.",
+      "elements": [
+        "Mulher nua ajoelhada",
+        "Dois jarros",
+        "Água na terra e no lago",
+        "Estrela grande de oito pontas",
+        "Sete estrelas menores",
+        "Pássaro na árvore",
+        "Montanhas"
+      ],
+      "symbolism": "A água vertida em dois lugares sugere equilíbrio entre mundo interior e exterior; a nudez expressa abertura e sinceridade; as estrelas indicam orientação e esperança.",
+      "traditional": "Esperança, renovação, serenidade, inspiração e cura.",
+      "psychological": "A recuperação da confiança depois de uma crise; a conexão com o que dá sentido à vida.",
+      "spiritual": "Na Golden Dawn, liga-se a Tzaddi e a Aquário; em Crowley, a letra passa a ser Heh. É a promessa de luz que acompanha o percurso após a ruptura.",
+      "upright": "Posição normal: esperança, renovação, serenidade, inspiração e recuperação gradual.",
+      "reversed": "Invertida: desesperança, desânimo, desconexão ou dificuldade em confiar no futuro.",
+      "love": "Amor: relação com confiança e abertura; cura afetiva; invertida, desconfiança ou desânimo no amor.",
+      "work": "Trabalho: projeto que se renova, visão de longo prazo; invertida, perda de motivação.",
+      "money": "Finanças: recuperação gradual e planejamento de longo prazo; sem promessas de ganho imediato.",
+      "growth": "Desenvolvimento pessoal: cultivar esperança concreta, cuidar de si e manter uma prática que dê sentido.",
+      "combinations": [
+        {
+          "with": "maj-16",
+          "text": "A Estrela com A Torre: reconstrução depois da ruptura; esperança que nasce de uma crise superada."
+        },
+        {
+          "with": "maj-18",
+          "text": "A Estrela com A Lua: esperança e incerteza juntas; confiar sem ignorar as dúvidas."
+        }
+      ],
+      "examples": [
+        "Consulente se recupera de um período difícil: A Estrela sugere a retomada gradual da confiança e de projetos.",
+        "Em uma tiragem sobre a carreira, A Estrela invertida pode indicar cansaço e dificuldade de enxergar perspectivas, o que pede apoio e pequenas metas."
+      ],
+      "schools": {
+        "marseille": "L'Étoile mostra uma mulher nua com dois jarros diante de uma grande estrela e outras menores; a leitura enfatiza esperança e dom.",
+        "rws": "No RWS, o lago, o pássaro e a estrela de oito pontas acrescentam um tom contemplativo e de cura.",
+        "thoth": "No Thoth, a carta mantém Aquário, mas a atribuição hebraica é Heh (e não Tzaddi), por conta da troca feita por Crowley com O Imperador."
+      }
+    },
+    {
+      "id": "maj-18",
+      "visual": "RWS: lua cheia com um rosto, entre duas torres; um cão e um lobo uivando para ela; um lagostim saindo de um lago em primeiro plano; um caminho que segue entre as torres até montanhas distantes; gotas caindo do céu.",
+      "elements": [
+        "Lua com rosto",
+        "Duas torres",
+        "Cão e lobo",
+        "Lagostim saindo da água",
+        "Caminho entre as torres",
+        "Gotas caindo",
+        "Montanhas distantes"
+      ],
+      "symbolism": "A luz da lua ilumina de forma incerta; o cão e o lobo representam o domesticado e o selvagem; o lagostim emerge das profundezas, e o caminho entre as torres sugere uma travessia incerta.",
+      "traditional": "Ilusão, medo, inconsciente, sonhos e incerteza.",
+      "psychological": "A zona de sonhos, medos e fantasias; a ansiedade que distorce a percepção, e a necessidade de atravessar o que ainda não é claro.",
+      "spiritual": "Na Golden Dawn, liga-se a Qoph e a Peixes; é a travessia noturna da alma e o encontro com o inconsciente.",
+      "upright": "Posição normal: ilusão, incerteza, medo, sensibilidade e sonhos reveladores.",
+      "reversed": "Invertida: clareza que retorna, confusão que se dissipa, ou ansiedade que se intensifica.",
+      "love": "Amor: dúvidas, ambiguidade ou segredos na relação; pede cuidado com projeções e suposições.",
+      "work": "Trabalho: cenário nebuloso, falta de informações; convém verificar fatos antes de decidir.",
+      "money": "Finanças: cuidado com promessas pouco claras e decisões baseadas em medo ou fantasia.",
+      "growth": "Desenvolvimento pessoal: observar sonhos, medos e padrões; se a ansiedade for intensa, o apoio profissional é indicado.",
+      "combinations": [
+        {
+          "with": "maj-17",
+          "text": "A Lua com A Estrela: incerteza e esperança juntas; seguir em frente com confiança, mesmo sem clareza total."
+        },
+        {
+          "with": "maj-02",
+          "text": "A Lua com A Sacerdotisa: ênfase no inconsciente e na intuição; atenção a ilusões e a sinais ambíguos."
+        }
+      ],
+      "examples": [
+        "Consulente recebe uma proposta com pouca informação: A Lua recomenda esclarecer os pontos obscuros antes de aceitar.",
+        "Em uma tiragem sobre ansiedade, A Lua invertida pode sugerir que a confusão começa a se dissipar, sem substituir o acompanhamento de um profissional."
+      ],
+      "schools": {
+        "marseille": "La Lune mostra uma lua com rosto, dois cães ou criaturas semelhantes, duas torres e um lagostim em um lago; a leitura costuma enfatizar o inconsciente e a instabilidade.",
+        "rws": "No RWS, o cão e o lobo, o caminho e as gotas dão uma leitura mais narrativa de travessia noturna.",
+        "thoth": "No Thoth, mantêm-se Qoph e Peixes, com ênfase na ilusão e na dissolução dos limites do eu."
+      }
+    },
+    {
+      "id": "maj-19",
+      "visual": "RWS: sol grande com rosto no céu azul; uma criança nua sobre um cavalo branco, com uma bandeira vermelha; um muro de tijolos ao fundo, com girassóis.",
+      "elements": [
+        "Sol com rosto",
+        "Criança nua",
+        "Cavalo branco",
+        "Bandeira vermelha",
+        "Girassóis",
+        "Muro de tijolos",
+        "Céu azul"
+      ],
+      "symbolism": "A criança e o cavalo branco sugerem pureza, vitalidade e confiança; os girassóis acompanham a luz do sol; o muro indica um espaço protegido.",
+      "traditional": "Alegria, vitalidade, sucesso, clareza e confiança.",
+      "psychological": "A autoestima saudável e a espontaneidade infantil; a sensação de estar em harmonia consigo e com o mundo.",
+      "spiritual": "Na Golden Dawn, liga-se a Resh e ao Sol; é a luz da consciência e da vida plena.",
+      "upright": "Posição normal: alegria, clareza, vitalidade, sucesso e reconhecimento.",
+      "reversed": "Invertida: otimismo excessivo, adiamento, ofuscamento ou dificuldade em enxergar a alegria.",
+      "love": "Amor: relação saudável, aberta e alegre; invertida, expectativas exageradas ou imaturidade.",
+      "work": "Trabalho: reconhecimento, projetos bem-sucedidos e ambiente positivo; invertida, atrasos.",
+      "money": "Finanças: períodos favoráveis e clareza de balanço; evite otimismo que ignore riscos.",
+      "growth": "Desenvolvimento pessoal: cultivar leveza, gratidão e autenticidade, sem negar os próprios limites.",
+      "combinations": [
+        {
+          "with": "maj-18",
+          "text": "O Sol com A Lua: a luz depois da incerteza; clareza que surge após um período confuso."
+        },
+        {
+          "with": "maj-21",
+          "text": "O Sol com O Mundo: sucesso e conclusão; realização reconhecida."
+        }
+      ],
+      "examples": [
+        "Consulente conclui um curso com bons resultados: O Sol destaca o reconhecimento e a satisfação, e convida a celebrar.",
+        "Em uma tiragem sobre um projeto, O Sol invertido sugere que algum detalhe está ofuscado por entusiasmo excessivo."
+      ],
+      "schools": {
+        "marseille": "Le Soleil mostra um sol com raios acima de duas crianças diante de um muro; a leitura costuma enfatizar parceria, amizade e fraternidade.",
+        "rws": "No RWS, a criança sobre o cavalo branco e os girassóis dão uma leitura individual de vitalidade e alegria.",
+        "thoth": "No Thoth, mantêm-se Resh e o Sol, com crianças e um simbolismo solar integrado ao zodíaco, com ênfase na regeneração."
+      }
+    },
+    {
+      "id": "maj-20",
+      "visual": "RWS: anjo no céu soprando uma trombeta com uma bandeira com cruz; abaixo, homens, mulheres e uma criança nus se erguem de caixões, com os braços abertos; montanhas ao fundo e o mar.",
+      "elements": [
+        "Anjo com trombeta",
+        "Bandeira com cruz",
+        "Figuras erguendo-se de caixões",
+        "Braços abertos",
+        "Criança",
+        "Montanhas geladas",
+        "Mar"
+      ],
+      "symbolism": "A trombeta é o chamado; o ressurgir dos caixões indica renovação e a oportunidade de prestar contas e recomeçar; a família sugere um chamado coletivo.",
+      "traditional": "Chamado, avaliação, renascimento, despertar e decisão de mudar.",
+      "psychological": "A autoavaliação que permite perdoar a si e responder a um chamado interior; a conscientização que leva à ação.",
+      "spiritual": "Na Golden Dawn, liga-se a Shin e ao Fogo (ou Espírito); é o tema do despertar e da ressurreição simbólica.",
+      "upright": "Posição normal: chamado, avaliação, renascimento, decisão consciente e balanço de uma etapa.",
+      "reversed": "Invertida: autocrítica excessiva, dúvida, recusa de um chamado ou dificuldade de se perdoar.",
+      "love": "Amor: reencontro, retomada de uma relação ou decisão consciente sobre o futuro; invertida, culpa ou medo de recomeçar.",
+      "work": "Trabalho: avaliação de desempenho, chamado para uma nova função, mudança de vocação.",
+      "money": "Finanças: balanço, revisão de contas e decisões conscientes de reorganização.",
+      "growth": "Desenvolvimento pessoal: examinar a própria trajetória, perdoar e responder a um chamado de mudança.",
+      "combinations": [
+        {
+          "with": "maj-13",
+          "text": "O Julgamento com A Morte: o fim de um ciclo conduz a um chamado; renascimento depois da transição."
+        },
+        {
+          "with": "maj-21",
+          "text": "O Julgamento com O Mundo: avaliação seguida de conclusão; um ciclo se encerra com sentido."
+        }
+      ],
+      "examples": [
+        "Consulente pensa em voltar a uma carreira que abandonou: O Julgamento sugere ouvir esse chamado e avaliar com honestidade o que mudou.",
+        "Em uma tiragem sobre arrependimentos, O Julgamento invertido pode indicar autocrítica excessiva que impede de seguir adiante."
+      ],
+      "schools": {
+        "marseille": "Le Jugement mostra um anjo com trombeta e figuras que se erguem de um túmulo, em geral um homem, uma mulher e uma criança; a leitura é mais próxima da imagem religiosa do Juízo Final.",
+        "rws": "No RWS, a bandeira com cruz, o mar e as montanhas reforçam a imagem de ressurreição e chamado.",
+        "thoth": "No Thoth, a carta chama-se Éon, mantém Shin e o Fogo, e se articula à doutrina thelêmica do novo éon, com símbolos como Nuit, Hadit e Horus."
+      }
+    },
+    {
+      "id": "maj-21",
+      "visual": "RWS: figura dançando no centro de uma coroa de louros, com um tecido sobre o corpo e uma varinha em cada mão; nos quatro cantos, um homem, uma águia, um touro e um leão alados.",
+      "elements": [
+        "Figura dançante",
+        "Coroa de louros",
+        "Duas varinhas",
+        "Tecido que cobre o corpo",
+        "Homem alado",
+        "Águia",
+        "Touro",
+        "Leão"
+      ],
+      "symbolism": "A coroa de louros representa vitória e conclusão; os quatro seres nos cantos evocam os quatro elementos e os signos fixos, indicando totalidade; a dança sugere movimento dentro da plenitude.",
+      "traditional": "Conclusão, integração, plenitude, realização e completude de um ciclo.",
+      "psychological": "A integração das diferentes partes de si; a sensação de ter completado um percurso e estar em harmonia com o mundo.",
+      "spiritual": "Na Golden Dawn, liga-se a Tav e a Saturno; é a manifestação completa e o retorno ao início, em outro nível.",
+      "upright": "Posição normal: conclusão, plenitude, integração, reconhecimento e começo de um novo ciclo.",
+      "reversed": "Invertida: incompletude, atraso, fechamento adiado ou dificuldade em encerrar um ciclo.",
+      "love": "Amor: relação madura, com sensação de completude; invertida, falta de fechamento ou de um passo final.",
+      "work": "Trabalho: conclusão de projeto, formatura, reconhecimento amplo; invertida, entrega que se arrasta.",
+      "money": "Finanças: estabilidade conquistada ao fim de um ciclo; é hora de consolidar.",
+      "growth": "Desenvolvimento pessoal: celebrar a conclusão, reconhecer a jornada e preparar o próximo ciclo.",
+      "combinations": [
+        {
+          "with": "maj-00",
+          "text": "O Mundo com O Louco: o fim de um ciclo e o início de outro; a conclusão que abre novo caminho."
+        },
+        {
+          "with": "maj-10",
+          "text": "O Mundo com A Roda da Fortuna: ciclo que se completa e prepara a virada seguinte."
+        }
+      ],
+      "examples": [
+        "Consulente conclui uma graduação: O Mundo destaca a conclusão e a integração de aprendizados, e sugere olhar para o próximo passo.",
+        "Em uma tiragem sobre um projeto longo, O Mundo invertido pode apontar que falta um último detalhe para encerrar com qualidade."
+      ],
+      "schools": {
+        "marseille": "Le Monde mostra uma figura (muitas vezes lida como feminina) em uma coroa de louros, com os quatro seres nos cantos; a leitura costuma enfatizar totalidade e realização.",
+        "rws": "No RWS, a dançarina com as duas varinhas reforça a ideia de equilíbrio dinâmico e de movimento que continua depois da conclusão.",
+        "thoth": "No Thoth, chama-se Universo, mantém Tav e Saturno, e enfatiza o mundo manifesto e o fechamento do ciclo dos Maiores."
+      }
+    }
+  ]
+}

@@ -24,12 +24,13 @@ HTML5, CSS3, JavaScript ES Modules, JSON de conteúdo, LocalStorage. Sem backend
 8. Atualizar Log.md e Implementation_plan.md a cada etapa; manter este arquivo ≤ 60 linhas.
 9. Fora do escopo? Registrar a decisão no Log.md.
 10. Nova disciplina: criar JSON em content/ e marcar `ready` na trilha; `npm test` valida o contrato.
+11. Git: repositório local privado, sem remoto e sem CI por ora. NUNCA incluir Claude como autor ou coautor (sem `Co-Authored-By`, sem "Generated with"); commits em nome do usuário.
 
 ## Documentos
 Business_rules.md · UI_specs.md · Architecture.md · Content_standards.md · Acceptance_tests.md · Features.md · Implementation_plan.md · Log.md
 
 ## Estado
-M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–3 completos + 78 cartas; Cap. 4–12 `planned`. 38 testes passando.
+M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–4 completos + 78 cartas; Cap. 5–12 `planned`. 67 testes passando. Fichas dos Maiores: 22 de 22 (completas, dados validados) em content/data/tarot-major-arcana.json.
 
 ## Última ação
-2026-12-24: Cap. 3 (Escolas e tipos de Tarot) publicado e verificado no navegador. Próximo: Cap. 4 (Arcanos Maiores, 22 fichas).
+2026-12-24: Cap. 4 (Arcanos Maiores) ativado e verificado no navegador: 4 aulas, 22 fichas, 40 questões, prática de classificação. Branch feat/tarot-ch04-fichas (a integrar em main). Próximo: Cap. 5 (Arcanos Menores).

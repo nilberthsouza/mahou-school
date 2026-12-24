@@ -1,6 +1,7 @@
 // Renderização de blocos de aula e exercícios reutilizáveis. Sem regras de negócio.
 import { esc } from './dom.js';
 import { makeRng, hashSeed, shuffle } from '../core/rng.js';
+import { renderCardSheet } from './cardsheet.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
 
@@ -29,7 +30,8 @@ function exerciseHtml(b, solved) {
   return '';
 }
 
-export function renderBlocks(blocks, isSolved) {
+// data (opcional): { cards: {id→carta}, sheets: {id→ficha} } para blocos cardsheet.
+export function renderBlocks(blocks, isSolved, data = {}) {
   return blocks.map(b => {
     switch (b.type) {
       case 'h': return `<h3>${esc(b.text)}</h3>`;
@@ -40,6 +42,7 @@ export function renderBlocks(blocks, isSolved) {
       case 'note': return `<div class="note ${esc(b.kind)}"><span class="tag">${esc(KINDS[b.kind] || b.kind)}</span>${esc(b.text)}</div>`;
       case 'example': return `<div class="example"><strong>Exemplo.</strong> ${esc(b.text)}</div>`;
       case 'flashcards': return `<div class="flash" aria-label="Cartões de memorização">${b.cards.map(c => `<button type="button" aria-pressed="false" data-front="${esc(c[0])}" data-back="${esc(c[1])}"><span class="front">${esc(c[0])}</span><span class="back"></span></button>`).join('')}</div>`;
+      case 'cardsheet': return renderCardSheet((data.sheets || {})[b.card], (data.cards || {})[b.card], data);
       case 'exercise': { const s = isSolved(b.id); return `<div class="exercise ${s ? 'solved' : ''}" data-ex="${esc(b.id)}">${exerciseHtml(b, s)}</div>`; }
       default: return '';
     }
@@ -50,6 +53,13 @@ export function renderBlocks(blocks, isSolved) {
 export function bindBlocks(root, blocks, onSolved) {
   const byId = Object.fromEntries(blocks.filter(b => b.type === 'exercise').map(b => [b.id, b]));
   root.addEventListener('click', e => {
+    const tab = e.target.closest('[data-school-tab]');
+    if (tab) {
+      const sheet = tab.closest('.sheet');
+      sheet.querySelectorAll('[data-school-tab]').forEach(b => b.setAttribute('aria-pressed', String(b === tab)));
+      sheet.querySelectorAll('[data-school]').forEach(p => { p.hidden = p.dataset.school !== tab.dataset.schoolTab; });
+      return;
+    }
     const fl = e.target.closest('.flash button');
     if (fl) {
       const on = fl.getAttribute('aria-pressed') !== 'true';

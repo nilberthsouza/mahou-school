@@ -1,0 +1,526 @@
+{
+ "courseId": "tarot",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "t04-01",
+   "q": "Quantos são os Arcanos Maiores do Tarot?",
+   "o": [
+    "21",
+    "20",
+    "22",
+    "56",
+    "78"
+   ],
+   "a": 2,
+   "e": "São 22 cartas de trunfo, de 0 (ou sem número) a XXI. As 56 restantes são os Arcanos Menores."
+  },
+  {
+   "id": "t04-02",
+   "q": "Qual Arcano Maior não tem número no Tarot de Marselha?",
+   "o": [
+    "O Louco (Le Mat)",
+    "O Mago",
+    "A Morte",
+    "O Mundo",
+    "A Torre"
+   ],
+   "a": 0,
+   "e": "Em Marselha, O Louco aparece sem número; no RWS recebe o 0."
+  },
+  {
+   "id": "t04-03",
+   "q": "Qual carta tem o número VIII em Marselha e no Thoth?",
+   "o": [
+    "A Força",
+    "O Eremita",
+    "A Roda da Fortuna",
+    "O Enforcado",
+    "A Justiça (Ajuste, no Thoth)"
+   ],
+   "a": 4,
+   "e": "Marselha e Thoth numeram a Justiça como VIII e a Força como XI; o RWS inverte as duas."
+  },
+  {
+   "id": "t04-04",
+   "q": "Qual é o número de A Força no Rider-Waite-Smith?",
+   "o": [
+    "XI",
+    "VIII",
+    "X",
+    "XII",
+    "IX"
+   ],
+   "a": 1,
+   "e": "O RWS segue a ordem da Golden Dawn: Força VIII e Justiça XI."
+  },
+  {
+   "id": "t04-05",
+   "q": "A divisão do baralho em \"Arcanos Maiores e Menores\" é:",
+   "o": [
+    "terminologia dos baralhos de trionfi do século XV",
+    "invenção de Pamela Colman Smith",
+    "norma obrigatória de todo baralho de Marselha",
+    "vocabulário moderno, ligado ao ocultismo francês do século XIX",
+    "nomenclatura criada pela edição Camoin-Jodorowsky de 1997"
+   ],
+   "a": 3,
+   "e": "Os trionfi do século XV não usavam essa divisão; o vocabulário é posterior."
+  },
+  {
+   "id": "t04-06",
+   "q": "A \"Jornada do Louco\" é melhor descrita como:",
+   "o": [
+    "recurso didático moderno para ler os Maiores como trajetória",
+    "doutrina medieval transmitida com os trionfi",
+    "regra oficial de tiragem de Marselha",
+    "demonstração científica de que as cartas preveem o futuro",
+    "título de um baralho de Crowley"
+   ],
+   "a": 0,
+   "e": "É uma leitura contemporânea, útil para estudo, sem origem antiga documentada."
+  },
+  {
+   "id": "t04-07",
+   "q": "As atribuições de cada Arcano Maior a letras hebraicas e a planetas ou signos, na Golden Dawn, são:",
+   "o": [
+    "fato histórico comprovado sobre os trionfi",
+    "consenso de todas as escolas de Tarot",
+    "doutrina dessa tradição, e não fato histórico sobre a origem das cartas",
+    "resultado de experimentos científicos",
+    "invenção da edição Grimaud"
+   ],
+   "a": 2,
+   "e": "São atribuições doutrinárias de uma ordem específica; outras tradições atribuem de forma diferente."
+  },
+  {
+   "id": "t04-08",
+   "q": "Qual campo de uma ficha de carta está mais próximo de um fato observável?",
+   "o": [
+    "Interpretação espiritual",
+    "Interpretação psicológica",
+    "Amor",
+    "Combinações relevantes",
+    "Representação visual e elementos"
+   ],
+   "a": 4,
+   "e": "A representação visual descreve o que se vê; os demais campos são interpretações ou aplicações."
+  },
+  {
+   "id": "t04-09",
+   "q": "Qual destes elementos aparece em O Louco no Rider-Waite-Smith?",
+   "o": [
+    "Lanterna com estrela de seis pontas",
+    "Cão branco aos pés da figura, à beira de um precipício",
+    "Duas esfinges, uma preta e outra branca",
+    "Raio derrubando uma coroa",
+    "Dois jarros despejando água"
+   ],
+   "a": 1,
+   "e": "O Louco do RWS tem o cão branco, a rosa branca, a trouxa e o precipício."
+  },
+  {
+   "id": "t04-10",
+   "q": "Em qual carta do RWS há uma mesa com bastão, cálice, espada e pentáculo?",
+   "o": [
+    "O Carro",
+    "A Imperatriz",
+    "O Hierofante",
+    "O Mago",
+    "A Sacerdotisa"
+   ],
+   "a": 3,
+   "e": "A mesa com os símbolos dos quatro naipes é característica de O Mago."
+  },
+  {
+   "id": "t04-11",
+   "q": "As colunas preta e branca marcadas com B e J em A Sacerdotisa remetem a:",
+   "o": [
+    "Brahma e Jehovah, do hinduísmo",
+    "Baco e Júpiter, do panteão romano",
+    "Bethel e Jericó, cidades bíblicas",
+    "Beth e Jod, letras da Golden Dawn",
+    "Boaz e Jaquin, do Templo de Salomão"
+   ],
+   "a": 4,
+   "e": "A ficha as relaciona a Boaz e Jaquin, e à ideia de opostos que o véu mediador separa."
+  },
+  {
+   "id": "t04-12",
+   "q": "Na Golden Dawn, A Imperatriz está associada a qual planeta?",
+   "o": [
+    "Mercúrio",
+    "Marte",
+    "Vênus",
+    "Júpiter",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "A Imperatriz é ligada a Daleth e Vênus; Mercúrio é de O Mago, Marte de A Torre e Júpiter da Roda."
+  },
+  {
+   "id": "t04-13",
+   "q": "Com qual signo O Imperador está associado na Golden Dawn?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Leão",
+    "Câncer",
+    "Libra"
+   ],
+   "a": 0,
+   "e": "O Imperador é Heh e Áries, e os carneiros do trono reforçam a ligação."
+  },
+  {
+   "id": "t04-14",
+   "q": "Qual carta mostra tríplice coroa, chaves cruzadas e dois acólitos?",
+   "o": [
+    "O Imperador",
+    "A Sacerdotisa",
+    "O Mago",
+    "O Hierofante",
+    "O Julgamento"
+   ],
+   "a": 3,
+   "e": "As chaves e os acólitos sugerem a transmissão do ensino por uma instituição; em Marselha a carta é Le Pape."
+  },
+  {
+   "id": "t04-15",
+   "q": "Em Marselha, L'Amoureux (Os Enamorados) costuma ser lido principalmente como:",
+   "o": [
+    "vitória militar",
+    "dilema e escolha",
+    "fim de um ciclo",
+    "abundância material",
+    "solidão e recolhimento"
+   ],
+   "a": 1,
+   "e": "O homem entre duas mulheres e o Cupido apontam para um dilema, mais que para uma união plena."
+  },
+  {
+   "id": "t04-16",
+   "q": "Qual é uma diferença entre O Carro de Marselha e o do RWS?",
+   "o": [
+    "Marselha mostra esfinges; o RWS mostra cavalos",
+    "Marselha mostra um barco; o RWS, um carro",
+    "Marselha tem dois cavalos; o RWS tem duas esfinges e nenhuma rédea",
+    "No RWS o condutor está desarmado e sem veículo",
+    "Não há diferença entre as duas imagens"
+   ],
+   "a": 2,
+   "e": "É uma diferença de iconografia entre os baralhos, e não um erro de um deles."
+  },
+  {
+   "id": "t04-17",
+   "q": "Em Marselha, A Sacerdotisa recebe qual nome?",
+   "o": [
+    "Le Pape",
+    "La Force",
+    "La Lune",
+    "L'Étoile",
+    "La Papesse"
+   ],
+   "a": 4,
+   "e": "La Papesse usa tiara e véu, com um livro no colo, sem as colunas do RWS."
+  },
+  {
+   "id": "t04-18",
+   "q": "O que a ficha aponta para O Imperador invertido?",
+   "o": [
+    "Rigidez, autoritarismo e abuso de poder",
+    "Abundância e fertilidade",
+    "Pausa voluntária e entrega",
+    "Esperança e renovação",
+    "Alegria e vitalidade"
+   ],
+   "a": 0,
+   "e": "Invertido, o princípio de ordem se degrada em controle excessivo."
+  },
+  {
+   "id": "t04-19",
+   "q": "Como se chama O Mago no Tarot de Thoth?",
+   "o": [
+    "Éon",
+    "Magus",
+    "Arte",
+    "Ajuste",
+    "Universo"
+   ],
+   "a": 1,
+   "e": "No Thoth, O Mago chama-se Magus e se liga a Mercúrio e ao Logos."
+  },
+  {
+   "id": "t04-20",
+   "q": "Qual é o nome de A Justiça no Tarot de Thoth?",
+   "o": [
+    "Luxúria",
+    "Arte",
+    "Éon",
+    "Ajuste",
+    "Universo"
+   ],
+   "a": 3,
+   "e": "O Thoth chama a Justiça de Ajuste, a Força de Luxúria e a Temperança de Arte."
+  },
+  {
+   "id": "t04-21",
+   "q": "Qual é a leitura tradicional de O Eremita?",
+   "o": [
+    "Conquista militar",
+    "Abundância e prazer",
+    "Ruptura súbita",
+    "Conclusão de um ciclo",
+    "Introspecção, busca e prudência"
+   ],
+   "a": 4,
+   "e": "A lanterna ilumina o próximo passo e o recolhimento serve à reflexão."
+  },
+  {
+   "id": "t04-22",
+   "q": "Qual planeta a Golden Dawn associa à Roda da Fortuna?",
+   "o": [
+    "Vênus",
+    "Júpiter",
+    "Marte",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "A Roda é ligada a Kaph e Júpiter."
+  },
+  {
+   "id": "t04-23",
+   "q": "As letras T, A, R, O aparecem na imagem de qual carta do RWS?",
+   "o": [
+    "O Mundo",
+    "A Temperança",
+    "A Roda da Fortuna",
+    "O Julgamento",
+    "A Estrela"
+   ],
+   "a": 2,
+   "e": "As letras estão na roda, junto aos símbolos que cercam a esfinge."
+  },
+  {
+   "id": "t04-24",
+   "q": "Que leitura a ficha dá à cena de A Força, no RWS?",
+   "o": [
+    "Domínio do instinto pela suavidade, paciência e firmeza",
+    "Vitória pela violência física",
+    "Medo diante de uma ameaça incontrolável",
+    "Fuga de uma responsabilidade",
+    "Perda definitiva de controle"
+   ],
+   "a": 0,
+   "e": "A mulher acalma o leão sem violência: coragem e domínio de si."
+  },
+  {
+   "id": "t04-25",
+   "q": "Como se chama A Força no Tarot de Thoth?",
+   "o": [
+    "Ajuste",
+    "Arte",
+    "Éon",
+    "Luxúria",
+    "Fortuna"
+   ],
+   "a": 3,
+   "e": "No Thoth, a carta XI é Luxúria (Lust)."
+  },
+  {
+   "id": "t04-26",
+   "q": "Qual leitura a ficha atribui a O Enforcado?",
+   "o": [
+    "Conquista rápida de um objetivo",
+    "Abundância e fertilidade",
+    "Autoridade institucional",
+    "Confronto agressivo",
+    "Pausa, entrega e mudança de ponto de vista"
+   ],
+   "a": 4,
+   "e": "A serenidade e a auréola sugerem que a suspensão é voluntária e produtiva."
+  },
+  {
+   "id": "t04-27",
+   "q": "Qual elemento de A Morte (RWS) indica renovação após o fim?",
+   "o": [
+    "Um rei vencedor",
+    "O sol nascendo entre duas torres",
+    "Uma taça cheia",
+    "Uma coroa de louros",
+    "Dois jarros em movimento"
+   ],
+   "a": 1,
+   "e": "O sol entre as torres e a rosa branca sugerem que o fim abre um novo ciclo."
+  },
+  {
+   "id": "t04-28",
+   "q": "Como se chama A Temperança no Tarot de Thoth?",
+   "o": [
+    "Ajuste",
+    "Luxúria",
+    "Arte",
+    "Universo",
+    "Fortuna"
+   ],
+   "a": 2,
+   "e": "No Thoth, a carta XIV é Arte, com leitura alquímica."
+  },
+  {
+   "id": "t04-29",
+   "q": "Uma consulente em luto recebe A Morte. Qual é a postura mais responsável?",
+   "o": [
+    "Anunciar que alguém vai morrer",
+    "Dizer que o sofrimento é inevitável",
+    "Afirmar que o luto vai acabar na semana seguinte",
+    "Tratar a carta como fim de ciclo e transição, sem prever morte, com acolhimento",
+    "Recusar-se a falar de qualquer assunto"
+   ],
+   "a": 3,
+   "e": "A ficha a lê como transformação, e uma leitura responsável não assusta nem promete prazos."
+  },
+  {
+   "id": "t04-30",
+   "q": "Em uma tiragem sobre assinatura de contrato, A Justiça sugere:",
+   "o": [
+    "ler com atenção e buscar equilíbrio, sem substituir orientação jurídica",
+    "que o contrato está livre de problemas",
+    "que o contrato é fraudulento",
+    "que o resultado do processo judicial já está decidido",
+    "que a leitura dispensa advogado"
+   ],
+   "a": 0,
+   "e": "A carta trata de critério e equilíbrio, e a ficha lembra que não substitui profissional."
+  },
+  {
+   "id": "t04-31",
+   "q": "Em O Diabo (RWS), o que sugere que a prisão dos dois acorrentados é, em parte, aceita por eles?",
+   "o": [
+    "Eles estão armados",
+    "Eles estão de costas para o pedestal",
+    "As correntes são de ouro",
+    "Eles seguram tochas acesas",
+    "As correntes estão frouxas em volta do pescoço"
+   ],
+   "a": 4,
+   "e": "Correntes frouxas indicam que o apego é mantido pelos próprios acorrentados, em parte."
+  },
+  {
+   "id": "t04-32",
+   "q": "O que a coroa derrubada em A Torre sugere, segundo a ficha?",
+   "o": [
+    "Que o consulente receberá um prêmio",
+    "Que uma estrutura baseada em soberba ou ilusão cai de repente",
+    "Que o reino será restaurado",
+    "Que a figura ganhou uma batalha",
+    "Que a coroa é um sinal de estabilidade"
+   ],
+   "a": 1,
+   "e": "A queda da coroa e o raio indicam revelação súbita e colapso de estruturas frágeis."
+  },
+  {
+   "id": "t04-33",
+   "q": "A qual signo A Estrela está associada na Golden Dawn?",
+   "o": [
+    "Aquário",
+    "Capricórnio",
+    "Libra",
+    "Gêmeos",
+    "Touro"
+   ],
+   "a": 0,
+   "e": "A Estrela é Tzaddi e Aquário na Golden Dawn; no Thoth, a letra é Heh."
+  },
+  {
+   "id": "t04-34",
+   "q": "A qual signo A Lua está associada na Golden Dawn?",
+   "o": [
+    "Áries",
+    "Leão",
+    "Escorpião",
+    "Peixes",
+    "Virgem"
+   ],
+   "a": 3,
+   "e": "A Lua é Qoph e Peixes."
+  },
+  {
+   "id": "t04-35",
+   "q": "Qual carta do RWS mostra uma criança nua sobre um cavalo branco, com uma bandeira vermelha e girassóis?",
+   "o": [
+    "A Lua",
+    "A Estrela",
+    "O Sol",
+    "O Mundo",
+    "O Carro"
+   ],
+   "a": 2,
+   "e": "A criança, o cavalo branco e os girassóis dão à carta um tom de vitalidade e alegria."
+  },
+  {
+   "id": "t04-36",
+   "q": "Como se chama O Julgamento no Tarot de Thoth?",
+   "o": [
+    "Universo",
+    "Arte",
+    "Ajuste",
+    "Luxúria",
+    "Éon"
+   ],
+   "a": 4,
+   "e": "No Thoth, a carta XX é Éon, e a XXI é Universo."
+  },
+  {
+   "id": "t04-37",
+   "q": "Quais seres aparecem nos quatro cantos de O Mundo no RWS?",
+   "o": [
+    "Um homem, uma águia, um touro e um leão, alados",
+    "Quatro cães brancos",
+    "Quatro esfinges",
+    "Quatro anjos com trombetas",
+    "Quatro serpentes"
+   ],
+   "a": 0,
+   "e": "Os mesmos quatro seres aparecem em A Roda da Fortuna e remetem aos elementos e signos fixos."
+  },
+  {
+   "id": "t04-38",
+   "q": "Qual planeta a Golden Dawn associa a O Mundo?",
+   "o": [
+    "Lua",
+    "Sol",
+    "Vênus",
+    "Júpiter",
+    "Saturno"
+   ],
+   "a": 4,
+   "e": "O Mundo é Tav e Saturno; no Thoth, chama-se Universo."
+  },
+  {
+   "id": "t04-39",
+   "q": "Uma pessoa diz que não consegue sair de um relacionamento e O Diabo aparece. A leitura adequada é:",
+   "o": [
+    "diagnosticar dependência emocional",
+    "descrever um tema de apego e convidar à reflexão, com apoio profissional se houver sofrimento intenso",
+    "afirmar que o parceiro é mau",
+    "ordenar o término imediato",
+    "garantir que a situação vai melhorar sozinha"
+   ],
+   "a": 1,
+   "e": "A carta descreve um padrão simbólico, sem diagnóstico nem ordem de ação."
+  },
+  {
+   "id": "t04-40",
+   "q": "Uma pessoa ansiosa recebe A Lua. Qual afirmação está de acordo com o curso?",
+   "o": [
+    "A carta diagnostica transtorno de ansiedade",
+    "A carta cura a ansiedade",
+    "A carta serve de apoio à reflexão e não substitui acompanhamento profissional",
+    "A carta prova que os medos são reais",
+    "A carta dispensa psicólogo ou médico"
+   ],
+   "a": 2,
+   "e": "A ficha de A Lua avisa que, em ansiedade intensa, o apoio profissional é indicado."
+  }
+ ]
+}

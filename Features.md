@@ -32,7 +32,7 @@ Legenda: **MVP** · **Pós-MVP** · **Futuro**. Estado: ☐ pendente · ◐ parc
 | Cadastro das 78 cartas (nome, naipe, elemento, palavras-chave) | MVP | ☐ |
 | Cap. 1 História do Tarot (aulas, 40+ questões, prática) | MVP | ☐ |
 | Cap. 2–3 Anatomia; Escolas e tipos | MVP | ☐ |
-| Cap. 4 Arcanos Maiores (ficha completa por carta) | MVP | ☐ |
+| Cap. 4 Arcanos Maiores (ficha completa por carta) | MVP | ☑ |
 | Cap. 5 Arcanos Menores | MVP | ☐ |
 | Cap. 6 Cartas da Corte | MVP | ☐ |
 | Cap. 7–10 Preparação, tiragens, métodos, ética | MVP | ☐ |
