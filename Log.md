@@ -31,3 +31,10 @@
 - Fato conferido: o Thoth usa a numeração de Marselha (Ajuste VIII, Luxúria XI), ao contrário de Golden Dawn/RWS (Força VIII, Justiça XI). Suavizada a frase sobre Waite "ocultar" doutrina para "segundo comentadores, deixou parte implícita".
 - Verificado no navegador: prova bloqueada antes das aulas; teórica 50% reprova e mantém o capítulo em andamento; prática 100% aprova; nova teórica 100% conclui o Cap. 3; Cap. 4 segue bloqueado (planned).
 - Próximo: Cap. 4 — Arcanos Maiores (ficha completa das 22 cartas: exige redigir ~22 fichas com 16 campos cada; revisar fatos e diferenciar escolas).
+
+## 2026-12-24 (4) — Git e Cap. 4, fichas 0–7
+- Git: repositório local privado (branch `main`), sem remoto e sem CI (o usuário não usa CI). Regra do usuário registrada em CLAUDE.md: nunca incluir Claude como autor/coautor; commits em nome do usuário. Trabalho do Cap. 4 na branch `feat/tarot-ch04-fichas`.
+- Decisão de arquitetura: o Cap. 4 só pode ser `ready` com as 22 cartas (regra 4). As fichas entram antes como dados em `content/data/tarot-major-arcana.json`, validados por `tests/major-arcana.test.mjs` (campos exigidos, ordem, referências a cartas existentes, e teste que mantém o Cap. 4 `planned` enquanto faltarem fichas).
+- Fichas 0–7 (O Louco a O Carro) com os 16 campos da especificação e a diferenciação Marselha/RWS/Thoth. O campo `notes` declara o que é iconografia, interpretação, doutrina e aplicação.
+- Fatos a conferir em fonte impressa antes de publicar o capítulo (escritos de memória, sem acesso a fonte): imagem do Graal no Carro do Thoth; atribuições hebraicas de Crowley (Imperador = Tzaddi).
+- Pendente: fichas 8–21; bloco `cardsheet` na UI para renderizar as fichas nas aulas; aulas, 40 questões e prática do Cap. 4.
