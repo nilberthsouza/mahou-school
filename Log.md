@@ -44,3 +44,11 @@
 - Consistência com capítulos anteriores: Justiça VIII em Marselha/Thoth (Ajuste) e XI em RWS; Força XI em Marselha/Thoth (Luxúria) e VIII em RWS; Temperança XIIII em muitos baralhos de Marselha.
 - Limites jurídico/financeiro: campos de trabalho e finanças da Justiça avisam que não substituem orientação profissional; campo de crescimento da Temperança idem para saúde emocional (antecipa o Cap. 10).
 - A conferir em fonte impressa antes de publicar o capítulo: Luxúria do Thoth associada a Babalon e ao Graal; símbolos exatos da Roda (letras T-A-R-O e hebraicas); descrição do Pendu de Marselha (galhos cortados); atribuição de Mem/Água e Nun/Escorpião.
+
+## 2026-12-24 (6) — Cap. 4, fichas 15–21 (conjunto completo)
+- Fichas O Diabo, A Torre, A Estrela, A Lua, O Sol, O Julgamento e O Mundo. Os 22 Arcanos Maiores têm ficha com os 16 campos e a diferenciação Marselha/RWS/Thoth. 42 testes passando.
+- Cuidados de limite: O Diabo (dependência e endividamento) e A Lua (ansiedade) avisam que a leitura não substitui apoio profissional.
+- Consistência: Estrela = Tzaddi (Golden Dawn) e Heh (Thoth), espelhando a ficha do Imperador (Heh na Golden Dawn, Tzaddi no Thoth).
+- O Cap. 4 continua `planned`: os dados existem, mas faltam aula(s) que os apresentem, 40 questões e a prática.
+- A conferir em fonte impressa antes de publicar: Crowley associa O Diabo ao deus Pan; Éon com Nuit, Hadit e Horus; detalhes das figuras de Marselha (Le Soleil com duas crianças; Le Jugement; Le Monde); letras hebraicas (Ayin, Peh, Tzaddi/Heh, Qoph, Resh, Shin, Tav).
+- Próximo: (1) bloco `cardsheet` em js/ui/blocks.js lendo tarot-major-arcana.json; (2) aulas do Cap. 4 (introdução + 3 grupos de cartas); (3) 40 questões e prática; (4) ativar o capítulo.

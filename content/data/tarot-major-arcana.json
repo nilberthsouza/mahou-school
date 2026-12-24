@@ -627,6 +627,301 @@
         "rws": "No RWS, o anjo com um pé em cada elemento, o caminho e a luz ao fundo reforçam a leitura de integração e de percurso espiritual.",
         "thoth": "No Thoth, chama-se Arte, carta XIV, ligada a Samekh e a Sagitário, com uma leitura alquímica de dissolução e coagulação que gera uma nova combinação."
       }
+    },
+    {
+      "id": "maj-15",
+      "visual": "RWS: figura híbrida de bode com asas de morcego, um pentagrama invertido na testa, sobre um pedestal negro; uma mão erguida e a outra segurando uma tocha voltada para baixo; um homem e uma mulher nus, com pequenos chifres e caudas, presos por correntes frouxas ao pedestal.",
+      "elements": [
+        "Figura de bode com asas de morcego",
+        "Pentagrama invertido",
+        "Tocha voltada para baixo",
+        "Pedestal negro",
+        "Homem e mulher acorrentados",
+        "Correntes frouxas",
+        "Caudas (uma em chama, outra com uvas)"
+      ],
+      "symbolism": "As correntes estão frouxas ao redor do pescoço, o que sugere que a prisão é, em parte, aceita ou mantida pelos próprios acorrentados; a figura híbrida personifica instintos, desejo e sombra; a tocha para baixo indica poder voltado à matéria.",
+      "traditional": "Apego, tentação, materialismo, instinto e dependência.",
+      "psychological": "A sombra, no sentido de impulsos e desejos negados ou compulsivos; o que domina por ser inconsciente.",
+      "spiritual": "Na Golden Dawn, liga-se a Ayin e a Capricórnio; na leitura iniciática, o poder da matéria e a ilusão de que ela basta.",
+      "upright": "Posição normal: apego, tentação, vínculos opressores, desejo intenso e materialismo.",
+      "reversed": "Invertida: libertação, rompimento de um padrão, tomada de consciência do que prende.",
+      "love": "Amor: atração intensa, possessividade ou relação baseada em dependência; invertida, saída de um vínculo que aprisiona.",
+      "work": "Trabalho: ambição, vínculo com cargos ou ganhos que cobram um preço; invertida, libertação de uma situação opressora.",
+      "money": "Finanças: apego ao dinheiro, consumo compulsivo ou dívidas; a carta descreve um padrão, e questões de dependência ou endividamento sério pedem apoio profissional.",
+      "growth": "Desenvolvimento pessoal: reconhecer padrões compulsivos e a parte de responsabilidade na própria prisão; a leitura não substitui apoio psicológico.",
+      "combinations": [
+        {
+          "with": "maj-06",
+          "text": "O Diabo com Os Enamorados: contraste entre escolha livre e apego; relação que pede análise de dependência."
+        },
+        {
+          "with": "maj-16",
+          "text": "O Diabo com A Torre: a estrutura de dependência se rompe; libertação abrupta de um padrão."
+        }
+      ],
+      "examples": [
+        "Consulente descreve uma relação em que sente que não consegue sair: O Diabo aponta um vínculo mantido por dependência ou medo, e sugere olhar para o que mantém a pessoa ali.",
+        "Em uma tiragem sobre hábitos, O Diabo invertido indica o início de um processo de desvinculação, que pode exigir apoio especializado."
+      ],
+      "schools": {
+        "marseille": "Le Diable mostra uma figura híbrida alada em um pedestal, com dois pequenos seres amarrados; a imagem é mais crua e menos teatral que a do RWS, e muitos leitores a leem como aviso sobre instintos e dependências.",
+        "rws": "No RWS, a figura de bode com o pentagrama invertido e os acorrentados nus, em paródia dos Enamorados, reforça a leitura de apego e escravidão voluntária.",
+        "thoth": "No Thoth, mantêm-se Ayin e Capricórnio, e Crowley associa a carta ao deus Pan, valorizando a energia vital e criativa mais que a ideia de mal."
+      }
+    },
+    {
+      "id": "maj-16",
+      "visual": "RWS: torre alta sobre um rochedo, atingida por um raio que derruba a coroa do topo; chamas saem das janelas e duas figuras caem; céu escuro com gotas em forma de chamas.",
+      "elements": [
+        "Torre sobre o rochedo",
+        "Raio",
+        "Coroa derrubada",
+        "Chamas nas janelas",
+        "Duas figuras caindo",
+        "Céu escuro",
+        "Gotas em forma de chamas"
+      ],
+      "symbolism": "A coroa derrubada sugere que uma estrutura baseada em soberba ou ilusão cai de repente; o raio simboliza revelação súbita; as figuras caindo expressam perda de controle.",
+      "traditional": "Ruptura, colapso, revelação, mudança súbita e libertação forçada.",
+      "psychological": "A crise que derruba defesas e identificações rígidas, abrindo espaço para uma reconstrução mais verdadeira.",
+      "spiritual": "Na Golden Dawn, liga-se a Peh e a Marte; é o tema da destruição de estruturas que impedem o crescimento.",
+      "upright": "Posição normal: ruptura súbita, revelação, choque e queda de estruturas frágeis.",
+      "reversed": "Invertida: evitar uma mudança inevitável, medo de ruptura, ou desastre adiado que se prolonga.",
+      "love": "Amor: crise ou revelação que abala o vínculo; invertida, resistência a encarar problemas conhecidos.",
+      "work": "Trabalho: reestruturação, demissão ou queda de um projeto; abertura de espaço para um recomeço.",
+      "money": "Finanças: perda ou imprevisto que obriga a reorganizar; convém manter reservas e buscar orientação.",
+      "growth": "Desenvolvimento pessoal: rever crenças rígidas e aceitar mudanças, aproveitando a crise como ponto de reconstrução.",
+      "combinations": [
+        {
+          "with": "maj-15",
+          "text": "A Torre com O Diabo: ruptura de uma estrutura de dependência; libertação que vem pela crise."
+        },
+        {
+          "with": "maj-17",
+          "text": "A Torre com A Estrela: depois do colapso, esperança e reconstrução; cura que segue a ruptura."
+        }
+      ],
+      "examples": [
+        "Consulente perde um emprego de forma inesperada: A Torre descreve o choque e sugere que a reconstrução começa pelo reconhecimento do que já não se sustentava.",
+        "Em uma tiragem sobre um relacionamento, A Torre invertida pode apontar tensões evitadas que tendem a explodir mais adiante."
+      ],
+      "schools": {
+        "marseille": "La Maison Dieu (XVI) mostra uma torre ou construção em chamas, atingida por um raio, com figuras caindo; algumas versões mostram uma porta e tijolos espalhados, e a leitura enfatiza a ruptura.",
+        "rws": "No RWS, a coroa derrubada e as gotas em forma de chamas reforçam a leitura de queda da soberba e de revelação súbita.",
+        "thoth": "No Thoth, mantêm-se Peh e Marte, com ênfase na destruição de estruturas rígidas como condição de renovação."
+      }
+    },
+    {
+      "id": "maj-17",
+      "visual": "RWS: mulher nua ajoelhada à beira de um lago, que despeja a água de dois jarros, um sobre a terra e outro na água; no céu, uma grande estrela de oito pontas cercada por sete estrelas menores; ao fundo, um pássaro em uma árvore.",
+      "elements": [
+        "Mulher nua ajoelhada",
+        "Dois jarros",
+        "Água na terra e no lago",
+        "Estrela grande de oito pontas",
+        "Sete estrelas menores",
+        "Pássaro na árvore",
+        "Montanhas"
+      ],
+      "symbolism": "A água vertida em dois lugares sugere equilíbrio entre mundo interior e exterior; a nudez expressa abertura e sinceridade; as estrelas indicam orientação e esperança.",
+      "traditional": "Esperança, renovação, serenidade, inspiração e cura.",
+      "psychological": "A recuperação da confiança depois de uma crise; a conexão com o que dá sentido à vida.",
+      "spiritual": "Na Golden Dawn, liga-se a Tzaddi e a Aquário; em Crowley, a letra passa a ser Heh. É a promessa de luz que acompanha o percurso após a ruptura.",
+      "upright": "Posição normal: esperança, renovação, serenidade, inspiração e recuperação gradual.",
+      "reversed": "Invertida: desesperança, desânimo, desconexão ou dificuldade em confiar no futuro.",
+      "love": "Amor: relação com confiança e abertura; cura afetiva; invertida, desconfiança ou desânimo no amor.",
+      "work": "Trabalho: projeto que se renova, visão de longo prazo; invertida, perda de motivação.",
+      "money": "Finanças: recuperação gradual e planejamento de longo prazo; sem promessas de ganho imediato.",
+      "growth": "Desenvolvimento pessoal: cultivar esperança concreta, cuidar de si e manter uma prática que dê sentido.",
+      "combinations": [
+        {
+          "with": "maj-16",
+          "text": "A Estrela com A Torre: reconstrução depois da ruptura; esperança que nasce de uma crise superada."
+        },
+        {
+          "with": "maj-18",
+          "text": "A Estrela com A Lua: esperança e incerteza juntas; confiar sem ignorar as dúvidas."
+        }
+      ],
+      "examples": [
+        "Consulente se recupera de um período difícil: A Estrela sugere a retomada gradual da confiança e de projetos.",
+        "Em uma tiragem sobre a carreira, A Estrela invertida pode indicar cansaço e dificuldade de enxergar perspectivas, o que pede apoio e pequenas metas."
+      ],
+      "schools": {
+        "marseille": "L'Étoile mostra uma mulher nua com dois jarros diante de uma grande estrela e outras menores; a leitura enfatiza esperança e dom.",
+        "rws": "No RWS, o lago, o pássaro e a estrela de oito pontas acrescentam um tom contemplativo e de cura.",
+        "thoth": "No Thoth, a carta mantém Aquário, mas a atribuição hebraica é Heh (e não Tzaddi), por conta da troca feita por Crowley com O Imperador."
+      }
+    },
+    {
+      "id": "maj-18",
+      "visual": "RWS: lua cheia com um rosto, entre duas torres; um cão e um lobo uivando para ela; um lagostim saindo de um lago em primeiro plano; um caminho que segue entre as torres até montanhas distantes; gotas caindo do céu.",
+      "elements": [
+        "Lua com rosto",
+        "Duas torres",
+        "Cão e lobo",
+        "Lagostim saindo da água",
+        "Caminho entre as torres",
+        "Gotas caindo",
+        "Montanhas distantes"
+      ],
+      "symbolism": "A luz da lua ilumina de forma incerta; o cão e o lobo representam o domesticado e o selvagem; o lagostim emerge das profundezas, e o caminho entre as torres sugere uma travessia incerta.",
+      "traditional": "Ilusão, medo, inconsciente, sonhos e incerteza.",
+      "psychological": "A zona de sonhos, medos e fantasias; a ansiedade que distorce a percepção, e a necessidade de atravessar o que ainda não é claro.",
+      "spiritual": "Na Golden Dawn, liga-se a Qoph e a Peixes; é a travessia noturna da alma e o encontro com o inconsciente.",
+      "upright": "Posição normal: ilusão, incerteza, medo, sensibilidade e sonhos reveladores.",
+      "reversed": "Invertida: clareza que retorna, confusão que se dissipa, ou ansiedade que se intensifica.",
+      "love": "Amor: dúvidas, ambiguidade ou segredos na relação; pede cuidado com projeções e suposições.",
+      "work": "Trabalho: cenário nebuloso, falta de informações; convém verificar fatos antes de decidir.",
+      "money": "Finanças: cuidado com promessas pouco claras e decisões baseadas em medo ou fantasia.",
+      "growth": "Desenvolvimento pessoal: observar sonhos, medos e padrões; se a ansiedade for intensa, o apoio profissional é indicado.",
+      "combinations": [
+        {
+          "with": "maj-17",
+          "text": "A Lua com A Estrela: incerteza e esperança juntas; seguir em frente com confiança, mesmo sem clareza total."
+        },
+        {
+          "with": "maj-02",
+          "text": "A Lua com A Sacerdotisa: ênfase no inconsciente e na intuição; atenção a ilusões e a sinais ambíguos."
+        }
+      ],
+      "examples": [
+        "Consulente recebe uma proposta com pouca informação: A Lua recomenda esclarecer os pontos obscuros antes de aceitar.",
+        "Em uma tiragem sobre ansiedade, A Lua invertida pode sugerir que a confusão começa a se dissipar, sem substituir o acompanhamento de um profissional."
+      ],
+      "schools": {
+        "marseille": "La Lune mostra uma lua com rosto, dois cães ou criaturas semelhantes, duas torres e um lagostim em um lago; a leitura costuma enfatizar o inconsciente e a instabilidade.",
+        "rws": "No RWS, o cão e o lobo, o caminho e as gotas dão uma leitura mais narrativa de travessia noturna.",
+        "thoth": "No Thoth, mantêm-se Qoph e Peixes, com ênfase na ilusão e na dissolução dos limites do eu."
+      }
+    },
+    {
+      "id": "maj-19",
+      "visual": "RWS: sol grande com rosto no céu azul; uma criança nua sobre um cavalo branco, com uma bandeira vermelha; um muro de tijolos ao fundo, com girassóis.",
+      "elements": [
+        "Sol com rosto",
+        "Criança nua",
+        "Cavalo branco",
+        "Bandeira vermelha",
+        "Girassóis",
+        "Muro de tijolos",
+        "Céu azul"
+      ],
+      "symbolism": "A criança e o cavalo branco sugerem pureza, vitalidade e confiança; os girassóis acompanham a luz do sol; o muro indica um espaço protegido.",
+      "traditional": "Alegria, vitalidade, sucesso, clareza e confiança.",
+      "psychological": "A autoestima saudável e a espontaneidade infantil; a sensação de estar em harmonia consigo e com o mundo.",
+      "spiritual": "Na Golden Dawn, liga-se a Resh e ao Sol; é a luz da consciência e da vida plena.",
+      "upright": "Posição normal: alegria, clareza, vitalidade, sucesso e reconhecimento.",
+      "reversed": "Invertida: otimismo excessivo, adiamento, ofuscamento ou dificuldade em enxergar a alegria.",
+      "love": "Amor: relação saudável, aberta e alegre; invertida, expectativas exageradas ou imaturidade.",
+      "work": "Trabalho: reconhecimento, projetos bem-sucedidos e ambiente positivo; invertida, atrasos.",
+      "money": "Finanças: períodos favoráveis e clareza de balanço; evite otimismo que ignore riscos.",
+      "growth": "Desenvolvimento pessoal: cultivar leveza, gratidão e autenticidade, sem negar os próprios limites.",
+      "combinations": [
+        {
+          "with": "maj-18",
+          "text": "O Sol com A Lua: a luz depois da incerteza; clareza que surge após um período confuso."
+        },
+        {
+          "with": "maj-21",
+          "text": "O Sol com O Mundo: sucesso e conclusão; realização reconhecida."
+        }
+      ],
+      "examples": [
+        "Consulente conclui um curso com bons resultados: O Sol destaca o reconhecimento e a satisfação, e convida a celebrar.",
+        "Em uma tiragem sobre um projeto, O Sol invertido sugere que algum detalhe está ofuscado por entusiasmo excessivo."
+      ],
+      "schools": {
+        "marseille": "Le Soleil mostra um sol com raios acima de duas crianças diante de um muro; a leitura costuma enfatizar parceria, amizade e fraternidade.",
+        "rws": "No RWS, a criança sobre o cavalo branco e os girassóis dão uma leitura individual de vitalidade e alegria.",
+        "thoth": "No Thoth, mantêm-se Resh e o Sol, com crianças e um simbolismo solar integrado ao zodíaco, com ênfase na regeneração."
+      }
+    },
+    {
+      "id": "maj-20",
+      "visual": "RWS: anjo no céu soprando uma trombeta com uma bandeira com cruz; abaixo, homens, mulheres e uma criança nus se erguem de caixões, com os braços abertos; montanhas ao fundo e o mar.",
+      "elements": [
+        "Anjo com trombeta",
+        "Bandeira com cruz",
+        "Figuras erguendo-se de caixões",
+        "Braços abertos",
+        "Criança",
+        "Montanhas geladas",
+        "Mar"
+      ],
+      "symbolism": "A trombeta é o chamado; o ressurgir dos caixões indica renovação e a oportunidade de prestar contas e recomeçar; a família sugere um chamado coletivo.",
+      "traditional": "Chamado, avaliação, renascimento, despertar e decisão de mudar.",
+      "psychological": "A autoavaliação que permite perdoar a si e responder a um chamado interior; a conscientização que leva à ação.",
+      "spiritual": "Na Golden Dawn, liga-se a Shin e ao Fogo (ou Espírito); é o tema do despertar e da ressurreição simbólica.",
+      "upright": "Posição normal: chamado, avaliação, renascimento, decisão consciente e balanço de uma etapa.",
+      "reversed": "Invertida: autocrítica excessiva, dúvida, recusa de um chamado ou dificuldade de se perdoar.",
+      "love": "Amor: reencontro, retomada de uma relação ou decisão consciente sobre o futuro; invertida, culpa ou medo de recomeçar.",
+      "work": "Trabalho: avaliação de desempenho, chamado para uma nova função, mudança de vocação.",
+      "money": "Finanças: balanço, revisão de contas e decisões conscientes de reorganização.",
+      "growth": "Desenvolvimento pessoal: examinar a própria trajetória, perdoar e responder a um chamado de mudança.",
+      "combinations": [
+        {
+          "with": "maj-13",
+          "text": "O Julgamento com A Morte: o fim de um ciclo conduz a um chamado; renascimento depois da transição."
+        },
+        {
+          "with": "maj-21",
+          "text": "O Julgamento com O Mundo: avaliação seguida de conclusão; um ciclo se encerra com sentido."
+        }
+      ],
+      "examples": [
+        "Consulente pensa em voltar a uma carreira que abandonou: O Julgamento sugere ouvir esse chamado e avaliar com honestidade o que mudou.",
+        "Em uma tiragem sobre arrependimentos, O Julgamento invertido pode indicar autocrítica excessiva que impede de seguir adiante."
+      ],
+      "schools": {
+        "marseille": "Le Jugement mostra um anjo com trombeta e figuras que se erguem de um túmulo, em geral um homem, uma mulher e uma criança; a leitura é mais próxima da imagem religiosa do Juízo Final.",
+        "rws": "No RWS, a bandeira com cruz, o mar e as montanhas reforçam a imagem de ressurreição e chamado.",
+        "thoth": "No Thoth, a carta chama-se Éon, mantém Shin e o Fogo, e se articula à doutrina thelêmica do novo éon, com símbolos como Nuit, Hadit e Horus."
+      }
+    },
+    {
+      "id": "maj-21",
+      "visual": "RWS: figura dançando no centro de uma coroa de louros, com um tecido sobre o corpo e uma varinha em cada mão; nos quatro cantos, um homem, uma águia, um touro e um leão alados.",
+      "elements": [
+        "Figura dançante",
+        "Coroa de louros",
+        "Duas varinhas",
+        "Tecido que cobre o corpo",
+        "Homem alado",
+        "Águia",
+        "Touro",
+        "Leão"
+      ],
+      "symbolism": "A coroa de louros representa vitória e conclusão; os quatro seres nos cantos evocam os quatro elementos e os signos fixos, indicando totalidade; a dança sugere movimento dentro da plenitude.",
+      "traditional": "Conclusão, integração, plenitude, realização e completude de um ciclo.",
+      "psychological": "A integração das diferentes partes de si; a sensação de ter completado um percurso e estar em harmonia com o mundo.",
+      "spiritual": "Na Golden Dawn, liga-se a Tav e a Saturno; é a manifestação completa e o retorno ao início, em outro nível.",
+      "upright": "Posição normal: conclusão, plenitude, integração, reconhecimento e começo de um novo ciclo.",
+      "reversed": "Invertida: incompletude, atraso, fechamento adiado ou dificuldade em encerrar um ciclo.",
+      "love": "Amor: relação madura, com sensação de completude; invertida, falta de fechamento ou de um passo final.",
+      "work": "Trabalho: conclusão de projeto, formatura, reconhecimento amplo; invertida, entrega que se arrasta.",
+      "money": "Finanças: estabilidade conquistada ao fim de um ciclo; é hora de consolidar.",
+      "growth": "Desenvolvimento pessoal: celebrar a conclusão, reconhecer a jornada e preparar o próximo ciclo.",
+      "combinations": [
+        {
+          "with": "maj-00",
+          "text": "O Mundo com O Louco: o fim de um ciclo e o início de outro; a conclusão que abre novo caminho."
+        },
+        {
+          "with": "maj-10",
+          "text": "O Mundo com A Roda da Fortuna: ciclo que se completa e prepara a virada seguinte."
+        }
+      ],
+      "examples": [
+        "Consulente conclui uma graduação: O Mundo destaca a conclusão e a integração de aprendizados, e sugere olhar para o próximo passo.",
+        "Em uma tiragem sobre um projeto longo, O Mundo invertido pode apontar que falta um último detalhe para encerrar com qualidade."
+      ],
+      "schools": {
+        "marseille": "Le Monde mostra uma figura (muitas vezes lida como feminina) em uma coroa de louros, com os quatro seres nos cantos; a leitura costuma enfatizar totalidade e realização.",
+        "rws": "No RWS, a dançarina com as duas varinhas reforça a ideia de equilíbrio dinâmico e de movimento que continua depois da conclusão.",
+        "thoth": "No Thoth, chama-se Universo, mantém Tav e Saturno, e enfatiza o mundo manifesto e o fechamento do ciclo dos Maiores."
+      }
     }
   ]
 }
