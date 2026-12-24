@@ -113,6 +113,15 @@ details.review summary{cursor:pointer}
 .tcard .nm{font-family:var(--font-title);font-size:1.1rem}
 .tcard small{color:var(--text-2)}
 .tcard.rev .nm{transform:rotate(180deg)}
+.sheet{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;align-items:start}
+.sheet-side{position:sticky;top:1rem}.sheet-side .tcard{aspect-ratio:2/3.2}
+.sheet-sec{margin:1.2rem 0}.sheet-sec h3{font-size:1.1rem;margin:0 0 .4rem}
+.sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ctx dt{font-weight:600;margin-top:.5rem}.ctx dd{margin:0 0 .3rem}
+.school-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+.school-tab{border:1px solid var(--border,#555);background:transparent;color:inherit;border-radius:var(--r);padding:.45rem .8rem;cursor:pointer;min-height:44px}
+.school-tab[aria-pressed="true"]{border-color:var(--primary);color:var(--primary)}
+@media (max-width:759px){.sheet{grid-template-columns:1fr}.sheet-side{position:static;max-width:200px}.sheet .two{grid-template-columns:1fr}}
 .banner{border:1px solid var(--warning);color:var(--text);background:rgba(194,155,85,.08);border-radius:var(--r);padding:.7rem 1rem;margin:0 0 1.5rem;font-size:.9rem}
 .banner.bad{border-color:var(--error);background:rgba(192,113,106,.08)}
 .toasts{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:60;max-width:min(92vw,360px)}

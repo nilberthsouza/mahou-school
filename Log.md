@@ -52,3 +52,12 @@
 - O Cap. 4 continua `planned`: os dados existem, mas faltam aula(s) que os apresentem, 40 questões e a prática.
 - A conferir em fonte impressa antes de publicar: Crowley associa O Diabo ao deus Pan; Éon com Nuit, Hadit e Horus; detalhes das figuras de Marselha (Le Soleil com duas crianças; Le Jugement; Le Monde); letras hebraicas (Ayin, Peh, Tzaddi/Heh, Qoph, Resh, Shin, Tav).
 - Próximo: (1) bloco `cardsheet` em js/ui/blocks.js lendo tarot-major-arcana.json; (2) aulas do Cap. 4 (introdução + 3 grupos de cartas); (3) 40 questões e prática; (4) ativar o capítulo.
+
+## 2026-12-24 (7) — Cap. 4, fichas na interface
+- TDD: `tests/cardsheet.test.mjs` (9 testes) antes do código. 51 testes passando.
+- `js/ui/cardsheet.js` (puro): `renderCardSheet`, `filterCards` (busca sem acento por nome, número ou romano), `roman`. Bloco `cardsheet` em `renderBlocks` recebe `{cards, sheets}`; `validateLessons` rejeita `cardsheet` sem ficha (opção `sheetIds`).
+- Rotas novas: `#/cards` (índice com busca) e `#/card/:id` (ficha, anterior/próxima, abas Marselha/RWS/Thoth). Item de menu "Cartas do Tarot". Só as 22 fichas dos Maiores existem; carta sem ficha mostra "Ficha indisponível".
+- Cada seção da ficha traz selo epistêmico (descrição / interpretação / doutrina da tradição) e a ficha exibe o aviso de que amor/trabalho/finanças/crescimento não são previsões nem aconselhamento profissional.
+- Verificado no navegador: 22 cartas listadas, busca (xiii, zzz), troca de aba de escola, carta inexistente, sem erros de console; 375px sem rolagem horizontal e abas com 44px de altura.
+- Decisão: as páginas de carta ficam acessíveis mesmo com o Cap. 4 `planned` (material de consulta, não substitui o capítulo nem conta para progressão). Não simula disciplina completa: o índice declara "22 de 22 Maiores; Menores em capítulos futuros".
+- Pendente: aulas do Cap. 4 usando `cardsheet`, 40 questões, prática e ativação do capítulo; teclado/leitor de tela nas abas ainda sem teste dedicado (passe de acessibilidade no M6).

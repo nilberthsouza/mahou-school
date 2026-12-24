@@ -6,6 +6,7 @@ import * as G from './core/grading.js';
 import { makeRng } from './core/rng.js';
 import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.js';
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
+import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 
 // ---------- dados e estado ----------
 let storageOk = true;
@@ -21,6 +22,11 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 function log(type, text) { commit(s => { s.activity.push({ at: Date.now(), type, text }); }); }
 
 const cache = new Map();
+// Cartas e fichas (indexadas por id) para blocos cardsheet e páginas de carta.
+async function cardData() {
+  const [c, m] = await Promise.all([getJSON('content/data/tarot-cards.json'), getJSON('content/data/tarot-major-arcana.json')]);
+  return { cards: Object.fromEntries(c.cards.map(x => [x.id, x])), sheets: Object.fromEntries(m.sheets.map(x => [x.id, x])) };
+}
 function getJSON(p) {
   if (!cache.has(p)) cache.set(p, fetch(p).then(r => { if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`); return r.json(); }));
   return cache.get(p);
@@ -43,7 +49,7 @@ function courseCardState(meta) {
 // ---------- shell ----------
 const $ = id => document.getElementById(id);
 const main = $('main');
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -179,6 +185,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
+  const data = blocks.some(b => b.type === 'cardsheet') ? await cardData() : {};
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];
@@ -186,7 +193,7 @@ async function viewStudy(cid, chid, lid) {
   const href = l => `#/study/${cid}/${chid}/${l.id}`;
   show(`<div class="study"><nav class="toc" aria-label="Índice do capítulo"><strong>${esc(ch.title)}</strong><ol>${ch.lessons.map((l, k) => `<a href="${href(l)}" ${l.id === lid ? 'aria-current="page"' : ''}><span>${P.isLessonDone(S(), cid, chid, l.id) ? '●' : '○'}</span><span>${k + 1}. ${esc(l.title)}</span></a>`).join('')}</ol>
     <p class="meta" style="margin-top:.8rem">Aula ${li + 1} de ${ch.lessons.length}</p>${progressBar(Math.round((prog.lessonsDone / prog.lessonsTotal) * 100))}</nav>
-   <article><p class="eyebrow">Capítulo ${ci + 1} · Aula ${li + 1}</p><h1>${esc(lesson.title)}</h1><div class="prose" id="lesson">${renderBlocks(blocks, solved)}</div>
+   <article><p class="eyebrow">Capítulo ${ci + 1} · Aula ${li + 1}</p><h1>${esc(lesson.title)}</h1><div class="prose" id="lesson">${renderBlocks(blocks, solved, data)}</div>
    <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="${href(prev)}">← Aula anterior</a>` : ''}</div><div class="row" id="foot"></div></div></article></div>`);
   const foot = $('foot');
   const paintFoot = () => {
@@ -200,6 +207,33 @@ async function viewStudy(cid, chid, lid) {
   };
   paintFoot();
   bindBlocks($('lesson'), blocks, exId => { commit(s => { s.exercises[P.exerciseKey(cid, chid, lid, exId)] = { at: Date.now() }; }); toast('Exercício resolvido.', 'ok'); paintFoot(); });
+}
+
+// ---------- cartas (consulta) ----------
+async function viewCards() {
+  const { cards, sheets } = await cardData();
+  const list = Object.keys(sheets).map(id => cards[id]).sort((a, b) => a.number - b.number);
+  crumbs([['Cartas do Tarot']]);
+  show(`<h1>Cartas do Tarot</h1><p class="lead">Fichas dos Arcanos Maiores: ${list.length} de 22 disponíveis. Os Arcanos Menores terão ficha em capítulos futuros.</p>
+   <label for="cq" class="meta">Buscar por nome ou número (ex.: Sol, 13, XIII)</label><br><input id="cq" type="search" autocomplete="off" style="margin:.4rem 0 1rem;max-width:22rem;width:100%">
+   <div class="tcards" id="cgrid"></div><p class="meta" id="cnone" hidden>Nenhuma carta encontrada.</p>`);
+  const paint = () => {
+    const f = filterCards(list, $('cq').value);
+    $('cgrid').innerHTML = f.map(c => `<a class="tcard" href="#/card/${esc(c.id)}" style="text-decoration:none;color:inherit"><span class="n">${esc(roman(c.number))}</span><span class="nm">${esc(c.name)}</span><small>${esc(c.en)}</small></a>`).join('');
+    $('cnone').hidden = f.length > 0;
+  };
+  $('cq').oninput = paint; paint();
+}
+async function viewCard(id) {
+  const { cards, sheets } = await cardData();
+  const card = cards[id];
+  if (!card || !sheets[id]) { crumbs([['Cartas do Tarot', '#/cards'], ['Carta']]); return show(`<h1>Ficha indisponível</h1><div class="empty">Esta carta ainda não tem ficha.<br><br><a class="btn" href="#/cards">Ver cartas</a></div>`); }
+  crumbs([['Cartas do Tarot', '#/cards'], [card.name]]);
+  const order = Object.keys(sheets).map(k => cards[k]).sort((a, b) => a.number - b.number);
+  const i = order.findIndex(c => c.id === id); const prev = order[i - 1]; const next = order[i + 1];
+  show(`${renderCardSheet(sheets[id], card, { cards, sheets })}
+   <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/card/${prev.id}">← ${esc(prev.name)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/card/${next.id}">${esc(next.name)} →</a>` : ''}</div></div>`);
+  bindBlocks(main.querySelector('.sheet'), [], () => {});
 }
 
 // ---------- avaliações ----------
@@ -383,7 +417,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {
