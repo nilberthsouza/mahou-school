@@ -38,3 +38,9 @@
 - Fichas 0–7 (O Louco a O Carro) com os 16 campos da especificação e a diferenciação Marselha/RWS/Thoth. O campo `notes` declara o que é iconografia, interpretação, doutrina e aplicação.
 - Fatos a conferir em fonte impressa antes de publicar o capítulo (escritos de memória, sem acesso a fonte): imagem do Graal no Carro do Thoth; atribuições hebraicas de Crowley (Imperador = Tzaddi).
 - Pendente: fichas 8–21; bloco `cardsheet` na UI para renderizar as fichas nas aulas; aulas, 40 questões e prática do Cap. 4.
+
+## 2026-12-24 (5) — Cap. 4, fichas 8–14
+- Fichas A Justiça, O Eremita, A Roda da Fortuna, A Força, O Enforcado, A Morte e A Temperança, com os 16 campos e a diferenciação Marselha/RWS/Thoth. 42 testes passando (15 de 22 fichas).
+- Consistência com capítulos anteriores: Justiça VIII em Marselha/Thoth (Ajuste) e XI em RWS; Força XI em Marselha/Thoth (Luxúria) e VIII em RWS; Temperança XIIII em muitos baralhos de Marselha.
+- Limites jurídico/financeiro: campos de trabalho e finanças da Justiça avisam que não substituem orientação profissional; campo de crescimento da Temperança idem para saúde emocional (antecipa o Cap. 10).
+- A conferir em fonte impressa antes de publicar o capítulo: Luxúria do Thoth associada a Babalon e ao Graal; símbolos exatos da Roda (letras T-A-R-O e hebraicas); descrição do Pendu de Marselha (galhos cortados); atribuição de Mem/Água e Nun/Escorpião.

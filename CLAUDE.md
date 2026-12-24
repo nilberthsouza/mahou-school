@@ -30,7 +30,7 @@ HTML5, CSS3, JavaScript ES Modules, JSON de conteúdo, LocalStorage. Sem backend
 Business_rules.md · UI_specs.md · Architecture.md · Content_standards.md · Acceptance_tests.md · Features.md · Implementation_plan.md · Log.md
 
 ## Estado
-M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–3 completos + 78 cartas; Cap. 4–12 `planned`. 42 testes passando. Fichas dos Maiores: 8 de 22 (0–7) em content/data/tarot-major-arcana.json.
+M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–3 completos + 78 cartas; Cap. 4–12 `planned`. 42 testes passando. Fichas dos Maiores: 15 de 22 (0–14) em content/data/tarot-major-arcana.json.
 
 ## Última ação
-2026-12-24: git local criado; fichas 0–7 dos Arcanos Maiores escritas (branch feat/tarot-ch04-fichas). Próximo: fichas 8–14.
+2026-12-24: git local criado; fichas 0–14 dos Arcanos Maiores escritas (branch feat/tarot-ch04-fichas). Próximo: fichas 15–21.
