@@ -77,3 +77,10 @@
 - Não ligado ao capítulo (ver decisão da entrada 8). O motor de prova (embaralhamento por tentativa) já existe e é o mesmo dos Caps. 1–3.
 - Risco registrado: as questões dependem das mesmas atribuições que as fichas (a conferir em fonte impressa antes de publicar; ver entradas 4–8). Corrigir ficha e questão juntas se algum item mudar.
 - Próximo: prática de classificação do Cap. 4 (22 cartas ↔ atributo), depois ligar tudo em `tarot.json`, rodar o fluxo completo no navegador e marcar `ready`.
+
+## 2026-12-24 (10) — Cap. 4, prova prática
+- TDD: `tests/ch04-practical.test.mjs` (4 testes) antes do conteúdo; 67 testes passando.
+- `content/practical-exams/tarot-chapter-04-classify.json`: kind `classify`, 10 itens por tentativa sorteados de um banco de 20 (nota mínima 70% = 7 acertos). Tipos: 12 por elemento da imagem RWS, 4 por nome no Thoth (Ajuste, Luxúria, Arte, Éon), 4 por atribuição da Golden Dawn (Áries, Aquário, Peixes, Saturno). 16 cartas distintas.
+- Cada item guarda `card`, `kind` e `src` (o trecho da ficha em que se baseia). O teste verifica que `src` consta na ficha da carta certa e que NENHUMA alternativa errada também satisfaz o enunciado (evita questões com duas respostas). Prática e fichas ficam, assim, sincronizadas: mudar a ficha sem mudar o item quebra o teste.
+- Decisão: a prática oficial deste capítulo é objetiva (classificação). A prática de leitura com rubrica continua no Laboratório; incluí-la como avaliação oficial fica como melhoria futura, para não alterar as regras de aprovação dos Caps. 1–3.
+- Próximo: ligar aulas, questões e prática em `tarot.json` (ch04 `ready`), rodar o fluxo completo no navegador (aulas → teórica → prática → desbloqueio do Cap. 5), atualizar a mensagem "Estado atual do currículo" em Sobre e revisar fontes pendentes.

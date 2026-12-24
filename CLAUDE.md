@@ -30,7 +30,7 @@ HTML5, CSS3, JavaScript ES Modules, JSON de conteúdo, LocalStorage. Sem backend
 Business_rules.md · UI_specs.md · Architecture.md · Content_standards.md · Acceptance_tests.md · Features.md · Implementation_plan.md · Log.md
 
 ## Estado
-M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–3 completos + 78 cartas; Cap. 4–12 `planned`. 63 testes passando. Fichas dos Maiores: 22 de 22 (completas, dados validados) em content/data/tarot-major-arcana.json.
+M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–3 completos + 78 cartas; Cap. 4–12 `planned`. 67 testes passando. Fichas dos Maiores: 22 de 22 (completas, dados validados) em content/data/tarot-major-arcana.json.
 
 ## Última ação
-2026-12-24: git local criado; bloco `cardsheet` e páginas #/cards e #/card/:id prontos e verificados (branch feat/tarot-ch04-fichas). 4 aulas do Cap. 4 escritas (content/lessons/tarot-chapter-04.json, ainda não ligadas ao capítulo). 40 questões escritas (content/questions/tarot-chapter-04.json, ainda não ligadas). Próximo: prática de classificação; só então ligar aulas/questões/prática e marcar `ready`.
+2026-12-24: git local criado; bloco `cardsheet` e páginas #/cards e #/card/:id prontos e verificados (branch feat/tarot-ch04-fichas). 4 aulas do Cap. 4 escritas (content/lessons/tarot-chapter-04.json, ainda não ligadas ao capítulo). aulas, 40 questões e prática do Cap. 4 escritas, ainda não ligadas em tarot.json. Próximo: ligar, rodar o fluxo completo no navegador e marcar `ready`.
