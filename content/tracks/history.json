@@ -1,0 +1,98 @@
+{
+ "id": "history",
+ "order": "V",
+ "title": "Trilha V — História e Filosofia do Ocultismo",
+ "symbol": "☽",
+ "description": "Contexto histórico e filosófico das tradições ocultistas.",
+ "level": "Iniciante",
+ "courses": [
+  {
+   "id": "antiquity",
+   "title": "Ocultismo na Antiguidade",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "egyptian",
+   "title": "Tradições egípcias",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "greek",
+   "title": "Tradições gregas",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "neoplatonism",
+   "title": "Neoplatonismo",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "gnosticism",
+   "title": "Gnosticismo",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "medieval",
+   "title": "Ocultismo medieval",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "hermetic-renaissance",
+   "title": "Renascimento hermético",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "modern-orders",
+   "title": "Ordens iniciáticas modernas",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "golden-dawn",
+   "title": "Golden Dawn",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "thelema",
+   "title": "Thelema",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "grimoire-history",
+   "title": "História dos grimórios",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  }
+ ]
+}

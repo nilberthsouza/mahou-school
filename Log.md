@@ -1,0 +1,33 @@
+# Log.md
+
+## 2026-12-24
+**Planejamento (M0)** — Criados Business_rules, UI_specs (texto fornecido), Architecture, Content_standards, Features, Acceptance_tests, Implementation_plan e CLAUDE.md antes de qualquer código. Uma gravação de arquivo falhou na primeira tentativa e foi refeita.
+
+**Implementação (M1–M4 + parte do M5)**
+- Testes escritos antes do core: storage, progression, grading, content (34 testes, `npm test`, todos passando).
+- Core puro em `js/core`: rules, rng, storage (versionado, migração, recuperação, import/export), progression, grading (objetiva + rubrica com estado `pending`), content-validate.
+- UI sem framework: dashboard, biblioteca, disciplina, sala de estudos, sala de avaliação, resultado comentado, histórico, conquistas, configurações/backup, laboratório de leitura.
+- Conteúdo real: 5 trilhas (todas as disciplinas do escopo; só Tarot `ready`), 78 cartas, Tarot Cap. 1 completo (4 aulas, 7 exercícios, 40 questões, prática `classify` com 12 afirmações), prática `reading` de exemplo (laboratório).
+- Verificação manual no navegador: concluir as 4 aulas → teórica 70% aprova → prática 60% reprova (registrada) → prática 100% aprova → Cap. 1 concluído; Cap. 2 segue bloqueado (planned). Progresso persiste após recarregar.
+
+**Problemas** — "Nova tentativa" apontava para a mesma URL e não recarregava; corrigido (`data-retry` → `route()`).
+
+**Decisões** — Item "Trilhas" da sidebar omitido (a Biblioteca já lista as trilhas). Prática do Cap. 1 é `classify` (objetiva). Rubrica `reading` é determinística e pode ser enganada por palavras-chave; por isso existe `pending` (Business_rules RB-13/14). Capítulos sem conteúdo ficam `planned`, nunca fictícios.
+
+**Próximas ações** — Cap. 2–12 do Tarot (aulas, ≥40 questões cada, práticas); fichas das 78 cartas e página de carta; 12 tiragens em SVG + simulador; testes manuais de acessibilidade; publicar no GitHub Pages.
+
+## 2026-12-24 (2) — Capítulo 2: Anatomia do Tarot
+- Teste novo antes do conteúdo: a prática do Cap. 2 deve concordar com `tarot-cards.json` (carta citada no enunciado e categoria correta) e capítulos `ready` não podem vir depois de `planned`. Falhou como esperado, depois passou (36 testes).
+- Conteúdo: 4 aulas (estrutura de 78 cartas; Maiores e nomes em Marselha/RWS/Thoth; naipes e elementos; corte e classificação), 9 exercícios, 40 questões, prática de classificação de 15 cartas (sorteia 10).
+- Revisão de fatos antes de fechar: removida a afirmação de que a estrutura da corte "vem dos baralhos italianos"; reescrita como "baralhos latinos"; corrigida a redação de Magus (Thoth).
+- Verificado no navegador: concluir sem exercícios é bloqueado; erro em exercício não resolve; 4 aulas + teórica 100% + prática 100% concluem o Cap. 2; Cap. 3 permanece bloqueado (planned).
+- Próximo: Cap. 3 — Escolas e tipos de Tarot.
+
+## 2026-12-24 (3) — Capítulo 3: Escolas e tipos de Tarot
+- Teste antes do conteúdo: a prática do Cap. 3 deve cobrir os 5 sistemas e usar as mesmas opções em todos os itens (falhou, depois passou).
+- Conteúdo: 5 aulas com a mesma ficha para cada sistema (contexto, autores, estrutura, visual, simbologia, filosofia, diferenças interpretativas, vantagens, limitações): Visconti-Sforza, Marselha, Rider-Waite-Smith, Thoth, contemporâneos + quadro comparativo; 9 exercícios; 40 questões; prática de identificação de sistema (14 itens, sorteia 10).
+- Problema 1: o primeiro rascunho tinha 41 questões; a verificação (`assert`) pegou antes de gravar; removida a mais redundante.
+- Problema 2: 23 das 40 respostas corretas estavam na alternativa B. Rebalanceado (8 por posição) e criado teste que impede qualquer posição acima de 40% em bancos `ready`. (Na prova a ordem das alternativas já é embaralhada por tentativa.)
+- Fato conferido: o Thoth usa a numeração de Marselha (Ajuste VIII, Luxúria XI), ao contrário de Golden Dawn/RWS (Força VIII, Justiça XI). Suavizada a frase sobre Waite "ocultar" doutrina para "segundo comentadores, deixou parte implícita".
+- Verificado no navegador: prova bloqueada antes das aulas; teórica 50% reprova e mantém o capítulo em andamento; prática 100% aprova; nova teórica 100% conclui o Cap. 3; Cap. 4 segue bloqueado (planned).
+- Próximo: Cap. 4 — Arcanos Maiores (ficha completa das 22 cartas: exige redigir ~22 fichas com 16 campos cada; revisar fatos e diferenciar escolas).

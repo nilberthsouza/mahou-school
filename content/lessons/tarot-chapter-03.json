@@ -1,0 +1,105 @@
+{
+  "lessons": {
+    "l1": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Explicar por que baralhos de Tarot não são sistemas idênticos.", "Caracterizar o baralho Visconti-Sforza.", "Usar uma ficha comparativa para estudar qualquer sistema."] },
+      { "type": "h", "text": "Baralho não é sinônimo de sistema" },
+      { "type": "p", "text": "Dois baralhos com 78 cartas podem diferir em imagens, nomes, numeração, correspondências e filosofia. O significado de uma carta só é preciso dentro de um sistema. Por isso, neste capítulo cada sistema é descrito pela mesma ficha: contexto, autores, estrutura, aspecto visual, simbologia, filosofia, diferenças interpretativas, vantagens e limitações." },
+      { "type": "h", "text": "Visconti-Sforza" },
+      { "type": "table", "head": ["Item", "Visconti-Sforza"], "rows": [
+        ["Contexto", "Milão, meados do século XV, corte ligada às famílias Visconti e Sforza"],
+        ["Autores", "Autoria debatida; costuma-se citar Bonifacio Bembo, sem consenso"],
+        ["Estrutura", "Baralho de trionfi: naipes latinos e cartas-trunfo; o conjunto sobrevivente é incompleto (faltam, entre outras, O Diabo e A Torre)"],
+        ["Visual", "Cartas pintadas à mão, com douração, como objeto de luxo e não de produção em série"],
+        ["Simbologia", "Figuras de corte renascentista; os trunfos incluem as virtudes Fé, Esperança e Caridade"],
+        ["Filosofia", "Não há doutrina esotérica documentada: era um jogo aristocrático com imagética alegórica"],
+        ["Diferenças interpretativas", "Não existe tradição histórica de leitura divinatória; qualquer uso divinatório é moderno"],
+        ["Vantagens", "Fonte primária para estudar a origem do baralho e sua iconografia renascentista"],
+        ["Limitações", "Conjunto incompleto; edições modernas reconstituem as cartas que faltam"]
+      ] },
+      { "type": "note", "kind": "fact", "text": "O Visconti-Sforza é importante como testemunho histórico. Chamá-lo de \"Tarot esotérico\" seria anacronismo." },
+      { "type": "flashcards", "id": "fc1", "cards": [["Visconti-Sforza", "Baralho pintado à mão em Milão, século XV; testemunho dos trionfi."], ["Anacronismo", "Atribuir a uma época ideias que só surgiram depois."]] },
+      { "type": "exercise", "id": "e1", "ex": "mcq", "required": true, "q": "O que melhor descreve o Visconti-Sforza?", "o": ["Baralho esotérico concebido pela Golden Dawn", "Baralho renascentista pintado à mão, sem doutrina esotérica documentada", "Baralho impresso em série em Marselha", "Baralho de Crowley e Harris", "Baralho de Pamela Colman Smith"], "a": 1, "e": "É um objeto de corte do século XV; as leituras esotéricas são posteriores." }
+    ] },
+    "l2": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Caracterizar o padrão de Marselha.", "Reconhecer suas diferenças visuais e interpretativas em relação aos demais sistemas."] },
+      { "type": "h", "text": "Tarot de Marselha" },
+      { "type": "table", "head": ["Item", "Marselha"], "rows": [
+        ["Contexto", "França, séculos XVII e XVIII; oficinas de Paris, Lyon e Marselha"],
+        ["Autores", "Impressores como Noblet, Dodal e Conver; não há um único autor. No século XX, a edição Grimaud (1930) difundiu o nome; em 1997, Camoin e Jodorowsky publicaram uma restauração baseada em Conver"],
+        ["Estrutura", "78 cartas; Justiça VIII, Força XI; O Louco (Le Mat) sem número; carta XIII frequentemente sem título"],
+        ["Visual", "Xilogravura colorida; figuras estilizadas; Menores sem cenas, com o símbolo do naipe repetido"],
+        ["Simbologia", "Imagens tradicionais, com poucos elementos explicativos; a leitura depende da observação de cores, gestos e posições"],
+        ["Filosofia", "Não há doutrina única; leitores modernos a usam em abordagens simbólicas, psicológicas e adivinhatórias"],
+        ["Diferenças interpretativas", "Muitos leitores não usam cartas invertidas e leem os Menores por número e naipe, com apoio nas combinações"],
+        ["Vantagens", "Linguagem simbólica aberta; incentiva a observação e a leitura intuitiva ou numerológica"],
+        ["Limitações", "Os Menores oferecem poucas pistas visuais; exige mais repertório do leitor"]
+      ] },
+      { "type": "note", "kind": "fact", "text": "\"Tarot de Marselha\" designa um padrão com variantes de vários impressores, não um desenho único." },
+      { "type": "note", "kind": "practice", "text": "Algumas escolas de leitura contemporâneas, em especial na França, trabalham quase exclusivamente com Marselha e sem cartas invertidas." },
+      { "type": "exercise", "id": "e2", "ex": "match", "required": true, "q": "Associe o elemento do padrão de Marselha à descrição:", "pairs": [["Menores", "Símbolo do naipe repetido, sem cenas"], ["Carta VIII", "A Justiça"], ["Le Mat", "O Louco, sem número"], ["Camoin-Jodorowsky", "Restauração de 1997 baseada em Conver"]], "e": "Essas características distinguem Marselha." },
+      { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Qual é uma limitação típica de Marselha para quem está começando?", "o": ["Não tem os 22 Maiores", "Os Menores têm poucas pistas visuais", "Só existe uma versão", "Não tem naipes", "Foi criado no século XX"], "a": 1, "e": "Sem cenas nos Menores, a leitura exige mais repertório." }
+    ] },
+    "l3": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Caracterizar o Rider-Waite-Smith (RWS).", "Explicar por que o RWS se tornou o modelo de muitos baralhos modernos."] },
+      { "type": "h", "text": "Rider-Waite-Smith" },
+      { "type": "table", "head": ["Item", "Rider-Waite-Smith"], "rows": [
+        ["Contexto", "Londres, 1909, publicado pela editora Rider; ambiente da Golden Dawn e do ocultismo vitoriano e eduardiano"],
+        ["Autores", "Arthur Edward Waite (direção e doutrina) e Pamela Colman Smith (arte); explicação em The Pictorial Key to the Tarot (1910)"],
+        ["Estrutura", "78 cartas; Força VIII e Justiça XI (ordem da Golden Dawn); naipes Wands, Cups, Swords e Pentacles; corte: Pajem, Cavaleiro, Rainha, Rei"],
+        ["Visual", "Cenas figurativas em todas as cartas, inclusive nas numeradas"],
+        ["Simbologia", "Imagens narrativas com símbolos astrológicos, cabalísticos e cristãos; Waite tinha interesse no misticismo cristão"],
+        ["Filosofia", "Tarot como caminho simbólico e espiritual, na linha da tradição ocultista vitoriana"],
+        ["Diferenças interpretativas", "Cada Menor tem uma cena que orienta o significado, o que facilita a leitura sem conhecer numerologia"],
+        ["Vantagens", "Imagens narrativas; ampla bibliografia; é o modelo de grande parte dos baralhos atuais"],
+        ["Limitações", "A cena pode induzir uma leitura fixa; a doutrina subjacente é a de Waite e da Golden Dawn, não a única possível"]
+      ] },
+      { "type": "note", "kind": "fact", "text": "A inovação mais influente de Smith foi pôr cenas completas nos Arcanos Menores, algo que o padrão de Marselha não faz." },
+      { "type": "note", "kind": "doctrine", "text": "As atribuições astrológicas e cabalísticas por trás do RWS vêm da tradição da Golden Dawn; Waite as adaptou e, segundo comentadores, deixou parte delas implícita em seu comentário." },
+      { "type": "exercise", "id": "e4", "ex": "mcq", "required": true, "q": "Qual é a principal inovação do RWS em relação a Marselha?", "o": ["Remover os Arcanos Maiores", "Cenas figurativas também nos Arcanos Menores", "Usar apenas três naipes", "Chamar o naipe de Ouros de Deniers", "Numerar O Louco como XXII"], "a": 1, "e": "As cenas nos Menores facilitam a leitura narrativa." },
+      { "type": "exercise", "id": "e5", "ex": "match", "required": true, "q": "Associe cada elemento ao RWS:", "pairs": [["Direção do projeto", "Arthur Edward Waite"], ["Arte", "Pamela Colman Smith"], ["Ano", "1909"], ["Comentário", "The Pictorial Key to the Tarot"]], "e": "Direção de Waite, arte de Smith, publicação em 1909." }
+    ] },
+    "l4": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Caracterizar o Tarot de Thoth.", "Entender por que ele exige estudo de sua doutrina."] },
+      { "type": "h", "text": "Tarot de Thoth" },
+      { "type": "table", "head": ["Item", "Thoth"], "rows": [
+        ["Contexto", "Inglaterra, 1938–1943 (pintura); Book of Thoth em 1944; baralho publicado em 1969"],
+        ["Autores", "Aleister Crowley (concepção) e Lady Frieda Harris (pintura)"],
+        ["Estrutura", "78 cartas; Ajuste VIII e Luxúria XI (numeração de Marselha, com novos títulos); naipes Wands, Cups, Swords e Disks; corte: Cavaleiro, Rainha, Príncipe e Princesa"],
+        ["Visual", "Pintura densa, geométrica, com camadas de símbolos; cartas numeradas com títulos próprios (por exemplo, Domínio, Dois de Paus)"],
+        ["Simbologia", "Cabala, astrologia, alquimia e imagens egípcias e orientais, integradas à doutrina de Thelema"],
+        ["Filosofia", "Tarot como mapa do sistema mágico de Crowley, centrado na ideia de Vontade e nos Éons"],
+        ["Diferenças interpretativas", "Atribuições astrológicas e cabalísticas próprias, como a troca de Imperador e Estrela nas letras hebraicas"],
+        ["Vantagens", "Profundidade simbólica; coerência com um sistema doutrinário completo"],
+        ["Limitações", "Exige conhecer a doutrina thelêmica e o Book of Thoth; denso para iniciantes"]
+      ] },
+      { "type": "note", "kind": "fact", "text": "Crowley e Harris trabalharam no baralho por cerca de cinco anos; a publicação só ocorreu em 1969, depois da morte de ambos." },
+      { "type": "note", "kind": "doctrine", "text": "O simbolismo do Thoth expressa a doutrina de Thelema; seu significado pleno só é acessível dentro desse sistema." },
+      { "type": "exercise", "id": "e6", "ex": "mcq", "required": true, "q": "Qual é uma característica do Tarot de Thoth?", "o": ["Corte com Pajem, Cavaleiro, Rainha e Rei", "Cartas numeradas com títulos próprios e doutrina thelêmica", "Menores sem cenas e sem títulos", "Origem renascentista milanesa", "Naipe de Deniers"], "a": 1, "e": "Os Menores do Thoth têm títulos, e o baralho se apoia em Thelema." },
+      { "type": "exercise", "id": "e7", "ex": "match", "required": true, "q": "Associe o título thótico à carta:", "pairs": [["Ajuste", "A Justiça"], ["Luxúria", "A Força"], ["Arte", "A Temperança"], ["Éon", "O Julgamento"]], "e": "Crowley renomeou várias cartas." }
+    ] },
+    "l5": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Descrever o Tarot contemporâneo.", "Comparar os cinco sistemas e escolher um baralho de estudo com critério."] },
+      { "type": "h", "text": "Tarot contemporâneo" },
+      { "type": "p", "text": "Desde o século XX surgiram milhares de baralhos autorais. Muitos reaproveitam a estrutura do RWS com arte nova, outros adaptam a linguagem simbólica (temas inclusivos, culturais, naturais ou artísticos), e há baralhos que reinterpretam ou ampliam o sistema." },
+      { "type": "table", "head": ["Item", "Contemporâneos"], "rows": [
+        ["Contexto", "Século XX em diante; mercado editorial global e autoedição"],
+        ["Autores", "Artistas e autores independentes e editoras"],
+        ["Estrutura", "Em geral 78 cartas, com muitas variações de nomes e naipes"],
+        ["Visual", "Estilos muito variados"],
+        ["Filosofia", "Frequentemente psicológica, narrativa ou terapêutica; outros mantêm doutrina esotérica"],
+        ["Vantagens", "Identificação pessoal, acessibilidade, diversidade de linguagens"],
+        ["Limitações", "Qualidade heterogênea; nem sempre seguem um sistema coerente com a bibliografia"]
+      ] },
+      { "type": "h", "text": "Quadro comparativo" },
+      { "type": "table", "head": ["Sistema", "Época", "Menores", "Marca principal"], "rows": [["Visconti-Sforza", "Séc. XV", "Sem cenas", "Pintura de corte; fonte histórica"], ["Marselha", "Sécs. XVII–XVIII", "Sem cenas", "Padrão impresso, símbolos abertos"], ["Rider-Waite-Smith", "1909", "Com cenas", "Modelo narrativo, ligado à Golden Dawn"], ["Thoth", "1938–1969", "Com cenas e títulos", "Doutrina thelêmica, simbolismo denso"], ["Contemporâneos", "Séc. XX–XXI", "Variável", "Diversidade de abordagens"]] },
+      { "type": "note", "kind": "practice", "text": "Critério prático: escolha um sistema e estude-o com sua bibliografia antes de misturar significados de outros baralhos." },
+      { "type": "exercise", "id": "e8", "ex": "match", "required": true, "q": "Associe o sistema à sua marca principal:", "pairs": [["Visconti-Sforza", "Pintura de corte do século XV"], ["Marselha", "Padrão impresso sem cenas nos Menores"], ["Rider-Waite-Smith", "Cenas em todas as cartas"], ["Thoth", "Doutrina thelêmica"]], "e": "Cada sistema tem contexto e filosofia próprios." },
+      { "type": "exercise", "id": "e9", "ex": "mcq", "required": true, "q": "Por que é um erro tratar todos os baralhos como sistemas idênticos?", "o": ["Porque o número de cartas muda sempre", "Porque nomes, numeração, correspondências e filosofia podem diferir, alterando o sentido de uma carta", "Porque apenas um sistema é verdadeiro", "Porque os baralhos contemporâneos são proibidos", "Porque Marselha não tem Arcanos Maiores"], "a": 1, "e": "O significado depende do sistema em que a carta está inserida." }
+    ] }
+  }
+}

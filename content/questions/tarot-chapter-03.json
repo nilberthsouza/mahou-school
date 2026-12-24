@@ -1,0 +1,526 @@
+{
+ "courseId": "tarot",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "t03-01",
+   "q": "Onde foi produzido o baralho Visconti-Sforza?",
+   "o": [
+    "Milão",
+    "Paris",
+    "Marselha",
+    "Londres",
+    "Lyon"
+   ],
+   "a": 0,
+   "e": "Milão, em meados do século XV."
+  },
+  {
+   "id": "t03-02",
+   "q": "Em que século se situa o Visconti-Sforza?",
+   "o": [
+    "XII",
+    "XV",
+    "XIV",
+    "XVIII",
+    "XX"
+   ],
+   "a": 1,
+   "e": "Século XV."
+  },
+  {
+   "id": "t03-03",
+   "q": "Como eram produzidas as cartas do Visconti-Sforza?",
+   "o": [
+    "Impressas em série em xilogravura",
+    "Litografadas em Londres",
+    "Pintadas à mão, com douração, como objeto de luxo",
+    "Impressas por computador",
+    "Pintadas por Frieda Harris"
+   ],
+   "a": 2,
+   "e": "Eram objetos de corte pintados à mão."
+  },
+  {
+   "id": "t03-04",
+   "q": "Que cartas faltam, entre outras, no conjunto sobrevivente do Visconti-Sforza?",
+   "o": [
+    "O Louco e O Mago",
+    "O Sol e A Lua",
+    "A Justiça e A Força",
+    "O Diabo e A Torre",
+    "O Mundo e O Julgamento"
+   ],
+   "a": 3,
+   "e": "O Diabo e A Torre estão ausentes; edições modernas as reconstituem."
+  },
+  {
+   "id": "t03-05",
+   "q": "Que virtudes aparecem entre os trunfos do Visconti-Sforza?",
+   "o": [
+    "Vontade, Luxúria e Arte",
+    "Ajuste, Éon e Universo",
+    "Prudência, Dogma e Vaidade",
+    "Nenhuma virtude",
+    "Fé, Esperança e Caridade"
+   ],
+   "a": 4,
+   "e": "Os trunfos incluem as virtudes teologais."
+  },
+  {
+   "id": "t03-06",
+   "q": "Qual é a situação do Visconti-Sforza quanto à doutrina esotérica?",
+   "o": [
+    "Não há doutrina esotérica documentada para sua criação",
+    "Foi criado pela Golden Dawn",
+    "Foi concebido por Crowley",
+    "Ensina Cabala hermética",
+    "Era um manual de adivinhação"
+   ],
+   "a": 0,
+   "e": "Era um jogo aristocrático com imagética alegórica."
+  },
+  {
+   "id": "t03-07",
+   "q": "Por que o Visconti-Sforza é valioso para o estudo do Tarot?",
+   "o": [
+    "Porque é o único baralho completo",
+    "Como fonte primária da origem do baralho e da iconografia renascentista",
+    "Porque contém a doutrina de Thelema",
+    "Porque é de Pamela Colman Smith",
+    "Porque define as correspondências elementais"
+   ],
+   "a": 1,
+   "e": "É testemunho histórico direto."
+  },
+  {
+   "id": "t03-08",
+   "q": "Chamar o Visconti-Sforza de \"Tarot esotérico\" seria:",
+   "o": [
+    "Uma tradução literal",
+    "Uma descoberta recente",
+    "Um anacronismo",
+    "Um critério da Golden Dawn",
+    "Uma prática de Marselha"
+   ],
+   "a": 2,
+   "e": "Atribuiria ao século XV ideias posteriores."
+  },
+  {
+   "id": "t03-09",
+   "q": "Qual técnica caracteriza o Tarot de Marselha?",
+   "o": [
+    "Pintura a óleo individual",
+    "Fotografia",
+    "Aquarela sobre papel de ouro",
+    "Xilogravura impressa e colorida",
+    "Arte digital"
+   ],
+   "a": 3,
+   "e": "Impressão em xilogravura, com cores aplicadas."
+  },
+  {
+   "id": "t03-10",
+   "q": "Como são os Arcanos Menores numerados em Marselha?",
+   "o": [
+    "Com cenas completas",
+    "Com títulos próprios como \"Domínio\"",
+    "Com retratos",
+    "Sem naipe",
+    "Com o símbolo do naipe repetido, sem cenas"
+   ],
+   "a": 4,
+   "e": "Sem cenas, com símbolos repetidos."
+  },
+  {
+   "id": "t03-11",
+   "q": "Em Marselha, qual carta é a VIII?",
+   "o": [
+    "A Justiça",
+    "A Força",
+    "O Carro",
+    "O Eremita",
+    "A Temperança"
+   ],
+   "a": 0,
+   "e": "Justiça VIII e Força XI."
+  },
+  {
+   "id": "t03-12",
+   "q": "Qual carta de Marselha costuma ficar sem número?",
+   "o": [
+    "O Mago",
+    "O Louco",
+    "A Lua",
+    "O Sol",
+    "A Torre"
+   ],
+   "a": 1,
+   "e": "Le Mat."
+  },
+  {
+   "id": "t03-13",
+   "q": "O que foi o Tarot Camoin-Jodorowsky, de 1997?",
+   "o": [
+    "Uma versão do Visconti-Sforza",
+    "O baralho de Crowley",
+    "Uma restauração do padrão de Marselha baseada em Conver",
+    "Um baralho do século XV",
+    "A primeira edição Rider"
+   ],
+   "a": 2,
+   "e": "É uma restauração do Marselha a partir de Conver."
+  },
+  {
+   "id": "t03-14",
+   "q": "Muitos leitores de Marselha, em abordagens modernas, costumam:",
+   "o": [
+    "Usar apenas cartas invertidas",
+    "Ignorar os Maiores",
+    "Substituir os naipes por elementos",
+    "Não usar cartas invertidas",
+    "Ler apenas os Menores"
+   ],
+   "a": 3,
+   "e": "É uma prática difundida, não uma regra universal."
+  },
+  {
+   "id": "t03-15",
+   "q": "Qual é uma limitação típica de Marselha para iniciantes?",
+   "o": [
+    "Falta de Arcanos Maiores",
+    "Excesso de textos",
+    "Ausência de naipes",
+    "Numeração impossível",
+    "Poucas pistas visuais nos Menores"
+   ],
+   "a": 4,
+   "e": "Os Menores sem cenas exigem repertório."
+  },
+  {
+   "id": "t03-16",
+   "q": "\"Tarot de Marselha\" é melhor descrito como:",
+   "o": [
+    "Um padrão com variantes de vários impressores",
+    "Um desenho único e idêntico",
+    "Um baralho de Crowley",
+    "Um baralho do século XX apenas",
+    "Um baralho sem Maiores"
+   ],
+   "a": 0,
+   "e": "Há variantes de impressores como Noblet, Dodal e Conver."
+  },
+  {
+   "id": "t03-17",
+   "q": "Quem foram os responsáveis pelo Rider-Waite-Smith?",
+   "o": [
+    "Crowley e Harris",
+    "Waite (direção) e Pamela Colman Smith (arte)",
+    "Etteilla e Lévi",
+    "Papus e Wirth",
+    "Conver e Dodal"
+   ],
+   "a": 1,
+   "e": "Waite dirigiu, Smith ilustrou."
+  },
+  {
+   "id": "t03-18",
+   "q": "Em que ano o RWS foi publicado?",
+   "o": [
+    "1781",
+    "1888",
+    "1909",
+    "1944",
+    "1969"
+   ],
+   "a": 2,
+   "e": "1909, pela editora Rider."
+  },
+  {
+   "id": "t03-19",
+   "q": "Qual foi a inovação artística mais influente do RWS?",
+   "o": [
+    "Eliminar naipes",
+    "Usar só preto e branco",
+    "Criar 100 cartas",
+    "Cenas figurativas também nas cartas numeradas",
+    "Remover O Louco"
+   ],
+   "a": 3,
+   "e": "Smith ilustrou todos os Menores."
+  },
+  {
+   "id": "t03-20",
+   "q": "Quais são a numeração de Força e Justiça no RWS?",
+   "o": [
+    "Força XI, Justiça VIII",
+    "As duas VIII",
+    "As duas XI",
+    "Ambas sem número",
+    "Força VIII, Justiça XI"
+   ],
+   "a": 4,
+   "e": "No RWS, seguindo a Golden Dawn, Força é VIII e Justiça XI."
+  },
+  {
+   "id": "t03-21",
+   "q": "Como o RWS chama o naipe de Ouros?",
+   "o": [
+    "Pentacles",
+    "Deniers",
+    "Disks",
+    "Coupes",
+    "Épées"
+   ],
+   "a": 0,
+   "e": "Pentacles."
+  },
+  {
+   "id": "t03-22",
+   "q": "Em que obra Waite comentou o baralho?",
+   "o": [
+    "Le Monde primitif",
+    "The Pictorial Key to the Tarot",
+    "The Book of Thoth",
+    "Le Tarot des Bohémiens",
+    "Liber AL"
+   ],
+   "a": 1,
+   "e": "The Pictorial Key to the Tarot (1910)."
+  },
+  {
+   "id": "t03-23",
+   "q": "Por que o RWS é tão influente?",
+   "o": [
+    "É o único baralho existente",
+    "Foi criado no século XV",
+    "Muitos baralhos atuais seguem sua estrutura e linguagem visual",
+    "É o mais antigo",
+    "É proibido copiá-lo"
+   ],
+   "a": 2,
+   "e": "Tornou-se modelo de muitos baralhos modernos."
+  },
+  {
+   "id": "t03-24",
+   "q": "Qual é uma limitação possível do RWS?",
+   "o": [
+    "Não ter naipes",
+    "Não ter 78 cartas",
+    "Ter só Maiores",
+    "A cena pode induzir uma leitura fixa",
+    "Ser anterior à imprensa"
+   ],
+   "a": 3,
+   "e": "A imagem pode limitar leituras alternativas."
+  },
+  {
+   "id": "t03-25",
+   "q": "A base doutrinária do RWS vem principalmente de:",
+   "o": [
+    "Thelema",
+    "Marselha de Conver",
+    "Visconti-Sforza",
+    "Etteilla",
+    "Tradição da Golden Dawn, adaptada por Waite"
+   ],
+   "a": 4,
+   "e": "Atribuições da Golden Dawn, com adaptações de Waite."
+  },
+  {
+   "id": "t03-26",
+   "q": "Quem concebeu e quem pintou o Tarot de Thoth?",
+   "o": [
+    "Crowley e Frieda Harris",
+    "Waite e Smith",
+    "Lévi e Papus",
+    "Etteilla e Court de Gébelin",
+    "Conver e Noblet"
+   ],
+   "a": 0,
+   "e": "Concepção de Crowley, pintura de Harris."
+  },
+  {
+   "id": "t03-27",
+   "q": "Em que período Harris pintou o Thoth?",
+   "o": [
+    "1450–1460",
+    "1938–1943",
+    "1738–1743",
+    "1888–1893",
+    "1969–1974"
+   ],
+   "a": 1,
+   "e": "Entre 1938 e 1943."
+  },
+  {
+   "id": "t03-28",
+   "q": "Em que ano o Thoth foi publicado?",
+   "o": [
+    "1909",
+    "1930",
+    "1969",
+    "1944",
+    "1997"
+   ],
+   "a": 2,
+   "e": "1969; o Book of Thoth saiu em 1944."
+  },
+  {
+   "id": "t03-29",
+   "q": "Qual obra é o comentário de Crowley ao baralho?",
+   "o": [
+    "The Pictorial Key to the Tarot",
+    "Dogme et Rituel",
+    "Seventy-Eight Degrees of Wisdom",
+    "The Book of Thoth",
+    "Le Tarot des Bohémiens"
+   ],
+   "a": 3,
+   "e": "The Book of Thoth (1944)."
+  },
+  {
+   "id": "t03-30",
+   "q": "A qual doutrina o Thoth se articula?",
+   "o": [
+    "Platonismo medieval",
+    "Maçonaria operativa",
+    "Gnosticismo antigo apenas",
+    "Hermetismo renascentista apenas",
+    "Thelema"
+   ],
+   "a": 4,
+   "e": "Thelema, de Crowley."
+  },
+  {
+   "id": "t03-31",
+   "q": "Qual carta é chamada Luxúria (Lust) no Thoth?",
+   "o": [
+    "A Força",
+    "A Justiça",
+    "A Temperança",
+    "O Diabo",
+    "A Lua"
+   ],
+   "a": 0,
+   "e": "A Força."
+  },
+  {
+   "id": "t03-32",
+   "q": "Como o Thoth chama o naipe de Ouros?",
+   "o": [
+    "Deniers",
+    "Disks",
+    "Pentacles",
+    "Coins",
+    "Cups"
+   ],
+   "a": 1,
+   "e": "Disks."
+  },
+  {
+   "id": "t03-33",
+   "q": "As cartas numeradas do Thoth:",
+   "o": [
+    "Não têm título",
+    "São idênticas a Marselha",
+    "Têm títulos próprios",
+    "Não existem",
+    "Têm só números romanos"
+   ],
+   "a": 2,
+   "e": "Possuem títulos, como Domínio."
+  },
+  {
+   "id": "t03-34",
+   "q": "Qual é a corte do Thoth?",
+   "o": [
+    "Pajem, Cavaleiro, Rainha, Rei",
+    "Valet, Cavalier, Reine, Roi",
+    "Mago, Sacerdotisa, Papa, Imperador",
+    "Cavaleiro, Rainha, Príncipe, Princesa",
+    "Rei, Rainha, Valete"
+   ],
+   "a": 3,
+   "e": "Cavaleiro, Rainha, Príncipe e Princesa."
+  },
+  {
+   "id": "t03-35",
+   "q": "Qual é a numeração de Ajuste e Luxúria no Thoth?",
+   "o": [
+    "Ajuste XI, Luxúria VIII",
+    "Ambos VIII",
+    "Ambos XI",
+    "Sem numeração",
+    "Ajuste VIII, Luxúria XI"
+   ],
+   "a": 4,
+   "e": "O Thoth segue a numeração de Marselha, com novos títulos."
+  },
+  {
+   "id": "t03-36",
+   "q": "Como o Tarot contemporâneo pode ser descrito?",
+   "o": [
+    "Milhares de baralhos autorais, com abordagens variadas",
+    "Um único sistema oficial",
+    "Apenas reproduções do Visconti-Sforza",
+    "Apenas baralhos de Crowley",
+    "Um baralho de 52 cartas"
+   ],
+   "a": 0,
+   "e": "Há grande diversidade."
+  },
+  {
+   "id": "t03-37",
+   "q": "Qual abordagem é frequente em baralhos contemporâneos?",
+   "o": [
+    "Exclusivamente militar",
+    "Psicológica ou narrativa",
+    "Exclusivamente jurídica",
+    "Somente astronômica",
+    "Nenhuma"
+   ],
+   "a": 1,
+   "e": "Muitos usam o Tarot para autorreflexão e narrativa."
+  },
+  {
+   "id": "t03-38",
+   "q": "Qual sistema NÃO tem cenas completas nos Menores?",
+   "o": [
+    "Rider-Waite-Smith",
+    "Thoth",
+    "Marselha",
+    "Contemporâneos que seguem o RWS",
+    "Todos têm cenas"
+   ],
+   "a": 2,
+   "e": "Marselha tem pips sem cenas."
+  },
+  {
+   "id": "t03-39",
+   "q": "Por que não tratar todos os baralhos como idênticos?",
+   "o": [
+    "Porque só um é permitido",
+    "Porque o número de cartas muda sempre",
+    "Porque não há Maiores",
+    "Porque nomes, numeração e filosofia diferem e alteram o sentido da carta",
+    "Porque são todos do século XV"
+   ],
+   "a": 3,
+   "e": "O significado depende do sistema."
+  },
+  {
+   "id": "t03-40",
+   "q": "Qual critério é prudente ao começar a estudar?",
+   "o": [
+    "Misturar significados de todos os baralhos",
+    "Evitar qualquer bibliografia",
+    "Usar apenas intuição sem referência",
+    "Escolher o baralho mais caro",
+    "Escolher um sistema e estudá-lo com sua bibliografia"
+   ],
+   "a": 4,
+   "e": "Coerência de sistema evita contradições."
+  }
+ ]
+}

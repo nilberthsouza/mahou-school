@@ -1,0 +1,190 @@
+{
+ "kind": "classify",
+ "title": "Prática: identificar o sistema de Tarot",
+ "instructions": "Indique a que sistema cada descrição se refere.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Baralho pintado à mão em Milão no século XV, com douração.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 0,
+   "e": "Resposta: Visconti-Sforza."
+  },
+  {
+   "id": "p02",
+   "q": "Padrão impresso em xilogravura nos séculos XVII e XVIII, com Menores sem cenas.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 1,
+   "e": "Resposta: Tarot de Marselha."
+  },
+  {
+   "id": "p03",
+   "q": "Publicado em 1909 pela editora Rider, com cenas em todas as cartas.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 2,
+   "e": "Resposta: Rider-Waite-Smith."
+  },
+  {
+   "id": "p04",
+   "q": "Pintado por Frieda Harris sob a direção de Aleister Crowley.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 3,
+   "e": "Resposta: Tarot de Thoth."
+  },
+  {
+   "id": "p05",
+   "q": "A carta XI chama-se Luxúria.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 3,
+   "e": "Resposta: Tarot de Thoth."
+  },
+  {
+   "id": "p06",
+   "q": "Reinterpreta a estrutura de 78 cartas com arte autoral e temas atuais.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 4,
+   "e": "Resposta: Baralho contemporâneo autoral."
+  },
+  {
+   "id": "p07",
+   "q": "O conjunto original sobrevivente não tem O Diabo nem A Torre.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 0,
+   "e": "Resposta: Visconti-Sforza."
+  },
+  {
+   "id": "p08",
+   "q": "A Justiça é a carta VIII e O Louco (Le Mat) não tem número.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 1,
+   "e": "Resposta: Tarot de Marselha."
+  },
+  {
+   "id": "p09",
+   "q": "A Justiça é chamada Ajuste.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 3,
+   "e": "Resposta: Tarot de Thoth."
+  },
+  {
+   "id": "p10",
+   "q": "Força é a carta VIII e a corte é formada por Pajem, Cavaleiro, Rainha e Rei.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 2,
+   "e": "Resposta: Rider-Waite-Smith."
+  },
+  {
+   "id": "p11",
+   "q": "A carta XVI é chamada La Maison Dieu.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 1,
+   "e": "Resposta: Tarot de Marselha."
+  },
+  {
+   "id": "p12",
+   "q": "Inclui as virtudes Fé, Esperança e Caridade entre os trunfos.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 0,
+   "e": "Resposta: Visconti-Sforza."
+  },
+  {
+   "id": "p13",
+   "q": "Existem milhares de baralhos assim, com linguagens visuais muito variadas.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 4,
+   "e": "Resposta: Baralho contemporâneo autoral."
+  },
+  {
+   "id": "p14",
+   "q": "Seu comentário é o Book of Thoth, de 1944.",
+   "o": [
+    "Visconti-Sforza",
+    "Tarot de Marselha",
+    "Rider-Waite-Smith",
+    "Tarot de Thoth",
+    "Baralho contemporâneo autoral"
+   ],
+   "a": 3,
+   "e": "Resposta: Tarot de Thoth."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "lessons": {
+    "l1": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Descrever a estrutura tradicional de 78 cartas.", "Distinguir Arcanos Maiores e Menores, e cartas numeradas e da corte.", "Fazer as contas: quantas cartas há em cada categoria."] },
+      { "type": "h", "text": "A estrutura tradicional" },
+      { "type": "p", "text": "O baralho de Tarot tradicional tem 78 cartas, divididas em dois grandes grupos: 22 Arcanos Maiores (as antigas cartas-trunfo, numeradas de 0 a 21) e 56 Arcanos Menores, organizados em quatro naipes de 14 cartas cada." },
+      { "type": "table", "head": ["Grupo", "Quantidade", "Composição"], "rows": [["Arcanos Maiores", "22", "Numerados de 0 a 21, cada um com título próprio"], ["Arcanos Menores", "56", "4 naipes × 14 cartas"], ["Cartas numeradas (Menores)", "40", "Ás a Dez em cada um dos 4 naipes"], ["Cartas da corte (Menores)", "16", "4 por naipe: Pajem, Cavaleiro, Rainha, Rei"], ["Total", "78", "22 + 56"]] },
+      { "type": "example", "text": "Conta de conferência: 22 + (4 × 14) = 78. Em cada naipe, 14 = 10 numeradas + 4 da corte." },
+      { "type": "h", "text": "A palavra \"arcano\"" },
+      { "type": "p", "text": "\"Arcano\" vem do latim arcanum, \"segredo\" ou \"mistério\". Os termos Arcanos Maiores e Arcanos Menores pertencem ao vocabulário do ocultismo francês do século XIX; os baralhos do século XV falavam de trionfi (as cartas-trunfo) e das cartas de naipe." },
+      { "type": "note", "kind": "fact", "text": "A divisão em 22 trunfos e 56 cartas de naipe é uma característica estrutural do baralho que se consolidou na Europa; ela já existe nos baralhos impressos dos séculos XVII e XVIII." },
+      { "type": "note", "kind": "interpretation", "text": "A leitura de que os Maiores tratam de grandes temas da vida e os Menores do cotidiano é uma convenção interpretativa moderna, não uma regra histórica." },
+      { "type": "flashcards", "id": "fc1", "cards": [["Arcanos Maiores", "22 cartas, de 0 a 21."], ["Arcanos Menores", "56 cartas em 4 naipes de 14."], ["Cartas da corte", "16 cartas: Pajem, Cavaleiro, Rainha e Rei em cada naipe."]] },
+      { "type": "exercise", "id": "e1", "ex": "mcq", "required": true, "q": "Quantas cartas numeradas (Ás a Dez) há nos Arcanos Menores no total?", "o": ["16", "22", "40", "56", "78"], "a": 2, "e": "10 cartas numeradas × 4 naipes = 40." },
+      { "type": "exercise", "id": "e2", "ex": "match", "required": true, "q": "Associe cada grupo à sua quantidade:", "pairs": [["Arcanos Maiores", "22"], ["Arcanos Menores", "56"], ["Cartas da corte", "16"], ["Baralho completo", "78"]], "e": "22 + 56 = 78; as 16 cartas da corte fazem parte dos 56 Menores." }
+    ] },
+    "l2": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Listar os 22 Arcanos Maiores na ordem.", "Reconhecer as variações de nome e numeração entre Marselha, Rider-Waite-Smith e Thoth."] },
+      { "type": "h", "text": "Os 22 Arcanos Maiores" },
+      { "type": "p", "text": "Na ordem tradicional: 0 O Louco; I O Mago; II A Sacerdotisa; III A Imperatriz; IV O Imperador; V O Hierofante; VI Os Enamorados; VII O Carro; VIII A Justiça; IX O Eremita; X A Roda da Fortuna; XI A Força; XII O Enforcado; XIII A Morte; XIV A Temperança; XV O Diabo; XVI A Torre; XVII A Estrela; XVIII A Lua; XIX O Sol; XX O Julgamento; XXI O Mundo." },
+      { "type": "h", "text": "Nomes no padrão de Marselha" },
+      { "type": "p", "text": "Os nomes usados hoje em português seguem em grande parte a tradição Rider-Waite-Smith. No padrão de Marselha, os títulos em francês diferem em vários casos:" },
+      { "type": "table", "head": ["Marselha", "Nome usual hoje"], "rows": [["Le Bateleur (I)", "O Mago"], ["La Papesse (II)", "A Sacerdotisa"], ["Le Pape (V)", "O Hierofante"], ["L'Amoureux (VI)", "Os Enamorados"], ["La Maison Dieu (XVI)", "A Torre"], ["Le Mat (sem número)", "O Louco"], ["XIII, frequentemente sem nome", "A Morte"]] },
+      { "type": "note", "kind": "fact", "text": "Em muitos baralhos de Marselha, a carta XIII não traz título impresso, e O Louco (Le Mat) não tem número." },
+      { "type": "h", "text": "Variações de numeração e título" },
+      { "type": "p", "text": "No padrão de Marselha, A Justiça é a carta VIII e A Força é a XI. A Golden Dawn trocou essas posições (Força VIII, Justiça XI), e o Rider-Waite-Smith seguiu essa ordem. No Tarot de Thoth, A Justiça se chama Ajuste (Adjustment) e A Força, Luxúria (Lust); além disso, O Mago vira Magus, A Temperança vira Arte, O Julgamento vira Éon e O Mundo, Universo." },
+      { "type": "note", "kind": "doctrine", "text": "A troca entre Força e Justiça foi motivada pelas correspondências astrológicas da Golden Dawn (Leão e Libra); quem segue Marselha mantém a ordem original." },
+      { "type": "exercise", "id": "e3", "ex": "order", "required": true, "q": "Ordene estes Arcanos Maiores pela numeração tradicional (do menor ao maior):", "items": ["O Mago", "O Carro", "A Morte", "A Estrela", "O Mundo"], "e": "I Mago, VII Carro, XIII Morte, XVII Estrela, XXI Mundo." },
+      { "type": "exercise", "id": "e4", "ex": "match", "required": true, "q": "Associe o título de Marselha ao nome usual hoje:", "pairs": [["Le Bateleur", "O Mago"], ["La Papesse", "A Sacerdotisa"], ["La Maison Dieu", "A Torre"], ["Le Mat", "O Louco"]], "e": "Os títulos franceses diferem de várias denominações modernas." },
+      { "type": "exercise", "id": "e5", "ex": "mcq", "required": true, "q": "No Tarot de Thoth, qual carta é chamada Luxúria (Lust)?", "o": ["A Justiça", "A Força", "A Temperança", "A Lua", "O Diabo"], "a": 1, "e": "Luxúria corresponde a A Força, e Ajuste corresponde a A Justiça." }
+    ] },
+    "l3": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Nomear os quatro naipes e suas variações de nome.", "Associar cada naipe a um elemento segundo a tradição Golden Dawn/Rider-Waite-Smith.", "Reconhecer que as associações variam entre escolas."] },
+      { "type": "h", "text": "Os quatro naipes" },
+      { "type": "p", "text": "Os naipes derivam dos naipes latinos das cartas de jogo (ver Capítulo 1). Em português costumam ser chamados Paus, Copas, Espadas e Ouros. Os nomes mudam conforme a tradição:" },
+      { "type": "table", "head": ["Português", "Marselha (francês)", "Rider-Waite-Smith", "Thoth"], "rows": [["Paus", "Bâtons", "Wands", "Wands"], ["Copas", "Coupes", "Cups", "Cups"], ["Espadas", "Épées", "Swords", "Swords"], ["Ouros", "Deniers", "Pentacles", "Disks"]] },
+      { "type": "h", "text": "Elementos" },
+      { "type": "p", "text": "A Golden Dawn associou os naipes aos quatro elementos clássicos, e essa é a atribuição mais difundida hoje." },
+      { "type": "table", "head": ["Naipe", "Elemento", "Áreas simbólicas usuais"], "rows": [["Paus", "Fogo", "Ação, energia, vontade, criatividade"], ["Copas", "Água", "Emoções, relações, intuição"], ["Espadas", "Ar", "Pensamento, comunicação, conflito"], ["Ouros", "Terra", "Matéria, trabalho, corpo, recursos"]] },
+      { "type": "note", "kind": "doctrine", "text": "Essas correspondências são doutrina da tradição Golden Dawn/Rider-Waite-Smith. Alguns autores, sobretudo na tradição francesa, propõem atribuições diferentes; por isso, ao estudar um baralho, verifique o sistema do autor." },
+      { "type": "h", "text": "Cartas numeradas" },
+      { "type": "p", "text": "Em cada naipe, as cartas numeradas vão do Ás ao Dez. Em Marselha, elas mostram o símbolo do naipe repetido o número de vezes indicado, sem cenas; no Rider-Waite-Smith (1909) e nos baralhos que o seguem, cada carta tem uma cena própria." },
+      { "type": "note", "kind": "interpretation", "text": "Muitos autores leem a sequência numérica como um percurso: o Ás como semente ou início, o Dez como culminação ou excesso. É uma leitura interpretativa, e não uma regra técnica." },
+      { "type": "exercise", "id": "e6", "ex": "match", "required": true, "q": "Associe cada naipe ao elemento (Golden Dawn/RWS):", "pairs": [["Paus", "Fogo"], ["Copas", "Água"], ["Espadas", "Ar"], ["Ouros", "Terra"]], "e": "Fogo, Água, Ar e Terra, respectivamente." },
+      { "type": "exercise", "id": "e7", "ex": "mcq", "required": true, "q": "Como o naipe de Ouros é chamado em Marselha?", "o": ["Épées", "Coupes", "Bâtons", "Deniers", "Disks"], "a": 3, "e": "Deniers (moedas). Disks é o nome no Thoth, e Pentacles, no Rider-Waite-Smith." }
+    ] },
+    "l4": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Nomear as quatro cartas da corte e suas variações.", "Identificar a que categoria pertence qualquer carta do baralho."] },
+      { "type": "h", "text": "Cartas da corte" },
+      { "type": "p", "text": "Cada naipe tem quatro cartas da corte, o que dá 16 no baralho. No Rider-Waite-Smith são Pajem, Cavaleiro, Rainha e Rei. Em Marselha, aparecem em francês como Valet, Cavalier, Reine e Roi. No Thoth são Cavaleiro, Rainha, Príncipe e Princesa." },
+      { "type": "table", "head": ["Tradição", "Cartas da corte"], "rows": [["Rider-Waite-Smith", "Pajem, Cavaleiro, Rainha, Rei"], ["Marselha", "Valet, Cavalier, Reine, Roi"], ["Thoth", "Cavaleiro, Rainha, Príncipe, Princesa"]] },
+      { "type": "note", "kind": "fact", "text": "A estrutura de quatro figuras por naipe (rei, rainha, cavaleiro e valete) já aparece nos baralhos latinos de tarocchi; os baralhos de jogo franceses atuais não têm o cavaleiro, daí a diferença." },
+      { "type": "note", "kind": "doctrine", "text": "A Golden Dawn associou as cartas da corte a elementos combinados (por exemplo, o Cavaleiro de Paus como \"Fogo de Fogo\"). É uma doutrina de ordem, adotada por algumas escolas." },
+      { "type": "h", "text": "Como identificar uma carta" },
+      { "type": "p", "text": "Para classificar qualquer carta, faça duas perguntas: ela tem título próprio e número de 0 a 21? Então é um Arcano Maior. Caso contrário, qual é o seu naipe? Dentro do naipe, ela é numerada (Ás a Dez) ou da corte?" },
+      { "type": "example", "text": "\"Rainha de Copas\": não é Maior, pois pertence a um naipe. É Menor, do naipe de Copas (Água), e é carta da corte." },
+      { "type": "exercise", "id": "e8", "ex": "mcq", "required": true, "q": "Quantas cartas da corte existem em um baralho completo de Tarot?", "o": ["4", "12", "14", "16", "22"], "a": 3, "e": "4 cartas da corte × 4 naipes = 16." },
+      { "type": "exercise", "id": "e9", "ex": "mcq", "required": true, "q": "A carta \"Cavaleiro de Espadas\" é:", "o": ["Um Arcano Maior", "Uma carta da corte do naipe de Espadas", "Uma carta numerada de Espadas", "Uma carta de Ouros", "Uma carta sem classificação"], "a": 1, "e": "É um Arcano Menor, carta da corte, do naipe de Espadas (Ar, na tradição Golden Dawn)." },
+      { "type": "flashcards", "id": "fc2", "cards": [["Corte no Thoth", "Cavaleiro, Rainha, Príncipe e Princesa."], ["Corte em Marselha", "Valet, Cavalier, Reine, Roi."], ["Total de cartas da corte", "16 (4 por naipe)."]] }
+    ] }
+  }
+}

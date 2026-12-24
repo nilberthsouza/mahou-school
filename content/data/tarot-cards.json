@@ -1,0 +1,1825 @@
+{
+ "note": "Palavras-chave segundo a linha interpretativa Rider-Waite-Smith; outras escolas divergem. Atribuições astrológicas dos Maiores: Golden Dawn. Elementos dos naipes: tradição Golden Dawn/RWS (Paus=Fogo, Copas=Água, Espadas=Ar, Ouros=Terra); a tradição francesa por vezes difere.",
+ "suits": {
+  "wands": {
+   "name": "Paus",
+   "en": "Wands",
+   "element": "Fogo",
+   "article": "de Paus"
+  },
+  "cups": {
+   "name": "Copas",
+   "en": "Cups",
+   "element": "Água",
+   "article": "de Copas"
+  },
+  "swords": {
+   "name": "Espadas",
+   "en": "Swords",
+   "element": "Ar",
+   "article": "de Espadas"
+  },
+  "pentacles": {
+   "name": "Ouros",
+   "en": "Pentacles",
+   "element": "Terra",
+   "article": "de Ouros"
+  }
+ },
+ "cards": [
+  {
+   "id": "maj-00",
+   "name": "O Louco",
+   "en": "The Fool",
+   "number": 0,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Ar",
+   "kw": {
+    "up": [
+     "início",
+     "espontaneidade",
+     "confiança no desconhecido"
+    ],
+    "rev": [
+     "imprudência",
+     "hesitação",
+     "ingenuidade"
+    ]
+   }
+  },
+  {
+   "id": "maj-01",
+   "name": "O Mago",
+   "en": "The Magician",
+   "number": 1,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Mercúrio",
+   "kw": {
+    "up": [
+     "iniciativa",
+     "habilidade",
+     "vontade"
+    ],
+    "rev": [
+     "manipulação",
+     "dispersão",
+     "talento desperdiçado"
+    ]
+   }
+  },
+  {
+   "id": "maj-02",
+   "name": "A Sacerdotisa",
+   "en": "The High Priestess",
+   "number": 2,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Lua",
+   "kw": {
+    "up": [
+     "intuição",
+     "mistério",
+     "silêncio"
+    ],
+    "rev": [
+     "segredos",
+     "desconexão da intuição",
+     "superficialidade"
+    ]
+   }
+  },
+  {
+   "id": "maj-03",
+   "name": "A Imperatriz",
+   "en": "The Empress",
+   "number": 3,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Vênus",
+   "kw": {
+    "up": [
+     "fertilidade",
+     "nutrição",
+     "abundância"
+    ],
+    "rev": [
+     "dependência",
+     "estagnação criativa",
+     "excesso"
+    ]
+   }
+  },
+  {
+   "id": "maj-04",
+   "name": "O Imperador",
+   "en": "The Emperor",
+   "number": 4,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Áries",
+   "kw": {
+    "up": [
+     "estrutura",
+     "autoridade",
+     "estabilidade"
+    ],
+    "rev": [
+     "rigidez",
+     "autoritarismo",
+     "descontrole"
+    ]
+   }
+  },
+  {
+   "id": "maj-05",
+   "name": "O Hierofante",
+   "en": "The Hierophant",
+   "number": 5,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Touro",
+   "kw": {
+    "up": [
+     "tradição",
+     "instrução",
+     "conformidade"
+    ],
+    "rev": [
+     "dogmatismo",
+     "rebeldia",
+     "questionamento"
+    ]
+   }
+  },
+  {
+   "id": "maj-06",
+   "name": "Os Enamorados",
+   "en": "The Lovers",
+   "number": 6,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Gêmeos",
+   "kw": {
+    "up": [
+     "escolha",
+     "união",
+     "valores"
+    ],
+    "rev": [
+     "desarmonia",
+     "indecisão",
+     "desalinhamento"
+    ]
+   }
+  },
+  {
+   "id": "maj-07",
+   "name": "O Carro",
+   "en": "The Chariot",
+   "number": 7,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Câncer",
+   "kw": {
+    "up": [
+     "determinação",
+     "avanço",
+     "controle"
+    ],
+    "rev": [
+     "descontrole",
+     "estagnação",
+     "agressividade"
+    ]
+   }
+  },
+  {
+   "id": "maj-08",
+   "name": "A Justiça",
+   "en": "Justice",
+   "number": 8,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Libra",
+   "kw": {
+    "up": [
+     "equilíbrio",
+     "verdade",
+     "responsabilidade"
+    ],
+    "rev": [
+     "injustiça",
+     "desonestidade",
+     "evasão"
+    ]
+   }
+  },
+  {
+   "id": "maj-09",
+   "name": "O Eremita",
+   "en": "The Hermit",
+   "number": 9,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Virgem",
+   "kw": {
+    "up": [
+     "introspecção",
+     "busca",
+     "prudência"
+    ],
+    "rev": [
+     "isolamento",
+     "recusa",
+     "solidão"
+    ]
+   }
+  },
+  {
+   "id": "maj-10",
+   "name": "A Roda da Fortuna",
+   "en": "Wheel of Fortune",
+   "number": 10,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Júpiter",
+   "kw": {
+    "up": [
+     "ciclos",
+     "mudança",
+     "destino"
+    ],
+    "rev": [
+     "resistência à mudança",
+     "azar",
+     "estagnação"
+    ]
+   }
+  },
+  {
+   "id": "maj-11",
+   "name": "A Força",
+   "en": "Strength",
+   "number": 11,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Leão",
+   "kw": {
+    "up": [
+     "coragem",
+     "paciência",
+     "domínio de si"
+    ],
+    "rev": [
+     "fraqueza",
+     "insegurança",
+     "impulsividade"
+    ]
+   }
+  },
+  {
+   "id": "maj-12",
+   "name": "O Enforcado",
+   "en": "The Hanged Man",
+   "number": 12,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Água",
+   "kw": {
+    "up": [
+     "suspensão",
+     "entrega",
+     "novo ponto de vista"
+    ],
+    "rev": [
+     "estagnação",
+     "sacrifício inútil",
+     "resistência"
+    ]
+   }
+  },
+  {
+   "id": "maj-13",
+   "name": "A Morte",
+   "en": "Death",
+   "number": 13,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Escorpião",
+   "kw": {
+    "up": [
+     "fim",
+     "transformação",
+     "transição"
+    ],
+    "rev": [
+     "apego",
+     "estagnação",
+     "medo da mudança"
+    ]
+   }
+  },
+  {
+   "id": "maj-14",
+   "name": "A Temperança",
+   "en": "Temperance",
+   "number": 14,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Sagitário",
+   "kw": {
+    "up": [
+     "moderação",
+     "integração",
+     "paciência"
+    ],
+    "rev": [
+     "excesso",
+     "desequilíbrio",
+     "pressa"
+    ]
+   }
+  },
+  {
+   "id": "maj-15",
+   "name": "O Diabo",
+   "en": "The Devil",
+   "number": 15,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Capricórnio",
+   "kw": {
+    "up": [
+     "apego",
+     "tentação",
+     "sombra"
+    ],
+    "rev": [
+     "libertação",
+     "rompimento",
+     "consciência"
+    ]
+   }
+  },
+  {
+   "id": "maj-16",
+   "name": "A Torre",
+   "en": "The Tower",
+   "number": 16,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Marte",
+   "kw": {
+    "up": [
+     "ruptura",
+     "revelação",
+     "colapso"
+    ],
+    "rev": [
+     "evitar a ruína",
+     "medo de mudança",
+     "desastre adiado"
+    ]
+   }
+  },
+  {
+   "id": "maj-17",
+   "name": "A Estrela",
+   "en": "The Star",
+   "number": 17,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Aquário",
+   "kw": {
+    "up": [
+     "esperança",
+     "renovação",
+     "serenidade"
+    ],
+    "rev": [
+     "desesperança",
+     "desânimo",
+     "desconexão"
+    ]
+   }
+  },
+  {
+   "id": "maj-18",
+   "name": "A Lua",
+   "en": "The Moon",
+   "number": 18,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Peixes",
+   "kw": {
+    "up": [
+     "ilusão",
+     "medo",
+     "inconsciente"
+    ],
+    "rev": [
+     "clareza",
+     "confusão dissipada",
+     "ansiedade"
+    ]
+   }
+  },
+  {
+   "id": "maj-19",
+   "name": "O Sol",
+   "en": "The Sun",
+   "number": 19,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Sol",
+   "kw": {
+    "up": [
+     "alegria",
+     "vitalidade",
+     "sucesso"
+    ],
+    "rev": [
+     "otimismo excessivo",
+     "adiamento",
+     "ofuscamento"
+    ]
+   }
+  },
+  {
+   "id": "maj-20",
+   "name": "O Julgamento",
+   "en": "Judgement",
+   "number": 20,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Fogo",
+   "kw": {
+    "up": [
+     "chamado",
+     "avaliação",
+     "renascimento"
+    ],
+    "rev": [
+     "autocrítica",
+     "dúvida",
+     "recusa do chamado"
+    ]
+   }
+  },
+  {
+   "id": "maj-21",
+   "name": "O Mundo",
+   "en": "The World",
+   "number": 21,
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "element": null,
+   "goldenDawn": "Saturno",
+   "kw": {
+    "up": [
+     "conclusão",
+     "integração",
+     "plenitude"
+    ],
+    "rev": [
+     "incompleto",
+     "atraso",
+     "fechamento adiado"
+    ]
+   }
+  },
+  {
+   "id": "wands-01",
+   "name": "Ás de Paus",
+   "en": "Ace of Wands",
+   "number": 1,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Ás",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "inspiração",
+     "início criativo",
+     "vitalidade"
+    ],
+    "rev": [
+     "bloqueio",
+     "atraso",
+     "falta de impulso"
+    ]
+   }
+  },
+  {
+   "id": "wands-02",
+   "name": "Dois de Paus",
+   "en": "Two of Wands",
+   "number": 2,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Dois",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "planejamento",
+     "decisão",
+     "visão"
+    ],
+    "rev": [
+     "medo do desconhecido",
+     "indecisão",
+     "planos falhos"
+    ]
+   }
+  },
+  {
+   "id": "wands-03",
+   "name": "Três de Paus",
+   "en": "Three of Wands",
+   "number": 3,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Três",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "expansão",
+     "previsão",
+     "cooperação"
+    ],
+    "rev": [
+     "obstáculos",
+     "atrasos",
+     "frustração"
+    ]
+   }
+  },
+  {
+   "id": "wands-04",
+   "name": "Quatro de Paus",
+   "en": "Four of Wands",
+   "number": 4,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Quatro",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "celebração",
+     "estabilidade",
+     "comunidade"
+    ],
+    "rev": [
+     "instabilidade",
+     "conflito em casa",
+     "transição"
+    ]
+   }
+  },
+  {
+   "id": "wands-05",
+   "name": "Cinco de Paus",
+   "en": "Five of Wands",
+   "number": 5,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Cinco",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "competição",
+     "conflito",
+     "disputa"
+    ],
+    "rev": [
+     "evitar conflito",
+     "tensão interna",
+     "resolução"
+    ]
+   }
+  },
+  {
+   "id": "wands-06",
+   "name": "Seis de Paus",
+   "en": "Six of Wands",
+   "number": 6,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Seis",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "vitória",
+     "reconhecimento",
+     "orgulho"
+    ],
+    "rev": [
+     "queda",
+     "ego",
+     "falta de reconhecimento"
+    ]
+   }
+  },
+  {
+   "id": "wands-07",
+   "name": "Sete de Paus",
+   "en": "Seven of Wands",
+   "number": 7,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Sete",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "defesa",
+     "perseverança",
+     "posição"
+    ],
+    "rev": [
+     "exaustão",
+     "rendição",
+     "sobrecarga"
+    ]
+   }
+  },
+  {
+   "id": "wands-08",
+   "name": "Oito de Paus",
+   "en": "Eight of Wands",
+   "number": 8,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Oito",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "velocidade",
+     "movimento",
+     "notícias"
+    ],
+    "rev": [
+     "atrasos",
+     "pressa",
+     "frustração"
+    ]
+   }
+  },
+  {
+   "id": "wands-09",
+   "name": "Nove de Paus",
+   "en": "Nine of Wands",
+   "number": 9,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Nove",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "resiliência",
+     "cautela",
+     "persistência"
+    ],
+    "rev": [
+     "exaustão",
+     "paranoia",
+     "teimosia"
+    ]
+   }
+  },
+  {
+   "id": "wands-10",
+   "name": "Dez de Paus",
+   "en": "Ten of Wands",
+   "number": 10,
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Dez",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "sobrecarga",
+     "responsabilidade",
+     "esforço"
+    ],
+    "rev": [
+     "delegar",
+     "alívio",
+     "colapso"
+    ]
+   }
+  },
+  {
+   "id": "wands-11",
+   "name": "Pajem de Paus",
+   "en": "Page of Wands",
+   "number": 11,
+   "arcana": "court",
+   "suit": "wands",
+   "rank": "Pajem",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "entusiasmo",
+     "exploração",
+     "mensagem"
+    ],
+    "rev": [
+     "imaturidade",
+     "dispersão",
+     "atraso de notícias"
+    ]
+   }
+  },
+  {
+   "id": "wands-12",
+   "name": "Cavaleiro de Paus",
+   "en": "Knight of Wands",
+   "number": 12,
+   "arcana": "court",
+   "suit": "wands",
+   "rank": "Cavaleiro",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "energia",
+     "ação",
+     "impulso"
+    ],
+    "rev": [
+     "impaciência",
+     "imprudência",
+     "raiva"
+    ]
+   }
+  },
+  {
+   "id": "wands-13",
+   "name": "Rainha de Paus",
+   "en": "Queen of Wands",
+   "number": 13,
+   "arcana": "court",
+   "suit": "wands",
+   "rank": "Rainha",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "carisma",
+     "confiança",
+     "calor"
+    ],
+    "rev": [
+     "ciúme",
+     "egocentrismo",
+     "insegurança"
+    ]
+   }
+  },
+  {
+   "id": "wands-14",
+   "name": "Rei de Paus",
+   "en": "King of Wands",
+   "number": 14,
+   "arcana": "court",
+   "suit": "wands",
+   "rank": "Rei",
+   "element": "Fogo",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "liderança",
+     "visão",
+     "empreendedorismo"
+    ],
+    "rev": [
+     "autoritarismo",
+     "impulsividade",
+     "tirania"
+    ]
+   }
+  },
+  {
+   "id": "cups-01",
+   "name": "Ás de Copas",
+   "en": "Ace of Cups",
+   "number": 1,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Ás",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "amor",
+     "abertura emocional",
+     "intuição"
+    ],
+    "rev": [
+     "emoção reprimida",
+     "vazio",
+     "bloqueio"
+    ]
+   }
+  },
+  {
+   "id": "cups-02",
+   "name": "Dois de Copas",
+   "en": "Two of Cups",
+   "number": 2,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Dois",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "união",
+     "parceria",
+     "reciprocidade"
+    ],
+    "rev": [
+     "desequilíbrio",
+     "ruptura",
+     "desencontro"
+    ]
+   }
+  },
+  {
+   "id": "cups-03",
+   "name": "Três de Copas",
+   "en": "Three of Cups",
+   "number": 3,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Três",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "amizade",
+     "celebração",
+     "comunidade"
+    ],
+    "rev": [
+     "excesso",
+     "fofoca",
+     "isolamento"
+    ]
+   }
+  },
+  {
+   "id": "cups-04",
+   "name": "Quatro de Copas",
+   "en": "Four of Cups",
+   "number": 4,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Quatro",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "apatia",
+     "contemplação",
+     "desinteresse"
+    ],
+    "rev": [
+     "nova oportunidade",
+     "retomada",
+     "consciência"
+    ]
+   }
+  },
+  {
+   "id": "cups-05",
+   "name": "Cinco de Copas",
+   "en": "Five of Cups",
+   "number": 5,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Cinco",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "perda",
+     "luto",
+     "arrependimento"
+    ],
+    "rev": [
+     "aceitação",
+     "superação",
+     "seguir em frente"
+    ]
+   }
+  },
+  {
+   "id": "cups-06",
+   "name": "Seis de Copas",
+   "en": "Six of Cups",
+   "number": 6,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Seis",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "nostalgia",
+     "infância",
+     "memória"
+    ],
+    "rev": [
+     "presa ao passado",
+     "idealização",
+     "amadurecer"
+    ]
+   }
+  },
+  {
+   "id": "cups-07",
+   "name": "Sete de Copas",
+   "en": "Seven of Cups",
+   "number": 7,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Sete",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "fantasia",
+     "escolhas",
+     "ilusão"
+    ],
+    "rev": [
+     "clareza",
+     "decisão",
+     "realismo"
+    ]
+   }
+  },
+  {
+   "id": "cups-08",
+   "name": "Oito de Copas",
+   "en": "Eight of Cups",
+   "number": 8,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Oito",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "abandono",
+     "busca",
+     "partida"
+    ],
+    "rev": [
+     "medo de partir",
+     "estagnação",
+     "fuga"
+    ]
+   }
+  },
+  {
+   "id": "cups-09",
+   "name": "Nove de Copas",
+   "en": "Nine of Cups",
+   "number": 9,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Nove",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "satisfação",
+     "desejo realizado",
+     "contentamento"
+    ],
+    "rev": [
+     "insatisfação",
+     "ganância",
+     "vaidade"
+    ]
+   }
+  },
+  {
+   "id": "cups-10",
+   "name": "Dez de Copas",
+   "en": "Ten of Cups",
+   "number": 10,
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Dez",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "harmonia",
+     "família",
+     "plenitude emocional"
+    ],
+    "rev": [
+     "desarmonia",
+     "ruptura familiar",
+     "valores desalinhados"
+    ]
+   }
+  },
+  {
+   "id": "cups-11",
+   "name": "Pajem de Copas",
+   "en": "Page of Cups",
+   "number": 11,
+   "arcana": "court",
+   "suit": "cups",
+   "rank": "Pajem",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "sensibilidade",
+     "criatividade",
+     "mensagem emocional"
+    ],
+    "rev": [
+     "imaturidade emocional",
+     "bloqueio criativo",
+     "ingenuidade"
+    ]
+   }
+  },
+  {
+   "id": "cups-12",
+   "name": "Cavaleiro de Copas",
+   "en": "Knight of Cups",
+   "number": 12,
+   "arcana": "court",
+   "suit": "cups",
+   "rank": "Cavaleiro",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "romantismo",
+     "proposta",
+     "idealismo"
+    ],
+    "rev": [
+     "ilusão",
+     "manipulação emocional",
+     "humor instável"
+    ]
+   }
+  },
+  {
+   "id": "cups-13",
+   "name": "Rainha de Copas",
+   "en": "Queen of Cups",
+   "number": 13,
+   "arcana": "court",
+   "suit": "cups",
+   "rank": "Rainha",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "compaixão",
+     "intuição",
+     "acolhimento"
+    ],
+    "rev": [
+     "dependência emocional",
+     "martírio",
+     "insegurança"
+    ]
+   }
+  },
+  {
+   "id": "cups-14",
+   "name": "Rei de Copas",
+   "en": "King of Cups",
+   "number": 14,
+   "arcana": "court",
+   "suit": "cups",
+   "rank": "Rei",
+   "element": "Água",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "equilíbrio emocional",
+     "diplomacia",
+     "generosidade"
+    ],
+    "rev": [
+     "manipulação",
+     "frieza",
+     "volatilidade"
+    ]
+   }
+  },
+  {
+   "id": "swords-01",
+   "name": "Ás de Espadas",
+   "en": "Ace of Swords",
+   "number": 1,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Ás",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "clareza",
+     "verdade",
+     "ruptura mental"
+    ],
+    "rev": [
+     "confusão",
+     "brutalidade",
+     "ideias nubladas"
+    ]
+   }
+  },
+  {
+   "id": "swords-02",
+   "name": "Dois de Espadas",
+   "en": "Two of Swords",
+   "number": 2,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Dois",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "impasse",
+     "indecisão",
+     "equilíbrio forçado"
+    ],
+    "rev": [
+     "sobrecarga de informação",
+     "decisão",
+     "verdade revelada"
+    ]
+   }
+  },
+  {
+   "id": "swords-03",
+   "name": "Três de Espadas",
+   "en": "Three of Swords",
+   "number": 3,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Três",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "dor",
+     "desilusão",
+     "luto"
+    ],
+    "rev": [
+     "recuperação",
+     "perdão",
+     "dor reprimida"
+    ]
+   }
+  },
+  {
+   "id": "swords-04",
+   "name": "Quatro de Espadas",
+   "en": "Four of Swords",
+   "number": 4,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Quatro",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "descanso",
+     "recuperação",
+     "pausa"
+    ],
+    "rev": [
+     "esgotamento",
+     "inquietação",
+     "retorno à ação"
+    ]
+   }
+  },
+  {
+   "id": "swords-05",
+   "name": "Cinco de Espadas",
+   "en": "Five of Swords",
+   "number": 5,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Cinco",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "conflito",
+     "derrota",
+     "vitória vazia"
+    ],
+    "rev": [
+     "reconciliação",
+     "arrependimento",
+     "perdão"
+    ]
+   }
+  },
+  {
+   "id": "swords-06",
+   "name": "Seis de Espadas",
+   "en": "Six of Swords",
+   "number": 6,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Seis",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "transição",
+     "travessia",
+     "recuperação"
+    ],
+    "rev": [
+     "resistência à transição",
+     "bagagem",
+     "retorno"
+    ]
+   }
+  },
+  {
+   "id": "swords-07",
+   "name": "Sete de Espadas",
+   "en": "Seven of Swords",
+   "number": 7,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Sete",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "estratégia",
+     "furtividade",
+     "engano"
+    ],
+    "rev": [
+     "confissão",
+     "consciência",
+     "ser descoberto"
+    ]
+   }
+  },
+  {
+   "id": "swords-08",
+   "name": "Oito de Espadas",
+   "en": "Eight of Swords",
+   "number": 8,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Oito",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "restrição",
+     "aprisionamento",
+     "impotência"
+    ],
+    "rev": [
+     "libertação",
+     "nova perspectiva",
+     "autopercepção"
+    ]
+   }
+  },
+  {
+   "id": "swords-09",
+   "name": "Nove de Espadas",
+   "en": "Nine of Swords",
+   "number": 9,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Nove",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "ansiedade",
+     "pesadelos",
+     "culpa"
+    ],
+    "rev": [
+     "esperança",
+     "ajuda",
+     "aliviar o sofrimento"
+    ]
+   }
+  },
+  {
+   "id": "swords-10",
+   "name": "Dez de Espadas",
+   "en": "Ten of Swords",
+   "number": 10,
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Dez",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "fim",
+     "colapso",
+     "esgotamento"
+    ],
+    "rev": [
+     "recuperação",
+     "resistência",
+     "renascimento"
+    ]
+   }
+  },
+  {
+   "id": "swords-11",
+   "name": "Pajem de Espadas",
+   "en": "Page of Swords",
+   "number": 11,
+   "arcana": "court",
+   "suit": "swords",
+   "rank": "Pajem",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "curiosidade",
+     "vigilância",
+     "ideias"
+    ],
+    "rev": [
+     "precipitação",
+     "fofoca",
+     "falta de preparo"
+    ]
+   }
+  },
+  {
+   "id": "swords-12",
+   "name": "Cavaleiro de Espadas",
+   "en": "Knight of Swords",
+   "number": 12,
+   "arcana": "court",
+   "suit": "swords",
+   "rank": "Cavaleiro",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "ação rápida",
+     "ambição",
+     "franqueza"
+    ],
+    "rev": [
+     "agressividade",
+     "impulsividade",
+     "dispersão"
+    ]
+   }
+  },
+  {
+   "id": "swords-13",
+   "name": "Rainha de Espadas",
+   "en": "Queen of Swords",
+   "number": 13,
+   "arcana": "court",
+   "suit": "swords",
+   "rank": "Rainha",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "clareza",
+     "independência",
+     "franqueza"
+    ],
+    "rev": [
+     "frieza",
+     "amargura",
+     "crueldade"
+    ]
+   }
+  },
+  {
+   "id": "swords-14",
+   "name": "Rei de Espadas",
+   "en": "King of Swords",
+   "number": 14,
+   "arcana": "court",
+   "suit": "swords",
+   "rank": "Rei",
+   "element": "Ar",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "autoridade intelectual",
+     "lógica",
+     "verdade"
+    ],
+    "rev": [
+     "abuso de poder",
+     "manipulação",
+     "frieza"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-01",
+   "name": "Ás de Ouros",
+   "en": "Ace of Pentacles",
+   "number": 1,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Ás",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "oportunidade material",
+     "prosperidade",
+     "semente"
+    ],
+    "rev": [
+     "oportunidade perdida",
+     "escassez",
+     "planejamento ruim"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-02",
+   "name": "Dois de Ouros",
+   "en": "Two of Pentacles",
+   "number": 2,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Dois",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "equilíbrio",
+     "adaptação",
+     "malabarismo"
+    ],
+    "rev": [
+     "desorganização",
+     "sobrecarga",
+     "prioridades"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-03",
+   "name": "Três de Ouros",
+   "en": "Three of Pentacles",
+   "number": 3,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Três",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "trabalho em equipe",
+     "mestria",
+     "colaboração"
+    ],
+    "rev": [
+     "falta de coordenação",
+     "mediocridade",
+     "conflito em equipe"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-04",
+   "name": "Quatro de Ouros",
+   "en": "Four of Pentacles",
+   "number": 4,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Quatro",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "segurança",
+     "controle",
+     "apego"
+    ],
+    "rev": [
+     "desapego",
+     "generosidade",
+     "perda"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-05",
+   "name": "Cinco de Ouros",
+   "en": "Five of Pentacles",
+   "number": 5,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Cinco",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "dificuldade material",
+     "exclusão",
+     "necessidade"
+    ],
+    "rev": [
+     "recuperação",
+     "ajuda",
+     "melhora"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-06",
+   "name": "Seis de Ouros",
+   "en": "Six of Pentacles",
+   "number": 6,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Seis",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "generosidade",
+     "troca",
+     "equilíbrio"
+    ],
+    "rev": [
+     "dívida",
+     "dependência",
+     "desigualdade"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-07",
+   "name": "Sete de Ouros",
+   "en": "Seven of Pentacles",
+   "number": 7,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Sete",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "paciência",
+     "avaliação",
+     "investimento"
+    ],
+    "rev": [
+     "impaciência",
+     "frustração",
+     "retorno baixo"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-08",
+   "name": "Oito de Ouros",
+   "en": "Eight of Pentacles",
+   "number": 8,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Oito",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "dedicação",
+     "aprendizado",
+     "ofício"
+    ],
+    "rev": [
+     "perfeccionismo",
+     "tédio",
+     "trabalho sem propósito"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-09",
+   "name": "Nove de Ouros",
+   "en": "Nine of Pentacles",
+   "number": 9,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Nove",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "independência",
+     "conforto",
+     "autossuficiência"
+    ],
+    "rev": [
+     "dependência financeira",
+     "ostentação",
+     "insegurança"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-10",
+   "name": "Dez de Ouros",
+   "en": "Ten of Pentacles",
+   "number": 10,
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Dez",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "legado",
+     "família",
+     "estabilidade duradoura"
+    ],
+    "rev": [
+     "instabilidade familiar",
+     "perda patrimonial",
+     "disputas"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-11",
+   "name": "Pajem de Ouros",
+   "en": "Page of Pentacles",
+   "number": 11,
+   "arcana": "court",
+   "suit": "pentacles",
+   "rank": "Pajem",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "estudo",
+     "aplicação",
+     "oportunidade prática"
+    ],
+    "rev": [
+     "procrastinação",
+     "falta de foco",
+     "imaturidade"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-12",
+   "name": "Cavaleiro de Ouros",
+   "en": "Knight of Pentacles",
+   "number": 12,
+   "arcana": "court",
+   "suit": "pentacles",
+   "rank": "Cavaleiro",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "persistência",
+     "rotina",
+     "confiabilidade"
+    ],
+    "rev": [
+     "estagnação",
+     "teimosia",
+     "tédio"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-13",
+   "name": "Rainha de Ouros",
+   "en": "Queen of Pentacles",
+   "number": 13,
+   "arcana": "court",
+   "suit": "pentacles",
+   "rank": "Rainha",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "praticidade",
+     "cuidado",
+     "abundância"
+    ],
+    "rev": [
+     "desleixo",
+     "dependência material",
+     "insegurança"
+    ]
+   }
+  },
+  {
+   "id": "pentacles-14",
+   "name": "Rei de Ouros",
+   "en": "King of Pentacles",
+   "number": 14,
+   "arcana": "court",
+   "suit": "pentacles",
+   "rank": "Rei",
+   "element": "Terra",
+   "goldenDawn": null,
+   "kw": {
+    "up": [
+     "prosperidade",
+     "segurança",
+     "gestão"
+    ],
+    "rev": [
+     "ganância",
+     "rigidez",
+     "materialismo"
+    ]
+   }
+  }
+ ]
+}

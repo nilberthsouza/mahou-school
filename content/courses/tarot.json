@@ -1,0 +1,169 @@
+{
+  "id": "tarot",
+  "title": "Tarot — Fundamentos e Prática Interpretativa",
+  "description": "Da história do Tarot até a realização e a interpretação de tiragens complexas, distinguindo sempre fato histórico, doutrina, interpretação e prática.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "História do Tarot",
+      "status": "ready",
+      "summary": "Dos jogos de cartas europeus aos baralhos contemporâneos, separando história documentada de interpretações esotéricas posteriores.",
+      "lessonsFile": "content/lessons/tarot-chapter-01.json",
+      "questionsFile": "content/questions/tarot-chapter-01.json",
+      "practicalFile": "content/practical-exams/tarot-chapter-01-classify.json",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Cartas de jogo e os trionfi",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Do jogo ao padrão de Marselha",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "A invenção da tradição esotérica",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Golden Dawn, Waite–Smith, Thoth e o Tarot contemporâneo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "Anatomia do Tarot",
+      "status": "ready",
+      "summary": "78 cartas: 22 Arcanos Maiores, 56 Menores, quatro naipes, numeradas e da corte; nomenclatura e diferenças entre sistemas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "A estrutura de 78 cartas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Os 22 Arcanos Maiores: ordem e nomes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Naipes e elementos",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Cartas da corte e como classificar uma carta",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/tarot-chapter-02.json",
+      "questionsFile": "content/questions/tarot-chapter-02.json",
+      "practicalFile": "content/practical-exams/tarot-chapter-02-classify.json"
+    },
+    {
+      "id": "ch03",
+      "title": "Escolas e tipos de Tarot",
+      "status": "ready",
+      "summary": "Marselha, Rider-Waite-Smith, Thoth, Visconti-Sforza e contemporâneos, comparados.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Baralho não é sistema: Visconti-Sforza",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Tarot de Marselha",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Rider-Waite-Smith",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Tarot de Thoth",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Tarot contemporâneo e quadro comparativo",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/tarot-chapter-03.json",
+      "questionsFile": "content/questions/tarot-chapter-03.json",
+      "practicalFile": "content/practical-exams/tarot-chapter-03-classify.json"
+    },
+    {
+      "id": "ch04",
+      "title": "Arcanos Maiores",
+      "status": "planned",
+      "summary": "As 22 cartas, uma a uma, com simbologia, leituras por escola e contextos.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Arcanos Menores",
+      "status": "planned",
+      "summary": "Quatro naipes, associações elementais e as cartas de Ás a Dez.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "Cartas da Corte",
+      "status": "planned",
+      "summary": "Pajem, Cavaleiro, Rainha e Rei como pessoas, comportamentos, papéis e situações.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "Preparação para uma leitura",
+      "status": "planned",
+      "summary": "Baralho, conservação, embaralhar, pergunta, contexto e registro; costumes sem imposição.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "Geometria e disposição das cartas",
+      "status": "planned",
+      "summary": "12 tiragens com representação visual, posições e método de leitura.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "Métodos de interpretação",
+      "status": "planned",
+      "summary": "Leitura individual, contextual, relações entre cartas, dominâncias e síntese.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Ética e limites da leitura",
+      "status": "planned",
+      "summary": "Responsabilidade, consentimento, privacidade e limites médicos, jurídicos e financeiros.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Prática supervisionada",
+      "status": "planned",
+      "summary": "Casos simulados: pergunta, tiragem, posições, relações e interpretação final.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Avaliação final",
+      "status": "planned",
+      "summary": "Prova teórica abrangente e leitura prática completa por rubrica.",
+      "lessons": []
+    }
+  ]
+}

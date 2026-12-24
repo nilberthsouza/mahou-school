@@ -1,0 +1,58 @@
+{
+ "id": "contemporary",
+ "order": "IV",
+ "title": "Trilha IV — Sistemas Contemporâneos",
+ "symbol": "♄",
+ "description": "Magia do Caos, psicologia e construção de sistemas pessoais.",
+ "level": "Intermediário",
+ "courses": [
+  {
+   "id": "chaos-magic",
+   "title": "Magia do Caos",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "psychology-of-occultism",
+   "title": "Psicologia do ocultismo",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "altered-states",
+   "title": "Estados alterados de consciência",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "meditation",
+   "title": "Meditação e contemplação",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "automatic-writing",
+   "title": "Escrita automática",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "personal-systems",
+   "title": "Construção de sistemas mágicos pessoais",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  }
+ ]
+}

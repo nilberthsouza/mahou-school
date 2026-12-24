@@ -1,0 +1,24 @@
+{
+  "kind": "reading",
+  "title": "Simulação de leitura: mudança de emprego",
+  "scenario": "Uma pessoa está considerando mudar de emprego e deseja refletir sobre as oportunidades, dificuldades e consequências dessa decisão.",
+  "spread": "Tiragem de cinco cartas",
+  "positions": [
+    { "id": "p1", "label": "1. Situação atual", "hint": "O que a carta diz sobre a situação profissional de agora?" },
+    { "id": "p2", "label": "2. Oportunidade", "hint": "Que possibilidade a mudança abre?" },
+    { "id": "p3", "label": "3. Obstáculo", "hint": "Que dificuldade ou resistência aparece?" },
+    { "id": "p4", "label": "4. Aspecto não considerado", "hint": "O que a pessoa talvez não esteja vendo?" },
+    { "id": "p5", "label": "5. Tendência simbólica", "hint": "Para onde a leitura aponta, sem afirmar certezas." }
+  ],
+  "rubric": [
+    { "id": "identification", "label": "Identificação dos significados", "weight": 20 },
+    { "id": "context", "label": "Interpretação contextual", "weight": 25 },
+    { "id": "relation", "label": "Relação entre as cartas", "weight": 25 },
+    { "id": "coherence", "label": "Coerência da narrativa", "weight": 20 },
+    { "id": "synthesis", "label": "Síntese final", "weight": 10 }
+  ],
+  "contextTerms": ["emprego", "trabalho", "carreira", "profissional", "mudança", "decisão", "empresa", "função", "salário", "equipe"],
+  "relationTerms": ["contrasta", "reforça", "em tensão", "dialoga", "complementa", "em contraste", "apesar", "por outro lado", "em relação", "em conjunto", "enquanto"],
+  "narrativeTerms": ["porque", "portanto", "assim", "então", "mas", "contudo", "logo", "pois", "por isso", "além disso"],
+  "referenceNotes": "Não existe uma interpretação única. Uma boa resposta liga o simbolismo de cada carta (palavras-chave tradicionais, em posição normal ou invertida) à posição e ao cenário do emprego, relaciona pelo menos duas cartas entre si (reforço, contraste ou tensão) e fecha com uma síntese que retoma as cartas centrais, sem afirmar certezas sobre o futuro."
+}

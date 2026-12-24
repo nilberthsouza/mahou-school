@@ -1,0 +1,20 @@
+{
+  "kind": "classify",
+  "title": "Prática: análise de afirmações históricas",
+  "instructions": "Classifique cada afirmação na categoria que melhor a descreve, conforme os critérios da escola.",
+  "count": 10,
+  "items": [
+    { "id": "p01", "q": "O baralho Visconti-Sforza foi produzido em Milão no século XV.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 0, "e": "Origem e data do baralho são documentadas." },
+    { "id": "p02", "q": "Court de Gébelin publicou em 1781 um ensaio atribuindo ao Tarot uma origem egípcia.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 0, "e": "A publicação do ensaio é fato; o conteúdo dele é que não tem comprovação." },
+    { "id": "p03", "q": "O Tarot é um livro sagrado egípcio preservado em forma de cartas por sacerdotes.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 4, "e": "Não há evidência de origem egípcia." },
+    { "id": "p04", "q": "Segundo a Golden Dawn, cada Arcano Maior corresponde a uma letra hebraica e a um planeta, signo ou elemento.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 1, "e": "Descreve o que a ordem ensina." },
+    { "id": "p05", "q": "A carta A Morte simboliza o fim de um ciclo e a transformação, e raramente indica morte física.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 2, "e": "É leitura simbólica da carta." },
+    { "id": "p06", "q": "Muitos leitores registram suas tiragens em um diário e as revisam depois.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 3, "e": "Descreve uma prática atual." },
+    { "id": "p07", "q": "Tirar A Torre garante que um desastre ocorrerá na semana seguinte.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 4, "e": "Não há evidência de poder preditivo." },
+    { "id": "p08", "q": "Pamela Colman Smith ilustrou o baralho publicado em 1909 pela editora Rider.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 0, "e": "Autoria e edição são documentadas." },
+    { "id": "p09", "q": "Para Crowley, o Tarot de Thoth expressa a doutrina thelêmica.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 1, "e": "É a doutrina do autor para o seu baralho." },
+    { "id": "p10", "q": "Leituras psicológicas tratam as cartas como espelho de conteúdos inconscientes e arquétipos.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 3, "e": "É abordagem contemporânea de uso." },
+    { "id": "p11", "q": "Os trionfi eram usados em um jogo de vazas, sem finalidade divinatória documentada no século XV.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 0, "e": "Os registros do período descrevem jogo." },
+    { "id": "p12", "q": "O Eremita representa a busca interior e a prudência.", "o": ["Fato histórico documentado", "Doutrina de uma tradição", "Interpretação esotérica", "Prática contemporânea", "Alegação sem comprovação"], "a": 2, "e": "É leitura simbólica da carta." }
+  ]
+}

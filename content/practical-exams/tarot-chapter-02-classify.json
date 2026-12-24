@@ -1,0 +1,218 @@
+{
+ "kind": "classify",
+ "title": "Prática: identificar a categoria da carta",
+ "instructions": "Para cada carta, indique a que grupo ela pertence: Arcano Maior ou o naipe a que pertence entre os Menores.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "card": "maj-09",
+   "q": "Classifique a carta: O Eremita.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 0,
+   "e": "O Eremita: Arcano Maior."
+  },
+  {
+   "id": "p02",
+   "card": "wands-03",
+   "q": "Classifique a carta: Três de Paus.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 1,
+   "e": "Três de Paus: Menor do naipe de Paus."
+  },
+  {
+   "id": "p03",
+   "card": "cups-14",
+   "q": "Classifique a carta: Rei de Copas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 2,
+   "e": "Rei de Copas: Menor do naipe de Copas."
+  },
+  {
+   "id": "p04",
+   "card": "swords-08",
+   "q": "Classifique a carta: Oito de Espadas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 3,
+   "e": "Oito de Espadas: Menor do naipe de Espadas."
+  },
+  {
+   "id": "p05",
+   "card": "pentacles-11",
+   "q": "Classifique a carta: Pajem de Ouros.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 4,
+   "e": "Pajem de Ouros: Menor do naipe de Ouros."
+  },
+  {
+   "id": "p06",
+   "card": "maj-16",
+   "q": "Classifique a carta: A Torre.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 0,
+   "e": "A Torre: Arcano Maior."
+  },
+  {
+   "id": "p07",
+   "card": "cups-01",
+   "q": "Classifique a carta: Ás de Copas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 2,
+   "e": "Ás de Copas: Menor do naipe de Copas."
+  },
+  {
+   "id": "p08",
+   "card": "pentacles-07",
+   "q": "Classifique a carta: Sete de Ouros.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 4,
+   "e": "Sete de Ouros: Menor do naipe de Ouros."
+  },
+  {
+   "id": "p09",
+   "card": "swords-12",
+   "q": "Classifique a carta: Cavaleiro de Espadas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 3,
+   "e": "Cavaleiro de Espadas: Menor do naipe de Espadas."
+  },
+  {
+   "id": "p10",
+   "card": "wands-10",
+   "q": "Classifique a carta: Dez de Paus.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 1,
+   "e": "Dez de Paus: Menor do naipe de Paus."
+  },
+  {
+   "id": "p11",
+   "card": "maj-21",
+   "q": "Classifique a carta: O Mundo.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 0,
+   "e": "O Mundo: Arcano Maior."
+  },
+  {
+   "id": "p12",
+   "card": "pentacles-13",
+   "q": "Classifique a carta: Rainha de Ouros.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 4,
+   "e": "Rainha de Ouros: Menor do naipe de Ouros."
+  },
+  {
+   "id": "p13",
+   "card": "cups-06",
+   "q": "Classifique a carta: Seis de Copas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 2,
+   "e": "Seis de Copas: Menor do naipe de Copas."
+  },
+  {
+   "id": "p14",
+   "card": "swords-09",
+   "q": "Classifique a carta: Nove de Espadas.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 3,
+   "e": "Nove de Espadas: Menor do naipe de Espadas."
+  },
+  {
+   "id": "p15",
+   "card": "maj-17",
+   "q": "Classifique a carta: A Estrela.",
+   "o": [
+    "Arcano Maior",
+    "Menor do naipe de Paus",
+    "Menor do naipe de Copas",
+    "Menor do naipe de Espadas",
+    "Menor do naipe de Ouros"
+   ],
+   "a": 0,
+   "e": "A Estrela: Arcano Maior."
+  }
+ ]
+}

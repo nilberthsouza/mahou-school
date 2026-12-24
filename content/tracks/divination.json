@@ -1,0 +1,98 @@
+{
+ "id": "divination",
+ "order": "I",
+ "title": "Trilha I — Sistemas Divinatórios",
+ "symbol": "☉",
+ "description": "Técnicas de leitura simbólica: do Tarot ao scrying.",
+ "level": "Iniciante",
+ "courses": [
+  {
+   "id": "tarot",
+   "title": "Tarot — Fundamentos e Prática Interpretativa",
+   "description": "Da história do Tarot à leitura interpretativa de tiragens, com provas teórica e prática.",
+   "level": "Iniciante",
+   "status": "ready",
+   "prerequisites": []
+  },
+  {
+   "id": "iching",
+   "title": "I Ching",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "geomancy",
+   "title": "Geomancia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "runes",
+   "title": "Runas",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "astrology",
+   "title": "Astrologia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "palmistry",
+   "title": "Quiromancia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "bibliomancy",
+   "title": "Bibliomancia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "oneiromancy",
+   "title": "Oniromancia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "numerology",
+   "title": "Numerologia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "scrying",
+   "title": "Scrying",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "hydromancy",
+   "title": "Hidromancia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Iniciante",
+   "status": "planned",
+   "prerequisites": []
+  }
+ ]
+}

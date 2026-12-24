@@ -1,0 +1,64 @@
+{
+  "lessons": {
+    "l1": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Situar a chegada das cartas de jogo à Europa.", "Explicar o que eram os trionfi e o baralho Visconti-Sforza.", "Distinguir o uso como jogo do uso divinatório."] },
+      { "type": "h", "text": "Contexto histórico: as cartas de jogo" },
+      { "type": "p", "text": "As cartas de jogo aparecem em fontes europeias na década de 1370, com menções em várias regiões (por exemplo, proibições em cidades italianas e sermões na Suíça e na Alemanha). A hipótese mais aceita é que chegaram pelo mundo islâmico mediterrâneo, e baralhos mamelucos preservados têm naipes de copas, moedas, espadas e bastões de polo, correspondentes aos naipes latinos (copas, ouros, espadas, paus)." },
+      { "type": "note", "kind": "fact", "text": "Fato documentado: por volta de 1440, em cortes do norte da Itália (como Milão e Ferrara), surgem baralhos com uma série extra de cartas-trunfo, chamados trionfi (\"triunfos\"). Eles eram usados em um jogo de vazas." },
+      { "type": "h", "text": "Visconti-Sforza" },
+      { "type": "p", "text": "O conjunto mais célebre dessa fase é o baralho Visconti-Sforza, produzido em Milão em meados do século XV, ligado às famílias Visconti e Sforza. Sobreviveram cartas dispersas em coleções como a Morgan Library (Nova York) e a Accademia Carrara (Bérgamo). A autoria é debatida; costuma-se citar Bonifacio Bembo, mas a atribuição não é consensual." },
+      { "type": "table", "head": ["Termo", "Significado"], "rows": [["Trionfi", "Cartas-trunfo; nome original da série hoje chamada Arcanos Maiores"], ["Tarocchi", "Nome do jogo e do baralho, documentado a partir do início do século XVI"], ["Vaza", "Rodada de um jogo de cartas em que cada jogador joga uma carta"]] },
+      { "type": "note", "kind": "fact", "text": "Não há evidência documental de uso divinatório do baralho de trionfi no século XV. Os registros mais antigos o descrevem como jogo." },
+      { "type": "h", "text": "Exemplo explicado" },
+      { "type": "example", "text": "Pergunta: \"O Tarot nasceu como instrumento de adivinhação?\" Resposta fundamentada: as fontes do século XV mostram um jogo de cartas. A ideia de um uso oracular antigo aparece depois e deve ser tratada como tradição posterior, não como fato do período." },
+      { "type": "flashcards", "id": "fc1", "cards": [["Trionfi", "Cartas-trunfo dos baralhos italianos do século XV."], ["Tarocchi", "Nome do jogo e do baralho, a partir do século XVI."], ["Visconti-Sforza", "Baralho milanês de meados do século XV."]] },
+      { "type": "exercise", "id": "e1", "ex": "mcq", "required": true, "q": "Qual era a função original dos baralhos de trionfi no século XV?", "o": ["Divinação sistemática", "Jogo de vazas", "Ensino de Cabala", "Rito de iniciação"], "a": 1, "e": "As fontes do século XV registram um jogo; o uso divinatório documentado vem depois." }
+    ] },
+    "l2": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Descrever como o Tarot se difundiu como jogo.", "Explicar o que é o padrão de Marselha.", "Ordenar os marcos cronológicos básicos."] },
+      { "type": "h", "text": "Do trionfi ao jogo europeu" },
+      { "type": "p", "text": "O jogo de tarocchi se espalhou pela Itália, França, Suíça e outras regiões, e persiste até hoje em variantes como o Tarot francês e o Tarock da Europa central. Esse uso lúdico nunca desapareceu: o baralho de Tarot esotérico é uma linha entre outras." },
+      { "type": "h", "text": "O padrão de Marselha" },
+      { "type": "p", "text": "Entre os séculos XVII e XVIII, oficinas de impressão em xilogravura, em Paris, Lyon e Marselha, consolidaram um desenho padronizado dos 78 arcanos, com figuras estáveis e Arcanos Menores sem cenas (as cartas numéricas mostram os símbolos do naipe repetidos). Nomes citados com frequência: Jean Noblet (Paris, meados do século XVII), Jean Dodal (Lyon, início do século XVIII) e Nicolas Conver (Marselha, 1760)." },
+      { "type": "note", "kind": "fact", "text": "O nome \"Tarot de Marselha\" se popularizou no século XX, quando o fabricante Grimaud lançou, em 1930, uma edição com esse título. O padrão, porém, é bem anterior." },
+      { "type": "note", "kind": "interpretation", "text": "Escolas esotéricas modernas leem o Tarot de Marselha como um sistema simbólico coerente; isso é interpretação posterior, não intenção documentada dos impressores." },
+      { "type": "exercise", "id": "e2", "ex": "order", "required": true, "q": "Ordene do mais antigo ao mais recente:", "items": ["Cartas de jogo chegam à Europa (década de 1370)", "Baralhos de trionfi em cortes italianas (c. 1440)", "Consolidação do padrão de Marselha (séculos XVII–XVIII)", "Edição Grimaud do Tarot de Marselha (1930)"], "e": "A sequência vai da chegada das cartas ao jogo de trionfi, ao padrão de impressão e ao uso do nome moderno." },
+      { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Como são as cartas numéricas dos Arcanos Menores no padrão de Marselha?", "o": ["Têm cenas completas", "Mostram símbolos do naipe repetidos, sem cenas", "São apenas numerais", "São todas ilustradas por Pamela Colman Smith", "Não existem"], "a": 1, "e": "Cenas completas nos Menores são marca do baralho Rider-Waite-Smith (1909)." }
+    ] },
+    "l3": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Identificar quando surgem as primeiras teses esotéricas sobre o Tarot.", "Avaliar criticamente a tese da origem egípcia.", "Distinguir o que um autor afirmou do que se pode demonstrar."] },
+      { "type": "h", "text": "1781: a tese egípcia" },
+      { "type": "note", "kind": "fact", "text": "Em 1781, Antoine Court de Gébelin publicou, em Le Monde primitif, um ensaio sustentando que o Tarot seria um livro egípcio de sabedoria. O ensaio é um documento histórico real." },
+      { "type": "note", "kind": "claim", "text": "Alegação sem comprovação: não há evidência de que o Tarot tenha origem egípcia. Ele é um baralho europeu do século XV, e a decifração dos hieróglifos (1822) não revelou nenhuma ligação com as cartas." },
+      { "type": "h", "text": "Etteilla" },
+      { "type": "p", "text": "Jean-Baptiste Alliette, conhecido como Etteilla, foi cartomante profissional em Paris. A partir de 1783 publicou textos sobre o Tarot e, depois, criou um baralho de tema pseudo-egípcio voltado à divinação, considerado um dos primeiros baralhos de Tarot concebidos para esse fim." },
+      { "type": "h", "text": "Eliphas Lévi e Papus" },
+      { "type": "p", "text": "Alphonse-Louis Constant, sob o nome de Eliphas Lévi, associou nos anos 1850 os 22 Arcanos Maiores às 22 letras do alfabeto hebraico e à Cabala, em Dogme et Rituel de la Haute Magie. Papus (Gérard Encausse) divulgou e ampliou essas ideias em Le Tarot des Bohémiens (1889)." },
+      { "type": "note", "kind": "doctrine", "text": "Para Lévi e seus seguidores, o Tarot é uma chave simbólica que condensa a Cabala. Essa é uma doutrina do ocultismo francês do século XIX." },
+      { "type": "exercise", "id": "e4", "ex": "match", "required": true, "q": "Associe cada nome à sua contribuição:", "pairs": [["Court de Gébelin", "Tese da origem egípcia (1781)"], ["Etteilla", "Cartomante que criou um baralho divinatório de tema egípcio"], ["Eliphas Lévi", "Liga os Maiores às letras hebraicas"], ["Papus", "Le Tarot des Bohémiens (1889)"]], "e": "Cada autor representa uma etapa da construção da tradição esotérica." },
+      { "type": "exercise", "id": "e5", "ex": "mcq", "required": true, "q": "A tese de que o Tarot é um livro egípcio deve ser tratada como:", "o": ["Fato histórico demonstrado", "Alegação posterior sem comprovação", "Doutrina da Golden Dawn", "Prática contemporânea", "Fato confirmado por Champollion"], "a": 1, "e": "É uma hipótese do século XVIII sem sustentação em evidências." }
+    ] },
+    "l4": { "blocks": [
+      { "type": "h", "text": "Objetivos de aprendizagem" },
+      { "type": "list", "items": ["Explicar o papel da Golden Dawn na sistematização do Tarot.", "Descrever o baralho Rider-Waite-Smith e a contribuição de Pamela Colman Smith.", "Situar o Tarot de Thoth e as leituras contemporâneas."] },
+      { "type": "h", "text": "Golden Dawn" },
+      { "type": "p", "text": "A Hermetic Order of the Golden Dawn, fundada em Londres em 1888, sistematizou atribuições entre os Arcanos Maiores, letras hebraicas, planetas, signos e elementos. Entre as mudanças relevantes está a troca de posições de A Força e A Justiça: na Golden Dawn, A Força é a carta VIII e A Justiça a XI, enquanto no padrão de Marselha é o inverso." },
+      { "type": "note", "kind": "doctrine", "text": "As correspondências astrológicas e cabalísticas da Golden Dawn são doutrina da ordem, aceitas por algumas escolas e rejeitadas por outras." },
+      { "type": "h", "text": "Rider-Waite-Smith (1909)" },
+      { "type": "p", "text": "O baralho foi publicado em 1909 pela editora Rider, em Londres, sob a direção de Arthur Edward Waite, e ilustrado por Pamela Colman Smith. Smith desenhou cenas figurativas para todas as cartas numéricas, inovação que passou a ser a referência de muitos baralhos. Waite explicou o sistema em The Pictorial Key to the Tarot (1910). Por décadas o crédito de Smith ficou discreto; hoje sua autoria artística é amplamente reconhecida." },
+      { "type": "h", "text": "Thoth" },
+      { "type": "p", "text": "Aleister Crowley concebeu o Tarot de Thoth, pintado por Lady Frieda Harris entre 1938 e 1943, com o Book of Thoth (1944) como comentário. O baralho foi publicado em 1969. Renomeia várias cartas (A Força vira Luxúria, A Justiça vira Ajuste) e integra a doutrina thelêmica." },
+      { "type": "note", "kind": "doctrine", "text": "No Tarot de Thoth, o simbolismo expressa a doutrina de Thelema e as correspondências do sistema de Crowley." },
+      { "type": "h", "text": "Tarot contemporâneo" },
+      { "type": "p", "text": "No século XX, o Tarot passou a ser lido também como instrumento de reflexão psicológica, com influência de ideias de arquétipos associadas a Carl Jung. Autoras e autores como Rachel Pollack (Seventy-Eight Degrees of Wisdom, 1980) difundiram essa abordagem. Existem hoje milhares de baralhos autorais." },
+      { "type": "note", "kind": "practice", "text": "Muitos leitores usam o Tarot como ferramenta de autorreflexão e narrativa, sem pretensão de prever eventos." },
+      { "type": "note", "kind": "claim", "text": "Não há evidência científica de que o Tarot preveja eventos. A sensação de precisão costuma ser explicada por fenômenos como o efeito Barnum e a tendência de buscar sentido em imagens ambíguas." },
+      { "type": "exercise", "id": "e6", "ex": "match", "required": true, "q": "Associe cada baralho ou ordem ao seu contexto:", "pairs": [["Golden Dawn", "Fundada em Londres em 1888"], ["Rider-Waite-Smith", "Publicado em 1909, com cenas em todas as cartas"], ["Tarot de Thoth", "Crowley e Frieda Harris, publicado em 1969"], ["Pamela Colman Smith", "Ilustradora do baralho de 1909"]], "e": "Cada elemento pertence a um momento distinto da história." },
+      { "type": "exercise", "id": "e7", "ex": "mcq", "required": true, "q": "Na Golden Dawn, qual é a numeração de A Força e A Justiça?", "o": ["Força VIII, Justiça XI", "Força XI, Justiça VIII", "As duas são VIII", "As duas são XI", "Ambas são removidas"], "a": 0, "e": "No padrão de Marselha é o contrário: Justiça VIII, Força XI." },
+      { "type": "flashcards", "id": "fc2", "cards": [["Rider-Waite-Smith", "1909; Waite (direção) e Pamela Colman Smith (arte)."], ["Thoth", "Crowley e Frieda Harris; publicado em 1969."], ["Golden Dawn", "Ordem fundada em 1888 que sistematizou correspondências."]] }
+    ] }
+  }
+}

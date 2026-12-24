@@ -1,0 +1,11 @@
+:root {
+  --bg: #11110F; --surface: #191916; --elevated: #22221D; --border: #39362D;
+  --primary: #B99A58; --primary-hover: #D0B477;
+  --text: #E8E2D5; --text-2: #AAA393; --muted: #8A8576;
+  --success: #789477; --warning: #C29B55; --error: #C0716A; --burgundy: #713D43;
+  --font-title: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --r: 8px; --r-lg: 12px; --r-btn: 6px; --sidebar: 250px; --topbar: 64px;
+  --fast: 150ms; --med: 220ms;
+}

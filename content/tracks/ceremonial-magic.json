@@ -1,0 +1,90 @@
+{
+ "id": "ceremonial-magic",
+ "order": "III",
+ "title": "Trilha III — Magia Cerimonial",
+ "symbol": "♃",
+ "description": "Práticas rituais, grimórios e hierarquias espirituais na tradição ocidental.",
+ "level": "Avançado",
+ "courses": [
+  {
+   "id": "ceremonial-foundations",
+   "title": "Fundamentos da magia cerimonial",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "magic-circles",
+   "title": "Círculos mágicos",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "invocation-evocation",
+   "title": "Invocação e evocação",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "theurgy",
+   "title": "Teurgia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "enochian",
+   "title": "Magia enoquiana",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "historical-grimoires",
+   "title": "Grimórios históricos",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "goetia",
+   "title": "Goécia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "angelology",
+   "title": "Angelologia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "demonology",
+   "title": "Demonologia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "talismanic",
+   "title": "Talismânica",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Avançado",
+   "status": "planned",
+   "prerequisites": []
+  }
+ ]
+}

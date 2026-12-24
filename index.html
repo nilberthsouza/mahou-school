@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahou School — Institute of Occult Studies</title>
+<meta name="description" content="Escola digital de estudos ocultistas: trilhas, disciplinas, provas e progressão acadêmica, com dados guardados no seu navegador.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23B99A58' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23B99A58'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+    <div class="brand"><span class="brand-name">MAHOU SCHOOL</span><span class="brand-sub">Institute of Occult Studies</span></div>
+    <nav id="nav"></nav>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="column">
+    <header class="topbar">
+      <button class="btn secondary menu-btn" id="menuBtn" aria-controls="sidebar" aria-expanded="false">Menu</button>
+      <nav class="crumbs" id="crumbs" aria-label="Localização"></nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<dialog id="modal" class="modal"></dialog>
+<noscript><p style="padding:2rem">O Mahou School precisa de JavaScript para funcionar.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

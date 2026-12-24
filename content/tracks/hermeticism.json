@@ -1,0 +1,74 @@
+{
+ "id": "hermeticism",
+ "order": "II",
+ "title": "Trilha II — Simbolismo e Hermetismo",
+ "symbol": "☿",
+ "description": "Sistemas simbólicos e de correspondências da tradição hermética.",
+ "level": "Intermediário",
+ "courses": [
+  {
+   "id": "hermeticism",
+   "title": "Hermetismo",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "hermetic-qabalah",
+   "title": "Cabala hermética",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "tree-of-life",
+   "title": "Árvore da Vida",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "alchemy",
+   "title": "Alquimia",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "planetary-symbols",
+   "title": "Simbologia planetária",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "elemental-correspondences",
+   "title": "Correspondências elementais",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "astrological-correspondences",
+   "title": "Correspondências astrológicas",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  },
+  {
+   "id": "sigils",
+   "title": "Sigilos",
+   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "level": "Intermediário",
+   "status": "planned",
+   "prerequisites": []
+  }
+ ]
+}

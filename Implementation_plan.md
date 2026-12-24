@@ -1,0 +1,40 @@
+# Implementation_plan.md
+
+Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" sem teste.
+
+## M0 — Planejamento e documentação — **Concluído**
+- Objetivo: arquitetura e documentos. Escopo: 9 documentos. Critério: documentos coerentes entre si.
+
+## M1 — Fundação — **Concluído (verificação manual em desktop e 375 px)**
+- Objetivo: projeto, design system, navegação, layout responsivo.
+- Dependências: M0.
+- Tarefas: index.html; tokens/reset/layout/components CSS; roteador por hash; sidebar/header/breadcrumb; toast e modal.
+- Critério: AT-NAV-01..03.
+
+## M2 — Motor educacional — **Concluído para o Cap. 1**
+- Objetivo: trilhas, disciplinas, capítulos, aulas, exercícios, progressão.
+- Dependências: M1.
+- Tarefas: `progression.js` + testes; loader de conteúdo; renderizador de blocos; exercícios mcq/match/order/flashcards; biblioteca; página da disciplina; sala de estudos.
+- Critério: AT-CNT-01,02,05; AT-PRG-*.
+
+## M3 — Persistência — **Concluído**
+- Objetivo: LocalStorage versionado, histórico, backup, restauração.
+- Dependências: M1.
+- Tarefas: `storage.js` + testes; migração; recuperação; export/import com modal; aviso de perda de dados.
+- Critério: AT-PER-*, AT-EXP-*.
+
+## M4 — Avaliações — **Concluído (objetiva + rubrica)**
+- Objetivo: bancos de questões, quiz, provas teórica e prática, correção, aprovação.
+- Dependências: M2, M3.
+- Tarefas: `grading.js` + testes (objetiva e rubrica); sala de avaliação; resultado comentado; histórico acadêmico.
+- Critério: AT-EXM-*.
+
+## M5 — Tarot — **Em andamento (Cap. 1 + cartas)**
+- Objetivo: disciplina completa de 12 capítulos.
+- Dependências: M4.
+- Tarefas: [x] 78 cartas; [x] Cap. 1 (4 aulas, 40 questões, prática classify); [x] Cap. 2 (4 aulas, 40 questões, prática classify); [x] Cap. 3 (5 aulas, 40 questões, prática classify); [x] prática `reading` (prévia no laboratório); [ ] Cap. 4–12 (aulas, 40 questões cada, práticas); [ ] fichas das 78 cartas; [ ] 12 tiragens em SVG; [ ] simulador.
+- Critério: MVP §10 da especificação.
+
+## M6 — Polimento — **Pendente**
+- Tarefas: acessibilidade, performance, testes manuais, publicação no GitHub Pages (Settings → Pages → branch main, raiz).
+- Critério: todos os AT aprovados.
