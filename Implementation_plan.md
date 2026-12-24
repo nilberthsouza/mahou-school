@@ -29,10 +29,10 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - Tarefas: `grading.js` + testes (objetiva e rubrica); sala de avaliação; resultado comentado; histórico acadêmico.
 - Critério: AT-EXM-*.
 
-## M5 — Tarot — **Em andamento (Cap. 1 + cartas)**
+## M5 — Tarot — **Em andamento (Cap. 1–4 + cartas)**
 - Objetivo: disciplina completa de 12 capítulos.
 - Dependências: M4.
-- Tarefas: [x] 78 cartas; [x] Cap. 1 (4 aulas, 40 questões, prática classify); [x] Cap. 2 (4 aulas, 40 questões, prática classify); [x] Cap. 3 (5 aulas, 40 questões, prática classify); [x] prática `reading` (prévia no laboratório); [ ] Cap. 4–12 (aulas, 40 questões cada, práticas); [ ] fichas das 78 cartas; [ ] 12 tiragens em SVG; [ ] simulador.
+- Tarefas: [x] 78 cartas; [x] Cap. 1 (4 aulas, 40 questões, prática classify); [x] Cap. 2 (4 aulas, 40 questões, prática classify); [x] Cap. 3 (5 aulas, 40 questões, prática classify); [x] Cap. 4 (4 aulas com 22 fichas, 40 questões, prática classify, páginas #/cards); [x] prática `reading` (prévia no laboratório); [ ] Cap. 5–12 (aulas, 40 questões cada, práticas); [ ] fichas das 78 cartas; [ ] 12 tiragens em SVG; [ ] simulador.
 - Critério: MVP §10 da especificação.
 
 ## M6 — Polimento — **Pendente**

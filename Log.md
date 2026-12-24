@@ -84,3 +84,10 @@
 - Cada item guarda `card`, `kind` e `src` (o trecho da ficha em que se baseia). O teste verifica que `src` consta na ficha da carta certa e que NENHUMA alternativa errada também satisfaz o enunciado (evita questões com duas respostas). Prática e fichas ficam, assim, sincronizadas: mudar a ficha sem mudar o item quebra o teste.
 - Decisão: a prática oficial deste capítulo é objetiva (classificação). A prática de leitura com rubrica continua no Laboratório; incluí-la como avaliação oficial fica como melhoria futura, para não alterar as regras de aprovação dos Caps. 1–3.
 - Próximo: ligar aulas, questões e prática em `tarot.json` (ch04 `ready`), rodar o fluxo completo no navegador (aulas → teórica → prática → desbloqueio do Cap. 5), atualizar a mensagem "Estado atual do currículo" em Sobre e revisar fontes pendentes.
+
+## 2026-12-24 (11) — Cap. 4 ativado
+- `tarot.json`: ch04 `ready` com 4 aulas, `questionsFile` e `practicalFile`. `tests/content.test.mjs` agora valida `cardsheet` contra as fichas. Página Sobre passou a calcular "N de 12 capítulos disponíveis" a partir do curso (antes era texto fixo).
+- 67 testes passando. Fluxo completo verificado no navegador, sobre o estado do Cap. 3 já concluído: concluir aula bloqueado até resolver os exercícios; resposta errada não resolve; 4 aulas concluídas (4+5+5+5 exercícios); prova teórica de 40 questões (embaralhada, navegação por questão, confirmação de entrega) 100% aprovada; prática 100% aprovada; "Capítulo concluído" registrado no histórico; dashboard 4 de 12 após recarregar; Cap. 5 segue `planned`; sem erros de console.
+- Não exercitado desta vez: reprovação na teórica do Cap. 4 (a tentativa de 50% do script não foi entregue por falha do script, não do app). O mesmo motor foi testado com reprovação nos Caps. 1 e 3.
+- Pendências de conteúdo antes de divulgar o Cap. 4: conferência em fonte impressa (entradas 4–9). Ficha, aula, questão e prática compartilham as mesmas atribuições; corrigir juntas.
+- Próximo marco: Cap. 5 (Arcanos Menores: 56 cartas). Sugere-se dividir por naipe (Paus, Copas, Espadas, Ouros) e criar dados `tarot-minor-arcana.json` com o mesmo método de esquema + testes antes.

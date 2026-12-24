@@ -406,10 +406,11 @@ function viewSettings() {
 }
 function viewAbout() {
   crumbs([['Sobre a escola']]);
+  const tarot = courses.tarot; const tarotTotal = tarot ? tarot.chapters.length : 0; const tarotReady = tarot ? tarot.chapters.filter(c => c.status === 'ready').length : 0;
   show(`<h1>Sobre o Mahou School</h1><p class="lead">Institute of Occult Studies: uma escola digital de ocultismo, esoterismo, hermetismo e tradições mágicas, organizada em trilhas, disciplinas e capítulos progressivos.</p>
   <div class="note fact"><span class="tag">Como o conteúdo é apresentado</span>Cada tema distingue fatos históricos documentados, doutrinas de cada tradição, interpretações esotéricas, práticas contemporâneas e alegações sem comprovação científica. Crenças sobrenaturais não são apresentadas como fatos demonstrados.</div>
   <div class="note claim"><span class="tag">Limites</span>As avaliações servem à progressão educacional pessoal. Sem servidor, não há certificação acadêmica formal nem proteção contra manipulação local das notas. Nada aqui substitui aconselhamento médico, jurídico ou financeiro.</div>
-  <p class="meta">Estado atual do currículo: a disciplina Tarot está em construção (Capítulo 1 completo; demais capítulos em desenvolvimento). As outras disciplinas aparecem como “Em breve”.</p>`);
+  <p class="meta">Estado atual do currículo: a disciplina Tarot está em construção (${tarotReady} de ${tarotTotal} capítulos disponíveis; os demais estão em desenvolvimento). As outras disciplinas aparecem como “Em breve”.</p>`);
 }
 function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página não encontrada</h1><div class="empty">O endereço não existe.<br><br><a class="btn" href="#/">Ir ao Dashboard</a></div>'); }
 
