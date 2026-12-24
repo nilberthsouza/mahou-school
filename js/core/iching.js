@@ -1,0 +1,91 @@
+// I Ching — estrutura e mecânica de consulta. Puro (sem DOM). Linhas: de baixo para cima; 1 = yang, 0 = yin.
+
+export const TRIGRAMS = {
+  qian: { symbol: '☰', lines: [1, 1, 1] },
+  dui:  { symbol: '☱', lines: [1, 1, 0] },
+  li:   { symbol: '☲', lines: [1, 0, 1] },
+  zhen: { symbol: '☳', lines: [1, 0, 0] },
+  xun:  { symbol: '☴', lines: [0, 1, 1] },
+  kan:  { symbol: '☵', lines: [0, 1, 0] },
+  gen:  { symbol: '☶', lines: [0, 0, 1] },
+  kun:  { symbol: '☷', lines: [0, 0, 0] },
+};
+
+// Sequência King Wen: [trigrama superior, trigrama inferior] por número (1–64).
+const KING_WEN = [
+  ['qian', 'qian'], ['kun', 'kun'], ['kan', 'zhen'], ['gen', 'kan'], ['kan', 'qian'], ['qian', 'kan'], ['kun', 'kan'], ['kan', 'kun'],
+  ['xun', 'qian'], ['qian', 'dui'], ['kun', 'qian'], ['qian', 'kun'], ['qian', 'li'], ['li', 'qian'], ['kun', 'gen'], ['zhen', 'kun'],
+  ['dui', 'zhen'], ['gen', 'xun'], ['kun', 'dui'], ['xun', 'kun'], ['li', 'zhen'], ['gen', 'li'], ['gen', 'kun'], ['kun', 'zhen'],
+  ['qian', 'zhen'], ['gen', 'qian'], ['gen', 'zhen'], ['dui', 'xun'], ['kan', 'kan'], ['li', 'li'], ['dui', 'gen'], ['zhen', 'xun'],
+  ['qian', 'gen'], ['zhen', 'qian'], ['li', 'kun'], ['kun', 'li'], ['xun', 'li'], ['li', 'dui'], ['kan', 'gen'], ['zhen', 'kan'],
+  ['gen', 'dui'], ['xun', 'zhen'], ['dui', 'qian'], ['qian', 'xun'], ['dui', 'kun'], ['kun', 'xun'], ['dui', 'kan'], ['kan', 'xun'],
+  ['dui', 'li'], ['li', 'xun'], ['zhen', 'zhen'], ['gen', 'gen'], ['xun', 'gen'], ['zhen', 'dui'], ['zhen', 'li'], ['li', 'gen'],
+  ['xun', 'xun'], ['dui', 'dui'], ['xun', 'kan'], ['kan', 'dui'], ['xun', 'dui'], ['zhen', 'gen'], ['kan', 'li'], ['li', 'kan'],
+];
+
+const key = lines => lines.join('');
+const validLines = (lines, n) => Array.isArray(lines) && lines.length === n && lines.every(x => x === 0 || x === 1);
+const TRI_BY_LINES = Object.fromEntries(Object.entries(TRIGRAMS).map(([k, t]) => [key(t.lines), k]));
+const HEX_BY_LINES = new Map(KING_WEN.map(([up, lo], i) => [key([...TRIGRAMS[lo].lines, ...TRIGRAMS[up].lines]), i + 1]));
+
+export function trigramOf(lines) {
+  if (!validLines(lines, 3)) throw new Error('trigrama exige 3 linhas 0/1');
+  return TRI_BY_LINES[key(lines)];
+}
+
+export function hexagram(number) {
+  if (!Number.isInteger(number) || number < 1 || number > 64) throw new Error('hexagrama deve estar entre 1 e 64');
+  const [upper, lower] = KING_WEN[number - 1];
+  return { number, upper, lower, lines: [...TRIGRAMS[lower].lines, ...TRIGRAMS[upper].lines] };
+}
+
+export function hexagramFromLines(lines) {
+  if (!validLines(lines, 6)) throw new Error('hexagrama exige 6 linhas 0/1');
+  return hexagram(HEX_BY_LINES.get(key(lines)));
+}
+
+export const reverse = lines => lines.slice().reverse();            // de cabeça para baixo
+export const complement = lines => lines.map(x => 1 - x);            // todas as linhas trocadas
+export const nuclear = lines => [lines[1], lines[2], lines[3], lines[2], lines[3], lines[4]]; // linhas 2-3-4 e 3-4-5
+
+// Binário: linha 1 é o bit menos significativo.
+export const toBinary = lines => lines.reduce((s, b, i) => s + (b << i), 0);
+export const fromBinary = n => Array.from({ length: 6 }, (_, i) => (n >> i) & 1);
+
+// ---- Consulta ----
+// Linha de consulta: { value: 6|7|8|9, yang, changing }.
+export function lineFromSum(v) {
+  if (![6, 7, 8, 9].includes(v)) throw new Error('soma deve ser 6, 7, 8 ou 9');
+  return { value: v, yang: v === 7 || v === 9, changing: v === 6 || v === 9 };
+}
+// Moedas: cara (true) vale 3, coroa (false) vale 2.
+export const coinSum = heads => heads.reduce((s, h) => s + (h ? 3 : 2), 0);
+export function castCoinLine(rng) { return lineFromSum(coinSum([rng() < 0.5, rng() < 0.5, rng() < 0.5])); }
+
+// Varetas de milefólio (Grande Comentário): 50 varetas, 1 fica de fora; 49 em três mudanças por linha.
+export function yarrowTrace(rng) {
+  let n = 49; const changes = [];
+  for (let c = 0; c < 3; c++) {
+    // Divisão aleatória em dois montes. O espaço de sorteio é escolhido para que os restos módulo 4 sejam
+    // uniformes (49 → 48 posições; 44/40/36 → n posições), que é o que gera 1/16, 5/16, 7/16 e 3/16.
+    const left = 1 + Math.floor(rng() * (c === 0 ? n - 1 : n));
+    const right = n - left;
+    const rl = left % 4 || 4, rr = (((right - 1) % 4) + 4) % 4 || 4; // uma vareta do monte direito entra na conta; resto 0 conta 4
+    const removed = 1 + rl + rr;
+    changes.push({ left, right, removed });
+    n -= removed;
+  }
+  return { changes, remaining: n, value: n / 4 };
+}
+export function castYarrowLine(rng) { return lineFromSum(yarrowTrace(rng).value); }
+
+export function reading(castLines) {
+  if (!Array.isArray(castLines) || castLines.length !== 6) throw new Error('a leitura exige seis linhas');
+  const bits = castLines.map(l => (l.yang ? 1 : 0));
+  const changingPositions = castLines.map((l, i) => (l.changing ? i + 1 : 0)).filter(Boolean);
+  const original = hexagramFromLines(bits);
+  const resulting = changingPositions.length
+    ? hexagramFromLines(bits.map((b, i) => (castLines[i].changing ? 1 - b : b)))
+    : null;
+  return { original, changingPositions, resulting };
+}

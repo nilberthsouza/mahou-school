@@ -38,3 +38,10 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 ## M6 — Polimento — **Pendente**
 - Tarefas: acessibilidade, performance, testes manuais, publicação no GitHub Pages (Settings → Pages → branch main, raiz).
 - Critério: todos os AT aprovados.
+
+## M7 — I Ching — **Em andamento (fundação)**
+- Objetivo: disciplina I Ching — O Livro das Mutações (14 capítulos, 64 hexagramas, provas teórica e prática).
+- Tarefas: [x] motor `js/core/iching.js` (trigramas, King Wen, moedas, varetas, linhas mutáveis, nuclear/reverso/complementar) com testes; [x] esqueleto dos 14 capítulos (`planned`) e catálogo dos 64 nomes; [ ] Cap. 1–3 (história, filosofia, matemática); [ ] Cap. 4 (8 trigramas, uma página cada); [ ] Cap. 5 (64 páginas de hexagrama, em lotes); [ ] Cap. 6–14; [ ] ferramentas (enciclopédia, construtor, simulador de moedas e de varetas, comparador, diário); [ ] provas.
+- Critério: igual ao Tarot; disciplina só `ready` na trilha quando houver capítulo `ready`.
+
+## M8 — Geomancia — **Planejada** (especificação guardada na memória; começa após o I Ching)

@@ -1,0 +1,106 @@
+{
+  "id": "iching",
+  "title": "I Ching — O Livro das Mutações",
+  "description": "História, filosofia, estrutura matemática, trigramas, 64 hexagramas, métodos de consulta e interpretação do clássico chinês das mutações.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "História e origens do I Ching",
+      "status": "planned",
+      "summary": "Zhou, ossos oraculares e milefólio, personagens lendários e evidências, Dez Asas, traduções ocidentais.",
+      "lessons": []
+    },
+    {
+      "id": "ch02",
+      "title": "Fundamentos filosóficos",
+      "status": "planned",
+      "summary": "Yin e Yang, a ideia de mudança, Dao, Qi, Taiji e Wuji; escolas Yili e Xiangshu.",
+      "lessons": []
+    },
+    {
+      "id": "ch03",
+      "title": "A matemática e a estrutura do I Ching",
+      "status": "planned",
+      "summary": "Linhas yang e yin, 2³ = 8 trigramas, 2⁶ = 64 hexagramas, construção de baixo para cima, binário.",
+      "lessons": []
+    },
+    {
+      "id": "ch04",
+      "title": "Os oito trigramas (Bagua)",
+      "status": "planned",
+      "summary": "Qian, Kun, Zhen, Xun, Kan, Li, Gen e Dui, com correspondências no Céu Anterior e no Céu Posterior.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Os 64 hexagramas",
+      "status": "planned",
+      "summary": "Um estudo por hexagrama na sequência King Wen: estrutura, julgamento, imagem e interpretação.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "As seis linhas e seus significados",
+      "status": "planned",
+      "summary": "Posições, linhas fixas e mutáveis, centralidade, correspondência e textos das linhas.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "As Dez Asas (Shi Yi)",
+      "status": "planned",
+      "summary": "Os comentários tradicionais, a atribuição a Confúcio e as questões de autoria e datação.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "Métodos de consulta e lançamento",
+      "status": "planned",
+      "summary": "Pergunta, três moedas, varetas de milefólio e métodos modernos.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "Hexagramas mutáveis e transformação",
+      "status": "planned",
+      "summary": "Hexagrama original e resultante, de zero a seis linhas mutáveis e convenções de leitura.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Relações e estruturas avançadas",
+      "status": "planned",
+      "summary": "Nuclear, oposto, complementar, invertido, sequências e correspondências dos Cinco Movimentos.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Métodos de interpretação",
+      "status": "planned",
+      "summary": "Leitura textual, estrutural e contextual; construção de respostas e erros comuns.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Escolas e tradições interpretativas",
+      "status": "planned",
+      "summary": "Confucionista, taoista, Xiangshu, Yili e leituras modernas (Wilhelm, Jung).",
+      "lessons": []
+    },
+    {
+      "id": "ch13",
+      "title": "Prática avançada e estudos de caso",
+      "status": "planned",
+      "summary": "Consultas temáticas, casos completos, interpretações comparadas e diário de consultas.",
+      "lessons": []
+    },
+    {
+      "id": "ch14",
+      "title": "Ética, limites e avaliação final",
+      "status": "planned",
+      "summary": "Consentimento, privacidade, limites da consulta, revisão geral e provas final.",
+      "lessons": []
+    }
+  ]
+}

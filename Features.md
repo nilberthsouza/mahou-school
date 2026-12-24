@@ -47,6 +47,7 @@ Legenda: **MVP** · **Pós-MVP** · **Futuro**. Estado: ☐ pendente · ◐ parc
 | Item | Fase |
 |---|---|
 | Trilhas I–V cadastradas (disciplinas "Em breve") | MVP |
-| I Ching, Geomancia, Runas… (conteúdo completo, uma a uma) | Pós-MVP |
+| I Ching (motor e esqueleto prontos; conteúdo em andamento) | Pós-MVP |
+| Geomancia, Runas… (conteúdo completo, uma a uma) | Pós-MVP |
 | Hermetismo, Cabala, Alquimia | Pós-MVP |
 | Magia cerimonial, sistemas contemporâneos, história | Futuro |

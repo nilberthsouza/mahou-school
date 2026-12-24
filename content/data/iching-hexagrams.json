@@ -1,0 +1,325 @@
+{
+ "note": "Nomes e traduções de referência didática (sequência King Wen); variam entre traduções e escolas. Pinyin sem marcas de tom; as marcas serão acrescentadas nas páginas de cada hexagrama após conferência em fonte. O nome do hexagrama 58 foi corrigido em relação à especificação original, que repetia 'O Abismal' (hexagrama 29): Dui é 'O Sereno', o lago.",
+ "hexagrams": [
+  {
+   "n": 1,
+   "pinyin": "Qian",
+   "pt": "O Criativo"
+  },
+  {
+   "n": 2,
+   "pinyin": "Kun",
+   "pt": "O Receptivo"
+  },
+  {
+   "n": 3,
+   "pinyin": "Zhun",
+   "pt": "Dificuldade Inicial"
+  },
+  {
+   "n": 4,
+   "pinyin": "Meng",
+   "pt": "A Insensatez Juvenil"
+  },
+  {
+   "n": 5,
+   "pinyin": "Xu",
+   "pt": "A Espera"
+  },
+  {
+   "n": 6,
+   "pinyin": "Song",
+   "pt": "O Conflito"
+  },
+  {
+   "n": 7,
+   "pinyin": "Shi",
+   "pt": "O Exército"
+  },
+  {
+   "n": 8,
+   "pinyin": "Bi",
+   "pt": "A União"
+  },
+  {
+   "n": 9,
+   "pinyin": "Xiao Chu",
+   "pt": "O Poder de Domar do Pequeno"
+  },
+  {
+   "n": 10,
+   "pinyin": "Lu",
+   "pt": "A Conduta"
+  },
+  {
+   "n": 11,
+   "pinyin": "Tai",
+   "pt": "A Paz"
+  },
+  {
+   "n": 12,
+   "pinyin": "Pi",
+   "pt": "A Estagnação"
+  },
+  {
+   "n": 13,
+   "pinyin": "Tong Ren",
+   "pt": "Comunidade com os Homens"
+  },
+  {
+   "n": 14,
+   "pinyin": "Da You",
+   "pt": "Grandes Posses"
+  },
+  {
+   "n": 15,
+   "pinyin": "Qian",
+   "pt": "Modéstia"
+  },
+  {
+   "n": 16,
+   "pinyin": "Yu",
+   "pt": "Entusiasmo"
+  },
+  {
+   "n": 17,
+   "pinyin": "Sui",
+   "pt": "Seguir"
+  },
+  {
+   "n": 18,
+   "pinyin": "Gu",
+   "pt": "Trabalho sobre o Corrompido"
+  },
+  {
+   "n": 19,
+   "pinyin": "Lin",
+   "pt": "Aproximação"
+  },
+  {
+   "n": 20,
+   "pinyin": "Guan",
+   "pt": "Contemplação"
+  },
+  {
+   "n": 21,
+   "pinyin": "Shi He",
+   "pt": "Morder e Unir"
+  },
+  {
+   "n": 22,
+   "pinyin": "Bi",
+   "pt": "Graça"
+  },
+  {
+   "n": 23,
+   "pinyin": "Bo",
+   "pt": "Desintegração"
+  },
+  {
+   "n": 24,
+   "pinyin": "Fu",
+   "pt": "Retorno"
+  },
+  {
+   "n": 25,
+   "pinyin": "Wu Wang",
+   "pt": "Inocência"
+  },
+  {
+   "n": 26,
+   "pinyin": "Da Chu",
+   "pt": "O Poder de Domar do Grande"
+  },
+  {
+   "n": 27,
+   "pinyin": "Yi",
+   "pt": "Nutrição"
+  },
+  {
+   "n": 28,
+   "pinyin": "Da Guo",
+   "pt": "Preponderância do Grande"
+  },
+  {
+   "n": 29,
+   "pinyin": "Kan",
+   "pt": "O Abismal"
+  },
+  {
+   "n": 30,
+   "pinyin": "Li",
+   "pt": "O Aderir"
+  },
+  {
+   "n": 31,
+   "pinyin": "Xian",
+   "pt": "Influência"
+  },
+  {
+   "n": 32,
+   "pinyin": "Heng",
+   "pt": "Duração"
+  },
+  {
+   "n": 33,
+   "pinyin": "Dun",
+   "pt": "Retirada"
+  },
+  {
+   "n": 34,
+   "pinyin": "Da Zhuang",
+   "pt": "O Poder do Grande"
+  },
+  {
+   "n": 35,
+   "pinyin": "Jin",
+   "pt": "Progresso"
+  },
+  {
+   "n": 36,
+   "pinyin": "Ming Yi",
+   "pt": "Obscurecimento da Luz"
+  },
+  {
+   "n": 37,
+   "pinyin": "Jia Ren",
+   "pt": "A Família"
+  },
+  {
+   "n": 38,
+   "pinyin": "Kui",
+   "pt": "Oposição"
+  },
+  {
+   "n": 39,
+   "pinyin": "Jian",
+   "pt": "Obstáculo"
+  },
+  {
+   "n": 40,
+   "pinyin": "Xie",
+   "pt": "Libertação"
+  },
+  {
+   "n": 41,
+   "pinyin": "Sun",
+   "pt": "Diminuição"
+  },
+  {
+   "n": 42,
+   "pinyin": "Yi",
+   "pt": "Aumento"
+  },
+  {
+   "n": 43,
+   "pinyin": "Guai",
+   "pt": "Irromper"
+  },
+  {
+   "n": 44,
+   "pinyin": "Gou",
+   "pt": "Encontro"
+  },
+  {
+   "n": 45,
+   "pinyin": "Cui",
+   "pt": "Reunião"
+  },
+  {
+   "n": 46,
+   "pinyin": "Sheng",
+   "pt": "Ascensão"
+  },
+  {
+   "n": 47,
+   "pinyin": "Kun",
+   "pt": "Opressão"
+  },
+  {
+   "n": 48,
+   "pinyin": "Jing",
+   "pt": "O Poço"
+  },
+  {
+   "n": 49,
+   "pinyin": "Ge",
+   "pt": "Revolução"
+  },
+  {
+   "n": 50,
+   "pinyin": "Ding",
+   "pt": "O Caldeirão"
+  },
+  {
+   "n": 51,
+   "pinyin": "Zhen",
+   "pt": "O Incitar"
+  },
+  {
+   "n": 52,
+   "pinyin": "Gen",
+   "pt": "Quietude"
+  },
+  {
+   "n": 53,
+   "pinyin": "Jian",
+   "pt": "Desenvolvimento Gradual"
+  },
+  {
+   "n": 54,
+   "pinyin": "Gui Mei",
+   "pt": "A Jovem que se Casa"
+  },
+  {
+   "n": 55,
+   "pinyin": "Feng",
+   "pt": "Abundância"
+  },
+  {
+   "n": 56,
+   "pinyin": "Lu",
+   "pt": "O Viajante"
+  },
+  {
+   "n": 57,
+   "pinyin": "Xun",
+   "pt": "O Suave"
+  },
+  {
+   "n": 58,
+   "pinyin": "Dui",
+   "pt": "O Sereno (Lago)"
+  },
+  {
+   "n": 59,
+   "pinyin": "Huan",
+   "pt": "Dispersão"
+  },
+  {
+   "n": 60,
+   "pinyin": "Jie",
+   "pt": "Limitação"
+  },
+  {
+   "n": 61,
+   "pinyin": "Zhong Fu",
+   "pt": "Verdade Interior"
+  },
+  {
+   "n": 62,
+   "pinyin": "Xiao Guo",
+   "pt": "Preponderância do Pequeno"
+  },
+  {
+   "n": 63,
+   "pinyin": "Ji Ji",
+   "pt": "Depois da Conclusão"
+  },
+  {
+   "n": 64,
+   "pinyin": "Wei Ji",
+   "pt": "Antes da Conclusão"
+  }
+ ]
+}
