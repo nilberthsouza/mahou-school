@@ -69,3 +69,11 @@
 - Verificação no navegador: renderização com o mesmo código da UI (8/7/7 fichas, exercícios por aula conforme o arquivo), sem erros de console. O fluxo completo de estudo (concluir aula, desbloqueio) será testado na ativação.
 - Cuidados: exercícios de leitura (Enamorados, Justiça, Diabo) reforçam que a carta não prevê, não diagnostica e não substitui profissional.
 - A conferir em fonte impressa: Temperança XIIII em baralhos antigos; Thoth: Ajuste, Luxúria, Arte, Éon, Universo; Crowley liga O Diabo a Pan.
+
+## 2026-12-24 (9) — Cap. 4, 40 questões da prova teórica
+- TDD: `tests/ch04-questions.test.mjs` (6 testes) antes do banco; 63 testes passando.
+- `content/questions/tarot-chapter-04.json`: 40 questões (5 alternativas, explicação em todas), ids t04-01..40. Distribuição: 8 sobre fundamentos (aula 1), 11 sobre cartas 0–VII, 11 sobre VIII–XIV e 10 sobre XV–XXI; os 22 Maiores aparecem ao menos uma vez (teste). Posição da correta: 8/8/8/7/9 (limite do teste: 40%).
+- Conteúdo: iconografia RWS, numeração por sistema, nomes de Marselha e Thoth, atribuições da Golden Dawn (marcadas como doutrina) e 4 questões de postura responsável (Morte/luto, Justiça/contrato, Diabo/relacionamento, Lua/ansiedade). Nenhuma correta usa "sempre/nunca/garante" (teste).
+- Não ligado ao capítulo (ver decisão da entrada 8). O motor de prova (embaralhamento por tentativa) já existe e é o mesmo dos Caps. 1–3.
+- Risco registrado: as questões dependem das mesmas atribuições que as fichas (a conferir em fonte impressa antes de publicar; ver entradas 4–8). Corrigir ficha e questão juntas se algum item mudar.
+- Próximo: prática de classificação do Cap. 4 (22 cartas ↔ atributo), depois ligar tudo em `tarot.json`, rodar o fluxo completo no navegador e marcar `ready`.
