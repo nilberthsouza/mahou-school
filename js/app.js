@@ -12,6 +12,9 @@ import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
 import { gradeLab } from './core/iching-lab.js';
 import { renderLabForm, renderLabResult } from './ui/labview.js';
+import { filterHexagramList, buildHexagram, comparisonSet } from './core/iching-tools.js';
+import { saveDiaryEntry, deleteDiaryEntry, diaryList, DIARY_ISSUE_TEXT } from './core/diary.js';
+import { renderBuilder, renderComparison, renderDiaryForm, renderDiaryList } from './ui/toolsview.js';
 import { renderHexagramSheet, filterHexagrams } from './ui/hexagramsheet.js';
 
 // ---------- dados e estado ----------
@@ -81,7 +84,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -293,19 +296,81 @@ async function viewTrigram(id) {
 }
 
 async function viewHexagrams() {
-  const { list, sheets } = await hexagramData();
+  const { list, sheets, trigrams } = await hexagramData();
   const done = list.filter(h => sheets[h.n]).length;
   crumbs([['Hexagramas do I Ching']]);
+  const triOpts = Object.values(trigrams).sort((x, y) => x.order - y.order).map(t => `<option value="${esc(t.id)}">${esc(t.symbol)} ${esc(t.pt)}</option>`).join('');
   show(`<h1>Hexagramas do I Ching</h1><p class="lead">Os 64 hexagramas na sequência King Wen: ${done} de 64 com ficha. Cada ficha tem estrutura, julgamento, imagem, interpretações, relações e um exercício.</p>
-   <label for="hq" class="meta">Buscar por número, nome, pinyin ou caractere (ex.: 11, Paz, Tai, 泰)</label><br><input id="hq" type="search" autocomplete="off" style="margin:.4rem 0 1rem;max-width:22rem;width:100%">
-   <div class="tcards" id="hgrid"></div><p class="meta" id="hnone" hidden>Nenhum hexagrama encontrado.</p>`);
+   <div class="filters"><label for="hq" class="meta">Número, nome, pinyin ou caractere (ex.: 11, Paz, Tai, 泰)</label><input id="hq" type="search" autocomplete="off">
+   <label for="hu" class="meta">Trigrama superior</label><select id="hu"><option value="">Todos</option>${triOpts}</select>
+   <label for="hl" class="meta">Trigrama inferior</label><select id="hl"><option value="">Todos</option>${triOpts}</select>
+   <label for="ht" class="meta">Tema (ex.: espera, conflito, união)</label><input id="ht" type="search" autocomplete="off"></div>
+   <p class="meta" id="hcount" aria-live="polite"></p><div class="tcards" id="hgrid"></div><p class="meta" id="hnone" hidden>Nenhum hexagrama encontrado.</p>`);
   const paint = () => {
-    const f = filterHexagrams(list, $('hq').value).filter(h => sheets[h.n]);
+    const f = filterHexagramList(list.filter(h => sheets[h.n]), { query: $('hq').value, upper: $('hu').value, lower: $('hl').value, theme: $('ht').value }, sheets);
     $('hgrid').innerHTML = f.map(h => `<a class="tcard" href="#/hexagram/${h.n}" style="text-decoration:none;color:inherit"><span class="n">${h.n}</span><span class="nm">${esc(h.hanzi)}</span><small>${esc(h.pt)}</small></a>`).join('');
-    $('hnone').hidden = f.length > 0;
+    $('hnone').hidden = f.length > 0; $('hcount').textContent = `${f.length} de ${done} hexagramas`;
   };
-  $('hq').oninput = paint; paint();
+  ['hq', 'hu', 'hl', 'ht'].forEach(id => { $(id).oninput = paint; $(id).onchange = paint; }); paint();
 }
+// Construtor de hexagramas (5.2)
+async function viewBuilder() {
+  const { catalog, trigrams } = await hexagramData(); const tri = trigrams;
+  crumbs([['Construtor de hexagramas']]);
+  const draw = () => {
+    const lines = [1, 2, 3, 4, 5, 6].map(p => { const r = document.querySelector(`input[name="bl-${p}"]:checked`); return r ? Number(r.value) : null; });
+    return lines.every(x => x !== null) ? buildHexagram(lines) : null;
+  };
+  const paint = () => {
+    const keep = [1, 2, 3, 4, 5, 6].map(p => { const r = document.querySelector(`input[name="bl-${p}"]:checked`); return r ? Number(r.value) : null; });
+    const b = keep.every(x => x !== null) ? buildHexagram(keep) : null;
+    show(`<h1>Construtor de hexagramas</h1><p class="lead">Monte um hexagrama escolhendo cada linha e veja número, nome, trigramas, estrutura e posição na sequência King Wen.</p>${renderBuilder(b, { catalog, trigrams: tri })}`);
+    if (!b) keep.forEach((v, i) => { if (v !== null) document.querySelector(`input[name="bl-${i + 1}"][value="${v}"]`).checked = true; });
+    document.querySelectorAll('#bf input').forEach(r => { r.onchange = paint; });
+  };
+  void draw; paint();
+}
+// Comparador de hexagramas (5.5)
+async function viewCompare(id) {
+  const { catalog, trigrams, list } = await hexagramData(); const tri = trigrams;
+  crumbs([['Comparador de hexagramas']]);
+  let n = Number(id) || 1; let chg = [];
+  const paint = () => {
+    const set = comparisonSet(n, chg);
+    show(`<h1>Comparador de hexagramas</h1><p class="lead">Compare um hexagrama com o resultante (se houver linhas mutáveis), o nuclear, o invertido e o complementar. As linhas que mudam aparecem destacadas.</p>
+     <div class="filters"><label for="cn" class="meta">Hexagrama original</label><select id="cn">${list.map(h => `<option value="${h.n}" ${h.n === n ? 'selected' : ''}>${h.n} — ${esc(h.pt)}</option>`).join('')}</select>
+     <fieldset class="meta"><legend>Linhas mutáveis (opcional)</legend>${[1, 2, 3, 4, 5, 6].map(p => `<label><input type="checkbox" data-ch="${p}" ${chg.includes(p) ? 'checked' : ''}> Linha ${p}</label>`).join(' ')}</fieldset></div>${renderComparison(set, n, { catalog, trigrams: tri })}`);
+    $('cn').onchange = () => { n = Number($('cn').value); paint(); };
+    document.querySelectorAll('[data-ch]').forEach(c => { c.onchange = () => { chg = [...document.querySelectorAll('[data-ch]')].filter(x => x.checked).map(x => Number(x.dataset.ch)); paint(); }; });
+  };
+  paint();
+}
+// Diário de consultas (5.6): dados só no navegador
+async function viewDiary() {
+  const { catalog } = await hexagramData(); crumbs([['Diário de consultas']]);
+  let editing = null;
+  const paint = () => {
+    show(`<h1>Diário de consultas</h1><p class="lead">Registre suas consultas e volte a elas depois. Os registros ficam apenas neste navegador (entram no backup em Configurações). Anote a interpretação antes do acontecimento e uma reflexão crítica depois: coincidência não é prova de previsão.</p>
+     ${renderDiaryForm(editing || { date: new Date().toISOString().slice(0, 10) }, { catalog })}<h2>Histórico</h2>${renderDiaryList(diaryList(S()), { catalog })}`);
+    $('df').onsubmit = ev => {
+      ev.preventDefault();
+      const vals = [1, 2, 3, 4, 5, 6].map(p => Number(document.querySelector(`[name="dv-${p}"]`).value) || null);
+      const entry = { id: $('df').dataset.id || undefined, date: $('d-date').value, question: $('d-question').value, method: $('d-method').value, values: vals, initial: $('d-initial').value, later: $('d-later').value, reflection: $('d-reflection').value };
+      let r; commit(st => { r = saveDiaryEntry(st, entry); });
+      if (!r.ok) { $('d-msg').textContent = 'Não foi possível salvar: ' + r.errors.map(e => DIARY_ERR[e]).join('; ') + '.'; return; }
+      editing = null; toast(r.warnings.length ? 'Consulta salva, com avisos.' : 'Consulta salva.'); paint();
+      if (r.warnings.length) $('d-msg').textContent = 'Avisos: ' + r.warnings.map(w => DIARY_ISSUE_TEXT[w]).join('; ') + '.';
+    };
+    main.onclick = async e => {
+      const ed = e.target.closest('[data-edit]'), del = e.target.closest('[data-del]'), can = e.target.closest('[data-cancel]');
+      if (ed) { editing = S().diary.find(x => x.id === ed.dataset.edit); paint(); $('df').scrollIntoView(); }
+      if (can) { e.preventDefault(); editing = null; paint(); }
+      if (del) { const ok = await confirmModal({ title: 'Excluir consulta?', body: '<p>O registro será apagado deste navegador e não poderá ser recuperado, a menos que exista um backup.</p>', confirmLabel: 'Excluir' }); if (ok) { commit(st => { deleteDiaryEntry(st, del.dataset.del); }); paint(); } }
+    };
+  };
+  paint();
+}
+const DIARY_ERR = { 'missing-date': 'informe a data', 'missing-question': 'escreva a pergunta', 'invalid-method': 'escolha o método', 'invalid-values': 'informe os seis valores (6 a 9)' };
 async function viewHexagram(id) {
   const d = await hexagramData(); const n = Number(id);
   const h = d.catalog[n]; const s = d.sheets[n];
@@ -553,7 +618,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

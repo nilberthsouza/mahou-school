@@ -32,3 +32,36 @@ export function diaryIssues(entry) {
   if ([e.initial, e.later, e.reflection].some(t => typeof t === 'string' && CLAIM.test(t))) out.push('prediction-claim');
   return out;
 }
+
+// ---- Diário persistente (ferramenta do I Ching) ----
+export const DIARY_BLOCKING = ['missing-date', 'missing-question', 'invalid-method', 'invalid-values'];
+const FIELDS = ['date', 'question', 'method', 'values', 'initial', 'later', 'reflection'];
+
+// Salva (ou edita, se houver id) uma entrada em state.diary. Falhas estruturais impedem o registro;
+// as demais (interpretação inicial, reflexão, alegação de previsão) viram avisos.
+export function saveDiaryEntry(state, entry, { now = Date.now } = {}) {
+  const issues = diaryIssues(entry);
+  const errors = issues.filter(i => DIARY_BLOCKING.includes(i));
+  const warnings = issues.filter(i => !DIARY_BLOCKING.includes(i));
+  if (errors.length) return { ok: false, errors, warnings };
+  if (!Array.isArray(state.diary)) state.diary = [];
+  const data = {};
+  for (const k of FIELDS) data[k] = k === 'values' ? [...entry.values] : typeof entry[k] === 'string' ? entry[k].trim() : (entry[k] ?? '');
+  const t = now();
+  const existing = entry.id ? state.diary.find(e => e.id === entry.id) : null;
+  if (existing) { Object.assign(existing, data, { updatedAt: t }); return { ok: true, id: existing.id, errors: [], warnings }; }
+  const id = `d${t.toString(36)}${Math.random().toString(36).slice(2, 7)}`;
+  state.diary.push({ id, ...data, createdAt: t, updatedAt: t });
+  return { ok: true, id, errors: [], warnings };
+}
+
+export function deleteDiaryEntry(state, id) {
+  if (!Array.isArray(state.diary)) return false;
+  const i = state.diary.findIndex(e => e.id === id);
+  if (i < 0) return false;
+  state.diary.splice(i, 1);
+  return true;
+}
+
+// Mais recente primeiro (data da consulta; empate pela criação).
+export const diaryList = state => (Array.isArray(state.diary) ? state.diary : []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.createdAt || 0) - (a.createdAt || 0));

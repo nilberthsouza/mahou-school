@@ -249,3 +249,14 @@
 - Pendência de conteúdo (a conferir em fonte impressa): Efeito Forer (1948) e termo de Merton para profecia autorrealizável, números de emergência, e fatos herdados dos capítulos anteriores (escolas, Wang Bi, Cheng Yi e Zhu Xi, Shao Yong).
 - Verificado no navegador: 6 aulas com 24 exercícios, teórica 100%, laboratório 100% com cliques reais, curso 14 de 14 concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: ferramentas do I Ching (comparador, diário persistente), prints no README, Geomancia.
+
+## 2026-12-25 (27) — Ferramentas próprias do I Ching (spec 5.1 a 5.6)
+- TDD: `tests/iching-tools.test.mjs` (6) antes do código; 270 testes passando.
+- 5.1 Enciclopédia: `/hexagramas` ganhou filtros por trigrama superior, trigrama inferior e tema, além de número ou nome (`filterHexagramList`). Decisão: a "categoria temática" usa o campo `theme` de cada ficha (texto livre, busca por palavra); não criei uma taxonomia fixa de categorias para não classificar os 64 hexagramas de memória.
+- 5.2 Construtor (`#/builder`): seis linhas escolhidas à mão; mostra número, nome, trigramas, estrutura, valor binário, posição King Wen (e par) e Fu Xi (`buildHexagram`).
+- 5.3 e 5.4: já existiam no Simulador de consulta (moedas e varetas pelo procedimento de contagem, sem sorteio direto de linhas).
+- 5.5 Comparador (`#/compare/N`): original contra resultante (se houver linhas mutáveis), nuclear, invertido e complementar, com linhas e trigramas que mudam destacados (`compareHexagrams`, `comparisonSet`).
+- 5.6 Diário (`#/diary`): salvar, editar e excluir consultas em `state.diary` (LocalStorage, entra na exportação de backup); campos de data, pergunta, método, resultado, interpretação, observações posteriores e reflexão. Só falhas estruturais (data, pergunta, método, valores) impedem salvar; os demais problemas de `diaryIssues` viram avisos. Estados antigos sem `diary` continuam válidos (sem mudar `schemaVersion`).
+- Decisão fora do escopo: o diário não tem busca nem exportação própria (só o backup geral) e não importa consultas do simulador com um clique.
+- Verificado no navegador: filtros, construtor (hexagrama 11), comparador (11 com linhas 2 e 5), diário (salvar, validar, recarregar, editar, excluir), 375 px sem rolagem horizontal. Um erro de console inicial (`trigrams.map`) veio de um dado já indexado por id e foi corrigido antes da verificação final.
+- Próximo: prints do I Ching para o README, Geomancia.

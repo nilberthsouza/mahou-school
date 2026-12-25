@@ -47,7 +47,7 @@ Legenda: **MVP** · **Pós-MVP** · **Futuro**. Estado: ☐ pendente · ◐ parc
 | Item | Fase |
 |---|---|
 | Trilhas I–V cadastradas (disciplinas "Em breve") | MVP |
-| I Ching (motor pronto; Cap. 1–14 de 14 disponíveis (curso completo, com Laboratório de Consulta e Interpretação como prova prática final); simulador de consulta (moedas e varetas); páginas dos 8 trigramas e dos 64 hexagramas; conteúdo em andamento) | Pós-MVP |
+| I Ching (motor pronto; Cap. 1–14 de 14 disponíveis (curso completo, com Laboratório de Consulta e Interpretação como prova prática final); enciclopédia com filtros (número, nome, trigramas, tema), construtor e comparador de hexagramas e diário de consultas salvo no navegador; simulador de consulta (moedas e varetas); páginas dos 8 trigramas e dos 64 hexagramas; conteúdo em andamento) | Pós-MVP |
 | Geomancia, Runas… (conteúdo completo, uma a uma) | Pós-MVP |
 | Hermetismo, Cabala, Alquimia | Pós-MVP |
 | Magia cerimonial, sistemas contemporâneos, história | Futuro |
