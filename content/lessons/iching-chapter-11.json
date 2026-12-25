@@ -1,0 +1,984 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir leitura do nome, do julgamento, da imagem e das linhas.",
+      "Reconhecer o papel dos comentários na leitura.",
+      "Aplicar a leitura textual a uma consulta."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretação textual"
+    },
+    {
+     "type": "p",
+     "text": "A leitura textual começa pelo nome do hexagrama, passa pelo julgamento (o texto breve que o resume), pela imagem (o texto que relaciona os dois trigramas) e pelas linhas. Os comentários das Dez Asas e dos comentaristas posteriores ajudam a situar cada texto. Este curso não reproduz os textos: ensina a estrutura da leitura e usa paráfrases curtas, rotuladas."
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Devo aceitar a proposta de trabalho?",
+       "values": [
+        8,
+        8,
+        9,
+        7,
+        8,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada hexagrama tem um nome, um julgamento, uma imagem e seis textos de linha. A estrutura do texto é uma informação verificável em qualquer edição impressa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê o julgamento como o texto que resume a situação, e a imagem como o comentário sobre os dois trigramas. As traduções do nome e do texto variam bastante entre edições."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem o nome como um tema, não como uma ordem. Ler 'Espera' como 'espere' é uma interpretação possível, e não a única."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Na primeira leitura, leia o nome, o julgamento e a imagem em voz alta e escreva uma frase com suas palavras. Só depois leia as linhas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que um único texto do I Ching traz a resposta definitiva a uma pergunta é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a parte do texto à função:",
+     "pairs": [
+      [
+       "Nome",
+       "tema do hexagrama"
+      ],
+      [
+       "Julgamento",
+       "texto que resume a situação"
+      ],
+      [
+       "Imagem",
+       "comentário sobre os dois trigramas"
+      ],
+      [
+       "Linhas",
+       "seis textos, um por posição"
+      ]
+     ],
+     "e": "Cada parte tem uma função."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por onde começa a leitura textual?",
+     "o": [
+      "Pelo nome, seguido do julgamento e da imagem",
+      "Pelas linhas mutáveis apenas",
+      "Pelo hexagrama resultante",
+      "Pelo nuclear",
+      "Pela previsão"
+     ],
+     "a": 0,
+     "e": "As linhas vêm depois."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como o curso trata a tradução de um nome como 'Espera'?",
+     "o": [
+      "Como o único sentido possível",
+      "Como uma tradução que varia entre edições",
+      "Como uma ordem",
+      "Como um dado do motor",
+      "Como invenção moderna"
+     ],
+     "a": 1,
+     "e": "Traduções variam."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura textual:",
+     "items": [
+      "Ler o nome",
+      "Ler o julgamento",
+      "Ler a imagem",
+      "Ler as linhas mutáveis"
+     ],
+     "e": "Do geral ao específico."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler o hexagrama pelos trigramas superior e inferior.",
+      "Considerar posições, relações entre linhas e linhas mutáveis.",
+      "Combinar leitura estrutural e textual."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretação estrutural"
+    },
+    {
+     "type": "p",
+     "text": "A leitura estrutural olha para o trigrama superior e o inferior (imagens, atributos e elementos), para as posições das linhas e para as relações entre elas (correspondência 1-4, 2-5, 3-6, posições centrais), e para as linhas mutáveis e o resultante. O nuclear é um aspecto adicional."
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Como lidar com o conflito na equipe?",
+       "values": [
+        6,
+        7,
+        8,
+        7,
+        9,
+        7
+       ]
+      },
+      {
+       "question": "Como cuidar de uma amizade que esfriou?",
+       "values": [
+        7,
+        6,
+        8,
+        9,
+        7,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Todos os dados estruturais de uma consulta (original, nuclear, resultante, trigramas e relação entre elementos) são calculados. Dois leitores devem chegar aos mesmos números, mesmo que interpretem de modos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A leitura pelos trigramas e pelas posições é antiga e aparece nos comentários. A ênfase relativa entre estrutura e texto varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores usam o trigrama inferior como 'ponto de partida' e o superior como 'contexto', mas há outras convenções. É uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva a estrutura em uma linha: 'superior X sobre inferior Y; nuclear Z; linhas mutáveis tais; resultante W'. Só depois interprete."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a estrutura 'determina' o resultado de uma situação real é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o elemento estrutural à pergunta:",
+     "pairs": [
+      [
+       "Trigrama inferior",
+       "qual é o ponto de partida?"
+      ],
+      [
+       "Trigrama superior",
+       "qual é o contexto?"
+      ],
+      [
+       "Linhas mutáveis",
+       "o que está em movimento?"
+      ],
+      [
+       "Resultante",
+       "para onde aponta a mudança?"
+      ]
+     ],
+     "e": "Convenções simbólicas, que variam."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Na consulta 6, 7, 8, 7, 9, 7, qual é o hexagrama original?",
+     "o": [
+      "O Aderir",
+      "O Suave",
+      "O Conflito",
+      "A Família",
+      "O Viajante"
+     ],
+     "a": 2,
+     "e": "É o 6."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Na consulta 7, 6, 8, 9, 7, 6, qual é o hexagrama resultante?",
+     "o": [
+      "Limitação",
+      "O Caldeirão",
+      "O Aderir",
+      "Verdade Interior",
+      "O Abismal"
+     ],
+     "a": 3,
+     "e": "É o 61."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura estrutural:",
+     "items": [
+      "Identificar o original",
+      "Identificar os trigramas",
+      "Identificar as linhas mutáveis",
+      "Identificar o resultante"
+     ],
+     "e": "Do original ao resultante."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Relacionar o contexto da pergunta ao tipo de leitura.",
+      "Formular perguntas abertas em diferentes áreas da vida.",
+      "Reconhecer os limites da consulta em temas sensíveis."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretação contextual"
+    },
+    {
+     "type": "p",
+     "text": "A pergunta e o contexto orientam a leitura. A mesma figura pode ser lida com ênfases diferentes em perguntas pessoais, relacionamentos, trabalho, estudos, decisões, conflitos e desenvolvimento pessoal. Perguntas abertas (como, o que, que aspecto) costumam dar leituras mais úteis que perguntas de sim ou não."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Contexto",
+      "Pergunta aberta de exemplo",
+      "Aspecto a destacar"
+     ],
+     "rows": [
+      [
+       "Pergunta pessoal",
+       "Que atitude me ajuda agora?",
+       "imagem e posição das linhas"
+      ],
+      [
+       "Relacionamentos",
+       "Como cuidar desta relação?",
+       "relação entre os trigramas"
+      ],
+      [
+       "Trabalho",
+       "Como conduzir este projeto?",
+       "linhas mutáveis e resultante"
+      ],
+      [
+       "Estudos",
+       "Como organizar meu estudo?",
+       "imagem e nuclear"
+      ],
+      [
+       "Decisões",
+       "Que aspectos considerar nesta escolha?",
+       "original e resultante"
+      ],
+      [
+       "Conflitos",
+       "Como compreender esta tensão?",
+       "correspondência entre linhas"
+      ],
+      [
+       "Desenvolvimento pessoal",
+       "Que processo estou atravessando?",
+       "transformação"
+      ]
+     ]
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Como decidir entre dois cursos?",
+       "values": [
+        9,
+        7,
+        8,
+        7,
+        8,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O curso é educativo: uma consulta não substitui orientação médica, jurídica, financeira ou psicológica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição valoriza a sinceridade e a clareza da pergunta. A forma exata de formular varia entre escolas e autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem a consulta como um espelho para refletir sobre a situação, e não como um oráculo que decide. É uma postura de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Reformule uma pergunta de sim ou não como uma pergunta aberta antes de consultar, e anote a data e o contexto."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que o I Ching dá conselho médico, jurídico ou financeiro confiável é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o contexto ao aspecto a destacar:",
+     "pairs": [
+      [
+       "Relacionamentos",
+       "relação entre os trigramas"
+      ],
+      [
+       "Trabalho",
+       "linhas mutáveis e resultante"
+      ],
+      [
+       "Estudos",
+       "imagem e nuclear"
+      ],
+      [
+       "Decisões",
+       "original e resultante"
+      ]
+     ],
+     "e": "Exemplos de ênfase, que variam."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tipo de pergunta costuma dar leituras mais úteis?",
+     "o": [
+      "Perguntas de sim ou não",
+      "Perguntas repetidas",
+      "Perguntas sobre o futuro certo",
+      "Perguntas sem contexto",
+      "Perguntas abertas"
+     ],
+     "a": 4,
+     "e": "Abertas estimulam reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma consulta pode substituir orientação médica ou jurídica?",
+     "o": [
+      "Não, o curso é educativo e simbólico",
+      "Sim, se o hexagrama for favorável",
+      "Sim, se houver linhas mutáveis",
+      "Sim, em decisões financeiras",
+      "Sim, se repetida três vezes"
+     ],
+     "a": 0,
+     "e": "Não substitui profissionais."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o preparo de uma consulta:",
+     "items": [
+      "Refletir sobre o contexto",
+      "Formular uma pergunta aberta",
+      "Anotar data e contexto",
+      "Realizar o lançamento"
+     ],
+     "e": "Da reflexão ao lançamento."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Seguir os sete passos para construir uma resposta.",
+      "Elaborar uma síntese que une estrutura e texto.",
+      "Apresentar orientações possíveis sem prometer resultados."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Construção de respostas"
+    },
+    {
+     "type": "p",
+     "text": "Uma resposta organizada segue sete passos: identificar o problema; identificar a situação representada; interpretar os símbolos; relacionar as linhas; identificar as transformações; elaborar uma síntese; e apresentar possíveis orientações. As orientações são hipóteses de reflexão, e não instruções."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Pergunta-guia"
+     ],
+     "rows": [
+      [
+       "1. Problema",
+       "o que estou perguntando?"
+      ],
+      [
+       "2. Situação",
+       "que situação o hexagrama original representa?"
+      ],
+      [
+       "3. Símbolos",
+       "o que dizem nome, imagem e trigramas?"
+      ],
+      [
+       "4. Linhas",
+       "quais linhas são mutáveis e o que dizem?"
+      ],
+      [
+       "5. Transformação",
+       "para onde aponta o resultante?"
+      ],
+      [
+       "6. Síntese",
+       "qual é a ideia central, em poucas frases?"
+      ],
+      [
+       "7. Orientações",
+       "que reflexões ou ações posso considerar?"
+      ]
+     ]
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Que passo dar no meu desenvolvimento pessoal?",
+       "values": [
+        6,
+        6,
+        8,
+        9,
+        9,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os passos 2, 4 e 5 podem ser calculados (original, linhas, resultante). Os passos 3, 6 e 7 dependem de leitura e variam entre pessoas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição da consulta valoriza ler o conjunto (original, linhas e resultante), e não um só elemento. A ordem e o peso de cada parte variam entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese costuma ter a forma 'de uma situação A, na direção B, com o cuidado C'. É uma estrutura de redação, e não do texto antigo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva a resposta em até dez linhas, uma para cada passo, e termine com uma pergunta para reflexão em vez de uma ordem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a síntese de uma consulta prevê o que acontecerá é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo à ação:",
+     "pairs": [
+      [
+       "1",
+       "identificar o problema"
+      ],
+      [
+       "3",
+       "interpretar os símbolos"
+      ],
+      [
+       "6",
+       "elaborar a síntese"
+      ],
+      [
+       "7",
+       "apresentar orientações possíveis"
+      ]
+     ],
+     "e": "São sete passos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como devem ser apresentadas as orientações?",
+     "o": [
+      "Como ordens",
+      "Como hipóteses de reflexão",
+      "Como previsões",
+      "Como garantias",
+      "Como regras do texto"
+     ],
+     "a": 1,
+     "e": "Orientações não são instruções."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais passos podem ser calculados?",
+     "o": [
+      "Síntese e orientações",
+      "Símbolos e síntese",
+      "Original, linhas mutáveis e resultante",
+      "Somente a síntese",
+      "Orientações"
+     ],
+     "a": 2,
+     "e": "O restante é leitura."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os sete passos:",
+     "items": [
+      "Identificar o problema",
+      "Identificar a situação representada",
+      "Interpretar os símbolos",
+      "Relacionar as linhas",
+      "Identificar as transformações",
+      "Elaborar uma síntese",
+      "Apresentar possíveis orientações"
+     ],
+     "e": "Do problema às orientações."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os seis erros comuns de interpretação.",
+      "Corrigir cada erro com uma prática melhor.",
+      "Evitar tratar previsões como certezas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Erros comuns"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Erro",
+      "Como evitar"
+     ],
+     "rows": [
+      [
+       "Interpretação literal excessiva",
+       "ler as imagens como símbolos, e não como eventos exatos"
+      ],
+      [
+       "Ignorar o contexto",
+       "relacionar a leitura à pergunta e à situação"
+      ],
+      [
+       "Consultar repetidamente a mesma pergunta",
+       "aceitar a leitura inicial e refletir sobre ela antes de nova consulta"
+      ],
+      [
+       "Confundir hexagrama original e resultante",
+       "separar a situação atual (original) da tendência (resultante)"
+      ],
+      [
+       "Interpretar linhas isoladamente",
+       "relacionar as linhas entre si e ao hexagrama"
+      ],
+      [
+       "Tratar previsões como certezas",
+       "tratar a leitura como hipótese de reflexão"
+      ]
+     ]
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Como organizar meus estudos neste semestre?",
+       "values": [
+        7,
+        8,
+        8,
+        7,
+        7,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Nenhum dos seis erros é um problema de cálculo: todos são erros de leitura. Por isso, o motor do curso não os detecta."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Diversos comentaristas desaconselham perguntar de novo a mesma questão em busca de outra resposta. A formulação e a fonte variam, e devem ser conferidas em edição impressa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem a insistência em repetir a pergunta como sinal de que a resposta não foi aceita, e por isso valem a pausa e a reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Mantenha um registro: pergunta, data, valores, leitura e, depois de um tempo, uma nota sobre o que fez sentido. Evite refazer a consulta no mesmo dia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que repetir a consulta 'corrige' uma resposta desfavorável ou que a leitura é certeza é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o erro à correção:",
+     "pairs": [
+      [
+       "Literalismo",
+       "ler como símbolo"
+      ],
+      [
+       "Ignorar contexto",
+       "ligar à pergunta"
+      ],
+      [
+       "Repetir a pergunta",
+       "refletir antes de nova consulta"
+      ],
+      [
+       "Confundir original e resultante",
+       "separar situação e tendência"
+      ]
+     ],
+     "e": "Cada erro tem uma correção."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é interpretar linhas isoladamente?",
+     "o": [
+      "Ler só o nome",
+      "Ler só o resultante",
+      "Ler só o nuclear",
+      "Ler cada linha sem relacioná-la às outras e ao hexagrama",
+      "Ler com um comentário"
+     ],
+     "a": 3,
+     "e": "As linhas formam um conjunto."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que representa o hexagrama original em uma consulta?",
+     "o": [
+      "A situação atual",
+      "A tendência futura",
+      "Uma ordem",
+      "O nuclear",
+      "O hexagrama complementar"
+     ],
+     "a": 0,
+     "e": "O resultante indica a tendência."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene uma boa prática de registro:",
+     "items": [
+      "Anotar a pergunta e a data",
+      "Anotar os valores",
+      "Escrever a leitura",
+      "Voltar depois para avaliar o que fez sentido"
+     ],
+     "e": "Da pergunta à avaliação posterior."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Interpretar consultas completas de modo textual e estrutural.",
+      "Escrever uma síntese e orientações para cada consulta.",
+      "Verificar o cálculo antes de interpretar."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consultas completas"
+    },
+    {
+     "type": "p",
+     "text": "Em cada consulta, calcule primeiro: original, nuclear, linhas mutáveis, resultante e convenção de leitura. Depois, siga os sete passos e escreva uma síntese curta, indicando a convenção usada e a fonte dos textos."
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Devo aceitar a proposta de trabalho?",
+       "values": [
+        8,
+        8,
+        9,
+        7,
+        8,
+        8
+       ]
+      },
+      {
+       "question": "Como lidar com o conflito na equipe?",
+       "values": [
+        6,
+        7,
+        8,
+        7,
+        9,
+        7
+       ]
+      },
+      {
+       "question": "Como cuidar de uma amizade que esfriou?",
+       "values": [
+        7,
+        6,
+        8,
+        9,
+        7,
+        6
+       ]
+      },
+      {
+       "question": "Que passo dar no meu desenvolvimento pessoal?",
+       "values": [
+        6,
+        6,
+        8,
+        9,
+        9,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O cálculo de cada consulta aqui é feito pelo motor do curso, e as páginas de hexagramas permitem conferir cada passo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Escolas diferentes chegarão a ênfases diferentes para a mesma consulta, e isso é esperado. O que se exige é coerência com a convenção declarada."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma boa interpretação cita a estrutura, o texto escolhido e a imagem, declara os limites e termina com uma reflexão, e não com uma sentença."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha duas consultas e escreva as sínteses em sete passos. Compare com uma colega ou um colega e anote as diferenças de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma interpretação é a única correta e as outras erradas é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o cálculo ao resultado da consulta 8, 8, 9, 7, 8, 8:",
+     "pairs": [
+      [
+       "Original",
+       "Preponderância do Pequeno"
+      ],
+      [
+       "Linhas mutáveis",
+       "linha 3"
+      ],
+      [
+       "Resultante",
+       "Entusiasmo"
+      ],
+      [
+       "Convenção",
+       "O texto da linha mutável, no hexagrama original"
+      ]
+     ],
+     "e": "Cálculo do motor."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que exige uma boa interpretação?",
+     "o": [
+      "Uma única leitura aceita por todas as escolas",
+      "Coerência com a convenção declarada",
+      "Uma previsão exata",
+      "Ocultar o cálculo",
+      "Repetir a consulta"
+     ],
+     "a": 1,
+     "e": "Escolas diferentes divergem."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como terminar uma resposta?",
+     "o": [
+      "Com uma ordem",
+      "Com uma garantia",
+      "Com uma reflexão e não com uma sentença",
+      "Com um prazo",
+      "Com o oposto do hexagrama"
+     ],
+     "a": 2,
+     "e": "A leitura é simbólica."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o trabalho em uma consulta completa:",
+     "items": [
+      "Calcular a estrutura",
+      "Ler os textos pela convenção",
+      "Escrever a síntese",
+      "Registrar convenção e fonte"
+     ],
+     "e": "Do cálculo ao registro."
+    }
+   ]
+  }
+ }
+}

@@ -232,3 +232,26 @@ export function hexagramElements(n) {
   const h = hexagram(n); const upper = TRIGRAM_ELEMENT[h.upper], lower = TRIGRAM_ELEMENT[h.lower];
   return { upper, lower, relation: wuxingRelation(upper, lower) };
 }
+
+// ---- Consulta completa (Cap. 11) ----
+export const ZHUXI_TEXT = {
+  'original-judgment': 'O julgamento do hexagrama original',
+  'one-line': 'O texto da linha mutável, no hexagrama original',
+  'two-lines': 'Os textos das duas linhas mutáveis, com a superior como principal',
+  'both-judgments': 'Os julgamentos do hexagrama original e do resultante',
+  'resulting-two-lines': 'Os textos das duas linhas fixas, no hexagrama resultante',
+  'resulting-line': 'O texto da única linha fixa, no hexagrama resultante',
+  'resulting-judgment': 'O julgamento do hexagrama resultante',
+};
+// values: seis valores 6–9, da linha 1 (embaixo) à linha 6 (em cima).
+export function analyzeConsultation(values) {
+  if (checkCastRecord(values).length) throw new Error('registro de consulta inválido');
+  const r = reading(values.map(lineFromSum));
+  const n = r.original.number;
+  const t = transformation(n, r.changingPositions);
+  return {
+    values: values.slice(), original: r.original, changingPositions: r.changingPositions, resulting: r.resulting,
+    trigramsChanged: t.trigramsChanged, nuclear: relations(n).nuclear, elements: hexagramElements(n), rule: zhuXiRule(r.changingPositions),
+    counts: { yang: values.filter(v => v === 7 || v === 9).length, yin: values.filter(v => v === 6 || v === 8).length, changing: r.changingPositions.length },
+  };
+}

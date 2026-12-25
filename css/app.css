@@ -156,3 +156,4 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .transform .ln.changing{outline:2px dashed var(--primary);outline-offset:2px}
 .relations{margin:1rem 0}.relations dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}.relations dd{margin:0}
 .table-wrap{overflow-x:auto}.sequence code{letter-spacing:.15em}
+.consultation{margin:1rem 0}.consultation .values{list-style:none;padding-left:0}

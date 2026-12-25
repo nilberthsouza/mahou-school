@@ -1,0 +1,776 @@
+{
+ "kind": "classify",
+ "title": "Prática: consultas completas",
+ "instructions": "Para cada consulta, calcule o hexagrama pedido (original, nuclear, resultante, convenção de leitura ou relação entre elementos).",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Uma consulta tem os valores 7, 7, 8, 7, 8, 8 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "Depois da Conclusão",
+    "Grandes Posses",
+    "Comunidade com os Homens",
+    "O Sereno (Lago)",
+    "Limitação"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     7,
+     7,
+     8,
+     7,
+     8,
+     8
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 63."
+  },
+  {
+   "id": "p02",
+   "q": "Uma consulta tem os valores 7, 8, 7, 8, 9, 7 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "O Poder do Grande",
+    "Graça",
+    "Obscurecimento da Luz",
+    "A União",
+    "Preponderância do Grande"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     7,
+     8,
+     7,
+     8,
+     9,
+     7
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 22."
+  },
+  {
+   "id": "p03",
+   "q": "Uma consulta tem os valores 9, 7, 8, 7, 7, 7 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "Retorno",
+    "Dispersão",
+    "A Conduta",
+    "Abundância",
+    "Retirada"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     9,
+     7,
+     8,
+     7,
+     7,
+     7
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 10."
+  },
+  {
+   "id": "p04",
+   "q": "Uma consulta tem os valores 8, 9, 8, 9, 9, 9 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "Obscurecimento da Luz",
+    "O Exército",
+    "Abundância",
+    "O Conflito",
+    "Influência"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     8,
+     9,
+     8,
+     9,
+     9,
+     9
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 6."
+  },
+  {
+   "id": "p05",
+   "q": "Uma consulta tem os valores 8, 8, 8, 8, 9, 6 (da linha 1 à 6). Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do original?",
+   "o": [
+    "O elemento do trigrama superior gera o do inferior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     8,
+     8,
+     8,
+     8,
+     9,
+     6
+    ],
+    "ask": "elements"
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p06",
+   "q": "Uma consulta tem os valores 8, 6, 7, 9, 9, 7 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "Retirada",
+    "Trabalho sobre o Corrompido",
+    "Abundância",
+    "O Receptivo",
+    "O Incitar"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     8,
+     6,
+     7,
+     9,
+     9,
+     7
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 33."
+  },
+  {
+   "id": "p07",
+   "q": "Uma consulta tem os valores 7, 6, 8, 8, 8, 7 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "O Poço",
+    "O Receptivo",
+    "Retirada",
+    "A União",
+    "Diminuição"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     7,
+     6,
+     8,
+     8,
+     8,
+     7
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 2."
+  },
+  {
+   "id": "p08",
+   "q": "Uma consulta tem os valores 8, 6, 8, 6, 6, 9 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "O Incitar",
+    "Graça",
+    "Opressão",
+    "Obscurecimento da Luz",
+    "Nutrição"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     8,
+     6,
+     8,
+     6,
+     6,
+     9
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 47."
+  },
+  {
+   "id": "p09",
+   "q": "Uma consulta tem os valores 9, 8, 7, 6, 6, 7 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "Antes da Conclusão",
+    "Inocência",
+    "Dispersão",
+    "Retirada",
+    "Entusiasmo"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     9,
+     8,
+     7,
+     6,
+     6,
+     7
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 33."
+  },
+  {
+   "id": "p10",
+   "q": "Uma consulta tem os valores 6, 9, 6, 8, 6, 7 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "Seguir",
+    "Comunidade com os Homens",
+    "Influência",
+    "A Jovem que se Casa",
+    "A Família"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     6,
+     9,
+     6,
+     8,
+     6,
+     7
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 37."
+  },
+  {
+   "id": "p11",
+   "q": "Uma consulta tem os valores 9, 7, 7, 7, 6, 7 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     9,
+     7,
+     7,
+     7,
+     6,
+     7
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p12",
+   "q": "Uma consulta tem os valores 9, 6, 7, 7, 8, 8 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "Preponderância do Pequeno",
+    "Duração",
+    "Obscurecimento da Luz",
+    "Progresso",
+    "Ascensão"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     9,
+     6,
+     7,
+     7,
+     8,
+     8
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 32."
+  },
+  {
+   "id": "p13",
+   "q": "Uma consulta tem os valores 6, 6, 7, 7, 9, 9 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama resultante"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     6,
+     6,
+     7,
+     7,
+     9,
+     9
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p14",
+   "q": "Uma consulta tem os valores 8, 7, 6, 9, 9, 8 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "Verdade Interior",
+    "Grandes Posses",
+    "Abundância",
+    "Opressão",
+    "Nutrição"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     8,
+     7,
+     6,
+     9,
+     9,
+     8
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 47."
+  },
+  {
+   "id": "p15",
+   "q": "Uma consulta tem os valores 8, 7, 9, 9, 7, 8 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "O Abismal",
+    "Dispersão",
+    "A Jovem que se Casa",
+    "Verdade Interior",
+    "O Criativo"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     8,
+     7,
+     9,
+     9,
+     7,
+     8
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 1."
+  },
+  {
+   "id": "p16",
+   "q": "Uma consulta tem os valores 9, 7, 9, 7, 7, 6 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     9,
+     7,
+     9,
+     7,
+     7,
+     6
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p17",
+   "q": "Uma consulta tem os valores 6, 9, 9, 7, 9, 9 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "Limitação",
+    "O Incitar",
+    "O Sereno (Lago)",
+    "Diminuição",
+    "Comunidade com os Homens"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     6,
+     9,
+     9,
+     7,
+     9,
+     9
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 51."
+  },
+  {
+   "id": "p18",
+   "q": "Uma consulta tem os valores 7, 7, 6, 8, 9, 6 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "O julgamento do hexagrama original"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     7,
+     7,
+     6,
+     8,
+     9,
+     6
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p19",
+   "q": "Uma consulta tem os valores 7, 9, 6, 6, 8, 9 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama resultante"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     7,
+     9,
+     6,
+     6,
+     8,
+     9
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p20",
+   "q": "Uma consulta tem os valores 9, 6, 7, 9, 8, 7 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "Progresso",
+    "Limitação",
+    "O Poder do Grande",
+    "Abundância",
+    "Trabalho sobre o Corrompido"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     9,
+     6,
+     7,
+     9,
+     8,
+     7
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 18."
+  },
+  {
+   "id": "p21",
+   "q": "Uma consulta tem os valores 9, 6, 7, 6, 9, 9 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "A Família",
+    "Dispersão",
+    "Retorno",
+    "Seguir",
+    "O Criativo"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     9,
+     6,
+     7,
+     6,
+     9,
+     9
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 37."
+  },
+  {
+   "id": "p22",
+   "q": "Uma consulta tem os valores 6, 7, 8, 8, 6, 8 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama original",
+    "O julgamento do hexagrama resultante",
+    "O texto da única linha fixa, no hexagrama resultante"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     6,
+     7,
+     8,
+     8,
+     6,
+     8
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p23",
+   "q": "Uma consulta tem os valores 7, 9, 6, 9, 9, 7 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "Aumento",
+    "Progresso",
+    "A Família",
+    "O Suave",
+    "Grandes Posses"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     7,
+     9,
+     6,
+     9,
+     9,
+     7
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 37."
+  },
+  {
+   "id": "p24",
+   "q": "Uma consulta tem os valores 6, 7, 9, 6, 8, 7 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "O Caldeirão",
+    "Antes da Conclusão",
+    "O Receptivo",
+    "A Jovem que se Casa",
+    "Reunião"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     6,
+     7,
+     9,
+     6,
+     8,
+     7
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 54."
+  },
+  {
+   "id": "p25",
+   "q": "Uma consulta tem os valores 8, 6, 9, 7, 8, 8 (da linha 1 à 6). Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     8,
+     6,
+     9,
+     7,
+     8,
+     8
+    ],
+    "ask": "rule"
+   },
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p26",
+   "q": "Uma consulta tem os valores 7, 8, 8, 8, 7, 9 (da linha 1 à 6). Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do original?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior gera o do superior"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     7,
+     8,
+     8,
+     8,
+     7,
+     9
+    ],
+    "ask": "elements"
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p27",
+   "q": "Uma consulta tem os valores 6, 6, 9, 6, 9, 6 (da linha 1 à 6). Qual é o nuclear do hexagrama original?",
+   "o": [
+    "Reunião",
+    "Antes da Conclusão",
+    "A Espera",
+    "A Paz",
+    "Limitação"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     6,
+     6,
+     9,
+     6,
+     9,
+     6
+    ],
+    "ask": "nuclear"
+   },
+   "e": "O nuclear é o 64."
+  },
+  {
+   "id": "p28",
+   "q": "Uma consulta tem os valores 7, 8, 9, 9, 6, 7 (da linha 1 à 6). Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do original?",
+   "o": [
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama superior controla o do inferior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 2,
+   "check": {
+    "values": [
+     7,
+     8,
+     9,
+     9,
+     6,
+     7
+    ],
+    "ask": "elements"
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p29",
+   "q": "Uma consulta tem os valores 8, 9, 8, 6, 6, 8 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "O Suave",
+    "Libertação",
+    "Reunião",
+    "O Exército",
+    "Dificuldade Inicial"
+   ],
+   "a": 3,
+   "check": {
+    "values": [
+     8,
+     9,
+     8,
+     6,
+     6,
+     8
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 7."
+  },
+  {
+   "id": "p30",
+   "q": "Uma consulta tem os valores 9, 9, 7, 6, 9, 6 (da linha 1 à 6). Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do original?",
+   "o": [
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior controla o do inferior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior gera o do superior"
+   ],
+   "a": 4,
+   "check": {
+    "values": [
+     9,
+     9,
+     7,
+     6,
+     9,
+     6
+    ],
+    "ask": "elements"
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p31",
+   "q": "Uma consulta tem os valores 7, 6, 9, 6, 7, 8 (da linha 1 à 6). Qual é o hexagrama resultante?",
+   "o": [
+    "O Sereno (Lago)",
+    "Limitação",
+    "O Incitar",
+    "Encontro",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 0,
+   "check": {
+    "values": [
+     7,
+     6,
+     9,
+     6,
+     7,
+     8
+    ],
+    "ask": "resulting"
+   },
+   "e": "O resultante é o 58."
+  },
+  {
+   "id": "p32",
+   "q": "Uma consulta tem os valores 7, 8, 9, 9, 7, 8 (da linha 1 à 6). Qual é o hexagrama original?",
+   "o": [
+    "Irromper",
+    "Revolução",
+    "Seguir",
+    "O Poder de Domar do Grande",
+    "Comunidade com os Homens"
+   ],
+   "a": 1,
+   "check": {
+    "values": [
+     7,
+     8,
+     9,
+     9,
+     7,
+     8
+    ],
+    "ask": "original"
+   },
+   "e": "O original é o 49."
+  }
+ ]
+}

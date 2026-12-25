@@ -8,6 +8,7 @@ import { renderLinesAnalysis } from './linesview.js';
 import { renderWingSheet } from './wingsheet.js';
 import { renderTransformation } from './transformview.js';
 import { renderRelations, renderSequence } from './relationview.js';
+import { renderConsultation } from './consultview.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
 
@@ -50,6 +51,7 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'flashcards': return `<div class="flash" aria-label="Cartões de memorização">${b.cards.map(c => `<button type="button" aria-pressed="false" data-front="${esc(c[0])}" data-back="${esc(c[1])}"><span class="front">${esc(c[0])}</span><span class="back"></span></button>`).join('')}</div>`;
       case 'cardsheet': return renderCardSheet((data.sheets || {})[b.card], (data.cards || {})[b.card], data);
       case 'trigramsheet': return renderTrigramSheet((data.trigrams || {})[b.trigram], data);
+      case 'consultation': return renderConsultation(b.cases, data);
       case 'relations': return renderRelations(b.hexagrams, data);
       case 'sequence': return renderSequence(b.kind, b.from, b.to, data);
       case 'transformation': return renderTransformation(b.cases, data);

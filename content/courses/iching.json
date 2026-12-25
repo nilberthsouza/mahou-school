@@ -382,9 +382,43 @@
     {
       "id": "ch11",
       "title": "Métodos de interpretação",
-      "status": "planned",
+      "status": "ready",
       "summary": "Leitura textual, estrutural e contextual; construção de respostas e erros comuns.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Interpretação textual",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Interpretação estrutural",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Interpretação contextual",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Construção de respostas",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Erros comuns",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Consultas completas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-11.json",
+      "questionsFile": "content/questions/iching-chapter-11.json",
+      "practicalFile": "content/practical-exams/iching-chapter-11-classify.json"
     },
     {
       "id": "ch12",

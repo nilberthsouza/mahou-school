@@ -204,3 +204,14 @@
 - Verificado no navegador: 6 aulas com 24 exercícios, tabelas de sequência e figuras de relações, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa a atribuição do Céu Anterior a Shao Yong, as atribuições de direção e estação das fichas e o esquema de calendário (apenas citado de modo geral).
 - Próximo: Cap. 11 (métodos de interpretação).
+
+## 2026-12-25 (23) — I Ching Cap. 11: Métodos de interpretação
+- TDD: `tests/iching-consultation.test.mjs` (5) e `tests/iching-ch11.test.mjs` (6) antes do conteúdo; 226 testes passando.
+- Motor: `analyzeConsultation(valores)` resume uma consulta (original, linhas mutáveis, resultante, trigramas que mudam, nuclear, elementos, convenção atribuída a Zhu Xi, contagens); `ZHUXI_TEXT` guarda os textos da convenção.
+- UI: bloco `consultation` (`js/ui/consultview.js`) mostra valores linha a linha, original, nuclear, resultante e a convenção; perguntas são escapadas; valores inválidos são rejeitados pelo validador.
+- Conteúdo: 6 aulas (textual, estrutural, contextual, construção de respostas em sete passos, erros comuns, consultas completas), 40 questões (24 com cálculo conferido pelo motor) e prática de 32 itens, todos com `check`.
+- Decisão: o motor calcula só a estrutura. Síntese e orientações são leitura simbólica e ficam em texto, tratadas como hipóteses de reflexão. A aula contextual avisa que a consulta não substitui orientação médica, jurídica, financeira ou psicológica.
+- Rigor: nenhum texto de julgamento, imagem ou linha é reproduzido. A ideia de não repetir a mesma pergunta é atribuída de modo geral a comentaristas, com a fonte a conferir.
+- Verificado no navegador: 6 aulas com 24 exercícios, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console. Uma lista numerada de valores aparecia com numeração invertida; trocada por lista sem numeração.
+- Pendências de conteúdo: conferir em fonte impressa a recomendação de não repetir a pergunta e as funções de julgamento e imagem na tradição.
+- Próximo: Cap. 12.
