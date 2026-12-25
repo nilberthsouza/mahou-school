@@ -1,0 +1,216 @@
+{
+ "kind": "classify",
+ "title": "Prática: gerar figuras e Mães",
+ "instructions": "Converta contagens e bits em figuras, usando a convenção do curso (ímpar = 1 ponto = 1; par = 2 pontos = 0; Fogo, Ar, Água, Terra).",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "No método digital, os bits 0, 0, 1, 1 formam qual figura?",
+   "o": [
+    "Puella",
+    "Amissio",
+    "Fortuna Major",
+    "Via",
+    "Puer"
+   ],
+   "a": 2,
+   "e": "0011 é Fortuna Major."
+  },
+  {
+   "id": "p02",
+   "q": "Contagens de pontos, de Fogo a Terra: 4, 4, 9, 2. Qual figura resulta?",
+   "o": [
+    "Carcer",
+    "Albus",
+    "Rubeus",
+    "Populus",
+    "Conjunctio"
+   ],
+   "a": 1,
+   "e": "Paridades 0010: Albus."
+  },
+  {
+   "id": "p03",
+   "q": "No método digital, os bits 1, 0, 0, 1 formam qual figura?",
+   "o": [
+    "Tristitia",
+    "Cauda Draconis",
+    "Carcer",
+    "Fortuna Minor",
+    "Populus"
+   ],
+   "a": 2,
+   "e": "1001 é Carcer."
+  },
+  {
+   "id": "p04",
+   "q": "Quantos pontos tem a linha para uma contagem de 17?",
+   "o": [
+    "2 pontos",
+    "3 pontos",
+    "4 pontos",
+    "1 ponto",
+    "0 pontos"
+   ],
+   "a": 3,
+   "e": "17 deixa resto 1."
+  },
+  {
+   "id": "p05",
+   "q": "No método digital, os bits 1, 0, 1, 1 formam qual figura?",
+   "o": [
+    "Puella",
+    "Amissio",
+    "Via",
+    "Carcer",
+    "Tristitia"
+   ],
+   "a": 0,
+   "e": "1011 é Puella."
+  },
+  {
+   "id": "p06",
+   "q": "Contagens de pontos, de Fogo a Terra: 1, 1, 1, 1. Qual figura resulta?",
+   "o": [
+    "Carcer",
+    "Caput Draconis",
+    "Via",
+    "Populus",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "Paridades 1111: Via."
+  },
+  {
+   "id": "p07",
+   "q": "No método digital, os bits 0, 1, 1, 0 formam qual figura?",
+   "o": [
+    "Puer",
+    "Laetitia",
+    "Fortuna Major",
+    "Conjunctio",
+    "Rubeus"
+   ],
+   "a": 3,
+   "e": "0110 é Conjunctio."
+  },
+  {
+   "id": "p08",
+   "q": "Contagens de pontos, de Fogo a Terra: 12, 12, 12, 12. Qual figura resulta?",
+   "o": [
+    "Fortuna Major",
+    "Conjunctio",
+    "Puer",
+    "Populus",
+    "Cauda Draconis"
+   ],
+   "a": 3,
+   "e": "Paridades 0000: Populus."
+  },
+  {
+   "id": "p09",
+   "q": "Quantos pontos tem a linha para uma contagem de 6?",
+   "o": [
+    "2 pontos",
+    "1 ponto",
+    "3 pontos",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 0,
+   "e": "6 deixa resto 0."
+  },
+  {
+   "id": "p10",
+   "q": "Contagens de pontos, de Fogo a Terra: 6, 3, 7, 10. Qual figura resulta?",
+   "o": [
+    "Acquisitio",
+    "Puer",
+    "Conjunctio",
+    "Laetitia",
+    "Via"
+   ],
+   "a": 2,
+   "e": "Paridades 0110: Conjunctio."
+  },
+  {
+   "id": "p11",
+   "q": "Quantos pontos tem a linha para uma contagem de 14?",
+   "o": [
+    "2 pontos",
+    "1 ponto",
+    "3 pontos",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 0,
+   "e": "14 deixa resto 0."
+  },
+  {
+   "id": "p12",
+   "q": "No método digital, os bits 1, 1, 0, 0 formam qual figura?",
+   "o": [
+    "Populus",
+    "Fortuna Minor",
+    "Via",
+    "Conjunctio",
+    "Rubeus"
+   ],
+   "a": 1,
+   "e": "1100 é Fortuna Minor."
+  },
+  {
+   "id": "p13",
+   "q": "Contagens de pontos, de Fogo a Terra: 5, 8, 3, 12. Qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Cauda Draconis",
+    "Fortuna Minor",
+    "Puella",
+    "Carcer"
+   ],
+   "a": 0,
+   "e": "Paridades 1010: Amissio."
+  },
+  {
+   "id": "p14",
+   "q": "Quantos pontos tem a linha para uma contagem de 9?",
+   "o": [
+    "2 pontos",
+    "3 pontos",
+    "1 ponto",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 2,
+   "e": "9 deixa resto 1."
+  },
+  {
+   "id": "p15",
+   "q": "Contagens de pontos, de Fogo a Terra: 10, 7, 6, 1. Qual figura resulta?",
+   "o": [
+    "Fortuna Major",
+    "Rubeus",
+    "Puer",
+    "Puella",
+    "Acquisitio"
+   ],
+   "a": 4,
+   "e": "Paridades 0101: Acquisitio."
+  },
+  {
+   "id": "p16",
+   "q": "Contagens de pontos, de Fogo a Terra: 8, 5, 11, 2. Qual figura resulta?",
+   "o": [
+    "Conjunctio",
+    "Carcer",
+    "Fortuna Major",
+    "Amissio",
+    "Acquisitio"
+   ],
+   "a": 0,
+   "e": "Paridades 0110: Conjunctio."
+  }
+ ]
+}

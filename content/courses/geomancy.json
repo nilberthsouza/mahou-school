@@ -136,9 +136,33 @@
     {
       "id": "ch05",
       "title": "Geração das figuras: métodos de consulta",
-      "status": "planned",
+      "status": "ready",
       "summary": "Preparação da consulta, método dos pontos, sementes ou objetos, método digital e construção das quatro Mães.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Preparação da consulta",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Método tradicional dos pontos",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Sementes, objetos e método digital",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Construção das quatro Mães",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-05.json",
+      "questionsFile": "content/questions/geomancy-chapter-05.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-05-classify.json"
     },
     {
       "id": "ch06",

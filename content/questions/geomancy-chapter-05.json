@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch05",
+ "questions": [
+  {
+   "id": "g05-01",
+   "q": "Quantos pontos tem a linha para uma contagem de 15?",
+   "o": [
+    "2 pontos",
+    "3 pontos",
+    "1 ponto",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 2,
+   "e": "15 deixa resto 1."
+  },
+  {
+   "id": "g05-02",
+   "q": "Por que não se deve repetir a consulta até obter uma figura agradável?",
+   "o": [
+    "Porque isso anula o sentido da leitura e vira confirmação do desejo",
+    "Porque as figuras se esgotam",
+    "Porque o papel acaba",
+    "Porque o gerador quebra",
+    "Porque a regra proíbe qualquer anotação"
+   ],
+   "a": 0,
+   "e": "Repetir distorce a leitura."
+  },
+  {
+   "id": "g05-03",
+   "q": "Qual afirmação sobre o método digital é cuidadosa?",
+   "o": [
+    "É sempre mais exato",
+    "É proibido pela tradição",
+    "É o único válido",
+    "Prevê melhor o futuro",
+    "Não é mais nem menos verdadeiro que o manual; muda a forma de gerar o acaso"
+   ],
+   "a": 4,
+   "e": "A validade preditiva não está comprovada em nenhum método."
+  },
+  {
+   "id": "g05-04",
+   "q": "Como se determina a paridade de uma fileira de pontos?",
+   "o": [
+    "Medindo a fileira",
+    "Contando de dois em dois e vendo se sobra um",
+    "Contando só os dois primeiros",
+    "Somando as quatro fileiras",
+    "Escolhendo a mais longa"
+   ],
+   "a": 1,
+   "e": "Resto 1 é ímpar."
+  },
+  {
+   "id": "g05-05",
+   "q": "Contagens de pontos, de Fogo a Terra: 1, 5, 8, 7. Qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Via",
+    "Laetitia",
+    "Puer",
+    "Albus"
+   ],
+   "a": 3,
+   "e": "Paridades: 1101, que é Puer."
+  },
+  {
+   "id": "g05-06",
+   "q": "As Mães são independentes entre si?",
+   "o": [
+    "Sim: cada uma é gerada separadamente",
+    "Não, cada uma depende da anterior",
+    "Só a primeira é independente",
+    "Só a última é independente",
+    "Dependem do Juiz"
+   ],
+   "a": 0,
+   "e": "Não há regra de derivação entre elas."
+  },
+  {
+   "id": "g05-07",
+   "q": "Quantas Mães se geram na primeira etapa?",
+   "o": [
+    "Duas",
+    "Três",
+    "Quatro",
+    "Seis",
+    "Dezesseis"
+   ],
+   "a": 2,
+   "e": "Primeira, segunda, terceira e quarta."
+  },
+  {
+   "id": "g05-08",
+   "q": "Contagens de pontos, de Fogo a Terra: 3, 4, 5, 12. Qual figura resulta?",
+   "o": [
+    "Via",
+    "Acquisitio",
+    "Caput Draconis",
+    "Fortuna Major",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Paridades: 1010, que é Amissio."
+  },
+  {
+   "id": "g05-09",
+   "q": "Como tratar a afirmação de que a pergunta bem formulada obriga as figuras a dizerem a verdade?",
+   "o": [
+    "Como fato histórico",
+    "Como alegação sem comprovação",
+    "Como regra matemática",
+    "Como lei física",
+    "Como doutrina comprovada"
+   ],
+   "a": 1,
+   "e": "Não há evidência disso."
+  },
+  {
+   "id": "g05-10",
+   "q": "Contagens de pontos, de Fogo a Terra: 11, 3, 9, 6. Qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Rubeus",
+    "Tristitia",
+    "Cauda Draconis",
+    "Acquisitio"
+   ],
+   "a": 3,
+   "e": "Paridades: 1110, que é Cauda Draconis."
+  },
+  {
+   "id": "g05-11",
+   "q": "Quais são os cinco passos de preparação da consulta?",
+   "o": [
+    "Pergunta, resposta, escudo, casas e juiz",
+    "Mães, Filhas, Sobrinhas, Testemunhas e Juiz",
+    "Planeta, signo, elemento, qualidade e movimento",
+    "Sementes, pontos, bits, linhas e figuras",
+    "Pergunta, consulente, assunto, método e registro"
+   ],
+   "a": 4,
+   "e": "São os cinco passos do programa."
+  },
+  {
+   "id": "g05-12",
+   "q": "Quantos pontos tem a linha para uma contagem de 11?",
+   "o": [
+    "2 pontos",
+    "3 pontos",
+    "1 ponto",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 2,
+   "e": "11 deixa resto 1."
+  },
+  {
+   "id": "g05-13",
+   "q": "Quantas combinações diferentes de quatro Mães são possíveis?",
+   "o": [
+    "65.536",
+    "256",
+    "1.024",
+    "4.096",
+    "16"
+   ],
+   "a": 0,
+   "e": "16 elevado a 4."
+  },
+  {
+   "id": "g05-14",
+   "q": "Qual é a chance de sair cada figura em um bom gerador?",
+   "o": [
+    "1 em 4",
+    "1 em 8",
+    "1 em 12",
+    "1 em 16",
+    "1 em 32"
+   ],
+   "a": 3,
+   "e": "As 16 figuras são equiprováveis."
+  },
+  {
+   "id": "g05-15",
+   "q": "Contagens de pontos, de Fogo a Terra: 5, 6, 7, 8. Qual figura resulta?",
+   "o": [
+    "Puella",
+    "Amissio",
+    "Puer",
+    "Fortuna Minor",
+    "Populus"
+   ],
+   "a": 1,
+   "e": "Paridades: 1010, que é Amissio."
+  },
+  {
+   "id": "g05-16",
+   "q": "Qual é o objetivo de registrar a consulta antes da leitura?",
+   "o": [
+    "Garantir a previsão",
+    "Impedir erros de cálculo",
+    "Poder conferir depois se a pergunta foi alterada",
+    "Dispensar a interpretação",
+    "Mudar o resultado"
+   ],
+   "a": 2,
+   "e": "É uma prática de organização."
+  },
+  {
+   "id": "g05-17",
+   "q": "Contagens de pontos, de Fogo a Terra: 4, 10, 2, 6. Qual figura resulta?",
+   "o": [
+    "Puella",
+    "Carcer",
+    "Cauda Draconis",
+    "Rubeus",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "Paridades: 0000, que é Populus."
+  },
+  {
+   "id": "g05-18",
+   "q": "Contagens de pontos, de Fogo a Terra: 13, 2, 7, 14. Qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Carcer",
+    "Cauda Draconis",
+    "Puella",
+    "Acquisitio"
+   ],
+   "a": 0,
+   "e": "Paridades: 1010, que é Amissio."
+  },
+  {
+   "id": "g05-19",
+   "q": "O que as Mães originam?",
+   "o": [
+    "Apenas a figura do Juiz",
+    "Apenas os planetas",
+    "Os signos",
+    "Todo o restante do escudo geomântico",
+    "Nada"
+   ],
+   "a": 3,
+   "e": "Filhas, Sobrinhas, Testemunhas, Juiz e Reconciliador derivam delas."
+  },
+  {
+   "id": "g05-20",
+   "q": "Por que o punhado deve ter tantos números ímpares quanto pares possíveis?",
+   "o": [
+    "Para usar menos sementes",
+    "Para evitar viés: cada linha deve ter a mesma chance de ser ímpar ou par",
+    "Para que a contagem seja mais rápida",
+    "Para garantir figuras favoráveis",
+    "Para que o resultado seja par"
+   ],
+   "a": 1,
+   "e": "Sem isso o gerador tem viés."
+  },
+  {
+   "id": "g05-21",
+   "q": "Quando se deve formular a pergunta de uma consulta?",
+   "o": [
+    "Depois de ver as figuras",
+    "Antes de gerar as figuras",
+    "Só depois de interpretar",
+    "Durante o cálculo do escudo",
+    "Nunca"
+   ],
+   "a": 1,
+   "e": "Alterá-la depois contamina a leitura."
+  },
+  {
+   "id": "g05-22",
+   "q": "Quantos bits são necessários para gerar as quatro Mães?",
+   "o": [
+    "4",
+    "8",
+    "12",
+    "16",
+    "32"
+   ],
+   "a": 3,
+   "e": "4 Mães × 4 linhas."
+  },
+  {
+   "id": "g05-23",
+   "q": "O que significa linha ímpar na geração das figuras?",
+   "o": [
+    "Linha de dois pontos",
+    "Linha de três pontos",
+    "Linha de um ponto",
+    "Linha vazia",
+    "Linha mutável"
+   ],
+   "a": 2,
+   "e": "Um ponto é ímpar."
+  },
+  {
+   "id": "g05-24",
+   "q": "Quantos pontos tem a linha para uma contagem de 8?",
+   "o": [
+    "1 ponto",
+    "3 pontos",
+    "4 pontos",
+    "0 pontos",
+    "2 pontos"
+   ],
+   "a": 4,
+   "e": "8 deixa resto 0."
+  },
+  {
+   "id": "g05-25",
+   "q": "Contagens de pontos, de Fogo a Terra: 10, 11, 12, 13. Qual figura resulta?",
+   "o": [
+    "Acquisitio",
+    "Conjunctio",
+    "Cauda Draconis",
+    "Via",
+    "Tristitia"
+   ],
+   "a": 0,
+   "e": "Paridades: 0101, que é Acquisitio."
+  },
+  {
+   "id": "g05-26",
+   "q": "O que significa linha par na geração das figuras?",
+   "o": [
+    "Linha de um ponto",
+    "Linha de três pontos",
+    "Linha vazia",
+    "Linha de dois pontos",
+    "Linha mutável"
+   ],
+   "a": 3,
+   "e": "Dois pontos é par."
+  },
+  {
+   "id": "g05-27",
+   "q": "Qual é a melhor formulação de uma pergunta?",
+   "o": [
+    "O que vai acontecer na minha vida?",
+    "Que fatores devo considerar ao decidir sobre esta proposta de trabalho?",
+    "Tudo dará certo?",
+    "Diga minha sorte.",
+    "Quando vou ficar rico e me casar?"
+   ],
+   "a": 1,
+   "e": "É clara, de um tema só e aberta à reflexão."
+  },
+  {
+   "id": "g05-28",
+   "q": "O que a mesma semente produz em um gerador pseudoaleatório?",
+   "o": [
+    "Resultados sempre diferentes",
+    "Nenhum resultado",
+    "A mesma sequência de resultados",
+    "Uma sequência invertida",
+    "Uma sequência mais verdadeira"
+   ],
+   "a": 2,
+   "e": "Por isso é útil para conferência."
+  },
+  {
+   "id": "g05-29",
+   "q": "Contagens de pontos, de Fogo a Terra: 9, 9, 9, 9. Qual figura resulta?",
+   "o": [
+    "Via",
+    "Conjunctio",
+    "Fortuna Major",
+    "Cauda Draconis",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "Paridades: 1111, que é Via."
+  },
+  {
+   "id": "g05-30",
+   "q": "Contagens de pontos, de Fogo a Terra: 7, 12, 5, 8. Qual figura resulta?",
+   "o": [
+    "Fortuna Major",
+    "Acquisitio",
+    "Caput Draconis",
+    "Carcer",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Paridades: 1010, que é Amissio."
+  },
+  {
+   "id": "g05-31",
+   "q": "Contagens de pontos, de Fogo a Terra: 6, 6, 6, 5. Qual figura resulta?",
+   "o": [
+    "Tristitia",
+    "Fortuna Minor",
+    "Populus",
+    "Carcer",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "Paridades: 0001, que é Tristitia."
+  },
+  {
+   "id": "g05-32",
+   "q": "Que prática o curso recomenda após gerar as Mães?",
+   "o": [
+    "Descartar a primeira",
+    "Reordená-las por favorabilidade",
+    "Trocar a quarta Mãe",
+    "Apagar a pergunta",
+    "Registrá-las na ordem de geração, no diário"
+   ],
+   "a": 4,
+   "e": "A ordem importa para o cálculo do escudo."
+  },
+  {
+   "id": "g05-33",
+   "q": "Como funciona o método das sementes ou objetos?",
+   "o": [
+    "Joga-se um dado e se lê o resultado",
+    "Escolhe-se a semente favorita",
+    "Plantam-se as sementes e se espera",
+    "Conta-se um punhado, e o número ímpar ou par define a linha",
+    "Contam-se os objetos da sala"
+   ],
+   "a": 3,
+   "e": "Mesma conversão de paridade."
+  },
+  {
+   "id": "g05-34",
+   "q": "O que é o método digital?",
+   "o": [
+    "Um método de contagem de dedos",
+    "Um algoritmo que sorteia bits (representação binária) para gerar as linhas",
+    "Um sorteio de cartas",
+    "Uma consulta por telefone",
+    "Uma contagem de estrelas"
+   ],
+   "a": 1,
+   "e": "1 vale ímpar e 0 vale par."
+  },
+  {
+   "id": "g05-35",
+   "q": "Por que se marca a fileira de pontos sem contar?",
+   "o": [
+    "Para ganhar tempo apenas",
+    "Para que a fileira seja mais longa",
+    "Para que o acaso, e não o cálculo consciente, determine a paridade",
+    "Para garantir uma figura favorável",
+    "Porque a contagem é proibida"
+   ],
+   "a": 2,
+   "e": "O curso trata a explicação como doutrina e interpretação."
+  },
+  {
+   "id": "g05-36",
+   "q": "Contagens de pontos, de Fogo a Terra: 2, 2, 2, 2. Qual figura resulta?",
+   "o": [
+    "Tristitia",
+    "Albus",
+    "Puella",
+    "Rubeus",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "Paridades: 0000, que é Populus."
+  },
+  {
+   "id": "g05-37",
+   "q": "Como se verifica a validade das Mães?",
+   "o": [
+    "Conferindo que são quatro, cada uma com quatro linhas válidas e uma figura da enciclopédia",
+    "Contando as sementes",
+    "Medindo a figura",
+    "Escolhendo a mais favorável",
+    "Repetindo a consulta até agradar"
+   ],
+   "a": 0,
+   "e": "Verificação estrutural."
+  },
+  {
+   "id": "g05-38",
+   "q": "Contagens de pontos, de Fogo a Terra: 3, 3, 4, 4. Qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Fortuna Minor",
+    "Carcer",
+    "Cauda Draconis",
+    "Caput Draconis"
+   ],
+   "a": 1,
+   "e": "Paridades: 1100, que é Fortuna Minor."
+  },
+  {
+   "id": "g05-39",
+   "q": "Que instrumento o método tradicional usa para marcar os pontos?",
+   "o": [
+    "Cartas de baralho",
+    "Cristais",
+    "Um pêndulo",
+    "Papel e caneta, ou areia ou terra e o dedo ou uma vareta",
+    "Um mapa astral"
+   ],
+   "a": 3,
+   "e": "Uma superfície e um instrumento de marcação."
+  },
+  {
+   "id": "g05-40",
+   "q": "Quantos pontos tem a linha para uma contagem de 20?",
+   "o": [
+    "1 ponto",
+    "3 pontos",
+    "2 pontos",
+    "4 pontos",
+    "0 pontos"
+   ],
+   "a": 2,
+   "e": "20 deixa resto 0."
+  }
+ ]
+}

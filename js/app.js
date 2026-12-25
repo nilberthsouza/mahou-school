@@ -3,13 +3,15 @@ import { RULES } from './core/rules.js';
 import { createStore, memoryBackend } from './core/storage.js';
 import * as P from './core/progression.js';
 import * as G from './core/grading.js';
-import { makeRng } from './core/rng.js';
+import { makeRng, hashSeed } from './core/rng.js';
 import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.js';
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 import { renderFigureSheet, figureDotsHtml } from './ui/figuresheet.js';
 import { filterFigures } from './core/geomancy-tools.js';
+import { renderMothers } from './ui/mothersview.js';
+import { METHODS, castMothersBy, validateMothers } from './core/geomancy.js';
 import { figure as geoFigure } from './core/geomancy.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
@@ -93,7 +95,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -312,6 +314,20 @@ async function viewFigures() {
   };
   for (const id of ['fq', 'fp', 'fe', 'fk']) $(id).oninput = paint;
   paint();
+}
+async function viewMothers() {
+  crumbs([['Gerador das quatro Mães']]);
+  show(`<h1>Gerador das quatro Mães</h1><p class="lead">Gere as quatro primeiras figuras do escudo por um dos três métodos do Capítulo 5. É um exercício de estudo: a geração é aleatória e não prevê nada.</p>
+   <div class="filters"><label for="mm" class="meta">Método</label><select id="mm">${METHODS.map(m => `<option value="${esc(m.id)}">${esc(m.label)}</option>`).join('')}</select>
+   <label for="ms" class="meta">Semente (opcional; a mesma semente repete o resultado)</label><input id="ms" type="text" autocomplete="off">
+   <button id="mg" class="btn" type="button">Gerar as Mães</button></div>
+   <div id="mout" aria-live="polite"></div>`);
+  $('mg').onclick = () => {
+    const seed = $('ms').value.trim();
+    const r = castMothersBy(makeRng(seed ? hashSeed(seed) : Date.now()), $('mm').value);
+    const errs = validateMothers(r.mothers);
+    $('mout').innerHTML = renderMothers(r) + `<p class="meta">${errs.length ? esc(errs.join(' ')) : 'Verificação: as quatro Mães são figuras válidas.'}</p>`;
+  };
 }
 async function viewFigure(id) {
   const { list, figures } = await figureData();
@@ -655,7 +671,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

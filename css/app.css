@@ -182,3 +182,7 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .figdots .pt{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--primary)}
 .figcard{aspect-ratio:auto;min-height:9rem}
 .filters input,.filters select{font:inherit;min-height:40px;max-width:24rem}
+
+.mothers{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:1rem 0}
+.mother{border:1px solid var(--primary);border-radius:var(--r-lg);padding:.6rem;text-align:center;background:linear-gradient(160deg,var(--elevated),var(--surface))}
+.mother h3{font-size:.95rem;margin:.2rem 0}.mother ul{list-style:none;padding:0;margin:.3rem 0;text-align:left;font-size:.8rem}

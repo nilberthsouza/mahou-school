@@ -1,0 +1,741 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Preparar uma consulta: pergunta, consulente, assunto, método e registro.",
+      "Formular uma pergunta clara, delimitada e aberta à interpretação.",
+      "Registrar a consulta antes de gerar as figuras."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Antes de marcar o primeiro ponto"
+    },
+    {
+     "type": "p",
+     "text": "A geração das figuras começa antes do papel. A preparação tem cinco passos: formular a pergunta, definir o consulente, delimitar o assunto, escolher o método e registrar a consulta. Fazer isso antes de gerar as figuras evita um erro comum: ajustar a pergunta depois de ver o resultado, o que torna qualquer leitura convincente e nenhuma delas confiável."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "O que fazer",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Pergunta",
+       "Escrever uma frase clara, sobre um tema só",
+       "Devo aceitar a proposta de trabalho que recebi esta semana?"
+      ],
+      [
+       "Consulente",
+       "Dizer a quem a pergunta diz respeito",
+       "Eu mesma"
+      ],
+      [
+       "Assunto",
+       "Delimitar a área de vida",
+       "Trabalho e carreira"
+      ],
+      [
+       "Método",
+       "Escolher pontos, sementes ou digital",
+       "Pontos em papel"
+      ],
+      [
+       "Registro",
+       "Anotar data, pergunta, método e figuras",
+       "Entrada no diário geomântico"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Uma boa pergunta"
+    },
+    {
+     "type": "list",
+     "items": [
+      "É sobre uma situação real do consulente e dela se pode tirar uma decisão ou uma reflexão.",
+      "Não mistura vários assuntos em uma frase só.",
+      "Evita perguntas que pedem certeza sobre o futuro, como \"o que vai acontecer?\", e prefere \"o que devo considerar ao decidir...?\".",
+      "É escrita antes de gerar as figuras e não é trocada depois."
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Pergunta",
+       "Frase clara, de um tema só, escrita antes de gerar as figuras."
+      ],
+      [
+       "Consulente",
+       "Pessoa a quem a pergunta diz respeito."
+      ],
+      [
+       "Assunto",
+       "Área de vida delimitada, como trabalho ou casa."
+      ],
+      [
+       "Registro",
+       "Anotação de data, pergunta, método e figuras."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Registrar a consulta antes de gerar as figuras permite conferir depois se a pergunta foi alterada; isso é uma prática de organização, e não de previsão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais recomendam concentrar-se na pergunta antes de marcar os pontos e não repetir a consulta sobre o mesmo assunto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores veem a concentração na pergunta como uma forma de dar foco à reflexão do consulente."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes mantêm um diário geomântico e anotam a pergunta, a data, o método e as figuras de cada consulta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a pergunta bem formulada obriga as figuras a responderem a verdade é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando se deve formular a pergunta?",
+     "o": [
+      "Depois de ver as figuras",
+      "Antes de gerar as figuras",
+      "Só depois da interpretação",
+      "Durante o cálculo do escudo",
+      "Não é necessário formulá-la"
+     ],
+     "a": 1,
+     "e": "Ajustar a pergunta depois contamina a leitura."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo ao seu sentido:",
+     "pairs": [
+      [
+       "Pergunta",
+       "Frase clara de um tema só"
+      ],
+      [
+       "Consulente",
+       "Pessoa a quem a pergunta diz respeito"
+      ],
+      [
+       "Assunto",
+       "Área de vida delimitada"
+      ],
+      [
+       "Registro",
+       "Anotação de data, pergunta, método e figuras"
+      ]
+     ],
+     "e": "Quatro dos cinco passos da preparação."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual destas é a melhor formulação de pergunta?",
+     "o": [
+      "Que fatores devo considerar ao decidir sobre esta proposta de trabalho?",
+      "O que vai acontecer na minha vida?",
+      "Tudo dará certo?",
+      "Quando vou ficar rico e quando vou me casar?",
+      "Diga minha sorte."
+     ],
+     "a": 0,
+     "e": "Clara, de um tema só e aberta à reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os passos da preparação da consulta:",
+     "items": [
+      "Formular a pergunta",
+      "Definir o consulente",
+      "Delimitar o assunto",
+      "Escolher o método",
+      "Registrar a consulta"
+     ],
+     "e": "Os cinco passos do programa."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Executar o método tradicional dos pontos, passo a passo.",
+      "Determinar a paridade de uma linha por contagem de dois em dois.",
+      "Construir uma figura a partir de quatro linhas de pontos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que é preciso"
+    },
+    {
+     "type": "p",
+     "text": "O método tradicional usa uma superfície, que pode ser areia, terra ou papel, e um instrumento de marcação, como o dedo, uma vareta ou uma caneta. O consulente se concentra na pergunta e marca uma fileira de pontos, de forma rápida e sem contar, da direita para a esquerda ou como lhe parecer natural. Repete a operação quatro vezes para formar as quatro linhas da figura."
+    },
+    {
+     "type": "h",
+     "text": "Contagem e paridade"
+    },
+    {
+     "type": "p",
+     "text": "Terminada a fileira, contam-se os pontos de dois em dois. Se sobra um ponto, a linha é ímpar e se desenha com um ponto. Se não sobra nenhum, a linha é par e se desenha com dois pontos. Por exemplo: uma fileira de 11 pontos deixa 1 de resto e vale um ponto; uma fileira de 8 pontos não deixa resto e vale dois pontos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fileira",
+      "Contagem",
+      "Resto",
+      "Linha"
+     ],
+     "rows": [
+      [
+       "1ª (Fogo)",
+       "7",
+       "1",
+       "1 ponto"
+      ],
+      [
+       "2ª (Ar)",
+       "12",
+       "0",
+       "2 pontos"
+      ],
+      [
+       "3ª (Água)",
+       "5",
+       "1",
+       "1 ponto"
+      ],
+      [
+       "4ª (Terra)",
+       "8",
+       "0",
+       "2 pontos"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Esse resultado, 1, 0, 1, 0 de cima para baixo, é a figura Amissio (1010). Esse processo, repetido quatro vezes, produz as quatro Mães. Você pode treinar no Gerador das Mães do menu, com o método de pontos."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A contagem de dois em dois e o resto são aritmética simples; o resultado da paridade independe de qual número foi marcado."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina a marcar os pontos sem contar, com a atenção na pergunta, para que a figura \"responda\" à consulta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns autores veem na marcação rápida e sem contagem um modo de deixar o acaso agir, sem interferência do cálculo consciente."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes marcam os pontos em papel, com caneta, em ambiente tranquilo e de olhos abertos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que a marcação sem contagem faz o acaso ser guiado por forças ocultas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que se faz depois de marcar uma fileira de pontos?",
+     "o": [
+      "Somam-se os pontos de todas as fileiras",
+      "Descarta-se a fileira",
+      "Contam-se os pontos de dois em dois e vê-se se sobra um",
+      "Conta-se só o primeiro ponto",
+      "Mede-se o comprimento da fileira"
+     ],
+     "a": 2,
+     "e": "Resto 1 é ímpar; resto 0 é par."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a contagem à linha:",
+     "pairs": [
+      [
+       "7 pontos",
+       "1 ponto"
+      ],
+      [
+       "12 pontos",
+       "2 pontos"
+      ],
+      [
+       "5 pontos",
+       "1 ponto"
+      ],
+      [
+       "8 pontos",
+       "2 pontos"
+      ]
+     ],
+     "e": "Só a paridade importa."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que figura resulta das contagens 7, 12, 5 e 8, de Fogo a Terra?",
+     "o": [
+      "Amissio",
+      "Acquisitio",
+      "Laetitia",
+      "Puer",
+      "Via"
+     ],
+     "a": 0,
+     "e": "1, 0, 1, 0 é Amissio."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o método dos pontos:",
+     "items": [
+      "Concentrar-se na pergunta",
+      "Marcar uma fileira de pontos sem contar",
+      "Contar de dois em dois",
+      "Desenhar um ou dois pontos na linha",
+      "Repetir quatro vezes para formar a figura"
+     ],
+     "e": "Do foco à figura."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Usar sementes ou objetos para gerar a paridade de cada linha.",
+      "Entender o método digital como geração de bits aleatórios por um algoritmo.",
+      "Reconhecer que um bom gerador dá a cada figura a mesma chance (1 em 16)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sementes ou objetos"
+    },
+    {
+     "type": "p",
+     "text": "Em lugar dos pontos, o consulente pode pegar um punhado de sementes, pedras ou moedas e contá-las: ímpar vale uma linha de um ponto, e par vale uma linha de dois pontos. A produção é aleatória, e a conversão é a mesma. Para que cada linha tenha a mesma chance de sair ímpar ou par, o punhado deve poder ter um número de itens que dê metade de resultados ímpares e metade pares, por exemplo de 1 a 12 ou de 1 a 16; se o punhado só pudesse ter de 1 a 11, haveria um viés, pois seriam seis números ímpares contra cinco pares."
+    },
+    {
+     "type": "h",
+     "text": "Método digital"
+    },
+    {
+     "type": "p",
+     "text": "O método digital substitui a mão por um algoritmo. O computador sorteia, para cada linha, um bit aleatório: 1 vale ímpar e 0 vale par, a mesma representação binária estudada no Capítulo 2. Quatro bits formam uma Mãe, e quatro Mães exigem 16 bits. Os computadores usam números pseudoaleatórios, calculados por uma fórmula a partir de uma semente: a mesma semente produz a mesma sequência. Isso é útil para estudo e conferência, e pode ser simulado no Gerador das Mães, que permite digitar uma semente."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Método",
+      "Fonte do acaso",
+      "Contagem",
+      "Resultado de cada linha"
+     ],
+     "rows": [
+      [
+       "Pontos",
+       "A mão marca uma fileira sem contar",
+       "Dois em dois, depois do traçado",
+       "Ímpar ou par"
+      ],
+      [
+       "Sementes ou objetos",
+       "Um punhado agarrado ao acaso",
+       "Contagem dos itens",
+       "Ímpar ou par"
+      ],
+      [
+       "Digital",
+       "Um algoritmo (pseudoaleatório)",
+       "Nenhuma; sorteia o bit direto",
+       "1 ou 0"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Semente (algoritmo)",
+       "Valor inicial do gerador: a mesma semente repete a sequência."
+      ],
+      [
+       "Pseudoaleatório",
+       "Número calculado por fórmula, que parece aleatório."
+      ],
+      [
+       "Uniforme",
+       "Cada figura tem a mesma chance, 1 em 16."
+      ],
+      [
+       "Viés",
+       "Desvio que favorece alguns resultados."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Qualquer um dos três métodos dá a cada figura a mesma chance de 1 em 16, se cada linha for ímpar ou par com probabilidade de metade; isso se confere por simulação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais descrevem os pontos na areia; o uso de sementes e objetos aparece em tradições regionais, com variações."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos praticantes veem no método digital uma facilidade, e outros preferem o gesto manual por seu valor simbólico."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se pode usar um programa de computador para gerar as Mães e conferir o resultado, como o Gerador das Mães do curso."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o método digital é menos ou mais verdadeiro que o manual é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que o intervalo de contagem em um punhado deve ter tantos números ímpares quanto pares?",
+     "o": [
+      "Para que o punhado seja maior",
+      "Para que as sementes sejam iguais",
+      "Para evitar contagens repetidas",
+      "Para economizar sementes",
+      "Para que cada linha tenha a mesma chance de ser ímpar ou par"
+     ],
+     "a": 4,
+     "e": "Sem isso, o gerador tem viés."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o método à fonte do acaso:",
+     "pairs": [
+      [
+       "Pontos",
+       "A mão marca uma fileira sem contar"
+      ],
+      [
+       "Sementes ou objetos",
+       "Um punhado agarrado ao acaso"
+      ],
+      [
+       "Digital",
+       "Um algoritmo pseudoaleatório"
+      ],
+      [
+       "Semente do algoritmo",
+       "Valor inicial que repete a sequência"
+      ]
+     ],
+     "e": "As três fontes de acaso e a semente."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que acontece quando se usa a mesma semente em um gerador pseudoaleatório?",
+     "o": [
+      "A mesma sequência de resultados",
+      "Resultados sempre diferentes",
+      "Nenhum resultado",
+      "Uma sequência invertida",
+      "Resultados mais verdadeiros"
+     ],
+     "a": 0,
+     "e": "É determinístico, útil para conferência."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o método digital:",
+     "items": [
+      "Escolher o método digital e, se quiser, uma semente",
+      "Sortear 16 bits",
+      "Agrupar os bits de quatro em quatro",
+      "Converter cada grupo em uma figura"
+     ],
+     "e": "Dos bits às quatro Mães."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir as quatro Mães, uma a uma, e conferir sua validade.",
+      "Entender que as Mães são independentes e são a origem de todo o escudo.",
+      "Registrar as Mães na ordem em que foram geradas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As quatro Mães"
+    },
+    {
+     "type": "p",
+     "text": "A primeira etapa produz quatro figuras independentes, chamadas Mães: a Primeira Mãe, a Segunda Mãe, a Terceira Mãe e a Quarta Mãe. Cada Mãe é gerada por quatro linhas de pontos, por qualquer um dos três métodos, e a geração de uma Mãe não depende das outras. O total é de 16 linhas, ou 16 bits."
+    },
+    {
+     "type": "p",
+     "text": "As Mães são a origem de todo o escudo geomântico: as quatro Filhas, as quatro Sobrinhas, as duas Testemunhas, o Juiz e o Reconciliador derivam delas por regras fixas. O Capítulo 6 mostra como."
+    },
+    {
+     "type": "h",
+     "text": "Conferir o resultado"
+    },
+    {
+     "type": "list",
+     "items": [
+      "São exatamente quatro Mães.",
+      "Cada Mãe tem quatro linhas, cada uma ímpar ou par.",
+      "Cada Mãe corresponde a uma das 16 figuras da enciclopédia.",
+      "A ordem de geração foi anotada: a Primeira Mãe é a primeira figura gerada."
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mãe",
+      "Contagens (Fogo, Ar, Água, Terra)",
+      "Linhas",
+      "Figura"
+     ],
+     "rows": [
+      [
+       "1ª",
+       "7, 12, 5, 8",
+       "1, 0, 1, 0",
+       "Amissio"
+      ],
+      [
+       "2ª",
+       "11, 3, 9, 6",
+       "1, 1, 1, 0",
+       "Cauda Draconis"
+      ],
+      [
+       "3ª",
+       "4, 10, 2, 6",
+       "0, 0, 0, 0",
+       "Populus"
+      ],
+      [
+       "4ª",
+       "1, 5, 8, 7",
+       "1, 1, 0, 1",
+       "Puer"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Primeira Mãe",
+       "A primeira figura gerada."
+      ],
+      [
+       "Quatro Mães",
+       "As quatro figuras independentes, origem do escudo."
+      ],
+      [
+       "16 linhas",
+       "As quatro Mães reúnem 16 linhas ou 16 bits."
+      ],
+      [
+       "Verificação",
+       "Conferir quantidade, linhas e figura de cada Mãe."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Quatro Mães de quatro linhas somam 16 bits, e existem 65.536 combinações possíveis de Mães, pois 16 × 16 × 16 × 16 = 65.536."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que as Mães, e não o restante do escudo, são as figuras geradas de fato; as demais são derivadas por cálculo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as Mães como a raiz da questão, e as figuras derivadas como seus desdobramentos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam as quatro Mães no diário antes de passar ao cálculo do escudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as Mães determinam o futuro de quem consulta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas Mães se geram na primeira etapa?",
+     "o": [
+      "Duas",
+      "Quatro",
+      "Três",
+      "Seis",
+      "Dezesseis"
+     ],
+     "a": 1,
+     "e": "Primeira, segunda, terceira e quarta Mãe."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe as contagens à figura:",
+     "pairs": [
+      [
+       "7, 12, 5, 8",
+       "Amissio"
+      ],
+      [
+       "11, 3, 9, 6",
+       "Cauda Draconis"
+      ],
+      [
+       "4, 10, 2, 6",
+       "Populus"
+      ],
+      [
+       "1, 5, 8, 7",
+       "Puer"
+      ]
+     ],
+     "e": "Aplique a paridade."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas linhas, no total, têm as quatro Mães?",
+     "o": [
+      "4",
+      "8",
+      "16",
+      "12",
+      "32"
+     ],
+     "a": 2,
+     "e": "4 Mães × 4 linhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas da construção das Mães:",
+     "items": [
+      "Gerar a Primeira Mãe",
+      "Gerar a Segunda Mãe",
+      "Gerar a Terceira Mãe",
+      "Gerar a Quarta Mãe",
+      "Conferir e registrar as quatro"
+     ],
+     "e": "Ordem de geração."
+    }
+   ]
+  }
+ }
+}

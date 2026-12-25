@@ -314,3 +314,12 @@
 - Pendência: conferir em Skinner, Greer e Agrippa onde exatamente divergem as tabelas (a aula afirma divergência principalmente nos Nodos e em figuras de tendência mista, a partir da fonte enciclopédica).
 - Verificado no navegador: 4 aulas com 16 exercícios corretos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: Cap. 5 (geração das figuras: métodos de consulta).
+
+## 2026-12-25 (34) — Geomancia Cap. 5: Geração das figuras
+- TDD: `tests/geomancy-generation.test.mjs` (5), `tests/geomancy-mothersview.test.mjs` (1) e `tests/geomancy-ch05.test.mjs` (8) antes do código; 331 testes passando.
+- `js/core/geomancy.js`: `METHODS` (pontos 1–12, sementes 1–16, digital), `castMothersBy` (determinístico com semente; guarda contagens e bits), `mothersFromBits`, `validateMothers`, `validateSetup` (pergunta, consulente, assunto, método). Os três métodos dão as 16 figuras com frequência próxima de 1/16 (12.800 sorteios por método).
+- Novo `#/mothers` (Gerador das quatro Mães, com método, semente opcional e verificação) e `js/ui/mothersview.js`.
+- Decisão de conteúdo: a aula ensina que o intervalo de contagem das sementes deve ter tantos números ímpares quanto pares (senão há viés), e que repetir a consulta até agradar distorce a leitura; ética completa fica para o Cap. 13.
+- 4 aulas, 16 exercícios, 40 questões (12 conversões de contagens em figura) e prática de 16 itens conferida com o motor.
+- Verificado no navegador: gerador com os três métodos e semente repetindo o resultado, 4 aulas com exercícios corretos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Próximo: Cap. 6 (o escudo geomântico).

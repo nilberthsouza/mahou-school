@@ -92,3 +92,45 @@ export function castMothers(rng) {
   return { counts, mothers: counts.map(motherFromCounts) };
 }
 export function castShield(rng) { const c = castMothers(rng); return { ...buildShield(c.mothers), counts: c.counts }; }
+
+// ---- Métodos de geração (Cap. 5) ----
+export const METHODS = Object.freeze([
+  { id: 'pontos', label: 'Pontos em papel (método tradicional)', max: 12 },
+  { id: 'sementes', label: 'Sementes ou objetos', max: 16 },
+  { id: 'digital', label: 'Digital (bits aleatórios)' },
+]);
+const rowFromCounts = counts => counts.map(n => parityOfDots(n));
+// Quatro Mães por um dos métodos. Pontos e sementes sorteiam uma contagem por linha e só a paridade vale; o digital sorteia o bit direto.
+export function castMothersBy(rng, method) {
+  const m = METHODS.find(x => x.id === method);
+  if (!m) throw new Error('método desconhecido: ' + method);
+  if (method === 'digital') {
+    const bits = [0, 1, 2, 3].map(() => [0, 1, 2, 3].map(() => (rng() < 0.5 ? 0 : 1)));
+    return { method, bits, mothers: mothersFromBits(bits) };
+  }
+  const counts = [0, 1, 2, 3].map(() => [0, 1, 2, 3].map(() => 1 + Math.floor(rng() * m.max)));
+  const bits = counts.map(rowFromCounts);
+  return { method, counts, bits, mothers: mothersFromBits(bits) };
+}
+export function mothersFromBits(rows) {
+  if (!Array.isArray(rows) || rows.length !== 4) throw new Error('são necessárias quatro Mães');
+  return rows.map(r => {
+    if (!Array.isArray(r) || r.length !== 4 || r.some(b => b !== 0 && b !== 1)) throw new Error('cada Mãe precisa de quatro bits (0 ou 1)');
+    return figureFromBits(r.join(''));
+  });
+}
+export function validateMothers(m) {
+  const e = [];
+  if (!Array.isArray(m) || m.length !== 4) return ['São necessárias exatamente quatro Mães.'];
+  m.forEach((f, i) => { if (!isFig(f)) e.push(`A ${i + 1}ª Mãe não é uma figura válida.`); });
+  return e;
+}
+// Preparação da consulta: pergunta, consulente, assunto e método.
+export function validateSetup(s = {}) {
+  const e = []; const t = v => (typeof v === 'string' ? v.trim() : '');
+  if (t(s.question).length < 8) e.push('Formule a pergunta com pelo menos 8 caracteres.');
+  if (!t(s.querent)) e.push('Indique o consulente.');
+  if (!t(s.subject)) e.push('Delimite o assunto.');
+  if (!METHODS.some(m => m.id === s.method)) e.push('Escolha um método válido.');
+  return e;
+}
