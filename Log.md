@@ -293,3 +293,14 @@
 - Pendência: a tabela de bits continua a conferir em Skinner ou Greer antes do Cap. 3; os exemplos desta aula usam Via, Populus, Laetitia, Tristitia, Puer, Puella, Carcer, Conjunctio, Amissio, Acquisitio, Albus e Rubeus.
 - Verificado no navegador: aulas, teórica 100%, prática 100%, desbloqueio do Cap. 2 pelo Cap. 1, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: Cap. 3 (as 16 figuras).
+
+## 2026-12-25 (32) — Geomancia Cap. 3: as 16 figuras
+- TDD: `tests/geomancy-figures.test.mjs` (6) e `tests/geomancy-ch03.test.mjs` (7) antes do código; 308 testes passando.
+- Novo: `content/data/geomancy-figures.json` (16 fichas: planeta, signo, elemento, qualidade, movimento, tendência, palavras-chave da especificação, interpretação, contexto), `js/core/geomancy-tools.js` (filtros, elemento do signo, identificação por código e palavra-chave), `js/ui/figuresheet.js` (ficha e desenho em pontos), bloco `figuresheet` nas aulas, enciclopédia `#/figures` (filtros por nome, planeta, elemento e qualidade) e página `#/figure/<id>` com figuras relacionadas (de cabeça para baixo e invertida).
+- Fonte das correspondências: síntese enciclopédica da tabela medieval europeia (Wikipedia, "Geomantic figures", que tem aviso de pesquisa original e não cita cada atribuição) e conferência cruzada com a regra do elemento. A tabela é apresentada como doutrina da tradição, com a ressalva de divergências entre autores.
+- Conferência da tabela de bits (pendência do Log 29): para as 16 figuras, a linha do elemento (Fogo, Ar, Água, Terra) é ímpar, e as quatro de cada elemento batem com as listas da fonte; Puer (1101, linha de Água passiva) bate com a descrição explícita da fonte. Isso confirma a tabela por consistência, mas ainda não foi comparada com Skinner ou Greer impressos.
+- Decisão: Caput Draconis em Sagitário e Cauda Draconis em Virgem, atribuição de Gerard of Cremona segundo a fonte, com aviso de que os autores divergem. A fonte listava o elemento exterior da Cauda como Fogo, o que contradiz o signo Virgem; o curso deriva o elemento do signo e não usa o elemento exterior.
+- Decisão: o significado de cada figura em cada uma das 12 casas fica para o Cap. 8 (as casas ainda não foram apresentadas); as fichas trazem tendência e contexto gerais.
+- Decisão: Caput Draconis classificada como neutra, favorável para começos (a fonte a chama de figura neutra); Fortuna Minor, Puer, Via, Populus e Conjunctio como neutras; classificações variam entre autores.
+- Verificado no navegador: enciclopédia (filtros, ficha, navegação), 5 aulas com 20 exercícios corretos e 16 fichas nas aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Próximo: Cap. 4 (correspondências astrológicas).

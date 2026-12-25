@@ -8,6 +8,9 @@ import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
+import { renderFigureSheet, figureDotsHtml } from './ui/figuresheet.js';
+import { filterFigures } from './core/geomancy-tools.js';
+import { figure as geoFigure } from './core/geomancy.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
 import { gradeLab } from './core/iching-lab.js';
@@ -64,6 +67,12 @@ async function trigramData() {
   return { list: d.trigrams.slice().sort((x, y) => x.order - y.order), trigrams: Object.fromEntries(d.trigrams.map(x => [x.id, x])) };
 }
 
+// Figuras geomânticas (indexadas por id) para blocos figuresheet e páginas da enciclopédia.
+async function figureData() {
+  const d = await getJSON('content/data/geomancy-figures.json');
+  return { list: d.figures, figures: Object.fromEntries(d.figures.map(x => [x.id, x])) };
+}
+
 // Dez Asas do I Ching (indexadas por id) para blocos wingsheet.
 async function wingData() {
   const d = await getJSON('content/data/iching-ten-wings.json');
@@ -84,7 +93,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -220,7 +229,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'schoolsheet' || b.type === 'casestudy') ? await schoolData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'casestudy' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'figuresheet') ? { figures: (await figureData()).figures } : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'schoolsheet' || b.type === 'casestudy') ? await schoolData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'casestudy' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];
@@ -284,6 +293,34 @@ async function viewTrigrams() {
     $('tnone').hidden = f.length > 0;
   };
   $('tq').oninput = paint; paint();
+}
+async function viewFigures() {
+  const { list } = await figureData();
+  crumbs([['Figuras da Geomancia']]);
+  const opt = (arr, all) => `<option value="">${all}</option>${arr.map(v => `<option>${esc(v)}</option>`).join('')}`;
+  const uniq = k => [...new Set(list.map(s => s[k]))];
+  show(`<h1>Figuras da Geomancia</h1><p class="lead">As 16 figuras geomânticas, cada uma com ficha própria. As correspondências são doutrina da tradição, e não fatos comprovados.</p>
+   <div class="filters"><label for="fq" class="meta">Buscar por nome, tradução ou palavra-chave (ex.: Rapaz, Perda, impulso)</label><input id="fq" type="search" autocomplete="off">
+   <label for="fp" class="meta">Planeta</label><select id="fp">${opt(uniq('planet'), 'Todos')}</select>
+   <label for="fe" class="meta">Elemento</label><select id="fe">${opt(['Fogo', 'Ar', 'Água', 'Terra'], 'Todos')}</select>
+   <label for="fk" class="meta">Qualidade</label><select id="fk">${opt(['estável', 'móvel'], 'Todas')}</select></div>
+   <div class="tcards" id="fgrid"></div><p class="meta" id="fnone" hidden>Nenhuma figura encontrada.</p>`);
+  const paint = () => {
+    const f = filterFigures(list, { query: $('fq').value, planet: $('fp').value, element: $('fe').value, quality: $('fk').value });
+    $('fgrid').innerHTML = f.map(s => `<a class="tcard figcard" href="#/figure/${esc(s.id)}" style="text-decoration:none;color:inherit">${figureDotsHtml(geoFigure(s.id))}<span class="nm">${esc(s.la)}</span><small>${esc(s.pt)} · ${esc(s.planet)}</small></a>`).join('');
+    $('fnone').hidden = f.length > 0;
+  };
+  for (const id of ['fq', 'fp', 'fe', 'fk']) $(id).oninput = paint;
+  paint();
+}
+async function viewFigure(id) {
+  const { list, figures } = await figureData();
+  const s = figures[id];
+  if (!s) { crumbs([['Figuras da Geomancia', '#/figures'], ['Figura']]); return show(`<h1>Ficha indisponível</h1><div class="empty">Esta figura não existe.<br><br><a class="btn" href="#/figures">Ver figuras</a></div>`); }
+  crumbs([['Figuras da Geomancia', '#/figures'], [s.la]]);
+  const i = list.findIndex(x => x.id === id); const prev = list[i - 1]; const next = list[i + 1];
+  show(`${renderFigureSheet(s, { figures })}
+   <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/figure/${prev.id}">← ${esc(prev.la)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/figure/${next.id}">${esc(next.la)} →</a>` : ''}</div></div>`);
 }
 async function viewTrigram(id) {
   const { list, trigrams } = await trigramData();
@@ -618,7 +655,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

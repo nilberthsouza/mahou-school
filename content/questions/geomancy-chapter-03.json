@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "g03-01",
+   "q": "Por que os Nodos da Lua não têm planeta próprio na tabela?",
+   "o": [
+    "Porque são idênticos a Saturno",
+    "Porque a tradição os esqueceu",
+    "Porque são pontos astronômicos, e não planetas",
+    "Porque são figuras simétricas",
+    "Porque são móveis"
+   ],
+   "a": 2,
+   "e": "Nodos são pontos."
+  },
+  {
+   "id": "g03-02",
+   "q": "Qual figura é a de cabeça para baixo de Laetitia?",
+   "o": [
+    "Tristitia",
+    "Fortuna Minor",
+    "Albus",
+    "Carcer",
+    "Fortuna Major"
+   ],
+   "a": 0,
+   "e": "1000 lido ao contrário é 0001."
+  },
+  {
+   "id": "g03-03",
+   "q": "Qual figura tem o código 0111, de Fogo a Terra?",
+   "o": [
+    "Laetitia",
+    "Tristitia",
+    "Conjunctio",
+    "Puella",
+    "Caput Draconis"
+   ],
+   "a": 4,
+   "e": "0111 é Caput Draconis."
+  },
+  {
+   "id": "g03-04",
+   "q": "Qual é o signo de Via, na tabela do curso?",
+   "o": [
+    "Touro",
+    "Câncer",
+    "Gêmeos",
+    "Escorpião",
+    "Áries"
+   ],
+   "a": 1,
+   "e": "Via: Câncer."
+  },
+  {
+   "id": "g03-05",
+   "q": "Qual é o elemento da figura Puella?",
+   "o": [
+    "Metal",
+    "Fogo",
+    "Espírito",
+    "Água",
+    "Ar"
+   ],
+   "a": 3,
+   "e": "Puella: Água."
+  },
+  {
+   "id": "g03-06",
+   "q": "Quais figuras são as do Sol em Leão?",
+   "o": [
+    "Fortuna Major e Fortuna Minor",
+    "Via e Populus",
+    "Puer e Puella",
+    "Albus e Rubeus",
+    "Amissio e Acquisitio"
+   ],
+   "a": 0,
+   "e": "As duas Fortunas."
+  },
+  {
+   "id": "g03-07",
+   "q": "Como o curso trata as correspondências de planeta, signo e elemento?",
+   "o": [
+    "Como fatos científicos",
+    "Como regra universal",
+    "Como doutrina da tradição, com divergências entre autores",
+    "Como invenção moderna sem fonte",
+    "Como dado astronômico medido"
+   ],
+   "a": 2,
+   "e": "Regra de conteúdo do curso."
+  },
+  {
+   "id": "g03-08",
+   "q": "Qual é o elemento da figura Tristitia?",
+   "o": [
+    "Espírito",
+    "Fogo",
+    "Água",
+    "Éter",
+    "Terra"
+   ],
+   "a": 4,
+   "e": "Tristitia: Terra."
+  },
+  {
+   "id": "g03-09",
+   "q": "Qual é o signo de Fortuna Major, na tabela do curso?",
+   "o": [
+    "Libra",
+    "Leão",
+    "Aquário",
+    "Câncer",
+    "Gêmeos"
+   ],
+   "a": 1,
+   "e": "Fortuna Major: Leão."
+  },
+  {
+   "id": "g03-10",
+   "q": "Qual é o planeta de Albus, na tabela do curso?",
+   "o": [
+    "Nodo Norte",
+    "Marte",
+    "Sol",
+    "Mercúrio",
+    "Vênus"
+   ],
+   "a": 3,
+   "e": "Albus: Mercúrio."
+  },
+  {
+   "id": "g03-11",
+   "q": "Qual figura se associa à palavra-chave Coletividade?",
+   "o": [
+    "Puella",
+    "Carcer",
+    "Rubeus",
+    "Via",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "Coletividade é palavra-chave de Populus."
+  },
+  {
+   "id": "g03-12",
+   "q": "Qual é o signo de Puer, na tabela do curso?",
+   "o": [
+    "Peixes",
+    "Gêmeos",
+    "Áries",
+    "Escorpião",
+    "Touro"
+   ],
+   "a": 2,
+   "e": "Puer: Áries."
+  },
+  {
+   "id": "g03-13",
+   "q": "Qual figura se associa à palavra-chave Encerramento?",
+   "o": [
+    "Cauda Draconis",
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Puella",
+    "Acquisitio"
+   ],
+   "a": 0,
+   "e": "Encerramento é palavra-chave de Cauda Draconis."
+  },
+  {
+   "id": "g03-14",
+   "q": "Qual figura se associa à palavra-chave Clareza?",
+   "o": [
+    "Cauda Draconis",
+    "Via",
+    "Puella",
+    "Albus",
+    "Rubeus"
+   ],
+   "a": 3,
+   "e": "Clareza é palavra-chave de Albus."
+  },
+  {
+   "id": "g03-15",
+   "q": "Qual figura se associa à palavra-chave Perda?",
+   "o": [
+    "Tristitia",
+    "Amissio",
+    "Fortuna Major",
+    "Puer",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "Perda é palavra-chave de Amissio."
+  },
+  {
+   "id": "g03-16",
+   "q": "Qual figura se associa à palavra-chave Ganho?",
+   "o": [
+    "Albus",
+    "Caput Draconis",
+    "Acquisitio",
+    "Populus",
+    "Conjunctio"
+   ],
+   "a": 2,
+   "e": "Ganho é palavra-chave de Acquisitio."
+  },
+  {
+   "id": "g03-17",
+   "q": "Qual figura tem o código 1100, de Fogo a Terra?",
+   "o": [
+    "Albus",
+    "Puella",
+    "Tristitia",
+    "Fortuna Major",
+    "Fortuna Minor"
+   ],
+   "a": 4,
+   "e": "1100 é Fortuna Minor."
+  },
+  {
+   "id": "g03-18",
+   "q": "Qual é a leitura mais cuidadosa de Amissio?",
+   "o": [
+    "Perda ou liberação, conforme a pergunta",
+    "Desgraça certa",
+    "Ganho certo",
+    "Figura sem significado",
+    "Sempre favorável"
+   ],
+   "a": 0,
+   "e": "Depende do contexto da questão."
+  },
+  {
+   "id": "g03-19",
+   "q": "Qual é o planeta de Via, na tabela do curso?",
+   "o": [
+    "Nodo Norte",
+    "Sol",
+    "Júpiter",
+    "Lua",
+    "Vênus"
+   ],
+   "a": 3,
+   "e": "Via: Lua."
+  },
+  {
+   "id": "g03-20",
+   "q": "Qual é o ponto astronômico que corresponde a Caput Draconis?",
+   "o": [
+    "O Nodo Sul da Lua",
+    "O Nodo Norte da Lua",
+    "Marte",
+    "O Sol",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "A Cabeça é o nodo norte."
+  },
+  {
+   "id": "g03-21",
+   "q": "O que costuma indicar uma figura móvel em uma pergunta de sim ou não?",
+   "o": [
+    "Resposta afirmativa e permanência",
+    "Resposta negativa e mudança",
+    "Perda certa",
+    "Ganho certo",
+    "Nenhuma indicação"
+   ],
+   "a": 1,
+   "e": "A tradição liga móvel ao não."
+  },
+  {
+   "id": "g03-22",
+   "q": "Qual figura tem o código 1101, de Fogo a Terra?",
+   "o": [
+    "Via",
+    "Fortuna Minor",
+    "Conjunctio",
+    "Puer",
+    "Caput Draconis"
+   ],
+   "a": 3,
+   "e": "1101 é Puer."
+  },
+  {
+   "id": "g03-23",
+   "q": "O que costuma indicar uma figura estável em uma pergunta de sim ou não?",
+   "o": [
+    "Resposta negativa e mudança",
+    "Resposta sempre ambígua",
+    "Resposta afirmativa e permanência",
+    "Erro de geração",
+    "Perda certa"
+   ],
+   "a": 2,
+   "e": "A tradição liga estável ao sim."
+  },
+  {
+   "id": "g03-24",
+   "q": "Qual é o planeta de Acquisitio, na tabela do curso?",
+   "o": [
+    "Nodo Norte",
+    "Vênus",
+    "Sol",
+    "Mercúrio",
+    "Júpiter"
+   ],
+   "a": 4,
+   "e": "Acquisitio: Júpiter."
+  },
+  {
+   "id": "g03-25",
+   "q": "Qual é o signo de Carcer, na tabela do curso?",
+   "o": [
+    "Capricórnio",
+    "Touro",
+    "Virgem",
+    "Gêmeos",
+    "Sagitário"
+   ],
+   "a": 0,
+   "e": "Carcer: Capricórnio."
+  },
+  {
+   "id": "g03-26",
+   "q": "Qual é o planeta de Tristitia, na tabela do curso?",
+   "o": [
+    "Lua",
+    "Mercúrio",
+    "Vênus",
+    "Saturno",
+    "Sol"
+   ],
+   "a": 3,
+   "e": "Tristitia: Saturno."
+  },
+  {
+   "id": "g03-27",
+   "q": "Qual figura tem o código 1001, de Fogo a Terra?",
+   "o": [
+    "Populus",
+    "Carcer",
+    "Puella",
+    "Caput Draconis",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "1001 é Carcer."
+  },
+  {
+   "id": "g03-28",
+   "q": "Qual figura se associa à palavra-chave Encontro?",
+   "o": [
+    "Fortuna Minor",
+    "Cauda Draconis",
+    "Conjunctio",
+    "Amissio",
+    "Fortuna Major"
+   ],
+   "a": 2,
+   "e": "Encontro é palavra-chave de Conjunctio."
+  },
+  {
+   "id": "g03-29",
+   "q": "Qual figura é a de cabeça para baixo de Fortuna Major?",
+   "o": [
+    "Fortuna Minor",
+    "Albus",
+    "Acquisitio",
+    "Rubeus",
+    "Caput Draconis"
+   ],
+   "a": 0,
+   "e": "0011 lido ao contrário é 1100."
+  },
+  {
+   "id": "g03-30",
+   "q": "Que figuras são simétricas, iguais de cabeça para baixo?",
+   "o": [
+    "Laetitia, Tristitia, Puer e Puella",
+    "Acquisitio, Amissio, Albus e Rubeus",
+    "Fortuna Major, Fortuna Minor, Caput e Cauda",
+    "Via, Puer, Albus e Rubeus",
+    "Via, Populus, Conjunctio e Carcer"
+   ],
+   "a": 4,
+   "e": "Quatro figuras simétricas."
+  },
+  {
+   "id": "g03-31",
+   "q": "Qual é o planeta de Puella, na tabela do curso?",
+   "o": [
+    "Vênus",
+    "Júpiter",
+    "Marte",
+    "Sol",
+    "Lua"
+   ],
+   "a": 0,
+   "e": "Puella: Vênus."
+  },
+  {
+   "id": "g03-32",
+   "q": "Qual é o elemento da figura Laetitia?",
+   "o": [
+    "Terra",
+    "Água",
+    "Ar",
+    "Metal",
+    "Fogo"
+   ],
+   "a": 4,
+   "e": "Laetitia: Fogo."
+  },
+  {
+   "id": "g03-33",
+   "q": "Quantas figuras estáveis e quantas móveis há na tabela do curso?",
+   "o": [
+    "Dez estáveis e seis móveis",
+    "Doze estáveis e quatro móveis",
+    "Seis estáveis e dez móveis",
+    "Oito estáveis e oito móveis",
+    "Todas são estáveis"
+   ],
+   "a": 3,
+   "e": "Metade de cada."
+  },
+  {
+   "id": "g03-34",
+   "q": "Qual é o planeta de Fortuna Major, na tabela do curso?",
+   "o": [
+    "Marte",
+    "Sol",
+    "Júpiter",
+    "Lua",
+    "Vênus"
+   ],
+   "a": 1,
+   "e": "Fortuna Major: Sol."
+  },
+  {
+   "id": "g03-35",
+   "q": "Qual figura se associa à palavra-chave Paixão?",
+   "o": [
+    "Laetitia",
+    "Acquisitio",
+    "Rubeus",
+    "Conjunctio",
+    "Via"
+   ],
+   "a": 2,
+   "e": "Paixão é palavra-chave de Rubeus."
+  },
+  {
+   "id": "g03-36",
+   "q": "Qual figura é a de cabeça para baixo de Caput Draconis?",
+   "o": [
+    "Albus",
+    "Laetitia",
+    "Via",
+    "Tristitia",
+    "Cauda Draconis"
+   ],
+   "a": 4,
+   "e": "0111 lido ao contrário é 1110."
+  },
+  {
+   "id": "g03-37",
+   "q": "Qual figura é de Água por não ter nenhuma linha ativa?",
+   "o": [
+    "Populus",
+    "Via",
+    "Carcer",
+    "Albus",
+    "Acquisitio"
+   ],
+   "a": 0,
+   "e": "Populus tem quatro linhas pares."
+  },
+  {
+   "id": "g03-38",
+   "q": "Como tratar a afirmação de que Fortuna Major assegura sucesso?",
+   "o": [
+    "Como fato histórico",
+    "Como alegação sem comprovação",
+    "Como regra matemática",
+    "Como medição astronômica",
+    "Como doutrina comprovada"
+   ],
+   "a": 1,
+   "e": "A tradição fala em tendência, não em garantia."
+  },
+  {
+   "id": "g03-39",
+   "q": "Qual figura se associa à palavra-chave Caminho?",
+   "o": [
+    "Caput Draconis",
+    "Fortuna Major",
+    "Amissio",
+    "Via",
+    "Puella"
+   ],
+   "a": 3,
+   "e": "Caminho é palavra-chave de Via."
+  },
+  {
+   "id": "g03-40",
+   "q": "A quem o curso atribui o signo dos Nodos (Sagitário e Virgem)?",
+   "o": [
+    "A Skinner, sem variantes",
+    "À Golden Dawn, sem variantes",
+    "A Gerard of Cremona, com variantes entre autores",
+    "A um consenso universal",
+    "A Greer, sem variantes"
+   ],
+   "a": 2,
+   "e": "As atribuições divergem."
+  }
+ ]
+}

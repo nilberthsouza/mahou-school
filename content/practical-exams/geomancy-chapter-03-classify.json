@@ -1,0 +1,255 @@
+{
+ "kind": "classify",
+ "title": "Prática: reconhecer as 16 figuras",
+ "instructions": "Identifique figuras por código, palavra-chave, planeta e elemento, usando a tabela do curso (tradição geomântica medieval europeia).",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual figura se associa à palavra-chave Diplomacia?",
+   "o": [
+    "Via",
+    "Rubeus",
+    "Puella",
+    "Caput Draconis",
+    "Populus"
+   ],
+   "a": 2,
+   "e": "Diplomacia é palavra-chave de Puella."
+  },
+  {
+   "id": "p02",
+   "q": "Qual figura tem o código 1101, de Fogo a Terra?",
+   "o": [
+    "Puer",
+    "Fortuna Major",
+    "Carcer",
+    "Amissio",
+    "Acquisitio"
+   ],
+   "a": 0,
+   "e": "1101 é Puer."
+  },
+  {
+   "id": "p03",
+   "q": "Qual figura se associa à palavra-chave Renúncia?",
+   "o": [
+    "Cauda Draconis",
+    "Caput Draconis",
+    "Via",
+    "Fortuna Major",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Renúncia é palavra-chave de Amissio."
+  },
+  {
+   "id": "p04",
+   "q": "Qual é o elemento da figura Carcer?",
+   "o": [
+    "Metal",
+    "Terra",
+    "Éter",
+    "Água",
+    "Espírito"
+   ],
+   "a": 1,
+   "e": "Carcer: Terra."
+  },
+  {
+   "id": "p05",
+   "q": "Qual é o planeta de Tristitia, na tabela do curso?",
+   "o": [
+    "Marte",
+    "Lua",
+    "Vênus",
+    "Saturno",
+    "Nodo Norte"
+   ],
+   "a": 3,
+   "e": "Tristitia: Saturno."
+  },
+  {
+   "id": "p06",
+   "q": "Qual figura tem o código 0111, de Fogo a Terra?",
+   "o": [
+    "Caput Draconis",
+    "Conjunctio",
+    "Cauda Draconis",
+    "Acquisitio",
+    "Via"
+   ],
+   "a": 0,
+   "e": "0111 é Caput Draconis."
+  },
+  {
+   "id": "p07",
+   "q": "Qual figura se associa à palavra-chave Trânsito?",
+   "o": [
+    "Acquisitio",
+    "Laetitia",
+    "Via",
+    "Rubeus",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "Trânsito é palavra-chave de Via."
+  },
+  {
+   "id": "p08",
+   "q": "Qual figura se associa à palavra-chave Grupo?",
+   "o": [
+    "Puella",
+    "Fortuna Minor",
+    "Cauda Draconis",
+    "Rubeus",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "Grupo é palavra-chave de Populus."
+  },
+  {
+   "id": "p09",
+   "q": "Qual figura tem o código 1100, de Fogo a Terra?",
+   "o": [
+    "Cauda Draconis",
+    "Fortuna Minor",
+    "Acquisitio",
+    "Laetitia",
+    "Puer"
+   ],
+   "a": 1,
+   "e": "1100 é Fortuna Minor."
+  },
+  {
+   "id": "p10",
+   "q": "Qual é o elemento da figura Cauda Draconis?",
+   "o": [
+    "Ar",
+    "Metal",
+    "Água",
+    "Fogo",
+    "Éter"
+   ],
+   "a": 3,
+   "e": "Cauda Draconis: Fogo."
+  },
+  {
+   "id": "p11",
+   "q": "Qual figura tem o código 1000, de Fogo a Terra?",
+   "o": [
+    "Albus",
+    "Caput Draconis",
+    "Carcer",
+    "Acquisitio",
+    "Laetitia"
+   ],
+   "a": 4,
+   "e": "1000 é Laetitia."
+  },
+  {
+   "id": "p12",
+   "q": "Qual é o elemento da figura Puer?",
+   "o": [
+    "Terra",
+    "Água",
+    "Ar",
+    "Éter",
+    "Espírito"
+   ],
+   "a": 2,
+   "e": "Puer: Ar."
+  },
+  {
+   "id": "p13",
+   "q": "Qual figura tem o código 1001, de Fogo a Terra?",
+   "o": [
+    "Carcer",
+    "Albus",
+    "Amissio",
+    "Cauda Draconis",
+    "Rubeus"
+   ],
+   "a": 0,
+   "e": "1001 é Carcer."
+  },
+  {
+   "id": "p14",
+   "q": "Qual é o planeta de Fortuna Major, na tabela do curso?",
+   "o": [
+    "Júpiter",
+    "Vênus",
+    "Marte",
+    "Sol",
+    "Nodo Norte"
+   ],
+   "a": 3,
+   "e": "Fortuna Major: Sol."
+  },
+  {
+   "id": "p15",
+   "q": "Qual é o elemento da figura Conjunctio?",
+   "o": [
+    "Espírito",
+    "Ar",
+    "Água",
+    "Éter",
+    "Fogo"
+   ],
+   "a": 1,
+   "e": "Conjunctio: Ar."
+  },
+  {
+   "id": "p16",
+   "q": "Qual é o planeta de Laetitia, na tabela do curso?",
+   "o": [
+    "Saturno",
+    "Vênus",
+    "Júpiter",
+    "Lua",
+    "Sol"
+   ],
+   "a": 2,
+   "e": "Laetitia: Júpiter."
+  },
+  {
+   "id": "p17",
+   "q": "Qual figura se associa à palavra-chave Expansão?",
+   "o": [
+    "Laetitia",
+    "Amissio",
+    "Tristitia",
+    "Puella",
+    "Acquisitio"
+   ],
+   "a": 4,
+   "e": "Expansão é palavra-chave de Acquisitio."
+  },
+  {
+   "id": "p18",
+   "q": "Qual é o planeta de Albus, na tabela do curso?",
+   "o": [
+    "Mercúrio",
+    "Nodo Norte",
+    "Sol",
+    "Lua",
+    "Júpiter"
+   ],
+   "a": 0,
+   "e": "Albus: Mercúrio."
+  },
+  {
+   "id": "p19",
+   "q": "Qual figura se associa à palavra-chave Excesso?",
+   "o": [
+    "Caput Draconis",
+    "Acquisitio",
+    "Albus",
+    "Rubeus",
+    "Cauda Draconis"
+   ],
+   "a": 3,
+   "e": "Excesso é palavra-chave de Rubeus."
+  }
+ ]
+}

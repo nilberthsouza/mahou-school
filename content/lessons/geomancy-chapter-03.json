@@ -1,0 +1,1120 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler a ficha de uma figura: estrutura, correspondências, interpretação e tendência.",
+      "Reconhecer a tabela de correspondências adotada pelo curso e suas divergências entre autores.",
+      "Entender as quatro famílias de elemento, a qualidade estável ou móvel e o movimento entrando ou saindo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que há em uma ficha"
+    },
+    {
+     "type": "p",
+     "text": "Cada figura tem uma página própria na enciclopédia do curso (menu Figuras da Geomancia). A ficha traz o nome latino e a tradução, a representação em pontos, o código binário, a estrutura das quatro linhas, o planeta, o signo, o elemento, a qualidade, a interpretação geral, a tendência favorável ou desfavorável e as figuras relacionadas: a figura de cabeça para baixo (código lido ao contrário) e a figura invertida (linhas trocadas). O significado em cada uma das doze casas será estudado no Capítulo 8, quando as casas forem apresentadas."
+    },
+    {
+     "type": "h",
+     "text": "A tabela de correspondências do curso"
+    },
+    {
+     "type": "p",
+     "text": "O curso adota a tabela da tradição geomântica medieval europeia, conforme as sínteses modernas de autores como Agrippa, Skinner e Greer. Os autores divergem em alguns pontos, principalmente nos Nodos da Lua; por isso toda correspondência será apresentada como doutrina da tradição, e não como fato."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento",
+      "Qualidade"
+     ],
+     "rows": [
+      [
+       "Via (Caminho)",
+       "1111",
+       "Lua",
+       "Câncer",
+       "Água",
+       "móvel"
+      ],
+      [
+       "Populus (Povo)",
+       "0000",
+       "Lua",
+       "Câncer",
+       "Água",
+       "estável"
+      ],
+      [
+       "Fortuna Major (Grande Fortuna)",
+       "0011",
+       "Sol",
+       "Leão",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Fortuna Minor (Pequena Fortuna)",
+       "1100",
+       "Sol",
+       "Leão",
+       "Fogo",
+       "móvel"
+      ],
+      [
+       "Acquisitio (Ganho)",
+       "0101",
+       "Júpiter",
+       "Sagitário",
+       "Ar",
+       "estável"
+      ],
+      [
+       "Amissio (Perda)",
+       "1010",
+       "Vênus",
+       "Touro",
+       "Fogo",
+       "móvel"
+      ],
+      [
+       "Laetitia (Alegria)",
+       "1000",
+       "Júpiter",
+       "Peixes",
+       "Fogo",
+       "móvel"
+      ],
+      [
+       "Tristitia (Tristeza)",
+       "0001",
+       "Saturno",
+       "Aquário",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Puer (Rapaz)",
+       "1101",
+       "Marte",
+       "Áries",
+       "Ar",
+       "móvel"
+      ],
+      [
+       "Puella (Moça)",
+       "1011",
+       "Vênus",
+       "Libra",
+       "Água",
+       "estável"
+      ],
+      [
+       "Albus (Branco)",
+       "0010",
+       "Mercúrio",
+       "Gêmeos",
+       "Água",
+       "estável"
+      ],
+      [
+       "Rubeus (Vermelho)",
+       "0100",
+       "Marte",
+       "Escorpião",
+       "Ar",
+       "móvel"
+      ],
+      [
+       "Conjunctio (União)",
+       "0110",
+       "Mercúrio",
+       "Virgem",
+       "Ar",
+       "móvel"
+      ],
+      [
+       "Carcer (Prisão)",
+       "1001",
+       "Saturno",
+       "Capricórnio",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Caput Draconis (Cabeça do Dragão)",
+       "0111",
+       "Nodo Norte",
+       "Sagitário",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Cauda Draconis (Cauda do Dragão)",
+       "1110",
+       "Nodo Sul",
+       "Virgem",
+       "Fogo",
+       "móvel"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Elemento, qualidade e movimento"
+    },
+    {
+     "type": "p",
+     "text": "A regra do elemento é simples: o elemento da figura é o da linha ativa, isto é, de um ponto. A figura Laetitia (1000) tem a linha de Fogo ativa e é figura de Fogo; Via (1111) tem todas ativas e é de Água por atribuição da tradição; Populus (0000), sem nenhuma linha ativa, também é de Água. Cada elemento reúne quatro figuras. Oito figuras são estáveis e oito são móveis: a estável tende a dar resposta afirmativa e a duração, a móvel tende a dar resposta negativa e a mudança. Quanto ao movimento, as figuras são classificadas como entrando, saindo ou ambos."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Elemento da figura",
+       "Elemento da linha ativa (um ponto); Populus, sem linha ativa, é de Água."
+      ],
+      [
+       "Estável",
+       "Tende à permanência e, em perguntas de sim ou não, ao sim."
+      ],
+      [
+       "Móvel",
+       "Tende à mudança e, em perguntas de sim ou não, ao não."
+      ],
+      [
+       "Entrando, saindo",
+       "Indica se a figura puxa a situação para dentro (começo, ganho) ou para fora (fim, perda)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A tabela acima segue a tradição do curso e as quatro figuras de cada elemento conferem com a regra da linha ativa; são fatos de estrutura, e não de previsão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Planetas, signos, qualidades e movimentos são atribuições da tradição geomântica medieval europeia. Os autores divergem em alguns deles."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de cada figura como favorável ou desfavorável é uma tendência geral que sempre depende da pergunta e da casa em que a figura cai."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos estudantes montam cartões de memória com o nome, o desenho em pontos, o código e as palavras-chave de cada figura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma figura garante ou condena o resultado de uma pergunta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o elemento de uma figura, segundo a regra do curso?",
+     "o": [
+      "O da linha ativa, de um ponto",
+      "O do signo mais próximo no zodíaco",
+      "O do planeta mais forte",
+      "O da primeira linha, sempre",
+      "Sempre Água"
+     ],
+     "a": 0,
+     "e": "Populus, sem linha ativa, é de Água."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao sentido:",
+     "pairs": [
+      [
+       "Estável",
+       "Tende à permanência e ao sim"
+      ],
+      [
+       "Móvel",
+       "Tende à mudança e ao não"
+      ],
+      [
+       "Entrando",
+       "Puxa para dentro: começo, ganho"
+      ],
+      [
+       "Saindo",
+       "Puxa para fora: fim, perda"
+      ]
+     ],
+     "e": "As três qualificações da ficha."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas figuras há em cada elemento, na tabela do curso?",
+     "o": [
+      "Duas",
+      "Quatro",
+      "Três",
+      "Seis",
+      "Oito"
+     ],
+     "a": 1,
+     "e": "Quatro figuras por elemento, 16 no total."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as seções da ficha de uma figura:",
+     "items": [
+      "Estrutura",
+      "Correspondências",
+      "Interpretação geral",
+      "Favorável ou desfavorável"
+     ],
+     "e": "Da estrutura à tendência."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer Via, Populus, Fortuna Major e Fortuna Minor pelo desenho, pelo código e pelas palavras-chave.",
+      "Distinguir as duas Fortunas e as duas figuras lunares.",
+      "Relacionar cada figura ao planeta, ao signo e ao elemento da tabela."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Duas Luas e dois Sóis"
+    },
+    {
+     "type": "p",
+     "text": "Via e Populus são as figuras da Lua em Câncer; a primeira é móvel e a segunda estável. Fortuna Major e Fortuna Minor são as figuras do Sol em Leão; a Major é estável e favorável, a Minor é móvel e passageira. As quatro figuras são lidas a seguir, uma a uma."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento",
+      "Qualidade"
+     ],
+     "rows": [
+      [
+       "Via (Caminho)",
+       "1111",
+       "Lua",
+       "Câncer",
+       "Água",
+       "móvel"
+      ],
+      [
+       "Populus (Povo)",
+       "0000",
+       "Lua",
+       "Câncer",
+       "Água",
+       "estável"
+      ],
+      [
+       "Fortuna Major (Grande Fortuna)",
+       "0011",
+       "Sol",
+       "Leão",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Fortuna Minor (Pequena Fortuna)",
+       "1100",
+       "Sol",
+       "Leão",
+       "Fogo",
+       "móvel"
+      ]
+     ]
+    },
+    {
+     "type": "figuresheet",
+     "figure": "via"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "populus"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "fortuna-major"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "fortuna-minor"
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Via",
+       "1111: caminho, movimento, mudança. Lua, Câncer, Água, móvel."
+      ],
+      [
+       "Populus",
+       "0000: coletividade e receptividade. Lua, Câncer, Água, estável."
+      ],
+      [
+       "Fortuna Major",
+       "0011: grande fortuna, sucesso consolidado. Sol, Leão, Terra, estável."
+      ],
+      [
+       "Fortuna Minor",
+       "1100: fortuna passageira, oportunidade. Sol, Leão, Fogo, móvel."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Via e Populus são opostas por estrutura (1111 e 0000) e se invertem uma na outra; Fortuna Major e Fortuna Minor são figuras de cabeça para baixo uma da outra (0011 e 1100)."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição associa Via e Populus à Lua em Câncer, e as duas Fortunas ao Sol em Leão; o que difere entre elas é a qualidade, estável ou móvel."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Via fala de trajeto e Populus de reunião; Fortuna Major fala de sucesso que se sustenta e Fortuna Minor de sucesso que depende da pressa."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao treinar, escreva o código de cada figura de memória e confira com a ficha; depois diga o que a figura sugere sobre a pergunta de exemplo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que Fortuna Major assegura riqueza é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual par de figuras tem como planeta a Lua e como signo Câncer?",
+     "o": [
+      "Fortuna Major e Fortuna Minor",
+      "Puer e Puella",
+      "Via e Populus",
+      "Albus e Rubeus",
+      "Carcer e Conjunctio"
+     ],
+     "a": 2,
+     "e": "Ambas são da Lua em Câncer."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura ao código:",
+     "pairs": [
+      [
+       "Via",
+       "1111"
+      ],
+      [
+       "Populus",
+       "0000"
+      ],
+      [
+       "Fortuna Major",
+       "0011"
+      ],
+      [
+       "Fortuna Minor",
+       "1100"
+      ]
+     ],
+     "e": "Convenção do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a diferença entre Fortuna Major e Fortuna Minor?",
+     "o": [
+      "Major é estável e favorável; Minor é móvel e passageira",
+      "Major é do Sol e Minor da Lua",
+      "Major é de Água e Minor de Ar",
+      "Não há diferença",
+      "Major é de Saturno"
+     ],
+     "a": 0,
+     "e": "As duas são do Sol em Leão."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as figuras pelo código binário, do menor para o maior:",
+     "items": [
+      "Populus",
+      "Fortuna Major",
+      "Fortuna Minor",
+      "Via"
+     ],
+     "e": "0000, 0011, 1100, 1111."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer Acquisitio, Amissio, Laetitia e Tristitia pelo desenho, pelo código e pelas palavras-chave.",
+      "Ver os pares reversos Acquisitio e Amissio, Laetitia e Tristitia.",
+      "Distinguir os dois Júpiter, a figura de Vênus e a de Saturno."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ganho e perda, alegria e tristeza"
+    },
+    {
+     "type": "p",
+     "text": "Acquisitio (Júpiter, Sagitário) e Amissio (Vênus, Touro) formam um par reverso, e Laetitia (Júpiter, Peixes) e Tristitia (Saturno, Aquário) formam outro. Em cada par, a primeira figura tende ao favorável e a segunda ao desfavorável, ainda que o contexto possa inverter a leitura."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento",
+      "Qualidade"
+     ],
+     "rows": [
+      [
+       "Acquisitio (Ganho)",
+       "0101",
+       "Júpiter",
+       "Sagitário",
+       "Ar",
+       "estável"
+      ],
+      [
+       "Amissio (Perda)",
+       "1010",
+       "Vênus",
+       "Touro",
+       "Fogo",
+       "móvel"
+      ],
+      [
+       "Laetitia (Alegria)",
+       "1000",
+       "Júpiter",
+       "Peixes",
+       "Fogo",
+       "móvel"
+      ],
+      [
+       "Tristitia (Tristeza)",
+       "0001",
+       "Saturno",
+       "Aquário",
+       "Terra",
+       "estável"
+      ]
+     ]
+    },
+    {
+     "type": "figuresheet",
+     "figure": "acquisitio"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "amissio"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "laetitia"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "tristitia"
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Acquisitio",
+       "0101: ganho, crescimento. Júpiter, Sagitário, Ar, estável."
+      ],
+      [
+       "Amissio",
+       "1010: perda, renúncia. Vênus, Touro, Fogo, móvel."
+      ],
+      [
+       "Laetitia",
+       "1000: alegria, elevação. Júpiter, Peixes, Fogo, móvel."
+      ],
+      [
+       "Tristitia",
+       "0001: tristeza, peso. Saturno, Aquário, Terra, estável."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Acquisitio e Amissio, Laetitia e Tristitia são pares de figuras de cabeça para baixo, o que se confere invertendo o código lido de trás para frente."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição classifica Acquisitio e Laetitia como favoráveis, e Amissio e Tristitia como desfavoráveis, e atribui Laetitia e Acquisitio a Júpiter."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Amissio também é lida como liberação, e Tristitia como alicerce: leituras que mostram que o desfavorável depende da pergunta."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Treine perguntas de ganho e de perda e observe como a mesma figura muda de sentido."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Tristitia anuncia desgraça certa é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual figura tem como palavras-chave ganho e crescimento?",
+     "o": [
+      "Amissio",
+      "Laetitia",
+      "Tristitia",
+      "Acquisitio",
+      "Puer"
+     ],
+     "a": 3,
+     "e": "Acquisitio é o ganho."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura ao planeta:",
+     "pairs": [
+      [
+       "Acquisitio",
+       "Júpiter"
+      ],
+      [
+       "Amissio",
+       "Vênus"
+      ],
+      [
+       "Laetitia",
+       "Júpiter"
+      ],
+      [
+       "Tristitia",
+       "Saturno"
+      ]
+     ],
+     "e": "Planetas da tabela do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras formam um par de cabeça para baixo?",
+     "o": [
+      "Acquisitio e Laetitia",
+      "Laetitia e Tristitia",
+      "Amissio e Tristitia",
+      "Acquisitio e Tristitia",
+      "Amissio e Laetitia"
+     ],
+     "a": 1,
+     "e": "1000 lido ao contrário é 0001."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as figuras pelo código binário, do menor para o maior:",
+     "items": [
+      "Tristitia",
+      "Acquisitio",
+      "Laetitia",
+      "Amissio"
+     ],
+     "e": "0001, 0101, 1000, 1010."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer Puer, Puella, Albus e Rubeus pelo desenho, pelo código e pelas palavras-chave.",
+      "Ver os pares reversos Puer e Puella, Albus e Rubeus.",
+      "Relacionar Marte, Vênus e Mercúrio às quatro figuras."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Impulso e harmonia, clareza e excesso"
+    },
+    {
+     "type": "p",
+     "text": "Puer (Marte, Áries) e Puella (Vênus, Libra) são figuras de cabeça para baixo uma da outra; Albus (Mercúrio, Gêmeos) e Rubeus (Marte, Escorpião) formam o outro par. O curso adota a convenção de gênero do nome latino: o Rapaz é a figura do impulso, e a Moça é a figura da harmonia; essa é uma convenção de nome, e não uma regra sobre pessoas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento",
+      "Qualidade"
+     ],
+     "rows": [
+      [
+       "Puer (Rapaz)",
+       "1101",
+       "Marte",
+       "Áries",
+       "Ar",
+       "móvel"
+      ],
+      [
+       "Puella (Moça)",
+       "1011",
+       "Vênus",
+       "Libra",
+       "Água",
+       "estável"
+      ],
+      [
+       "Albus (Branco)",
+       "0010",
+       "Mercúrio",
+       "Gêmeos",
+       "Água",
+       "estável"
+      ],
+      [
+       "Rubeus (Vermelho)",
+       "0100",
+       "Marte",
+       "Escorpião",
+       "Ar",
+       "móvel"
+      ]
+     ]
+    },
+    {
+     "type": "figuresheet",
+     "figure": "puer"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "puella"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "albus"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "rubeus"
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Puer",
+       "1101: impulso, coragem, confronto. Marte, Áries, Ar, móvel."
+      ],
+      [
+       "Puella",
+       "1011: harmonia, beleza, diplomacia. Vênus, Libra, Água, estável."
+      ],
+      [
+       "Albus",
+       "0010: clareza, sabedoria, prudência. Mercúrio, Gêmeos, Água, estável."
+      ],
+      [
+       "Rubeus",
+       "0100: intensidade, paixão, excesso. Marte, Escorpião, Ar, móvel."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Puer e Puella, Albus e Rubeus são pares de figuras de cabeça para baixo: 1101 e 1011, 0010 e 0100 (lidos ao contrário)."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga Puer e Rubeus a Marte (um diurno, outro retrógrado e noturno), Puella a Vênus e Albus a Mercúrio."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Puer não é bom nem mau em si: serve à ação e fere a prudência. Rubeus é lida como a paixão sem freio."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Treine o contraste: compare uma pergunta de conflito com uma de acordo e observe qual figura se ajusta melhor."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que Rubeus prevê violência é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual figura tem como palavras-chave impulso, energia e coragem?",
+     "o": [
+      "Puer",
+      "Puella",
+      "Albus",
+      "Rubeus",
+      "Carcer"
+     ],
+     "a": 0,
+     "e": "Puer é de Marte em Áries."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura ao signo:",
+     "pairs": [
+      [
+       "Puer",
+       "Áries"
+      ],
+      [
+       "Puella",
+       "Libra"
+      ],
+      [
+       "Albus",
+       "Gêmeos"
+      ],
+      [
+       "Rubeus",
+       "Escorpião"
+      ]
+     ],
+     "e": "Signos da tabela do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras formam um par de cabeça para baixo?",
+     "o": [
+      "Puer e Albus",
+      "Puella e Rubeus",
+      "Puer e Rubeus",
+      "Albus e Puella",
+      "Puer e Puella"
+     ],
+     "a": 4,
+     "e": "1101 lido ao contrário é 1011."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as figuras pelo código binário, do menor para o maior:",
+     "items": [
+      "Albus",
+      "Rubeus",
+      "Puella",
+      "Puer"
+     ],
+     "e": "0010, 0100, 1011, 1101."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer Conjunctio, Carcer, Caput Draconis e Cauda Draconis pelo desenho, pelo código e pelas palavras-chave.",
+      "Entender por que os Nodos da Lua não têm planeta próprio e como os autores divergem.",
+      "Fazer a revisão geral das 16 figuras."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Encontro, limite e os Nodos da Lua"
+    },
+    {
+     "type": "p",
+     "text": "Conjunctio (Mercúrio, Virgem) e Carcer (Saturno, Capricórnio) são figuras simétricas: iguais de cabeça para baixo. Caput Draconis e Cauda Draconis são os Nodos da Lua, norte e sul. Eles não têm planeta próprio, e os autores divergem quanto ao signo; o curso segue a atribuição de Gerard of Cremona, Sagitário para o Nodo Norte e Virgem para o Nodo Sul, e adverte que outros autores atribuem de outro modo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento",
+      "Qualidade"
+     ],
+     "rows": [
+      [
+       "Conjunctio (União)",
+       "0110",
+       "Mercúrio",
+       "Virgem",
+       "Ar",
+       "móvel"
+      ],
+      [
+       "Carcer (Prisão)",
+       "1001",
+       "Saturno",
+       "Capricórnio",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Caput Draconis (Cabeça do Dragão)",
+       "0111",
+       "Nodo Norte",
+       "Sagitário",
+       "Terra",
+       "estável"
+      ],
+      [
+       "Cauda Draconis (Cauda do Dragão)",
+       "1110",
+       "Nodo Sul",
+       "Virgem",
+       "Fogo",
+       "móvel"
+      ]
+     ]
+    },
+    {
+     "type": "figuresheet",
+     "figure": "conjunctio"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "carcer"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "caput-draconis"
+    },
+    {
+     "type": "figuresheet",
+     "figure": "cauda-draconis"
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Conjunctio",
+       "0110: união, encontro, comunicação. Mercúrio, Virgem, Ar, móvel."
+      ],
+      [
+       "Carcer",
+       "1001: restrição, limite, estrutura. Saturno, Capricórnio, Terra, estável."
+      ],
+      [
+       "Caput Draconis",
+       "0111: entrada, começo, iniciação. Nodo Norte, Sagitário, Terra, estável."
+      ],
+      [
+       "Cauda Draconis",
+       "1110: encerramento, saída. Nodo Sul, Virgem, Fogo, móvel."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os Nodos da Lua são pontos astronômicos, e não planetas; a Cabeça é o nodo ascendente e a Cauda é o nodo descendente."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cabeça e Cauda do Dragão são figuras de cabeça para baixo uma da outra (0111 e 1110); a tradição trata a Cabeça como favorável para começos, e a Cauda, para fins."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem os Nodos como o que se aceita e o que se deixa para trás; outras escolas usam essa imagem de outra forma."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Faça a revisão: cubra a tabela e diga, de cada figura, o código, o planeta, o signo e o elemento."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Dragão causa azar é alegação sem comprovação: é um símbolo da tradição, e não uma força medida."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que figuras são simétricas, iguais de cabeça para baixo?",
+     "o": [
+      "Caput Draconis e Cauda Draconis",
+      "Conjunctio e Carcer",
+      "Via e Fortuna Major",
+      "Puer e Puella",
+      "Laetitia e Tristitia"
+     ],
+     "a": 1,
+     "e": "0110 e 1001 são simétricos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura ao planeta ou ponto:",
+     "pairs": [
+      [
+       "Conjunctio",
+       "Mercúrio"
+      ],
+      [
+       "Carcer",
+       "Saturno"
+      ],
+      [
+       "Caput Draconis",
+       "Nodo Norte"
+      ],
+      [
+       "Cauda Draconis",
+       "Nodo Sul"
+      ]
+     ],
+     "e": "Os Nodos não são planetas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que o curso adverte sobre os signos dos Nodos?",
+     "o": [
+      "Porque os autores divergem quanto a essa atribuição",
+      "Porque os Nodos são planetas",
+      "Porque não têm código",
+      "Porque a tradição os proíbe",
+      "Porque são idênticos"
+     ],
+     "a": 0,
+     "e": "Atribuição de Gerard of Cremona, com variantes."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as figuras pelo código binário, do menor para o maior:",
+     "items": [
+      "Conjunctio",
+      "Caput Draconis",
+      "Carcer",
+      "Cauda Draconis"
+     ],
+     "e": "0110, 0111, 1001, 1110."
+    }
+   ]
+  }
+ }
+}

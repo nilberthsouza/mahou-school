@@ -1,0 +1,344 @@
+{
+ "tradition": "Correspondências da tradição geomântica medieval europeia, conforme as sínteses modernas de Agrippa, Skinner e Greer; as atribuições são doutrina da tradição, e não fatos comprovados.",
+ "warning": "Os autores divergem em alguns signos, elementos e classificações (em especial nos Nodos da Lua e em figuras de leitura mista). Sempre que o curso citar uma correspondência, ela vem desta tabela, e as variantes serão indicadas.",
+ "figures": [
+  {
+   "id": "via",
+   "planet": "Lua",
+   "planetNote": "minguante (noturna)",
+   "sign": "Câncer",
+   "element": "Água",
+   "quality": "móvel",
+   "movement": "ambos",
+   "tendency": "neutra",
+   "keywords": [
+    "Caminho",
+    "Movimento",
+    "Mudança",
+    "Abertura",
+    "Trânsito"
+   ],
+   "summary": "Figura de passagem: tudo está em movimento e nada fica onde está. Descreve o trajeto mais do que o destino.",
+   "context": "Favorável quando a questão pede mudança, viagem ou novidade; desfavorável quando se busca estabilidade ou permanência.",
+   "la": "Via",
+   "pt": "Caminho"
+  },
+  {
+   "id": "populus",
+   "planet": "Lua",
+   "planetNote": "crescente (diurna)",
+   "sign": "Câncer",
+   "element": "Água",
+   "quality": "estável",
+   "movement": "ambos",
+   "tendency": "neutra",
+   "keywords": [
+    "Coletividade",
+    "Receptividade",
+    "Influência externa",
+    "Passividade",
+    "Grupo"
+   ],
+   "summary": "Figura do grupo e da receptividade: o consulente recebe e reflete o que vem de fora. Sem linhas ativas, depende do que as figuras vizinhas acrescentam.",
+   "context": "Favorável com figuras favoráveis e desfavorável com desfavoráveis; amplia o que está ao redor.",
+   "la": "Populus",
+   "pt": "Povo"
+  },
+  {
+   "id": "fortuna-major",
+   "planet": "Sol",
+   "planetNote": "declinação norte (diurna)",
+   "sign": "Leão",
+   "element": "Terra",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "favorável",
+   "keywords": [
+    "Grande fortuna",
+    "Sucesso consolidado",
+    "Estabilidade",
+    "Realização",
+    "Prosperidade"
+   ],
+   "summary": "Sucesso estável, que vem de dentro e se sustenta pelo próprio esforço e pela constância.",
+   "context": "Favorável na maioria das questões, sobretudo as de longo prazo; o tratado a considera uma das figuras mais auspiciosas.",
+   "la": "Fortuna Major",
+   "pt": "Grande Fortuna"
+  },
+  {
+   "id": "fortuna-minor",
+   "planet": "Sol",
+   "planetNote": "declinação sul (noturna)",
+   "sign": "Leão",
+   "element": "Fogo",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "neutra",
+   "keywords": [
+    "Fortuna passageira",
+    "Sucesso condicionado",
+    "Oportunidade",
+    "Influência externa",
+    "Instabilidade"
+   ],
+   "summary": "Sucesso que depende de circunstâncias externas e de rapidez; a oportunidade é real, mas não dura.",
+   "context": "Favorável quando se age depressa e se aproveita a ocasião; desfavorável quando se pretende algo duradouro.",
+   "la": "Fortuna Minor",
+   "pt": "Pequena Fortuna"
+  },
+  {
+   "id": "acquisitio",
+   "planet": "Júpiter",
+   "planetNote": "diurna",
+   "sign": "Sagitário",
+   "element": "Ar",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "favorável",
+   "keywords": [
+    "Aquisição",
+    "Ganho",
+    "Crescimento",
+    "Recebimento",
+    "Expansão"
+   ],
+   "summary": "Ganho e crescimento, em geral de bens, de conhecimento ou de relações.",
+   "context": "Favorável na maioria das questões; em temas de perda ou de desejo de se livrar de algo, pode indicar que se acumula mais do que se quer.",
+   "la": "Acquisitio",
+   "pt": "Ganho"
+  },
+  {
+   "id": "amissio",
+   "planet": "Vênus",
+   "planetNote": "retrógrada (noturna)",
+   "sign": "Touro",
+   "element": "Fogo",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "desfavorável",
+   "keywords": [
+    "Perda",
+    "Redução",
+    "Liberação",
+    "Diminuição",
+    "Renúncia"
+   ],
+   "summary": "Aquilo que sai das mãos: perda, mas também liberação do que pesa.",
+   "context": "Desfavorável em questões de ganho; pode ser favorável quando se quer abandonar, soltar ou se livrar de algo.",
+   "la": "Amissio",
+   "pt": "Perda"
+  },
+  {
+   "id": "laetitia",
+   "planet": "Júpiter",
+   "planetNote": "retrógrado (noturno)",
+   "sign": "Peixes",
+   "element": "Fogo",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "favorável",
+   "keywords": [
+    "Alegria",
+    "Elevação",
+    "Otimismo",
+    "Expansão",
+    "Satisfação"
+   ],
+   "summary": "Alegria que sobe: ânimo, abertura e sensação de leveza diante da questão.",
+   "context": "Favorável em quase todas as questões; o tratado adverte que o ânimo pode ser passageiro, pois a figura é móvel.",
+   "la": "Laetitia",
+   "pt": "Alegria"
+  },
+  {
+   "id": "tristitia",
+   "planet": "Saturno",
+   "planetNote": "diurna",
+   "sign": "Aquário",
+   "element": "Terra",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "desfavorável",
+   "keywords": [
+    "Tristeza",
+    "Peso",
+    "Restrição",
+    "Profundidade",
+    "Dificuldade"
+   ],
+   "summary": "Peso e profundidade: dificuldade que pede paciência e ensina por resistência.",
+   "context": "Desfavorável na maioria das questões; favorável para o que deve ser firme, enterrado ou guardado, como alicerces e segredos.",
+   "la": "Tristitia",
+   "pt": "Tristeza"
+  },
+  {
+   "id": "puer",
+   "planet": "Marte",
+   "planetNote": "diurna",
+   "sign": "Áries",
+   "element": "Ar",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "neutra",
+   "keywords": [
+    "Impulso",
+    "Energia",
+    "Coragem",
+    "Confronto",
+    "Ação"
+   ],
+   "summary": "Energia que quer agir já, com coragem e com risco de imprudência.",
+   "context": "Favorável em questões de iniciativa e de luta; desfavorável quando pedem calma, cuidado e diplomacia.",
+   "la": "Puer",
+   "pt": "Rapaz"
+  },
+  {
+   "id": "puella",
+   "planet": "Vênus",
+   "planetNote": "diurna",
+   "sign": "Libra",
+   "element": "Água",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "favorável",
+   "keywords": [
+    "Harmonia",
+    "Beleza",
+    "Diplomacia",
+    "Atração",
+    "Equilíbrio"
+   ],
+   "summary": "Harmonia e atração: suavidade que facilita acordos e aproxima as partes.",
+   "context": "Favorável em relações, arte e negociação; a tradição adverte que a doçura pode também ser passividade ou vaidade.",
+   "la": "Puella",
+   "pt": "Moça"
+  },
+  {
+   "id": "albus",
+   "planet": "Mercúrio",
+   "planetNote": "diurna",
+   "sign": "Gêmeos",
+   "element": "Água",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "favorável",
+   "keywords": [
+    "Clareza",
+    "Sabedoria",
+    "Razão",
+    "Prudência",
+    "Serenidade"
+   ],
+   "summary": "Clareza e calma: a questão é vista com serenidade e sem pressa.",
+   "context": "Favorável em estudo, decisão e conselho; desfavorável quando a situação exige ação rápida.",
+   "la": "Albus",
+   "pt": "Branco"
+  },
+  {
+   "id": "rubeus",
+   "planet": "Marte",
+   "planetNote": "retrógrado (noturno)",
+   "sign": "Escorpião",
+   "element": "Ar",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "desfavorável",
+   "keywords": [
+    "Intensidade",
+    "Paixão",
+    "Instabilidade",
+    "Impulsividade",
+    "Excesso"
+   ],
+   "summary": "Paixão e excesso: força intensa que, sem controle, queima e destrói.",
+   "context": "Desfavorável na maioria das questões, sobretudo nas que pedem prudência; indica o que é descontrolado, violento ou excessivo.",
+   "la": "Rubeus",
+   "pt": "Vermelho"
+  },
+  {
+   "id": "conjunctio",
+   "planet": "Mercúrio",
+   "planetNote": "retrógrado (noturno)",
+   "sign": "Virgem",
+   "element": "Ar",
+   "quality": "móvel",
+   "movement": "ambos",
+   "tendency": "neutra",
+   "keywords": [
+    "União",
+    "Encontro",
+    "Comunicação",
+    "Associação",
+    "Convergência"
+   ],
+   "summary": "Encontro e união de partes: o que se junta, para o bem ou para o mal.",
+   "context": "Favorável em reconciliações, parcerias e recuperação do que se perdeu; neutra ou fraca em questões que pedem separação.",
+   "la": "Conjunctio",
+   "pt": "União"
+  },
+  {
+   "id": "carcer",
+   "planet": "Saturno",
+   "planetNote": "retrógrado (noturno)",
+   "sign": "Capricórnio",
+   "element": "Terra",
+   "quality": "estável",
+   "movement": "ambos",
+   "tendency": "desfavorável",
+   "keywords": [
+    "Restrição",
+    "Prisão",
+    "Limitação",
+    "Estrutura",
+    "Permanência"
+   ],
+   "summary": "Limite e fechamento: o que prende, mas também o que sustenta e dá forma.",
+   "context": "Desfavorável em questões de liberdade e de movimento; favorável para o que deve ficar guardado, seguro e estável.",
+   "la": "Carcer",
+   "pt": "Prisão"
+  },
+  {
+   "id": "caput-draconis",
+   "planet": "Nodo Norte",
+   "planetNote": "sem planeta próprio",
+   "sign": "Sagitário",
+   "element": "Terra",
+   "quality": "estável",
+   "movement": "entrando",
+   "tendency": "neutra",
+   "keywords": [
+    "Cabeça do Dragão",
+    "Entrada",
+    "Começo",
+    "Abertura",
+    "Iniciação"
+   ],
+   "summary": "Entrada e começo: dá força ao que se inicia e abre caminho.",
+   "context": "Favorável para começos e para a entrada em algo novo; mais fraca para o que se encerra.",
+   "signNote": "Atribuição de Gerard of Cremona; outros autores diferem.",
+   "la": "Caput Draconis",
+   "pt": "Cabeça do Dragão"
+  },
+  {
+   "id": "cauda-draconis",
+   "planet": "Nodo Sul",
+   "planetNote": "sem planeta próprio",
+   "sign": "Virgem",
+   "element": "Fogo",
+   "quality": "móvel",
+   "movement": "saindo",
+   "tendency": "desfavorável",
+   "keywords": [
+    "Cauda do Dragão",
+    "Encerramento",
+    "Separação",
+    "Saída",
+    "Finalização"
+   ],
+   "summary": "Saída e encerramento: o que termina e se separa, e a energia de fechar um ciclo.",
+   "context": "Desfavorável para começos e favorável para encerrar, sair e terminar; os tratados antigos a tratam como a figura mais pesada.",
+   "signNote": "Atribuição de Gerard of Cremona; outros autores diferem.",
+   "la": "Cauda Draconis",
+   "pt": "Cauda do Dragão"
+  }
+ ]
+}

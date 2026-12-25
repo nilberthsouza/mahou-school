@@ -69,9 +69,38 @@
     {
       "id": "ch03",
       "title": "As 16 figuras geomânticas",
-      "status": "planned",
+      "status": "ready",
       "summary": "As dezesseis figuras, uma a uma, com estrutura, correspondências por tradição, interpretação, significado em cada casa e exemplos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Como ler a ficha de uma figura",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Via, Populus, Fortuna Major e Fortuna Minor",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Acquisitio, Amissio, Laetitia e Tristitia",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Puer, Puella, Albus e Rubeus",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Conjunctio, Carcer e os Nodos do Dragão",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-03.json",
+      "questionsFile": "content/questions/geomancy-chapter-03.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-03-classify.json"
     },
     {
       "id": "ch04",
