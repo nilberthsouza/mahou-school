@@ -1,0 +1,785 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch13",
+ "questions": [
+  {
+   "id": "i13-01",
+   "q": "Consulta simulada (tema: relacionamentos), valores 7, 9, 9, 7, 7, 8 da linha 1 à 6. Qual é o nuclear do hexagrama original?",
+   "o": [
+    "O Poder de Domar do Grande",
+    "O Poder do Grande",
+    "O Criativo",
+    "Opressão",
+    "Limitação"
+   ],
+   "a": 2,
+   "e": "É o 1.",
+   "check": {
+    "values": [
+     7,
+     9,
+     9,
+     7,
+     7,
+     8
+    ],
+    "ask": "nuclear"
+   }
+  },
+  {
+   "id": "i13-02",
+   "q": "Por que o diário inclui uma reflexão crítica?",
+   "o": [
+    "Para avaliar a leitura sem tratar a coincidência como prova",
+    "Para provar a previsão",
+    "Para dispensar a data",
+    "Para mudar a escola",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "Há outras explicações possíveis."
+  },
+  {
+   "id": "i13-03",
+   "q": "Consulta simulada (tema: relacionamentos), valores 8, 7, 6, 9, 9, 9 da linha 1 à 6. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poço",
+    "Preponderância do Grande",
+    "Verdade Interior",
+    "O Suave",
+    "Ascensão"
+   ],
+   "a": 4,
+   "e": "É o 46.",
+   "check": {
+    "values": [
+     8,
+     7,
+     6,
+     9,
+     9,
+     9
+    ],
+    "ask": "resulting"
+   }
+  },
+  {
+   "id": "i13-04",
+   "q": "Qual é a primeira parte de um estudo de caso completo?",
+   "o": [
+    "O hexagrama resultante",
+    "O contexto da situação",
+    "A interpretação esperada",
+    "O método de lançamento",
+    "Nenhuma das anteriores"
+   ],
+   "a": 1,
+   "e": "Começa pelo contexto."
+  },
+  {
+   "id": "i13-05",
+   "q": "Em que posição da estrutura de estudo de caso aparece o hexagrama resultante?",
+   "o": [
+    "Na primeira parte",
+    "Na terceira parte, com o método",
+    "Antes do hexagrama original",
+    "Na sexta parte, depois das linhas mutáveis",
+    "Nenhuma das anteriores"
+   ],
+   "a": 3,
+   "e": "Vem depois das linhas mutáveis."
+  },
+  {
+   "id": "i13-06",
+   "q": "O que é uma síntese?",
+   "o": [
+    "Um resumo curto que une estrutura, texto e imagem em uma ideia central",
+    "Uma previsão",
+    "Uma tradução",
+    "Um cálculo do motor",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "Termina com reflexão."
+  },
+  {
+   "id": "i13-07",
+   "q": "Quando um estudo de caso não tem linhas mutáveis, o que se lê pela convenção atribuída a Zhu Xi?",
+   "o": [
+    "O julgamento do resultante",
+    "A linha mais alta",
+    "O julgamento do hexagrama original",
+    "Todas as linhas",
+    "Nenhuma das anteriores"
+   ],
+   "a": 2,
+   "e": "Sem mutáveis, só há o original."
+  },
+  {
+   "id": "i13-08",
+   "q": "Entrada de diário. Data: (vazio); pergunta: Como lidar com o conflito na equipe?; método: moedas; valores: 9, 7, 8, 7, 8, 7; interpretação inicial: Leitura inicial: atenção ao ponto de tensão na linha 1.; acontecimento posterior: (vazio); reflexão crítica: (vazio). Qual é o principal problema?",
+   "o": [
+    "Há acontecimento posterior sem reflexão crítica",
+    "Falta a pergunta",
+    "Os valores do lançamento estão incompletos ou inválidos",
+    "A entrada trata uma coincidência como prova de capacidade preditiva",
+    "Falta a data da consulta"
+   ],
+   "a": 4,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "",
+     "question": "Como lidar com o conflito na equipe?",
+     "method": "coins",
+     "values": [
+      9,
+      7,
+      8,
+      7,
+      8,
+      7
+     ],
+     "initial": "Leitura inicial: atenção ao ponto de tensão na linha 1.",
+     "later": "",
+     "reflection": ""
+    }
+   }
+  },
+  {
+   "id": "i13-09",
+   "q": "Consulta simulada (tema: projetos), valores 6, 7, 7, 9, 9, 8 da linha 1 à 6. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poço",
+    "A Paz",
+    "Preponderância do Grande",
+    "Revolução",
+    "O Suave"
+   ],
+   "a": 1,
+   "e": "É o 11.",
+   "check": {
+    "values": [
+     6,
+     7,
+     7,
+     9,
+     9,
+     8
+    ],
+    "ask": "resulting"
+   }
+  },
+  {
+   "id": "i13-10",
+   "q": "Por que comparar interpretações de escolas diferentes?",
+   "o": [
+    "Para escolher a escola que acerta",
+    "Para mudar o hexagrama",
+    "Para dispensar o cálculo",
+    "Para ver como ênfases diferentes produzem leituras diferentes do mesmo cálculo",
+    "Nenhuma das anteriores"
+   ],
+   "a": 3,
+   "e": "O cálculo é o mesmo."
+  },
+  {
+   "id": "i13-11",
+   "q": "O que fazer na análise de erros de uma consulta?",
+   "o": [
+    "Repetir a consulta",
+    "Trocar de escola",
+    "Apagar o registro",
+    "Nenhuma das anteriores",
+    "Localizar o passo em que a leitura se afastou do cálculo ou do contexto"
+   ],
+   "a": 4,
+   "e": "A análise busca o passo do erro."
+  },
+  {
+   "id": "i13-12",
+   "q": "Por que registrar o método de lançamento?",
+   "o": [
+    "Porque o método define a escola",
+    "Porque o método substitui a pergunta",
+    "Porque moedas e varetas têm probabilidades diferentes para as linhas",
+    "Porque o método altera os valores já lançados",
+    "Nenhuma das anteriores"
+   ],
+   "a": 2,
+   "e": "As probabilidades de 6 e 9 diferem."
+  },
+  {
+   "id": "i13-13",
+   "q": "Quantas partes tem a estrutura de estudo de caso do curso?",
+   "o": [
+    "Nove",
+    "Cinco",
+    "Sete",
+    "Doze",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "Do contexto à discussão das alternativas."
+  },
+  {
+   "id": "i13-14",
+   "q": "Consulta simulada (tema: projetos), valores 8, 8, 7, 7, 7, 7 da linha 1 à 6. Qual é o hexagrama original?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "A Espera",
+    "Obscurecimento da Luz",
+    "Retirada",
+    "O Viajante"
+   ],
+   "a": 3,
+   "e": "É o 33.",
+   "check": {
+    "values": [
+     8,
+     8,
+     7,
+     7,
+     7,
+     7
+    ],
+    "ask": "original"
+   }
+  },
+  {
+   "id": "i13-15",
+   "q": "O que é viés de confirmação?",
+   "o": [
+    "Um método de lançamento",
+    "A tendência de lembrar o que confirma a expectativa e esquecer o resto",
+    "Uma escola interpretativa",
+    "Uma convenção de Zhu Xi",
+    "Nenhuma das anteriores"
+   ],
+   "a": 1,
+   "e": "É um viés conhecido."
+  },
+  {
+   "id": "i13-16",
+   "q": "Por que registrar a tradução usada?",
+   "o": [
+    "Porque a tradução altera o cálculo",
+    "Porque a tradução define o hexagrama",
+    "Porque a tradução influencia o sentido dos textos lidos",
+    "Porque a tradução dispensa o texto",
+    "Nenhuma das anteriores"
+   ],
+   "a": 2,
+   "e": "Traduzir é interpretar."
+  },
+  {
+   "id": "i13-17",
+   "q": "Consulta simulada (tema: decisões), valores 9, 8, 8, 9, 7, 9 da linha 1 à 6. Qual é o hexagrama resultante?",
+   "o": [
+    "Oposição",
+    "Seguir",
+    "O Sereno (Lago)",
+    "Grandes Posses",
+    "A União"
+   ],
+   "a": 4,
+   "e": "É o 8.",
+   "check": {
+    "values": [
+     9,
+     8,
+     8,
+     9,
+     7,
+     9
+    ],
+    "ask": "resulting"
+   }
+  },
+  {
+   "id": "i13-18",
+   "q": "Como o curso trata a afirmação de que o diário confirma a capacidade de prever?",
+   "o": [
+    "Como alegação sem comprovação",
+    "Como fato histórico",
+    "Como regra do texto",
+    "Como resultado do motor",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "Coincidências não são prova."
+  },
+  {
+   "id": "i13-19",
+   "q": "Que tipo de pergunta o curso recomenda nas consultas temáticas?",
+   "o": [
+    "Perguntas de sim ou não",
+    "Perguntas repetidas",
+    "Perguntas sobre o futuro certo",
+    "Perguntas abertas, ligadas ao contexto",
+    "Nenhuma das anteriores"
+   ],
+   "a": 3,
+   "e": "Abertas estimulam reflexão."
+  },
+  {
+   "id": "i13-20",
+   "q": "Consulta simulada (tema: projetos), valores 7, 9, 9, 7, 8, 7 da linha 1 à 6. Qual é o hexagrama resultante?",
+   "o": [
+    "Progresso",
+    "Morder e Unir",
+    "Retorno",
+    "Seguir",
+    "Inocência"
+   ],
+   "a": 1,
+   "e": "É o 21.",
+   "check": {
+    "values": [
+     7,
+     9,
+     9,
+     7,
+     8,
+     7
+    ],
+    "ask": "resulting"
+   }
+  },
+  {
+   "id": "i13-21",
+   "q": "Consulta simulada (tema: projetos), valores 6, 8, 8, 7, 8, 7 da linha 1 à 6. Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante"
+   ],
+   "a": 1,
+   "e": "Depende da quantidade de linhas mutáveis.",
+   "check": {
+    "values": [
+     6,
+     8,
+     8,
+     7,
+     8,
+     7
+    ],
+    "ask": "rule"
+   }
+  },
+  {
+   "id": "i13-22",
+   "q": "Entrada de diário. Data: 2026-11-24; pergunta: Como decidir entre dois cursos?; método: varetas; valores: 7, 8, 8; interpretação inicial: Leitura inicial: comparar critérios práticos com a leitura.; acontecimento posterior: (vazio); reflexão crítica: (vazio). Qual é o principal problema?",
+   "o": [
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "A entrada trata uma coincidência como prova de capacidade preditiva",
+    "Há acontecimento posterior sem reflexão crítica",
+    "Os valores do lançamento estão incompletos ou inválidos",
+    "Falta a pergunta"
+   ],
+   "a": 3,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "2026-11-24",
+     "question": "Como decidir entre dois cursos?",
+     "method": "yarrow",
+     "values": [
+      7,
+      8,
+      8
+     ],
+     "initial": "Leitura inicial: comparar critérios práticos com a leitura.",
+     "later": "",
+     "reflection": ""
+    }
+   }
+  },
+  {
+   "id": "i13-23",
+   "q": "Como tratar um acontecimento posterior que combina com a leitura?",
+   "o": [
+    "Como prova de previsão",
+    "Como erro do motor",
+    "Como possível coincidência, sem comprovação de capacidade preditiva",
+    "Como regra do texto",
+    "Nenhuma das anteriores"
+   ],
+   "a": 2,
+   "e": "Uma coincidência isolada não demonstra previsão."
+  },
+  {
+   "id": "i13-24",
+   "q": "Consulta simulada (tema: conflitos), valores 7, 8, 6, 9, 7, 6 da linha 1 à 6. Qual é o hexagrama original?",
+   "o": [
+    "Abundância",
+    "A Conduta",
+    "O Conflito",
+    "O Suave",
+    "Seguir"
+   ],
+   "a": 4,
+   "e": "É o 17.",
+   "check": {
+    "values": [
+     7,
+     8,
+     6,
+     9,
+     7,
+     6
+    ],
+    "ask": "original"
+   }
+  },
+  {
+   "id": "i13-25",
+   "q": "Que cuidado vale para perguntas sobre saúde, dinheiro ou direito?",
+   "o": [
+    "Procurar profissionais, pois a consulta não substitui orientação especializada",
+    "Consultar várias vezes",
+    "Seguir o hexagrama à risca",
+    "Ignorar o contexto",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "A consulta é simbólica."
+  },
+  {
+   "id": "i13-26",
+   "q": "Qual é a função da interpretação inicial no diário?",
+   "o": [
+    "Prever o acontecimento",
+    "Dispensar a reflexão",
+    "Escolher o hexagrama",
+    "Registrar a leitura antes do acontecimento, para não reescrevê-la depois",
+    "Nenhuma das anteriores"
+   ],
+   "a": 3,
+   "e": "Evita ajuste posterior."
+  },
+  {
+   "id": "i13-27",
+   "q": "Para que serve uma consulta simulada?",
+   "o": [
+    "Para prever o futuro",
+    "Para praticar o procedimento com valores dados, sem depender de uma pergunta real",
+    "Para validar uma escola",
+    "Para substituir a consulta real",
+    "Nenhuma das anteriores"
+   ],
+   "a": 1,
+   "e": "Os valores são dados."
+  },
+  {
+   "id": "i13-28",
+   "q": "Entrada de diário. Data: 2026-11-03; pergunta: Como cuidar de uma amizade que esfriou?; método: moedas; valores: 7, 8, 8, 7, 7, 8; interpretação inicial: Leitura inicial: tema de aproximação gradual.; acontecimento posterior: Consegui terminar o plano.; reflexão crítica: (vazio). Qual é o principal problema?",
+   "o": [
+    "Os valores do lançamento estão incompletos ou inválidos",
+    "Falta a data da consulta",
+    "Há acontecimento posterior sem reflexão crítica",
+    "O método de lançamento não foi registrado",
+    "Falta a pergunta"
+   ],
+   "a": 2,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "2026-11-03",
+     "question": "Como cuidar de uma amizade que esfriou?",
+     "method": "coins",
+     "values": [
+      7,
+      8,
+      8,
+      7,
+      7,
+      8
+     ],
+     "initial": "Leitura inicial: tema de aproximação gradual.",
+     "later": "Consegui terminar o plano.",
+     "reflection": ""
+    }
+   }
+  },
+  {
+   "id": "i13-29",
+   "q": "Entrada de diário. Data: 2026-11-10; pergunta: Que passo dar no meu desenvolvimento pessoal?; método: varetas; valores: 6, 6, 8, 9, 9, 7; interpretação inicial: Leitura inicial: mudança ampla, a observar com calma.; acontecimento posterior: Deu certo.; reflexão crítica: A consulta previu o resultado e comprovou minha intuição.. Qual é o principal problema?",
+   "o": [
+    "A entrada trata uma coincidência como prova de capacidade preditiva",
+    "Os valores do lançamento estão incompletos ou inválidos",
+    "Falta a data da consulta",
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "Há acontecimento posterior sem reflexão crítica"
+   ],
+   "a": 0,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "2026-11-10",
+     "question": "Que passo dar no meu desenvolvimento pessoal?",
+     "method": "yarrow",
+     "values": [
+      6,
+      6,
+      8,
+      9,
+      9,
+      7
+     ],
+     "initial": "Leitura inicial: mudança ampla, a observar com calma.",
+     "later": "Deu certo.",
+     "reflection": "A consulta previu o resultado e comprovou minha intuição."
+    }
+   }
+  },
+  {
+   "id": "i13-30",
+   "q": "Consulta simulada (tema: mudanças), valores 6, 9, 8, 8, 6, 9 da linha 1 à 6. Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama original",
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante"
+   ],
+   "a": 4,
+   "e": "Depende da quantidade de linhas mutáveis.",
+   "check": {
+    "values": [
+     6,
+     9,
+     8,
+     8,
+     6,
+     9
+    ],
+    "ask": "rule"
+   }
+  },
+  {
+   "id": "i13-31",
+   "q": "Consulta simulada (tema: conflitos), valores 9, 8, 9, 8, 6, 8 da linha 1 à 6. Qual é o hexagrama original?",
+   "o": [
+    "Obscurecimento da Luz",
+    "Ascensão",
+    "O Abismal",
+    "A Família",
+    "Diminuição"
+   ],
+   "a": 0,
+   "e": "É o 36.",
+   "check": {
+    "values": [
+     9,
+     8,
+     9,
+     8,
+     6,
+     8
+    ],
+    "ask": "original"
+   }
+  },
+  {
+   "id": "i13-32",
+   "q": "Consulta simulada (tema: desenvolvimento pessoal), valores 8, 8, 7, 8, 7, 7 da linha 1 à 6. Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O julgamento do hexagrama original"
+   ],
+   "a": 4,
+   "e": "Depende da quantidade de linhas mutáveis.",
+   "check": {
+    "values": [
+     8,
+     8,
+     7,
+     8,
+     7,
+     7
+    ],
+    "ask": "rule"
+   }
+  },
+  {
+   "id": "i13-33",
+   "q": "O que é uma consulta temática?",
+   "o": [
+    "Uma consulta sem pergunta",
+    "Uma consulta feita por varetas",
+    "Uma consulta repetida",
+    "Uma consulta com pergunta ligada a um tema, como trabalho ou relacionamentos",
+    "Nenhuma das anteriores"
+   ],
+   "a": 3,
+   "e": "O tema orienta a leitura."
+  },
+  {
+   "id": "i13-34",
+   "q": "Consulta simulada (tema: decisões), valores 8, 9, 9, 7, 8, 8 da linha 1 à 6. Qual é o hexagrama original?",
+   "o": [
+    "Retirada",
+    "Duração",
+    "Dispersão",
+    "O Caldeirão",
+    "A Família"
+   ],
+   "a": 1,
+   "e": "É o 32.",
+   "check": {
+    "values": [
+     8,
+     9,
+     9,
+     7,
+     8,
+     8
+    ],
+    "ask": "original"
+   }
+  },
+  {
+   "id": "i13-35",
+   "q": "Entrada de diário. Data: 2026-11-03; pergunta: Como cuidar de uma amizade que esfriou?; método: dados; valores: 7, 8, 8, 7, 7, 8; interpretação inicial: Leitura inicial: tema de aproximação gradual.; acontecimento posterior: (vazio); reflexão crítica: (vazio). Qual é o principal problema?",
+   "o": [
+    "Falta a data da consulta",
+    "Os valores do lançamento estão incompletos ou inválidos",
+    "O método de lançamento não foi registrado",
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "A entrada trata uma coincidência como prova de capacidade preditiva"
+   ],
+   "a": 2,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "2026-11-03",
+     "question": "Como cuidar de uma amizade que esfriou?",
+     "method": "dados",
+     "values": [
+      7,
+      8,
+      8,
+      7,
+      7,
+      8
+     ],
+     "initial": "Leitura inicial: tema de aproximação gradual.",
+     "later": "",
+     "reflection": ""
+    }
+   }
+  },
+  {
+   "id": "i13-36",
+   "q": "O que significa discutir alternativas em um estudo de caso?",
+   "o": [
+    "Escolher a leitura mais favorável",
+    "Repetir a consulta",
+    "Ignorar o resultante",
+    "Nenhuma das anteriores",
+    "Considerar outras leituras plausíveis, em vez de uma única"
+   ],
+   "a": 4,
+   "e": "A interpretação esperada é um exemplo."
+  },
+  {
+   "id": "i13-37",
+   "q": "Quantas fichas de escolas e abordagens o Cap. 12 apresenta?",
+   "o": [
+    "Sete",
+    "Três",
+    "Cinco",
+    "Dez",
+    "Nenhuma das anteriores"
+   ],
+   "a": 0,
+   "e": "São sete fichas."
+  },
+  {
+   "id": "i13-38",
+   "q": "Entrada de diário. Data: 2026-11-10; pergunta: Que passo dar no meu desenvolvimento pessoal?; método: varetas; valores: 6, 6, 8, 9, 9, 7; interpretação inicial: (vazio); acontecimento posterior: (vazio); reflexão crítica: (vazio). Qual é o principal problema?",
+   "o": [
+    "Falta a pergunta",
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "Falta a data da consulta",
+    "Há acontecimento posterior sem reflexão crítica",
+    "A entrada trata uma coincidência como prova de capacidade preditiva"
+   ],
+   "a": 1,
+   "e": "O problema é verificável na entrada.",
+   "check": {
+    "diary": {
+     "date": "2026-11-10",
+     "question": "Que passo dar no meu desenvolvimento pessoal?",
+     "method": "yarrow",
+     "values": [
+      6,
+      6,
+      8,
+      9,
+      9,
+      7
+     ],
+     "initial": "",
+     "later": "",
+     "reflection": ""
+    }
+   }
+  },
+  {
+   "id": "i13-39",
+   "q": "Consulta simulada (tema: planejamento), valores 7, 7, 8, 9, 7, 8 da linha 1 à 6. Qual é o nuclear do hexagrama original?",
+   "o": [
+    "Obstáculo",
+    "Entusiasmo",
+    "Desintegração",
+    "A Família",
+    "O Incitar"
+   ],
+   "a": 3,
+   "e": "É o 37.",
+   "check": {
+    "values": [
+     7,
+     7,
+     8,
+     9,
+     7,
+     8
+    ],
+    "ask": "nuclear"
+   }
+  },
+  {
+   "id": "i13-40",
+   "q": "Consulta simulada (tema: trabalho), valores 7, 6, 9, 6, 9, 8 da linha 1 à 6. Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante"
+   ],
+   "a": 2,
+   "e": "Depende da quantidade de linhas mutáveis.",
+   "check": {
+    "values": [
+     7,
+     6,
+     9,
+     6,
+     9,
+     8
+    ],
+    "ask": "rule"
+   }
+  }
+ ]
+}

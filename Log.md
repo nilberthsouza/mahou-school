@@ -226,3 +226,14 @@
 - Observação (não corrigida): com os Cap. 13–14 `planned`, o cartão 'Continuar estudando' do Dashboard mostrou o título do Cap. 14 com o link da última aula visitada (Cap. 12). Verificar a regra do Dashboard para o próximo capítulo quando restam apenas capítulos `planned`.
 - Verificado no navegador: 6 aulas com 24 exercícios, fichas e tabelas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console. A sessão foi interrompida durante a checagem mobile, que foi refeita.
 - Próximo: Cap. 13.
+
+## 2026-12-25 (25) — I Ching Cap. 13: Prática avançada e estudos de caso
+- TDD: `tests/iching-casestudy.test.mjs` (6) e `tests/iching-ch13.test.mjs` (6) antes do conteúdo; 250 testes passando.
+- Núcleo: `js/core/diary.js` (`diaryIssues`, `DIARY_ISSUE_TEXT`) verifica sete problemas mecânicos de uma entrada de diário: data, pergunta, método, valores, interpretação inicial, acontecimento posterior sem reflexão crítica e expressões que tratam coincidência como prova de capacidade preditiva (atende ao requisito de que o diário não induza o estudante a ver comprovação em coincidências).
+- UI: blocos `casestudy` (nove partes na ordem da especificação, com cálculo pelo motor, convenção de leitura e interpretações comparadas por escola) e `diaryentry` (entrada e análise automática), em `js/ui/casestudy.js`; validados por `content-validate`.
+- Conteúdo: 6 aulas (temáticas; estudos de caso; interpretações comparadas; diário; análise de erros; consultas simuladas e sínteses), com 8 estudos de caso (um por tema, moedas e varetas, de 0 a 4 linhas mutáveis), 3 deles com leituras de 2 ou 3 escolas; 40 questões (20 conferidas pelo motor ou pelo diário) e prática de 32 itens.
+- Decisão: as interpretações esperadas dos casos descrevem só a estrutura e as imagens dos trigramas das fichas, e remetem à leitura de nome, julgamento e imagem em edição impressa; não há textos tradicionais reproduzidos nem previsões.
+- Decisão fora do escopo: o diário aqui é ensinado e verificado (exercícios), mas o registro persistente do estudante (ferramenta de diário no LocalStorage) segue como ferramenta futura da disciplina.
+- Pendência de conteúdo: conferir em fonte impressa as ressalvas sobre consulta repetida e sobre os métodos (herdadas dos capítulos anteriores).
+- Verificado no navegador: 6 aulas com 24 exercícios, estudos de caso e entradas de diário exibidos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console. O cartão do Dashboard mostrou o Cap. 13 corretamente; o desvio observado no Cap. 12 (título do Cap. 14) não se repetiu e segue como observação.
+- Próximo: Cap. 14 (ética, limites e avaliação final).

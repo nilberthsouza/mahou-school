@@ -10,6 +10,7 @@ import { renderTransformation } from './transformview.js';
 import { renderRelations, renderSequence } from './relationview.js';
 import { renderConsultation } from './consultview.js';
 import { renderSchoolSheet } from './schoolsheet.js';
+import { renderCaseStudy, renderDiaryEntry } from './casestudy.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
 
@@ -56,6 +57,8 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'relations': return renderRelations(b.hexagrams, data);
       case 'sequence': return renderSequence(b.kind, b.from, b.to, data);
       case 'transformation': return renderTransformation(b.cases, data);
+      case 'casestudy': return renderCaseStudy(b.cases, data);
+      case 'diaryentry': return renderDiaryEntry(b.entries, data);
       case 'schoolsheet': return renderSchoolSheet((data.schools || {})[b.school]);
       case 'wingsheet': return renderWingSheet((data.wings || {})[b.wing]);
       case 'linesanalysis': return renderLinesAnalysis(b.hexagrams, data);

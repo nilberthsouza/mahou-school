@@ -1,0 +1,1110 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Formular perguntas abertas em oito temas de consulta.",
+      "Relacionar o tema ao contexto e ao método de lançamento.",
+      "Realizar uma consulta temática simulada."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consultas temáticas"
+    },
+    {
+     "type": "p",
+     "text": "As consultas temáticas ligam a pergunta a um tema da vida: relacionamentos, trabalho, projetos, decisões, conflitos, mudanças, planejamento e desenvolvimento pessoal. A pergunta aberta e o contexto orientam a leitura, como visto no Cap. 11."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Pergunta aberta de exemplo"
+     ],
+     "rows": [
+      [
+       "Relacionamentos",
+       "Como posso cuidar desta relação?"
+      ],
+      [
+       "Trabalho",
+       "Que aspectos considerar nesta proposta?"
+      ],
+      [
+       "Projetos",
+       "O que pode destravar este projeto?"
+      ],
+      [
+       "Decisões",
+       "Que aspectos considerar nesta escolha?"
+      ],
+      [
+       "Conflitos",
+       "Como compreender esta tensão?"
+      ],
+      [
+       "Mudanças",
+       "Como me preparar para esta mudança?"
+      ],
+      [
+       "Planejamento",
+       "Que prioridades organizar?"
+      ],
+      [
+       "Desenvolvimento pessoal",
+       "Que processo estou atravessando?"
+      ]
+     ]
+    },
+    {
+     "type": "casestudy",
+     "cases": [
+      {
+       "theme": "relationships",
+       "context": "Uma amizade esfriou depois de uma mudança de cidade.",
+       "question": "Como posso cuidar desta amizade?",
+       "method": "coins",
+       "values": [
+        7,
+        8,
+        8,
+        7,
+        7,
+        8
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne lago sobre trovão (Seguir). Sem linhas mutáveis, a leitura fica no hexagrama original, sem tendência de mudança indicada. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler a situação como convite a reduzir a distância, e não como julgamento da amizade.",
+        "Considerar que o esfriamento pode ter causas práticas, e que a consulta não revela a intenção da outra pessoa."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O método de lançamento altera as probabilidades dos valores: com moedas, 6 e 9 têm 1/8 cada; com varetas, 1/16 e 3/16. Por isso o método entra no registro."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição valoriza a clareza e a sinceridade da pergunta. A forma de formular varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem cada tema como uma lente: a mesma figura é lida com ênfases diferentes em trabalho e em relacionamentos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Reescreva uma pergunta de sim ou não como pergunta aberta antes de consultar, e registre o tema."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que o tema escolhido torna a resposta mais certa é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o tema à pergunta aberta:",
+     "pairs": [
+      [
+       "Trabalho",
+       "Que aspectos considerar nesta proposta?"
+      ],
+      [
+       "Conflitos",
+       "Como compreender esta tensão?"
+      ],
+      [
+       "Mudanças",
+       "Como me preparar para esta mudança?"
+      ],
+      [
+       "Planejamento",
+       "Que prioridades organizar?"
+      ]
+     ],
+     "e": "Perguntas abertas ligadas ao tema."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que registrar o método de lançamento?",
+     "o": [
+      "Porque moedas e varetas têm probabilidades diferentes para as linhas",
+      "Porque o método define a escola",
+      "Porque o método substitui a pergunta",
+      "Porque o método altera os valores já lançados"
+     ],
+     "a": 0,
+     "e": "As probabilidades de 6 e 9 diferem."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tipo de pergunta o curso recomenda nas consultas temáticas?",
+     "o": [
+      "Perguntas de sim ou não",
+      "Perguntas abertas, ligadas ao contexto",
+      "Perguntas repetidas",
+      "Perguntas sobre o futuro certo"
+     ],
+     "a": 1,
+     "e": "Abertas estimulam reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o preparo de uma consulta temática:",
+     "items": [
+      "Escolher o tema",
+      "Formular uma pergunta aberta",
+      "Anotar o contexto",
+      "Realizar o lançamento"
+     ],
+     "e": "Do tema ao lançamento."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Seguir as nove partes de um estudo de caso.",
+      "Separar o que é calculado do que é interpretado.",
+      "Discutir alternativas de leitura."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos de caso"
+    },
+    {
+     "type": "p",
+     "text": "Cada estudo de caso apresenta nove partes: contexto, pergunta, método de lançamento, hexagrama original, linhas mutáveis, hexagrama resultante, textos relevantes, interpretação esperada e discussão das alternativas. As partes 3 a 7 são calculadas; as partes 1, 2, 8 e 9 dependem de leitura."
+    },
+    {
+     "type": "casestudy",
+     "cases": [
+      {
+       "theme": "work",
+       "context": "Chegou uma proposta de projeto novo, com prazo curto.",
+       "question": "Que aspectos considerar ao decidir sobre a proposta?",
+       "method": "yarrow",
+       "values": [
+        8,
+        8,
+        9,
+        7,
+        8,
+        8
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne trovão sobre montanha (Preponderância do Pequeno). A linha 3 em movimento chama a atenção para o ponto de mudança, e o resultante, Entusiasmo, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Dar peso à linha mutável como ponto de atenção, e não como ordem de aceitar ou recusar.",
+        "Tratar o resultante como tendência simbólica, e decidir com dados concretos de prazo e carga."
+       ],
+       "schoolReadings": [
+        {
+         "school": "confucian",
+         "reading": "Foca nas responsabilidades assumidas e na conduta diante de colegas e clientes."
+        },
+        {
+         "school": "daoist",
+         "reading": "Foca em acompanhar o ritmo do trabalho sem forçar o prazo."
+        }
+       ]
+      },
+      {
+       "theme": "projects",
+       "context": "Um projeto de grupo está parado há semanas.",
+       "question": "O que pode destravar o projeto?",
+       "method": "coins",
+       "values": [
+        6,
+        7,
+        8,
+        7,
+        9,
+        7
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne céu sobre água (O Conflito). A linha 1, 5 em movimento chama a atenção para o ponto de mudança, e o resultante, Oposição, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler as duas linhas mutáveis como dois pontos de atenção, um interno e outro externo.",
+        "Considerar que a parada pode ter causas organizacionais, que a consulta não mostra."
+       ]
+      },
+      {
+       "theme": "planning",
+       "context": "Planejar o próximo ano de estudos.",
+       "question": "Que prioridades organizar?",
+       "method": "coins",
+       "values": [
+        7,
+        7,
+        8,
+        8,
+        7,
+        7
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne vento e madeira sobre lago (Verdade Interior). Sem linhas mutáveis, a leitura fica no hexagrama original, sem tendência de mudança indicada. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler a ausência de linhas mutáveis como estabilidade simbólica, e não como garantia de resultado.",
+        "Combinar a leitura com metas e prazos concretos."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As partes calculadas (original, linhas mutáveis, resultante e textos pela convenção) podem ser conferidas com o motor do curso."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os textos relevantes dependem da convenção escolhida. A convenção atribuída a Zhu Xi é uma entre várias, e as escolas variam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A interpretação esperada é uma leitura simbólica proposta como exemplo, e não a única possível. Por isso há uma discussão das alternativas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada caso, escreva primeiro as partes calculadas e só depois a interpretação. Compare com a interpretação esperada e com as alternativas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a interpretação esperada de um caso 'revela' o que acontecerá é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a parte do estudo de caso ao tipo de conteúdo:",
+     "pairs": [
+      [
+       "Contexto",
+       "leitura da situação"
+      ],
+      [
+       "Hexagrama resultante",
+       "calculado"
+      ],
+      [
+       "Textos relevantes",
+       "depende da convenção"
+      ],
+      [
+       "Discussão das alternativas",
+       "leituras possíveis"
+      ]
+     ],
+     "e": "Algumas partes são calculadas e outras, lidas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas partes tem a estrutura de estudo de caso do curso?",
+     "o": [
+      "Cinco",
+      "Nove",
+      "Sete",
+      "Doze"
+     ],
+     "a": 1,
+     "e": "Do contexto à discussão das alternativas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que significa discutir alternativas em um estudo de caso?",
+     "o": [
+      "Escolher a leitura mais favorável",
+      "Repetir a consulta",
+      "Considerar outras leituras plausíveis, em vez de uma única",
+      "Ignorar o resultante"
+     ],
+     "a": 2,
+     "e": "A interpretação esperada é um exemplo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as partes do estudo de caso:",
+     "items": [
+      "Contexto",
+      "Pergunta",
+      "Método de lançamento",
+      "Hexagrama original",
+      "Linhas mutáveis",
+      "Hexagrama resultante",
+      "Textos relevantes",
+      "Interpretação esperada",
+      "Discussão das alternativas"
+     ],
+     "e": "É a sequência do capítulo."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar a mesma consulta lida por escolas diferentes.",
+      "Reconhecer que as perguntas de cada escola produzem ênfases diferentes.",
+      "Registrar a escola de cada leitura."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretações comparadas"
+    },
+    {
+     "type": "p",
+     "text": "Uma mesma consulta pode ser lida por diferentes escolas (Cap. 12). As leituras abaixo mostram ênfases diferentes sobre o mesmo cálculo. Nenhuma é a única correta, e cada uma deve ser registrada com a escola e a tradução usadas."
+    },
+    {
+     "type": "casestudy",
+     "cases": [
+      {
+       "theme": "decisions",
+       "context": "Escolher entre dois cursos que começam no mesmo mês.",
+       "question": "Que aspectos considerar nesta escolha?",
+       "method": "yarrow",
+       "values": [
+        7,
+        6,
+        8,
+        9,
+        7,
+        6
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne lago sobre trovão (Seguir). A linha 2, 4, 6 em movimento chama a atenção para o ponto de mudança, e o resultante, Verdade Interior, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Usar o texto da convenção como roteiro de reflexão, e não como sentença.",
+        "Comparar a leitura com critérios práticos, como custo, tempo e interesse."
+       ],
+       "schoolReadings": [
+        {
+         "school": "yili",
+         "reading": "Busca o princípio que organiza a escolha e lê as linhas como argumento."
+        },
+        {
+         "school": "xiangshu",
+         "reading": "Parte da estrutura: trigramas, nuclear e transformação das linhas."
+        }
+       ]
+      },
+      {
+       "theme": "conflicts",
+       "context": "Há tensão entre duas pessoas da equipe.",
+       "question": "Como compreender esta tensão?",
+       "method": "coins",
+       "values": [
+        9,
+        7,
+        8,
+        7,
+        8,
+        7
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne fogo e luz sobre lago (Oposição). A linha 1 em movimento chama a atenção para o ponto de mudança, e o resultante, Antes da Conclusão, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler a linha mutável como ponto em que a tensão se concentra, sem atribuir culpa.",
+        "Lembrar que a consulta não substitui uma conversa ou mediação."
+       ],
+       "schoolReadings": [
+        {
+         "school": "confucian",
+         "reading": "Pergunta qual conduta cada papel pede na equipe."
+        },
+        {
+         "school": "daoist",
+         "reading": "Pergunta o que seria forçar a situação e o que seria acompanhá-la."
+        },
+        {
+         "school": "contemporary",
+         "reading": "Usa a leitura como ferramenta de reflexão e registra a tradução usada."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O cálculo é o mesmo para todas as escolas: o original, as linhas mutáveis e o resultante não dependem da escola."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As escolas divergem na pergunta que fazem ao texto e no peso que dão a estrutura, texto e ética, o que gera diferenças doutrinárias."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Ao comparar leituras, vale perguntar o que cada uma enfatiza e o que deixa de lado."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva uma frase por escola para uma mesma consulta e depois uma frase dizendo o que as leituras têm em comum."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma escola 'acerta' mais que as outras é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a escola à pergunta que faz ao texto:",
+     "pairs": [
+      [
+       "Tradição confucionista",
+       "qual conduta cada papel pede?"
+      ],
+      [
+       "Tradição taoista",
+       "o que seria forçar a situação?"
+      ],
+      [
+       "Escola filosófica",
+       "qual princípio organiza as linhas?"
+      ],
+      [
+       "Escola de imagens e números",
+       "o que mostra a estrutura?"
+      ]
+     ],
+     "e": "Perguntas típicas, em linhas gerais."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que não depende da escola em uma consulta?",
+     "o": [
+      "A interpretação",
+      "A ênfase",
+      "A pergunta ao texto",
+      "O cálculo de original, linhas mutáveis e resultante"
+     ],
+     "a": 3,
+     "e": "O cálculo é o mesmo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que registrar a escola de cada leitura?",
+     "o": [
+      "Para saber de que ênfase e convenção ela parte",
+      "Porque define o hexagrama",
+      "Porque garante a leitura correta",
+      "Porque substitui a tradução"
+     ],
+     "a": 0,
+     "e": "Permite comparar."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a comparação de leituras:",
+     "items": [
+      "Calcular a consulta",
+      "Ler por uma escola",
+      "Ler por outra escola",
+      "Descrever o que têm em comum e em que diferem"
+     ],
+     "e": "Do cálculo à comparação."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Montar uma entrada de diário de consultas completa.",
+      "Registrar a interpretação inicial antes do acontecimento posterior.",
+      "Evitar tratar coincidências como comprovação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Diário de consultas"
+    },
+    {
+     "type": "p",
+     "text": "O diário registra sete itens: data, pergunta, método, resultado, interpretação inicial, acontecimento posterior e reflexão crítica. A interpretação inicial deve ser escrita antes do acontecimento, para não ser reescrita depois."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "O que registrar"
+     ],
+     "rows": [
+      [
+       "Data",
+       "dia da consulta, no formato AAAA-MM-DD"
+      ],
+      [
+       "Pergunta",
+       "a pergunta aberta, nas suas palavras"
+      ],
+      [
+       "Método",
+       "moedas ou varetas de milefólio"
+      ],
+      [
+       "Resultado",
+       "os seis valores, da linha 1 à 6"
+      ],
+      [
+       "Interpretação inicial",
+       "a leitura escrita antes do acontecimento"
+      ],
+      [
+       "Acontecimento posterior",
+       "o que ocorreu depois, se ocorreu"
+      ],
+      [
+       "Reflexão crítica",
+       "outras explicações possíveis e limites da leitura"
+      ]
+     ]
+    },
+    {
+     "type": "diaryentry",
+     "entries": [
+      {
+       "date": "2026-12-20",
+       "question": "Como organizar meus estudos neste semestre?",
+       "method": "coins",
+       "values": [
+        7,
+        8,
+        8,
+        7,
+        7,
+        8
+       ],
+       "initial": "Leitura inicial: tema de organização e paciência, sem linhas mutáveis.",
+       "later": "",
+       "reflection": ""
+      },
+      {
+       "date": "2026-12-21",
+       "question": "Que aspectos considerar na proposta de trabalho?",
+       "method": "yarrow",
+       "values": [
+        8,
+        8,
+        9,
+        7,
+        8,
+        8
+       ],
+       "initial": "Leitura inicial: atenção ao ponto de mudança na linha 3; decidir com dados concretos.",
+       "later": "Aceitei a proposta com ajustes de prazo.",
+       "reflection": "Pode ser coincidência com a leitura; lembro que escolhi o que já queria e que tendemos a lembrar o que confirma a expectativa (viés de confirmação)."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O viés de confirmação é a tendência de lembrar o que confirma a expectativa e esquecer o que a contradiz. Uma coincidência isolada não demonstra capacidade de previsão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição de consulta, o registro e a reflexão fazem parte da prática de estudo. Como registrar varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores usam o diário para acompanhar mudanças em seu modo de ler, e não para verificar previsões."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva a interpretação inicial antes de qualquer acontecimento posterior e releia depois, anotando outras explicações possíveis."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que acertos registrados no diário comprovam capacidade preditiva é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o item do diário ao conteúdo:",
+     "pairs": [
+      [
+       "Data",
+       "AAAA-MM-DD"
+      ],
+      [
+       "Método",
+       "moedas ou varetas"
+      ],
+      [
+       "Interpretação inicial",
+       "escrita antes do acontecimento"
+      ],
+      [
+       "Reflexão crítica",
+       "outras explicações possíveis"
+      ]
+     ],
+     "e": "Sete itens no total."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que escrever a interpretação inicial antes do acontecimento?",
+     "o": [
+      "Para prever o que ocorrerá",
+      "Para não reescrevê-la depois, ajustando-a ao que ocorreu",
+      "Para dispensar a reflexão",
+      "Para escolher o hexagrama"
+     ],
+     "a": 1,
+     "e": "Evita ajuste posterior."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é viés de confirmação?",
+     "o": [
+      "Um método de lançamento",
+      "Uma escola interpretativa",
+      "A tendência de lembrar o que confirma a expectativa e esquecer o resto",
+      "Uma convenção de Zhu Xi"
+     ],
+     "a": 2,
+     "e": "É um viés conhecido."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o uso do diário:",
+     "items": [
+      "Registrar data, pergunta, método e resultado",
+      "Escrever a interpretação inicial",
+      "Anotar o acontecimento posterior",
+      "Escrever a reflexão crítica"
+     ],
+     "e": "A interpretação vem antes do acontecimento."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Analisar erros em entradas de diário.",
+      "Reconhecer os sete problemas verificáveis de uma entrada.",
+      "Propor correções sem reescrever a interpretação inicial."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Análise de erros"
+    },
+    {
+     "type": "p",
+     "text": "O motor do curso verifica sete problemas em uma entrada: data, pergunta, método, valores, interpretação inicial, acontecimento sem reflexão crítica e alegação de capacidade preditiva. Os erros de leitura (como interpretação literal) continuam sendo avaliados por quem lê."
+    },
+    {
+     "type": "diaryentry",
+     "entries": [
+      {
+       "date": "2026-11-03",
+       "question": "Como cuidar de uma amizade que esfriou?",
+       "method": "coins",
+       "values": [
+        7,
+        8,
+        8,
+        7,
+        7,
+        8
+       ],
+       "initial": "",
+       "later": "",
+       "reflection": ""
+      },
+      {
+       "date": "2026-11-10",
+       "question": "Que passo dar no meu desenvolvimento pessoal?",
+       "method": "yarrow",
+       "values": [
+        6,
+        6,
+        8,
+        9,
+        9,
+        7
+       ],
+       "initial": "Leitura inicial: mudança ampla, a observar com calma.",
+       "later": "Consegui terminar o plano.",
+       "reflection": ""
+      },
+      {
+       "date": "2026-11-17",
+       "question": "Como lidar com o conflito na equipe?",
+       "method": "coins",
+       "values": [
+        9,
+        7,
+        8,
+        7,
+        8,
+        7
+       ],
+       "initial": "Leitura inicial: atenção ao ponto de tensão na linha 1.",
+       "later": "Deu certo.",
+       "reflection": "A consulta previu o resultado e comprovou minha intuição."
+      },
+      {
+       "date": "2026-11-24",
+       "question": "Como decidir entre dois cursos?",
+       "method": "yarrow",
+       "values": [
+        7,
+        8,
+        8
+       ],
+       "initial": "Leitura inicial: comparar critérios práticos com a leitura.",
+       "later": "",
+       "reflection": ""
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A verificação é mecânica: confere campos e valores, e procura expressões que tratam a coincidência como previsão. Não avalia a qualidade da interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Comentaristas costumam desaconselhar a consulta repetida da mesma pergunta e a leitura apressada. Os detalhes variam e devem ser conferidos em fonte impressa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Um erro frequente é reescrever a interpretação inicial depois do acontecimento para que combine com ele."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada entrada com problema, escreva o erro, por que ele importa e como corrigir sem alterar o que foi registrado antes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que um acontecimento posterior 'confirma' a interpretação inicial sem considerar outras explicações é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o problema à entrada:",
+     "pairs": [
+      [
+       "Falta de data",
+       "data vazia"
+      ],
+      [
+       "Valores inválidos",
+       "apenas três valores"
+      ],
+      [
+       "Sem reflexão",
+       "acontecimento sem reflexão crítica"
+      ],
+      [
+       "Alegação preditiva",
+       "coincidência tratada como prova"
+      ]
+     ],
+     "e": "Quatro dos sete problemas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a verificação mecânica do diário avalia?",
+     "o": [
+      "A qualidade da interpretação",
+      "A verdade do acontecimento",
+      "A escola escolhida",
+      "Campos, valores e expressões que tratam coincidência como previsão"
+     ],
+     "a": 3,
+     "e": "Não avalia a leitura."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como corrigir uma entrada sem interpretação inicial?",
+     "o": [
+      "Escrever a leitura e marcar que foi escrita depois, sem passá-la por original",
+      "Apagar a entrada",
+      "Escrever que acertou",
+      "Refazer o lançamento"
+     ],
+     "a": 0,
+     "e": "A honestidade do registro importa."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a análise de erros de uma entrada:",
+     "items": [
+      "Ler a entrada completa",
+      "Localizar o problema",
+      "Explicar por que importa",
+      "Propor a correção"
+     ],
+     "e": "Da leitura à correção."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Realizar consultas simuladas completas.",
+      "Construir sínteses que unem estrutura, texto e contexto.",
+      "Registrar o resultado no diário."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consultas simuladas e sínteses"
+    },
+    {
+     "type": "p",
+     "text": "Nas consultas simuladas, os valores são dados, e o trabalho é calcular, ler e escrever uma síntese. A síntese deve ser curta, citar a estrutura e a convenção usada, e terminar com uma reflexão, e não com uma sentença."
+    },
+    {
+     "type": "casestudy",
+     "cases": [
+      {
+       "theme": "changes",
+       "context": "Mudança de casa em três meses.",
+       "question": "Como me preparar para esta mudança?",
+       "method": "yarrow",
+       "values": [
+        6,
+        6,
+        8,
+        9,
+        9,
+        7
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne céu sobre terra (A Estagnação). A linha 1, 2, 4, 5 em movimento chama a atenção para o ponto de mudança, e o resultante, Diminuição, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler a quantidade de linhas mutáveis como imagem de uma mudança ampla, sem prever dificuldades.",
+        "Separar o que depende de planejamento prático do que é reflexão simbólica."
+       ]
+      },
+      {
+       "theme": "personal",
+       "context": "Criar uma rotina de reflexão pessoal.",
+       "question": "Que processo estou atravessando?",
+       "method": "yarrow",
+       "values": [
+        8,
+        9,
+        7,
+        8,
+        6,
+        8
+       ],
+       "expected": "Leitura simbólica: a situação inicial reúne terra sobre vento e madeira (Ascensão). A linha 2, 5 em movimento chama a atenção para o ponto de mudança, e o resultante, Obstáculo, aponta uma tendência simbólica a ser lida junto do original. Leia nome, julgamento e imagem em edição impressa antes de concluir.",
+       "alternatives": [
+        "Ler as linhas mutáveis como convite a observar, não como diagnóstico.",
+        "Registrar a leitura no diário e rever depois, com reflexão crítica."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A síntese cita apenas dados verificáveis (original, linhas mutáveis, resultante) e, separadamente, a leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Escolas diferentes pedem sínteses diferentes. O que se exige é coerência com a escola e a convenção declaradas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma síntese útil tem a forma 'de A, na direção B, com o cuidado C', e deixa claro que é uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva uma síntese de cinco linhas para cada caso, registre-a no diário e releia depois, com reflexão crítica."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma síntese bem escrita 'prova' a validade da consulta é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo ao resultado:",
+     "pairs": [
+      [
+       "Calcular",
+       "original, linhas mutáveis e resultante"
+      ],
+      [
+       "Ler",
+       "textos pela convenção"
+      ],
+      [
+       "Sintetizar",
+       "ideia central em poucas frases"
+      ],
+      [
+       "Registrar",
+       "entrada no diário"
+      ]
+     ],
+     "e": "Quatro passos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como terminar uma síntese?",
+     "o": [
+      "Com uma ordem",
+      "Com uma reflexão e não com uma sentença",
+      "Com uma garantia",
+      "Com um prazo"
+     ],
+     "a": 1,
+     "e": "A leitura é simbólica."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Para que serve uma consulta simulada?",
+     "o": [
+      "Para prever o futuro",
+      "Para substituir a consulta real",
+      "Para praticar o procedimento com valores dados",
+      "Para validar uma escola"
+     ],
+     "a": 2,
+     "e": "Os valores são dados."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o trabalho de uma consulta simulada:",
+     "items": [
+      "Calcular a estrutura",
+      "Ler os textos pela convenção",
+      "Escrever a síntese",
+      "Registrar no diário"
+     ],
+     "e": "Do cálculo ao registro."
+    }
+   ]
+  }
+ }
+}

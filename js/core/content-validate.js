@@ -67,6 +67,13 @@ export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, t
       if (b.type === 'consultation' && !(Array.isArray(b.cases) && b.cases.every(c => Array.isArray(c.values) && c.values.length === 6 && c.values.every(v => [6, 7, 8, 9].includes(v))))) e.push(`aula ${l.id}: consultation inválida`);
       if (b.type === 'relations' && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: relations com hexagrama inexistente ${n}`);
       if (b.type === 'sequence' && !(['fuxi', 'kingwen'].includes(b.kind) && Number.isInteger(b.from) && Number.isInteger(b.to) && b.from >= 1 && b.to <= 64 && b.from <= b.to)) e.push(`aula ${l.id}: sequence inválida`);
+      if (b.type === 'casestudy') for (const c of b.cases || []) {
+        const bad = !(['relationships', 'work', 'projects', 'decisions', 'conflicts', 'changes', 'planning', 'personal'].includes(c.theme) && ['coins', 'yarrow'].includes(c.method) && Array.isArray(c.values) && c.values.length === 6 && c.values.every(v => [6, 7, 8, 9].includes(v))
+          && [c.context, c.question, c.expected].every(s => typeof s === 'string' && s.trim().length >= 10) && Array.isArray(c.alternatives) && c.alternatives.length >= 2
+          && (c.schoolReadings || []).every(r => r && typeof r.reading === 'string' && (!schoolIds || schoolIds.has(r.school))));
+        if (bad) e.push(`aula ${l.id}: casestudy inválido`);
+      }
+      if (b.type === 'diaryentry' && !(Array.isArray(b.entries) && b.entries.length && b.entries.every(x => x && typeof x === 'object'))) e.push(`aula ${l.id}: diaryentry inválido`);
       if (b.type === 'schoolsheet' && schoolIds && !schoolIds.has(b.school)) e.push(`aula ${l.id}: schoolsheet sem ficha para ${b.school}`);
       if (b.type === 'wingsheet' && wingIds && !wingIds.has(b.wing)) e.push(`aula ${l.id}: wingsheet sem ficha para ${b.wing}`);
       if ((b.type === 'hexagramlist' || b.type === 'linesanalysis') && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: ${b.type} com hexagrama inexistente ${n}`);
