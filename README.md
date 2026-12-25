@@ -10,7 +10,7 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 | Disciplina | Situação |
 |---|---|
 | **Tarot — Fundamentos e Prática Interpretativa** | Capítulos 1 a 4 completos (aulas, 40 questões e prática em cada um) + 78 cartas + fichas dos 22 Arcanos Maiores. Capítulos 5 a 12 em desenvolvimento. |
-| **I Ching — O Livro das Mutações** | Em construção: Cap. 1–11 de 14 disponíveis (história, filosofia, matemática, os oito trigramas, os 64 hexagramas com uma página para cada, as seis linhas, as Dez Asas e os métodos de consulta, com um simulador de moedas e varetas, a transformação de hexagramas mutáveis, as relações e sequências entre hexagramas, e os métodos de interpretação de consultas completas); motor de trigramas, hexagramas, moedas e varetas testado. Demais capítulos em planejamento. |
+| **I Ching — O Livro das Mutações** | Em construção: Cap. 1–12 de 14 disponíveis (história, filosofia, matemática, os oito trigramas, os 64 hexagramas com uma página para cada, as seis linhas, as Dez Asas e os métodos de consulta, com um simulador de moedas e varetas, a transformação de hexagramas mutáveis, as relações e sequências entre hexagramas, os métodos de interpretação de consultas completas, e as escolas e tradições interpretativas); motor de trigramas, hexagramas, moedas e varetas testado. Demais capítulos em planejamento. |
 | Geomancia e demais disciplinas | Planejadas (aparecem como "Em breve"). |
 
 ## Capturas de tela

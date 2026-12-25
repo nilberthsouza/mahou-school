@@ -65,6 +65,12 @@ async function wingData() {
   return { wings: Object.fromEntries(d.wings.map(x => [x.id, x])) };
 }
 
+// Escolas e tradições interpretativas do I Ching (indexadas por id) para blocos schoolsheet.
+async function schoolData() {
+  const d = await getJSON('content/data/iching-schools.json');
+  return { schools: Object.fromEntries(d.schools.map(x => [x.id, x])) };
+}
+
 // Hexagramas do I Ching: catálogo (n → nome), fichas (n → ficha) e trigramas, para blocos hexagramlist e páginas.
 async function hexagramData() {
   const [c, h, t] = await Promise.all([getJSON('content/data/iching-hexagrams.json'), getJSON('content/data/iching-hexagram-sheets.json'), trigramData()]);
@@ -209,7 +215,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'schoolsheet') ? await schoolData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];

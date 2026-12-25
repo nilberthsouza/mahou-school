@@ -53,7 +53,7 @@ export function validateCourse(course) {
   return e;
 }
 
-export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, trigramIds = null, hexagramIds = null, wingIds = null } = {}) {
+export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, trigramIds = null, hexagramIds = null, wingIds = null, schoolIds = null } = {}) {
   const e = [];
   for (const l of courseChapter.lessons) {
     const blocks = lessonsFile.lessons[l.id] && lessonsFile.lessons[l.id].blocks;
@@ -67,6 +67,7 @@ export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, t
       if (b.type === 'consultation' && !(Array.isArray(b.cases) && b.cases.every(c => Array.isArray(c.values) && c.values.length === 6 && c.values.every(v => [6, 7, 8, 9].includes(v))))) e.push(`aula ${l.id}: consultation inválida`);
       if (b.type === 'relations' && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: relations com hexagrama inexistente ${n}`);
       if (b.type === 'sequence' && !(['fuxi', 'kingwen'].includes(b.kind) && Number.isInteger(b.from) && Number.isInteger(b.to) && b.from >= 1 && b.to <= 64 && b.from <= b.to)) e.push(`aula ${l.id}: sequence inválida`);
+      if (b.type === 'schoolsheet' && schoolIds && !schoolIds.has(b.school)) e.push(`aula ${l.id}: schoolsheet sem ficha para ${b.school}`);
       if (b.type === 'wingsheet' && wingIds && !wingIds.has(b.wing)) e.push(`aula ${l.id}: wingsheet sem ficha para ${b.wing}`);
       if ((b.type === 'hexagramlist' || b.type === 'linesanalysis') && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: ${b.type} com hexagrama inexistente ${n}`);
       if (b.type === 'exercise') {

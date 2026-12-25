@@ -1,0 +1,850 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as ênfases da tradição confucionista.",
+      "Explicar por que o I Ching não tem uma única tradição interpretativa.",
+      "Distinguir fato, doutrina e interpretação ao falar das escolas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Tradição confucionista"
+    },
+    {
+     "type": "p",
+     "text": "O I Ching não possui uma única tradição interpretativa: ao longo dos séculos, diferentes escolas o leram com perguntas próprias. A leitura confucionista o trata como fonte de ética, conduta, sabedoria, responsabilidade e ordem social, e o situa entre os Cinco Clássicos."
+    },
+    {
+     "type": "schoolsheet",
+     "school": "confucian"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Yijing foi incluído entre os Cinco Clássicos na era Han, e comentários posteriores o leram dentro dessa tradição. As datas precisas variam entre estudiosos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição confucionista, os textos das linhas orientam a conduta da pessoa exemplar em cada posição. A doutrina de cada comentarista varia."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores modernos usam essa chave para refletir sobre papéis e responsabilidades. É uma leitura possível, e não a única."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para um hexagrama, escreva que papel a linha mutável sugere e que responsabilidade ela traz."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a leitura confucionista é a única autêntica é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a ênfase à tradição:",
+     "pairs": [
+      [
+       "Responsabilidade",
+       "confucionista"
+      ],
+      [
+       "Naturalidade",
+       "taoista"
+      ],
+      [
+       "Relações numéricas",
+       "imagens e números"
+      ],
+      [
+       "Princípios (li)",
+       "filosófica"
+      ]
+     ],
+     "e": "São ênfases típicas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que significa dizer que o I Ching não possui uma única tradição interpretativa?",
+     "o": [
+      "Que o texto não tem sentido",
+      "Que há escolas e leituras diversas, com ênfases próprias",
+      "Que só uma escola é correta",
+      "Que o texto é moderno",
+      "Que as escolas concordam em tudo"
+     ],
+     "a": 1,
+     "e": "A pluralidade é parte da história."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Entre que obras a tradição confucionista inclui o Yijing?",
+     "o": [
+      "Os Dez Asas apenas",
+      "Os Quatro Livros apenas",
+      "Os Cinco Clássicos",
+      "Os livros taoistas",
+      "Os textos budistas"
+     ],
+     "a": 2,
+     "e": "Foi incluído na era Han."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de leitura confucionista:",
+     "items": [
+      "Identificar o hexagrama",
+      "Identificar o papel representado",
+      "Ler a linha mutável",
+      "Refletir sobre a conduta e a responsabilidade"
+     ],
+     "e": "Do hexagrama à reflexão."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as ênfases da tradição taoista.",
+      "Relacionar transformação e não imposição (wu wei) ao I Ching.",
+      "Reconhecer a sobreposição entre leituras taoistas e confucionistas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Tradição taoista"
+    },
+    {
+     "type": "p",
+     "text": "As leituras taoistas enfatizam o Dao, a naturalidade, a transformação, a não imposição (wu wei) e a harmonia. As linhas mutáveis e o hexagrama resultante são lidos como imagem do fluxo natural das coisas."
+    },
+    {
+     "type": "schoolsheet",
+     "school": "daoist"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existem comentários e leituras do Yijing em chave taoista, e muitos autores combinam as duas tradições. O que conta como 'taoista' é debatido."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na doutrina taoista, agir sem impor é uma forma de sabedoria. O uso do termo wu wei varia entre textos e escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem a transformação do hexagrama como convite a acompanhar a mudança, e não a resistir a ela."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Diante de um resultante, escreva o que seria forçar a situação e o que seria acompanhá-la."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que o Dao 'dirige' os resultados de uma consulta é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo à ideia taoista:",
+     "pairs": [
+      [
+       "Dao",
+       "caminho natural das coisas"
+      ],
+      [
+       "Wu wei",
+       "não imposição"
+      ],
+      [
+       "Transformação",
+       "ritmo normal do mundo"
+      ],
+      [
+       "Harmonia",
+       "acompanhar o fluxo"
+      ]
+     ],
+     "e": "São conceitos centrais."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que enfatiza a leitura taoista de uma linha mutável?",
+     "o": [
+      "O fluxo natural da mudança, sem forçar",
+      "A obediência a regras sociais",
+      "Os números do hexagrama",
+      "A previsão exata",
+      "A tradução alemã"
+     ],
+     "a": 0,
+     "e": "A mudança é natural."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a fronteira entre leitura taoista e confucionista?",
+     "o": [
+      "Como nítida e universal",
+      "Como irrelevante",
+      "Como resultado do motor",
+      "Como debatida, pois muitos autores combinam as duas",
+      "Como invenção moderna"
+     ],
+     "a": 3,
+     "e": "As classificações são posteriores."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene uma leitura taoista:",
+     "items": [
+      "Ler o hexagrama original",
+      "Notar as linhas mutáveis",
+      "Ler o resultante",
+      "Escrever o que acompanhar e o que não forçar"
+     ],
+     "e": "Da situação à reflexão."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a escola de imagens e números (Xiangshu).",
+      "Relacionar simbolismo, números e cosmologia na leitura.",
+      "Reconhecer as críticas a essa escola."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Imagens e números (Xiangshu)"
+    },
+    {
+     "type": "p",
+     "text": "A escola de imagens e números (Xiangshu) explica o texto por imagens dos trigramas, relações numéricas e estruturas cosmológicas. Os cálculos do Cap. 10 (nuclear, invertido, sequências, elementos) são exemplos do tipo de material que essa tradição usa."
+    },
+    {
+     "type": "schoolsheet",
+     "school": "xiangshu"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os cálculos estruturais são verificáveis, mas as correspondências com o cosmos, o calendário e os elementos são atribuições tradicionais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na escola Xiangshu, o significado do texto decorre da estrutura simbólica. As correspondências variam entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores modernos usam as correspondências como mapa simbólico. É uma interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha um hexagrama, calcule o nuclear e os elementos, e escreva uma frase ligando a estrutura à imagem do texto."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que os números dos hexagramas comprovam uma ordem cósmica é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o elemento ao tipo de material:",
+     "pairs": [
+      [
+       "Imagem",
+       "trigramas e símbolos"
+      ],
+      [
+       "Número",
+       "relações numéricas"
+      ],
+      [
+       "Cosmologia",
+       "correspondências com o mundo"
+      ],
+      [
+       "Calendário",
+       "ciclos naturais"
+      ]
+     ],
+     "e": "Material da escola Xiangshu."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a diferença entre cálculo e correspondência?",
+     "o": [
+      "Ambos são fatos medidos",
+      "Ambos são arbitrários",
+      "O cálculo é uma tradição; a correspondência é um fato",
+      "Nenhuma diferença",
+      "O cálculo é verificável; a correspondência é uma atribuição tradicional"
+     ],
+     "a": 4,
+     "e": "Cálculos são verificáveis."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual crítica a escola Xiangshu recebeu?",
+     "o": [
+      "Falta de números",
+      "Excesso de esquemas e atribuições variáveis",
+      "Ausência de imagens",
+      "Uso exclusivo da ética",
+      "Uso exclusivo da tradução alemã"
+     ],
+     "a": 1,
+     "e": "Críticos preferiam o significado."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o estudo Xiangshu de um hexagrama:",
+     "items": [
+      "Calcular o nuclear",
+      "Calcular o invertido e o complementar",
+      "Identificar os elementos dos trigramas",
+      "Ligar a estrutura à imagem do texto"
+     ],
+     "e": "Do cálculo à imagem."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a escola filosófica (Yili).",
+      "Comparar Yili e Xiangshu.",
+      "Situar a escola em ordem cronológica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Escola filosófica (Yili)"
+    },
+    {
+     "type": "p",
+     "text": "A escola filosófica (Yili) busca o significado e os princípios (li) do texto, com forte ênfase em ética e interpretação textual. Wang Bi, do século III, e Cheng Yi, da dinastia Song, são associados a essa linha."
+    },
+    {
+     "type": "schoolsheet",
+     "school": "yili"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Xiangshu",
+      "Yili"
+     ],
+     "rows": [
+      [
+       "Foco",
+       "imagens, números, cosmologia",
+       "significado e princípios"
+      ],
+      [
+       "Método",
+       "cálculos e correspondências",
+       "comentário textual e raciocínio filosófico"
+      ],
+      [
+       "Crítica comum",
+       "excesso de esquemas",
+       "pouca atenção à estrutura"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As duas ênfases coexistem na história dos comentários, e a divisão em duas escolas é uma classificação posterior."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na linha Yili, o texto é uma exposição de princípios, e os esquemas numéricos têm papel secundário. Cada comentarista a entende de modo diferente."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem lê com ênfase filosófica costuma priorizar o raciocínio sobre cada linha."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Leia um hexagrama duas vezes: primeiro pelos cálculos (Xiangshu) e depois pelo princípio que ele expõe (Yili). Compare as duas leituras."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma das escolas 'venceu' a outra e que a outra está errada é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o aspecto à escola:",
+     "pairs": [
+      [
+       "Imagens e números",
+       "Xiangshu"
+      ],
+      [
+       "Significado e princípios",
+       "Yili"
+      ],
+      [
+       "Wang Bi",
+       "século III"
+      ],
+      [
+       "Cheng Yi",
+       "dinastia Song"
+      ]
+     ],
+     "e": "Associações em linhas gerais."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a divisão entre Yili e Xiangshu deve ser tratada?",
+     "o": [
+      "Como regra do texto original",
+      "Como fato científico",
+      "Como classificação posterior, útil mas simplificadora",
+      "Como divisão exata e sem sobreposição",
+      "Como invenção do motor"
+     ],
+     "a": 2,
+     "e": "Muitos comentaristas combinam as duas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a escola Yili busca em cada linha?",
+     "o": [
+      "O número da posição",
+      "A previsão de eventos",
+      "O hexagrama complementar",
+      "O princípio e o raciocínio filosófico",
+      "A data da consulta"
+     ],
+     "a": 3,
+     "e": "Prefere o sentido ao esquema."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Era Han (leituras Xiangshu)",
+      "Wang Bi (século III)",
+      "Cheng Yi e Zhu Xi (dinastia Song)",
+      "Wilhelm (1924)"
+     ],
+     "e": "Da Antiguidade ao século XX."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as contribuições de Richard Wilhelm e de Carl Gustav Jung.",
+      "Distinguir tradução, interpretação psicológica e hipótese.",
+      "Reconhecer a pluralidade de leituras contemporâneas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretações modernas"
+    },
+    {
+     "type": "p",
+     "text": "A recepção ocidental do I Ching no século XX passou pela tradução de Richard Wilhelm, pela edição inglesa de Cary F. Baynes e pelo prefácio de Carl Gustav Jung. Hoje convivem abordagens psicológicas, simbólicas e acadêmicas."
+    },
+    {
+     "type": "schoolsheet",
+     "school": "wilhelm"
+    },
+    {
+     "type": "schoolsheet",
+     "school": "jung"
+    },
+    {
+     "type": "schoolsheet",
+     "school": "contemporary"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A tradução alemã de Wilhelm foi publicada em 1924, e a edição inglesa de Baynes, em 1950, com prefácio de Jung. Estes dados devem ser conferidos em fonte impressa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Jung propôs a sincronicidade, conceito de coincidência significativa que não faz parte da tradição chinesa original."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores usam a abordagem psicológica para tratar a consulta como espelho de reflexão. É uma interpretação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Depois de uma consulta, registre que imagens do hexagrama despertam associações e trate-as como material de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A sincronicidade segue sem comprovação empírica, e tratá-la como fato científico é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a pessoa à contribuição:",
+     "pairs": [
+      [
+       "Richard Wilhelm",
+       "tradução alemã de 1924"
+      ],
+      [
+       "Cary F. Baynes",
+       "edição inglesa"
+      ],
+      [
+       "Carl Gustav Jung",
+       "prefácio e sincronicidade"
+      ],
+      [
+       "Estudiosos contemporâneos",
+       "métodos filológicos e históricos"
+      ]
+     ],
+     "e": "Dados a conferir em fonte impressa."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o status da sincronicidade?",
+     "o": [
+      "Um conceito proposto por Jung, sem comprovação empírica",
+      "Um fato científico demonstrado",
+      "Uma regra do texto antigo",
+      "Um resultado do motor",
+      "Uma lei da física"
+     ],
+     "a": 0,
+     "e": "É hipótese interpretativa."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que o curso cita a tradução ao comentar um texto?",
+     "o": [
+      "Porque a tradução é neutra",
+      "Porque a tradução já carrega escolhas de interpretação",
+      "Porque a tradução garante o sentido",
+      "Porque a tradução dispensa o comentário",
+      "Porque a tradução define a escola"
+     ],
+     "a": 1,
+     "e": "Traduzir é interpretar."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a recepção ocidental no século XX:",
+     "items": [
+      "Tradução alemã de Wilhelm (1924)",
+      "Edição inglesa de Baynes (1950)",
+      "Ensaio de Jung sobre sincronicidade (década de 1950)",
+      "Estudos acadêmicos contemporâneos"
+     ],
+     "e": "Datas a conferir em fonte impressa."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar interpretações de escolas diferentes.",
+      "Reconhecer como as traduções mudam o sentido.",
+      "Identificar diferenças doutrinárias entre as escolas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparação de escolas e traduções"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Escola",
+      "Pergunta ao texto"
+     ],
+     "rows": [
+      [
+       "Tradição confucionista",
+       "Que conduta, que responsabilidade e que ordem social o hexagrama ensina à pessoa exemplar (junzi)?"
+      ],
+      [
+       "Tradição taoista",
+       "Como o hexagrama mostra o movimento natural do Dao e como agir sem forçar o curso das coisas?"
+      ],
+      [
+       "Escola de imagens e números",
+       "Que imagens, números e estruturas cosmológicas organizam os hexagramas e explicam o texto?"
+      ],
+      [
+       "Escola filosófica",
+       "Que significado e que princípios (li) o texto expõe, lidos em seu raciocínio filosófico?"
+      ],
+      [
+       "Richard Wilhelm",
+       "Como tornar o texto e a tradição de comentários acessíveis a leitores ocidentais?"
+      ],
+      [
+       "Carl Gustav Jung",
+       "O que a consulta revela sobre os conteúdos psicológicos de quem consulta?"
+      ],
+      [
+       "Leituras contemporâneas",
+       "Como estudar e usar o texto hoje, com métodos históricos ou como ferramenta de reflexão?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Traduções do mesmo texto diferem porque termos antigos admitem mais de um sentido, e cada tradutor faz escolhas. O quadro mostra alguns exemplos de termos que aparecem de modos diferentes nas traduções."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Modos de traduzir (exemplos)",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "zhen (貞)",
+       "perseverança, retidão, firmeza, consulta",
+       "há leituras filológicas que o ligam à consulta"
+      ],
+      [
+       "junzi (君子)",
+       "homem superior, pessoa exemplar, nobre",
+       "varia com o contexto e com a época do tradutor"
+      ],
+      [
+       "ji / xiong (吉 / 凶)",
+       "boa e má fortuna; favorável e desfavorável",
+       "a tradução pode soar como previsão"
+      ],
+      [
+       "li (利)",
+       "benéfico, propício, vantajoso",
+       "varia entre tradutores"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existem várias traduções do I Ching para o português e outras línguas, e elas divergem em nomes de hexagramas, em termos técnicos e na quantidade de comentário incluído."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As diferenças doutrinárias aparecem em perguntas como: o texto ensina ética, mostra o fluxo natural, descreve estruturas numéricas ou serve a reflexão psicológica? Cada escola responde de um modo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Ao comparar duas leituras, vale perguntar de que escola vêm, quais textos usam e de que tradução partem."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao citar uma leitura, registre a escola, o tradutor e a edição, e escreva uma frase dizendo em que a leitura difere de outra."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma tradução reproduz o 'sentido verdadeiro' do original, sem ressalvas, é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo a uma tradução possível:",
+     "pairs": [
+      [
+       "zhen",
+       "perseverança"
+      ],
+      [
+       "junzi",
+       "pessoa exemplar"
+      ],
+      [
+       "ji",
+       "boa fortuna"
+      ],
+      [
+       "li",
+       "propício"
+      ]
+     ],
+     "e": "Há outras traduções possíveis."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que traduções do mesmo hexagrama diferem?",
+     "o": [
+      "Porque o texto muda a cada leitura",
+      "Porque os tradutores erram sempre",
+      "Porque termos antigos admitem mais de um sentido e cada tradutor faz escolhas",
+      "Porque o motor altera o texto",
+      "Porque os hexagramas são aleatórios"
+     ],
+     "a": 2,
+     "e": "Há variação legítima."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como registrar uma leitura ao compará-la com outra?",
+     "o": [
+      "Anotando só o nome do hexagrama",
+      "Anotando só o resultado",
+      "Anotando só a data",
+      "Anotando escola, tradutor e edição",
+      "Sem registro"
+     ],
+     "a": 3,
+     "e": "Isso permite comparar."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a comparação de duas interpretações:",
+     "items": [
+      "Identificar a escola de cada leitura",
+      "Identificar a tradução usada",
+      "Comparar as perguntas ao texto",
+      "Descrever as diferenças doutrinárias"
+     ],
+     "e": "Das fontes às diferenças."
+    }
+   ]
+  }
+ }
+}

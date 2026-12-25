@@ -215,3 +215,14 @@
 - Verificado no navegador: 6 aulas com 24 exercícios, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console. Uma lista numerada de valores aparecia com numeração invertida; trocada por lista sem numeração.
 - Pendências de conteúdo: conferir em fonte impressa a recomendação de não repetir a pergunta e as funções de julgamento e imagem na tradição.
 - Próximo: Cap. 12.
+
+## 2026-12-25 (24) — I Ching Cap. 12: Escolas e tradições interpretativas
+- TDD: `tests/iching-schools.test.mjs` (6) e `tests/iching-ch12.test.mjs` (6) antes do conteúdo; 238 testes passando.
+- Dados: `content/data/iching-schools.json` com 7 fichas (confucionista, taoista, imagens e números, filosófica, Richard Wilhelm, Carl Gustav Jung, leituras contemporâneas). Cada ficha traz natureza, pergunta ao texto, ênfases, método, figuras, limites e exemplo. Os marcadores e as afirmações de cada escola são únicos entre escolas (testado), o que permite perguntas sem ambiguidade; as questões e a prática citam esses dados e são conferidos com as fichas.
+- UI: bloco `schoolsheet` (`js/ui/schoolsheet.js`) com aviso de que o I Ching não possui uma única tradição; validado por `schoolIds`.
+- Conteúdo: 6 aulas (confucionista, taoista, Xiangshu, Yili, modernas, comparação de escolas e traduções), 40 questões (26 conferidas com as fichas) e prática de 32 itens de atribuição.
+- Rigor: a sincronicidade de Jung é tratada como conceito sem comprovação empírica; a divisão Xiangshu/Yili é apresentada como classificação posterior e simplificadora; exemplos de traduções de termos (zhen, junzi, ji/xiong, li) são ilustrativos e marcados como variáveis.
+- Pendências de conteúdo (escritas de memória; conferir em fonte impressa): datas de Wilhelm (1924) e Baynes (1950) e o prefácio de Jung; Wang Bi (século III), Cheng Yi e Zhu Xi (dinastia Song); a inclusão do Yijing nos Cinco Clássicos na era Han; o mestre chinês de Wilhelm (mencionado sem nome); nomes de comentaristas Han da escola Xiangshu (deixados em aberto).
+- Observação (não corrigida): com os Cap. 13–14 `planned`, o cartão 'Continuar estudando' do Dashboard mostrou o título do Cap. 14 com o link da última aula visitada (Cap. 12). Verificar a regra do Dashboard para o próximo capítulo quando restam apenas capítulos `planned`.
+- Verificado no navegador: 6 aulas com 24 exercícios, fichas e tabelas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console. A sessão foi interrompida durante a checagem mobile, que foi refeita.
+- Próximo: Cap. 13.

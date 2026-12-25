@@ -1,0 +1,552 @@
+{
+ "kind": "classify",
+ "title": "Prática: atribuição a escolas e tradições",
+ "instructions": "Para cada ênfase ou descrição, identifique a tradição ou abordagem correspondente.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual tradição ou abordagem se descreve assim: «O hexagrama é lido como lição sobre agir com integridade na posição que se ocupa.»?",
+   "o": [
+    "Tradição confucionista",
+    "Richard Wilhelm",
+    "Escola de imagens e números",
+    "Carl Gustav Jung",
+    "Tradição taoista"
+   ],
+   "a": 0,
+   "check": {
+    "school": "confucian",
+    "statement": "O hexagrama é lido como lição sobre agir com integridade na posição que se ocupa."
+   },
+   "e": "Corresponde a: Tradição confucionista."
+  },
+  {
+   "id": "p02",
+   "q": "Qual tradição ou abordagem se descreve assim: «A leitura mistura abordagens psicológicas, simbólicas e acadêmicas.»?",
+   "o": [
+    "Tradição confucionista",
+    "Leituras contemporâneas",
+    "Escola de imagens e números",
+    "Richard Wilhelm",
+    "Carl Gustav Jung"
+   ],
+   "a": 1,
+   "check": {
+    "school": "contemporary",
+    "statement": "A leitura mistura abordagens psicológicas, simbólicas e acadêmicas."
+   },
+   "e": "Corresponde a: Leituras contemporâneas."
+  },
+  {
+   "id": "p03",
+   "q": "Qual tradição ou abordagem enfatiza «Ordem social»?",
+   "o": [
+    "Leituras contemporâneas",
+    "Carl Gustav Jung",
+    "Tradição confucionista",
+    "Escola filosófica",
+    "Escola de imagens e números"
+   ],
+   "a": 2,
+   "check": {
+    "school": "confucian",
+    "marker": "Ordem social"
+   },
+   "e": "Pertence à ficha: Tradição confucionista."
+  },
+  {
+   "id": "p04",
+   "q": "Qual tradição ou abordagem enfatiza «Responsabilidade»?",
+   "o": [
+    "Tradição taoista",
+    "Escola de imagens e números",
+    "Richard Wilhelm",
+    "Tradição confucionista",
+    "Escola filosófica"
+   ],
+   "a": 3,
+   "check": {
+    "school": "confucian",
+    "marker": "Responsabilidade"
+   },
+   "e": "Pertence à ficha: Tradição confucionista."
+  },
+  {
+   "id": "p05",
+   "q": "Qual tradição ou abordagem se descreve assim: «O sábio age sem impor, acompanhando o movimento do Dao.»?",
+   "o": [
+    "Escola filosófica",
+    "Tradição confucionista",
+    "Richard Wilhelm",
+    "Escola de imagens e números",
+    "Tradição taoista"
+   ],
+   "a": 4,
+   "check": {
+    "school": "daoist",
+    "statement": "O sábio age sem impor, acompanhando o movimento do Dao."
+   },
+   "e": "Corresponde a: Tradição taoista."
+  },
+  {
+   "id": "p06",
+   "q": "Qual tradição ou abordagem enfatiza «Leitura do texto como filosofia»?",
+   "o": [
+    "Escola filosófica",
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Tradição taoista",
+    "Tradição confucionista"
+   ],
+   "a": 0,
+   "check": {
+    "school": "yili",
+    "marker": "Leitura do texto como filosofia"
+   },
+   "e": "Pertence à ficha: Escola filosófica."
+  },
+  {
+   "id": "p07",
+   "q": "Qual tradição ou abordagem se descreve assim: «O comentarista procura o raciocínio filosófico por trás de cada linha.»?",
+   "o": [
+    "Tradição taoista",
+    "Escola filosófica",
+    "Leituras contemporâneas",
+    "Carl Gustav Jung",
+    "Escola de imagens e números"
+   ],
+   "a": 1,
+   "check": {
+    "school": "yili",
+    "statement": "O comentarista procura o raciocínio filosófico por trás de cada linha."
+   },
+   "e": "Corresponde a: Escola filosófica."
+  },
+  {
+   "id": "p08",
+   "q": "Qual tradição ou abordagem se descreve assim: «A pessoa exemplar responde com responsabilidade ao papel que ocupa na sociedade.»?",
+   "o": [
+    "Leituras contemporâneas",
+    "Richard Wilhelm",
+    "Tradição confucionista",
+    "Escola de imagens e números",
+    "Carl Gustav Jung"
+   ],
+   "a": 2,
+   "check": {
+    "school": "confucian",
+    "statement": "A pessoa exemplar responde com responsabilidade ao papel que ocupa na sociedade."
+   },
+   "e": "Corresponde a: Tradição confucionista."
+  },
+  {
+   "id": "p09",
+   "q": "Qual tradição ou abordagem enfatiza «Naturalidade»?",
+   "o": [
+    "Escola filosófica",
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Tradição taoista",
+    "Escola de imagens e números"
+   ],
+   "a": 3,
+   "check": {
+    "school": "daoist",
+    "marker": "Naturalidade"
+   },
+   "e": "Pertence à ficha: Tradição taoista."
+  },
+  {
+   "id": "p10",
+   "q": "Qual tradição ou abordagem enfatiza «Relações numéricas»?",
+   "o": [
+    "Tradição taoista",
+    "Richard Wilhelm",
+    "Escola filosófica",
+    "Tradição confucionista",
+    "Escola de imagens e números"
+   ],
+   "a": 4,
+   "check": {
+    "school": "xiangshu",
+    "marker": "Relações numéricas"
+   },
+   "e": "Pertence à ficha: Escola de imagens e números."
+  },
+  {
+   "id": "p11",
+   "q": "Qual tradição ou abordagem enfatiza «Estruturas cosmológicas»?",
+   "o": [
+    "Escola de imagens e números",
+    "Tradição confucionista",
+    "Tradição taoista",
+    "Richard Wilhelm",
+    "Escola filosófica"
+   ],
+   "a": 0,
+   "check": {
+    "school": "xiangshu",
+    "marker": "Estruturas cosmológicas"
+   },
+   "e": "Pertence à ficha: Escola de imagens e números."
+  },
+  {
+   "id": "p12",
+   "q": "Qual tradição ou abordagem se descreve assim: «Os hexagramas são organizados em esquemas cosmológicos ligados a números e ao calendário.»?",
+   "o": [
+    "Escola filosófica",
+    "Escola de imagens e números",
+    "Tradição confucionista",
+    "Leituras contemporâneas",
+    "Richard Wilhelm"
+   ],
+   "a": 1,
+   "check": {
+    "school": "xiangshu",
+    "statement": "Os hexagramas são organizados em esquemas cosmológicos ligados a números e ao calendário."
+   },
+   "e": "Corresponde a: Escola de imagens e números."
+  },
+  {
+   "id": "p13",
+   "q": "Qual tradição ou abordagem enfatiza «Harmonia»?",
+   "o": [
+    "Tradição confucionista",
+    "Escola filosófica",
+    "Tradição taoista",
+    "Carl Gustav Jung",
+    "Escola de imagens e números"
+   ],
+   "a": 2,
+   "check": {
+    "school": "daoist",
+    "marker": "Harmonia"
+   },
+   "e": "Pertence à ficha: Tradição taoista."
+  },
+  {
+   "id": "p14",
+   "q": "Qual tradição ou abordagem se descreve assim: «O texto serve para cultivar sabedoria prática e a ordem nas relações.»?",
+   "o": [
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Carl Gustav Jung",
+    "Tradição confucionista",
+    "Escola de imagens e números"
+   ],
+   "a": 3,
+   "check": {
+    "school": "confucian",
+    "statement": "O texto serve para cultivar sabedoria prática e a ordem nas relações."
+   },
+   "e": "Corresponde a: Tradição confucionista."
+  },
+  {
+   "id": "p15",
+   "q": "Qual tradição ou abordagem enfatiza «Junzi (pessoa exemplar)»?",
+   "o": [
+    "Carl Gustav Jung",
+    "Escola de imagens e números",
+    "Escola filosófica",
+    "Tradição taoista",
+    "Tradição confucionista"
+   ],
+   "a": 4,
+   "check": {
+    "school": "confucian",
+    "marker": "Junzi (pessoa exemplar)"
+   },
+   "e": "Pertence à ficha: Tradição confucionista."
+  },
+  {
+   "id": "p16",
+   "q": "Qual tradição ou abordagem enfatiza «Sincronicidade»?",
+   "o": [
+    "Carl Gustav Jung",
+    "Tradição taoista",
+    "Escola de imagens e números",
+    "Tradição confucionista",
+    "Escola filosófica"
+   ],
+   "a": 0,
+   "check": {
+    "school": "jung",
+    "marker": "Sincronicidade"
+   },
+   "e": "Pertence à ficha: Carl Gustav Jung."
+  },
+  {
+   "id": "p17",
+   "q": "Qual tradição ou abordagem se descreve assim: «A tradução alemã de 1924 serviu de base a muitas leituras ocidentais do século XX.»?",
+   "o": [
+    "Carl Gustav Jung",
+    "Richard Wilhelm",
+    "Escola de imagens e números",
+    "Tradição taoista",
+    "Tradição confucionista"
+   ],
+   "a": 1,
+   "check": {
+    "school": "wilhelm",
+    "statement": "A tradução alemã de 1924 serviu de base a muitas leituras ocidentais do século XX."
+   },
+   "e": "Corresponde a: Richard Wilhelm."
+  },
+  {
+   "id": "p18",
+   "q": "Qual tradição ou abordagem se descreve assim: «Estudiosos analisam o texto com métodos históricos e filológicos.»?",
+   "o": [
+    "Tradição confucionista",
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Carl Gustav Jung",
+    "Escola de imagens e números"
+   ],
+   "a": 2,
+   "check": {
+    "school": "contemporary",
+    "statement": "Estudiosos analisam o texto com métodos históricos e filológicos."
+   },
+   "e": "Corresponde a: Leituras contemporâneas."
+  },
+  {
+   "id": "p19",
+   "q": "Qual tradição ou abordagem enfatiza «Símbolos e inconsciente»?",
+   "o": [
+    "Leituras contemporâneas",
+    "Escola filosófica",
+    "Escola de imagens e números",
+    "Carl Gustav Jung",
+    "Tradição confucionista"
+   ],
+   "a": 3,
+   "check": {
+    "school": "jung",
+    "marker": "Símbolos e inconsciente"
+   },
+   "e": "Pertence à ficha: Carl Gustav Jung."
+  },
+  {
+   "id": "p20",
+   "q": "Qual tradição ou abordagem se descreve assim: «A transformação é vista como o ritmo normal do mundo, a ser acompanhado em harmonia.»?",
+   "o": [
+    "Escola filosófica",
+    "Escola de imagens e números",
+    "Carl Gustav Jung",
+    "Richard Wilhelm",
+    "Tradição taoista"
+   ],
+   "a": 4,
+   "check": {
+    "school": "daoist",
+    "statement": "A transformação é vista como o ritmo normal do mundo, a ser acompanhado em harmonia."
+   },
+   "e": "Corresponde a: Tradição taoista."
+  },
+  {
+   "id": "p21",
+   "q": "Qual tradição ou abordagem enfatiza «Tradução alemã de 1924»?",
+   "o": [
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Tradição confucionista",
+    "Escola de imagens e números",
+    "Tradição taoista"
+   ],
+   "a": 0,
+   "check": {
+    "school": "wilhelm",
+    "marker": "Tradução alemã de 1924"
+   },
+   "e": "Pertence à ficha: Richard Wilhelm."
+  },
+  {
+   "id": "p22",
+   "q": "Qual tradição ou abordagem se descreve assim: «A coincidência entre pergunta e leitura é discutida como sincronicidade, conceito sem comprovação empírica.»?",
+   "o": [
+    "Richard Wilhelm",
+    "Carl Gustav Jung",
+    "Tradição confucionista",
+    "Leituras contemporâneas",
+    "Tradição taoista"
+   ],
+   "a": 1,
+   "check": {
+    "school": "jung",
+    "statement": "A coincidência entre pergunta e leitura é discutida como sincronicidade, conceito sem comprovação empírica."
+   },
+   "e": "Corresponde a: Carl Gustav Jung."
+  },
+  {
+   "id": "p23",
+   "q": "Qual tradição ou abordagem se descreve assim: «Diferentes traduções e métodos coexistem, e a consulta é apresentada como ferramenta de reflexão.»?",
+   "o": [
+    "Escola de imagens e números",
+    "Tradição confucionista",
+    "Leituras contemporâneas",
+    "Richard Wilhelm",
+    "Escola filosófica"
+   ],
+   "a": 2,
+   "check": {
+    "school": "contemporary",
+    "statement": "Diferentes traduções e métodos coexistem, e a consulta é apresentada como ferramenta de reflexão."
+   },
+   "e": "Corresponde a: Leituras contemporâneas."
+  },
+  {
+   "id": "p24",
+   "q": "Qual tradição ou abordagem enfatiza «Princípios (li)»?",
+   "o": [
+    "Leituras contemporâneas",
+    "Richard Wilhelm",
+    "Carl Gustav Jung",
+    "Escola filosófica",
+    "Escola de imagens e números"
+   ],
+   "a": 3,
+   "check": {
+    "school": "yili",
+    "marker": "Princípios (li)"
+   },
+   "e": "Pertence à ficha: Escola filosófica."
+  },
+  {
+   "id": "p25",
+   "q": "Qual tradição ou abordagem enfatiza «Interpretação textual»?",
+   "o": [
+    "Escola de imagens e números",
+    "Leituras contemporâneas",
+    "Tradição taoista",
+    "Tradição confucionista",
+    "Escola filosófica"
+   ],
+   "a": 4,
+   "check": {
+    "school": "yili",
+    "marker": "Interpretação textual"
+   },
+   "e": "Pertence à ficha: Escola filosófica."
+  },
+  {
+   "id": "p26",
+   "q": "Qual tradição ou abordagem enfatiza «Diversidade de traduções»?",
+   "o": [
+    "Leituras contemporâneas",
+    "Richard Wilhelm",
+    "Tradição taoista",
+    "Escola filosófica",
+    "Carl Gustav Jung"
+   ],
+   "a": 0,
+   "check": {
+    "school": "contemporary",
+    "marker": "Diversidade de traduções"
+   },
+   "e": "Pertence à ficha: Leituras contemporâneas."
+  },
+  {
+   "id": "p27",
+   "q": "Qual tradição ou abordagem se descreve assim: «A leitura prefere o sentido dos textos a esquemas numéricos.»?",
+   "o": [
+    "Richard Wilhelm",
+    "Escola filosófica",
+    "Carl Gustav Jung",
+    "Escola de imagens e números",
+    "Tradição taoista"
+   ],
+   "a": 1,
+   "check": {
+    "school": "yili",
+    "statement": "A leitura prefere o sentido dos textos a esquemas numéricos."
+   },
+   "e": "Corresponde a: Escola filosófica."
+  },
+  {
+   "id": "p28",
+   "q": "Qual tradição ou abordagem enfatiza «Dao»?",
+   "o": [
+    "Richard Wilhelm",
+    "Escola de imagens e números",
+    "Tradição taoista",
+    "Carl Gustav Jung",
+    "Leituras contemporâneas"
+   ],
+   "a": 2,
+   "check": {
+    "school": "daoist",
+    "marker": "Dao"
+   },
+   "e": "Pertence à ficha: Tradição taoista."
+  },
+  {
+   "id": "p29",
+   "q": "Qual tradição ou abordagem enfatiza «Conduta»?",
+   "o": [
+    "Richard Wilhelm",
+    "Tradição taoista",
+    "Leituras contemporâneas",
+    "Tradição confucionista",
+    "Escola de imagens e números"
+   ],
+   "a": 3,
+   "check": {
+    "school": "confucian",
+    "marker": "Conduta"
+   },
+   "e": "Pertence à ficha: Tradição confucionista."
+  },
+  {
+   "id": "p30",
+   "q": "Qual tradição ou abordagem enfatiza «Tradução comentada para o alemão»?",
+   "o": [
+    "Tradição confucionista",
+    "Leituras contemporâneas",
+    "Escola de imagens e números",
+    "Tradição taoista",
+    "Richard Wilhelm"
+   ],
+   "a": 4,
+   "check": {
+    "school": "wilhelm",
+    "marker": "Tradução comentada para o alemão"
+   },
+   "e": "Pertence à ficha: Richard Wilhelm."
+  },
+  {
+   "id": "p31",
+   "q": "Qual tradição ou abordagem se descreve assim: «Sua versão apoiou-se em um mestre chinês que explicava os comentários.»?",
+   "o": [
+    "Richard Wilhelm",
+    "Escola de imagens e números",
+    "Tradição taoista",
+    "Tradição confucionista",
+    "Leituras contemporâneas"
+   ],
+   "a": 0,
+   "check": {
+    "school": "wilhelm",
+    "statement": "Sua versão apoiou-se em um mestre chinês que explicava os comentários."
+   },
+   "e": "Corresponde a: Richard Wilhelm."
+  },
+  {
+   "id": "p32",
+   "q": "Qual tradição ou abordagem enfatiza «Xiangshu (imagens e números)»?",
+   "o": [
+    "Carl Gustav Jung",
+    "Escola de imagens e números",
+    "Richard Wilhelm",
+    "Leituras contemporâneas",
+    "Escola filosófica"
+   ],
+   "a": 1,
+   "check": {
+    "school": "xiangshu",
+    "marker": "Xiangshu (imagens e números)"
+   },
+   "e": "Pertence à ficha: Escola de imagens e números."
+  }
+ ]
+}

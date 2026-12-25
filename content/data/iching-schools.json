@@ -1,0 +1,235 @@
+{
+ "note": "O I Ching não possui uma única tradição interpretativa. As fichas descrevem escolas e abordagens em linhas gerais; datações, autorias e fronteiras entre elas variam entre autores e são debatidas. Os textos são paráfrases didáticas.",
+ "schools": [
+  {
+   "id": "confucian",
+   "pt": "Tradição confucionista",
+   "term": "Ruxue (儒學), leitura confucionista",
+   "period": "Presente desde a Antiguidade; consolidada na era Han, quando o Yijing foi incluído entre os Cinco Clássicos.",
+   "nature": "tradição filosófica",
+   "question": "Que conduta, que responsabilidade e que ordem social o hexagrama ensina à pessoa exemplar (junzi)?",
+   "focus": [
+    "Ética",
+    "Conduta",
+    "Sabedoria",
+    "Responsabilidade",
+    "Ordem social",
+    "Junzi (pessoa exemplar)"
+   ],
+   "markers": [
+    "Conduta",
+    "Responsabilidade",
+    "Ordem social",
+    "Junzi (pessoa exemplar)"
+   ],
+   "statements": [
+    "O hexagrama é lido como lição sobre agir com integridade na posição que se ocupa.",
+    "A pessoa exemplar responde com responsabilidade ao papel que ocupa na sociedade.",
+    "O texto serve para cultivar sabedoria prática e a ordem nas relações."
+   ],
+   "method": "Lê julgamentos, imagens e linhas como orientação moral e política: cada posição de linha pode corresponder a um papel social, e o comentário das Dez Asas é lido nessa chave.",
+   "figures": [
+    "Confúcio, a quem a tradição atribui parte do comentário (atribuição debatida)",
+    "Comentaristas confucionistas de várias dinastias"
+   ],
+   "limits": "A atribuição de comentários a Confúcio é uma tradição, e as datações acadêmicas variam; a leitura confucionista não é a única possível e é criticada por reduzir o texto a ética.",
+   "example": "Diante de um conflito em um grupo, pergunta-se que conduta e que responsabilidade o hexagrama sugere a cada papel, e escreve-se uma reflexão sobre como agir."
+  },
+  {
+   "id": "daoist",
+   "pt": "Tradição taoista",
+   "term": "Daojia (道家), leituras taoistas",
+   "period": "Leituras que acompanham a história do texto; ganham destaque em comentários dos primeiros séculos da era comum.",
+   "nature": "tradição filosófica",
+   "question": "Como o hexagrama mostra o movimento natural do Dao e como agir sem forçar o curso das coisas?",
+   "focus": [
+    "Dao",
+    "Naturalidade",
+    "Transformação",
+    "Não imposição (wu wei)",
+    "Harmonia"
+   ],
+   "markers": [
+    "Dao",
+    "Naturalidade",
+    "Não imposição (wu wei)",
+    "Harmonia"
+   ],
+   "statements": [
+    "A situação é lida pela mudança natural, sem forçar o curso das coisas.",
+    "O sábio age sem impor, acompanhando o movimento do Dao.",
+    "A transformação é vista como o ritmo normal do mundo, a ser acompanhado em harmonia."
+   ],
+   "method": "Lê as linhas mutáveis e a transformação como imagens do fluxo natural, e privilegia a não imposição e a adaptação ao momento, em diálogo com textos como o Daodejing e o Zhuangzi.",
+   "figures": [
+    "Laozi e Zhuangzi, referências das tradições taoistas (as datas e a autoria são debatidas)",
+    "Comentaristas que combinam leitura taoista e leitura do texto"
+   ],
+   "limits": "As fronteiras entre leitura taoista e confucionista variam entre autores, e muitos comentaristas combinam as duas; o debate sobre o que é propriamente taoista é antigo.",
+   "example": "Diante de uma mudança de trabalho, pergunta-se o que acompanhar e o que deixar de forçar, e escreve-se uma reflexão sobre adaptação."
+  },
+  {
+   "id": "xiangshu",
+   "pt": "Escola de imagens e números",
+   "term": "Xiangshu (象數)",
+   "period": "Associada sobretudo à era Han, com retomadas em dinastias posteriores.",
+   "nature": "escola de leitura",
+   "question": "Que imagens, números e estruturas cosmológicas organizam os hexagramas e explicam o texto?",
+   "focus": [
+    "Xiangshu (imagens e números)",
+    "Simbolismo",
+    "Relações numéricas",
+    "Estruturas cosmológicas",
+    "Correspondências entre hexagramas e calendário"
+   ],
+   "markers": [
+    "Xiangshu (imagens e números)",
+    "Relações numéricas",
+    "Estruturas cosmológicas",
+    "Correspondências entre hexagramas e calendário"
+   ],
+   "statements": [
+    "A leitura parte da imagem dos trigramas e de relações numéricas entre as linhas.",
+    "Os hexagramas são organizados em esquemas cosmológicos ligados a números e ao calendário.",
+    "O significado vem da estrutura simbólica, antes do sentido moral do texto."
+   ],
+   "method": "Explica o texto por transformações de linhas, trigramas nucleares, correspondências com elementos, direções e calendário, e por esquemas numéricos.",
+   "figures": [
+    "Comentaristas da era Han ligados a esquemas de correspondência (nomes a conferir em fonte impressa)",
+    "Shao Yong, associado à ordem binária do Céu Anterior"
+   ],
+   "limits": "Críticos, como os defensores da leitura filosófica, consideraram esses esquemas excessivos; as correspondências variam entre autores e não têm comprovação independente.",
+   "example": "Ao estudar um hexagrama, calculam-se o nuclear, o invertido e os elementos dos trigramas, e compara-se a estrutura com a imagem do texto."
+  },
+  {
+   "id": "yili",
+   "pt": "Escola filosófica",
+   "term": "Yili (義理)",
+   "period": "Ganha destaque com comentaristas dos séculos III e posteriores, e com a dinastia Song.",
+   "nature": "escola de leitura",
+   "question": "Que significado e que princípios (li) o texto expõe, lidos em seu raciocínio filosófico?",
+   "focus": [
+    "Significado",
+    "Princípios (li)",
+    "Ética",
+    "Interpretação textual",
+    "Leitura do texto como filosofia"
+   ],
+   "markers": [
+    "Significado",
+    "Princípios (li)",
+    "Interpretação textual",
+    "Leitura do texto como filosofia"
+   ],
+   "statements": [
+    "O texto é lido como exposição de princípios e significados, em comentário contínuo.",
+    "O comentarista procura o raciocínio filosófico por trás de cada linha.",
+    "A leitura prefere o sentido dos textos a esquemas numéricos."
+   ],
+   "method": "Comenta o texto linha a linha buscando o princípio que o organiza e reduz o peso dos esquemas numéricos e de correspondências.",
+   "figures": [
+    "Wang Bi (século III)",
+    "Cheng Yi (dinastia Song)"
+   ],
+   "limits": "A divisão entre Yili e Xiangshu é uma classificação posterior, útil mas simplificadora, e debatida; comentaristas combinam as duas ênfases.",
+   "example": "Ao ler um hexagrama, escreve-se em prosa o princípio que organiza as seis linhas, sem recorrer a cálculos numéricos."
+  },
+  {
+   "id": "wilhelm",
+   "pt": "Richard Wilhelm",
+   "term": "Tradução comentada (século XX)",
+   "period": "Tradução alemã publicada em 1924; edição inglesa de Cary F. Baynes em 1950.",
+   "nature": "interpretação moderna",
+   "question": "Como tornar o texto e a tradição de comentários acessíveis a leitores ocidentais?",
+   "focus": [
+    "Tradução alemã de 1924",
+    "Edição inglesa de Cary F. Baynes",
+    "Mediação de um mestre chinês",
+    "Tradução comentada para o alemão",
+    "Texto com comentários tradicionais"
+   ],
+   "markers": [
+    "Tradução alemã de 1924",
+    "Edição inglesa de Cary F. Baynes",
+    "Mediação de um mestre chinês",
+    "Tradução comentada para o alemão"
+   ],
+   "statements": [
+    "A tradução reúne texto e comentários, e foi vertida ao inglês por Cary F. Baynes.",
+    "A tradução alemã de 1924 serviu de base a muitas leituras ocidentais do século XX.",
+    "Sua versão apoiou-se em um mestre chinês que explicava os comentários."
+   ],
+   "method": "Traduz o texto com os comentários tradicionais e apresenta uma leitura inspirada na tradição confucionista e taoista, em linguagem acessível a leitores ocidentais.",
+   "figures": [
+    "Richard Wilhelm (sinólogo alemão)",
+    "Cary F. Baynes (tradutora para o inglês)"
+   ],
+   "limits": "Estudiosos debatem as escolhas de tradução e a presença da leitura do próprio tradutor; os nomes dos hexagramas neste curso seguem a tradição dessa recepção, e há outras traduções.",
+   "example": "Compara-se o nome de um hexagrama nesta tradução com o de outra tradução e anota-se a diferença de sentido."
+  },
+  {
+   "id": "jung",
+   "pt": "Carl Gustav Jung",
+   "term": "Abordagem psicológica",
+   "period": "Décadas de 1940 e 1950: prefácio à edição inglesa de Wilhelm e Baynes e ensaio sobre a sincronicidade.",
+   "nature": "interpretação moderna",
+   "question": "O que a consulta revela sobre os conteúdos psicológicos de quem consulta?",
+   "focus": [
+    "Prefácio à edição Wilhelm e Baynes",
+    "Sincronicidade",
+    "Psicologia analítica",
+    "Símbolos e inconsciente",
+    "Consulta como espelho psicológico"
+   ],
+   "markers": [
+    "Prefácio à edição Wilhelm e Baynes",
+    "Sincronicidade",
+    "Psicologia analítica",
+    "Símbolos e inconsciente"
+   ],
+   "statements": [
+    "A consulta é vista como espelho de conteúdos psicológicos do consulente.",
+    "A coincidência entre pergunta e leitura é discutida como sincronicidade, conceito sem comprovação empírica.",
+    "Os símbolos do texto são lidos como imagens do inconsciente."
+   ],
+   "method": "Trata a consulta como uma situação em que símbolos mobilizam conteúdos psicológicos, e propõe a sincronicidade como princípio de coincidência significativa.",
+   "figures": [
+    "Carl Gustav Jung, psiquiatra suíço fundador da psicologia analítica"
+   ],
+   "limits": "A sincronicidade é um conceito proposto por Jung e segue sem comprovação empírica; é debatida como hipótese interpretativa e não como fato aceito pela ciência.",
+   "example": "Depois de uma consulta, escreve-se que imagens do hexagrama despertam emoções ou lembranças, tratando-as como material de reflexão."
+  },
+  {
+   "id": "contemporary",
+   "pt": "Leituras contemporâneas",
+   "term": "Abordagens simbólicas, psicológicas e acadêmicas",
+   "period": "A partir do final do século XX.",
+   "nature": "interpretação moderna",
+   "question": "Como estudar e usar o texto hoje, com métodos históricos ou como ferramenta de reflexão?",
+   "focus": [
+    "Abordagem filológica e histórica",
+    "Leitura como ferramenta de reflexão",
+    "Diversidade de traduções",
+    "Estudos acadêmicos do texto",
+    "Abordagens simbólicas"
+   ],
+   "markers": [
+    "Abordagem filológica e histórica",
+    "Leitura como ferramenta de reflexão",
+    "Diversidade de traduções",
+    "Estudos acadêmicos do texto"
+   ],
+   "statements": [
+    "Diferentes traduções e métodos coexistem, e a consulta é apresentada como ferramenta de reflexão.",
+    "Estudiosos analisam o texto com métodos históricos e filológicos.",
+    "A leitura mistura abordagens psicológicas, simbólicas e acadêmicas."
+   ],
+   "method": "Convive com leituras acadêmicas (histórico-filológicas), psicológicas e simbólicas, e valoriza a comparação de traduções e a declaração do método usado.",
+   "figures": [
+    "Tradutores e estudiosos contemporâneos (nomes a conferir em fonte impressa)"
+   ],
+   "limits": "Não há consenso entre as abordagens, e o debate sobre o uso do texto como oráculo ou como filosofia segue aberto.",
+   "example": "Para cada leitura, registram-se a tradução usada, o método e os limites, e a conclusão é redigida como hipótese."
+  }
+ ]
+}

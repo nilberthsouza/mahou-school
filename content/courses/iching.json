@@ -423,9 +423,43 @@
     {
       "id": "ch12",
       "title": "Escolas e tradições interpretativas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Confucionista, taoista, Xiangshu, Yili e leituras modernas (Wilhelm, Jung).",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Tradição confucionista",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Tradição taoista",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Imagens e números (Xiangshu)",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Escola filosófica (Yili)",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Interpretações modernas",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Comparação de escolas e traduções",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-12.json",
+      "questionsFile": "content/questions/iching-chapter-12.json",
+      "practicalFile": "content/practical-exams/iching-chapter-12-classify.json"
     },
     {
       "id": "ch13",
