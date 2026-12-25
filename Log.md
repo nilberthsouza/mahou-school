@@ -323,3 +323,13 @@
 - 4 aulas, 16 exercícios, 40 questões (12 conversões de contagens em figura) e prática de 16 itens conferida com o motor.
 - Verificado no navegador: gerador com os três métodos e semente repetindo o resultado, 4 aulas com exercícios corretos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: Cap. 6 (o escudo geomântico).
+
+## 2026-12-25 (35) — Geomancia Cap. 6: O escudo geomântico
+- TDD: `tests/geomancy-shieldview.test.mjs` (5), `tests/geomancy-ch06.test.mjs` (7); 343 testes passando.
+- `js/core/geomancy.js`: `SHIELD_ORIGIN` (origem e regra de cada uma das 16 posições), `SHIELD_ROWS` (disposição, da direita para a esquerda), `shieldFromIds`, `explainPosition` (explica passo a passo a origem de uma posição).
+- Novo `#/shield` (Escudo geomântico: escolher ou gerar as Mães, clicar em uma figura para ver a origem) e `js/ui/shieldview.js`; novo bloco de aula `shield`.
+- 5 aulas (estrutura; Filhas; Sobrinhas; Testemunhas, Juiz e Reconciliador; escudo completo), 20 exercícios, 40 questões (21 de cálculo conferidas com o motor), prática de 20 itens.
+- Decisão: o Reconciliador (Juiz + 1ª Mãe) é apresentado como opcional, dependente da tradição adotada. A propriedade do Juiz par é ensinada como fato matemático (testada em 65.536 combinações).
+- Verificado no navegador: escudo interativo, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal. Os erros "trigrams.map" do console são antigos.
+- Pendente: conferir a regra do Reconciliador e a disposição em Skinner/Greer.
+- Próximo: Cap. 7 (operações sobre as figuras).

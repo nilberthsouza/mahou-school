@@ -1,0 +1,1048 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a estrutura do escudo geomântico e suas 16 posições.",
+      "Ler a disposição do escudo da direita para a esquerda.",
+      "Distinguir as figuras geradas (as Mães) das figuras derivadas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Um quadro de 16 figuras"
+    },
+    {
+     "type": "p",
+     "text": "O escudo geomântico (Shield Chart) é o quadro que organiza todas as figuras de uma consulta. Ele tem 16 posições: 4 Mães, 4 Filhas, 4 Sobrinhas, 2 Testemunhas, 1 Juiz e 1 Reconciliador. Só as Mães são geradas por sorteio; as outras 12 posições são derivadas delas por regras fixas, sem acaso novo. Por isso, quatro Mães bastam para construir o escudo inteiro."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Grupo",
+      "Quantidade",
+      "Origem"
+     ],
+     "rows": [
+      [
+       "Mães",
+       "4",
+       "Geradas pelo método de consulta"
+      ],
+      [
+       "Filhas",
+       "4",
+       "Transposição das linhas das Mães"
+      ],
+      [
+       "Sobrinhas",
+       "4",
+       "Combinação (paridade, XOR) de duas figuras"
+      ],
+      [
+       "Testemunhas",
+       "2",
+       "Combinação de Sobrinhas"
+      ],
+      [
+       "Juiz",
+       "1",
+       "Combinação das duas Testemunhas"
+      ],
+      [
+       "Reconciliador",
+       "1",
+       "Combinação do Juiz com a 1ª Mãe (nas tradições que o usam)"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como o escudo é lido"
+    },
+    {
+     "type": "p",
+     "text": "Na disposição tradicional, o escudo é lido da direita para a esquerda: a 1ª Mãe fica na extrema direita da primeira linha, e a 4ª Mãe na extrema esquerda. Na segunda linha ficam as quatro Filhas, na terceira as quatro Sobrinhas, e abaixo vêm as duas Testemunhas, o Juiz e, quando usado, o Reconciliador. Você pode montar escudos no menu Escudo geomântico: escolha as quatro Mães e clique em qualquer figura para ver sua origem."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Escudo de exemplo, lido da direita para a esquerda. Mães: Puer, Via, Albus e Carcer."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Mães",
+       "As 4 figuras geradas; origem de todo o escudo."
+      ],
+      [
+       "Figuras derivadas",
+       "As 12 posições calculadas a partir das Mães."
+      ],
+      [
+       "16 posições",
+       "4 Mães, 4 Filhas, 4 Sobrinhas, 2 Testemunhas, Juiz e Reconciliador."
+      ],
+      [
+       "Leitura",
+       "Da direita para a esquerda; a 1ª Mãe fica na extrema direita."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O escudo tem 16 posições e só quatro delas, as Mães, são sorteadas; as outras 12 resultam de cálculo e se podem conferir uma a uma."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais descrevem o escudo com as Mães, Filhas, Sobrinhas, Testemunhas e Juiz; o Reconciliador é usado por algumas tradições e não por outras."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem o escudo como um desenvolvimento da pergunta: as Mães como raiz, as Filhas como expressão, as Sobrinhas como contexto e o Juiz como síntese."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes calculam o escudo à mão para fixar as regras e só depois usam programas de computador."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Juiz sozinho dá a resposta certa é alegação sem comprovação: ele é o resultado de um cálculo, e não de uma revelação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas posições tem o escudo geomântico no modelo ampliado?",
+     "o": [
+      "4",
+      "8",
+      "16",
+      "12",
+      "20"
+     ],
+     "a": 2,
+     "e": "4 Mães, 4 Filhas, 4 Sobrinhas, 2 Testemunhas, Juiz e Reconciliador."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o grupo à quantidade:",
+     "pairs": [
+      [
+       "Mães",
+       "4"
+      ],
+      [
+       "Filhas",
+       "4"
+      ],
+      [
+       "Sobrinhas",
+       "4"
+      ],
+      [
+       "Testemunhas",
+       "2"
+      ]
+     ],
+     "e": "O Juiz e o Reconciliador são um cada."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras do escudo são geradas por sorteio?",
+     "o": [
+      "Só as quatro Mães",
+      "Todas as 16",
+      "As Filhas",
+      "O Juiz",
+      "As Sobrinhas"
+     ],
+     "a": 0,
+     "e": "As outras 12 são derivadas por cálculo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as fileiras do escudo, de cima para baixo:",
+     "items": [
+      "Mães",
+      "Filhas",
+      "Sobrinhas",
+      "Testemunhas",
+      "Juiz"
+     ],
+     "e": "Do gerado ao sintetizado."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir as quatro Filhas por transposição das linhas das Mães.",
+      "Explicar que cada Filha reúne a mesma linha das quatro Mães.",
+      "Conferir uma Filha a partir de suas origens."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A transposição"
+    },
+    {
+     "type": "p",
+     "text": "As Filhas não resultam de combinações, e sim de uma transposição: cada Filha é formada pelas linhas de mesma posição das quatro Mães. A 1ª Filha reúne a linha de Fogo (1ª linha) das quatro Mães, da 1ª à 4ª, e forma assim uma figura nova de quatro linhas. A 2ª Filha reúne as linhas de Ar, a 3ª as de Água e a 4ª as de Terra. É como girar uma tabela de quatro linhas por quatro colunas, trocando linhas por colunas."
+    },
+    {
+     "type": "p",
+     "text": "No escudo de exemplo, as Mães são Puer (1101), Via (1111), Albus (0010) e Carcer (1001). A linha de Fogo delas é 1, 1, 0, 1: a 1ª Filha é Puer (1101). A linha de Ar é 1, 1, 0, 0: a 2ª Filha é Fortuna Minor (1100). A linha de Água é 0, 1, 1, 0: a 3ª Filha é Conjunctio (0110). A linha de Terra é 1, 1, 0, 1: a 4ª Filha é Puer (1101)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mãe",
+      "Fogo",
+      "Ar",
+      "Água",
+      "Terra"
+     ],
+     "rows": [
+      [
+       "1ª Mãe: Puer",
+       "1",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "2ª Mãe: Via",
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "3ª Mãe: Albus",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "4ª Mãe: Carcer",
+       "1",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "Filha formada",
+       "1ª Filha (col. Fogo)",
+       "2ª Filha (col. Ar)",
+       "3ª Filha (col. Água)",
+       "4ª Filha (col. Terra)"
+      ]
+     ]
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "As quatro Filhas, na segunda fileira. Clique em uma figura no menu Escudo geomântico para ver a origem."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Transposição",
+       "Trocar linhas por colunas: a Filha k reúne a linha k das quatro Mães."
+      ],
+      [
+       "1ª Filha",
+       "Linha de Fogo das quatro Mães."
+      ],
+      [
+       "4ª Filha",
+       "Linha de Terra das quatro Mães."
+      ],
+      [
+       "Sem acaso",
+       "As Filhas são calculadas, e não sorteadas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A transposição preserva os 16 bits das Mães: as Filhas reúnem exatamente os mesmos pontos, apenas reorganizados."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que as Filhas expressam a questão em uma nova disposição dos mesmos elementos das Mães."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as Filhas como o que a questão faz com o mundo, em oposição às Mães, que são a questão em si."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes escrevem as Mães em coluna e leem as Filhas em linha, para não errar a transposição."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as Filhas revelam um segredo escondido nas Mães é alegação sem comprovação: é uma reorganização dos mesmos bits."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como se forma a 1ª Filha?",
+     "o": [
+      "Combinando a 1ª e a 2ª Mãe",
+      "Reunindo a linha de Fogo das quatro Mães",
+      "Copiando a 1ª Mãe",
+      "Combinando as duas Testemunhas",
+      "Sorteando uma figura"
+     ],
+     "a": 1,
+     "e": "Transposição: linha 1 de cada Mãe."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a Filha à linha das Mães que ela reúne:",
+     "pairs": [
+      [
+       "1ª Filha",
+       "Fogo"
+      ],
+      [
+       "2ª Filha",
+       "Ar"
+      ],
+      [
+       "3ª Filha",
+       "Água"
+      ],
+      [
+       "4ª Filha",
+       "Terra"
+      ]
+     ],
+     "e": "A Filha k reúne a linha k."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais são as Filhas do escudo de exemplo (Mães Puer, Via, Albus e Carcer), da 1ª à 4ª?",
+     "o": [
+      "Via, Via, Via e Via",
+      "Populus, Populus, Populus e Populus",
+      "Puer, Fortuna Minor, Conjunctio e Puer",
+      "Albus, Rubeus, Puella e Puer",
+      "Carcer, Conjunctio, Puer e Via"
+     ],
+     "a": 2,
+     "e": "Linhas: 1101, 1100, 0110 e 1101."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo da 1ª Filha:",
+     "items": [
+      "Anotar as quatro Mães",
+      "Pegar a linha de Fogo de cada Mãe",
+      "Escrever essas quatro linhas em ordem, da 1ª à 4ª Mãe",
+      "Ler a figura formada"
+     ],
+     "e": "Da leitura à figura."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Calcular as quatro Sobrinhas combinando figuras por paridade (XOR).",
+      "Saber quais figuras originam cada Sobrinha.",
+      "Conferir cada Sobrinha pelos códigos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Combinação de duas figuras"
+    },
+    {
+     "type": "p",
+     "text": "Cada Sobrinha é a combinação de duas figuras anteriores, linha por linha, pela regra de paridade estudada no Capítulo 2 (XOR). A 1ª Sobrinha combina a 1ª e a 2ª Mãe; a 2ª Sobrinha combina a 3ª e a 4ª Mãe; a 3ª Sobrinha combina a 1ª e a 2ª Filha; a 4ª Sobrinha combina a 3ª e a 4ª Filha."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sobrinha",
+      "Origem",
+      "Cálculo no exemplo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "1ª",
+       "1ª Mãe + 2ª Mãe",
+       "1101 ⊕ 1111",
+       "Albus (0010)"
+      ],
+      [
+       "2ª",
+       "3ª Mãe + 4ª Mãe",
+       "0010 ⊕ 1001",
+       "Puella (1011)"
+      ],
+      [
+       "3ª",
+       "1ª Filha + 2ª Filha",
+       "1101 ⊕ 1100",
+       "Tristitia (0001)"
+      ],
+      [
+       "4ª",
+       "3ª Filha + 4ª Filha",
+       "0110 ⊕ 1101",
+       "Puella (1011)"
+      ]
+     ]
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "As quatro Sobrinhas, na terceira fileira."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "1ª Sobrinha",
+       "1ª Mãe + 2ª Mãe."
+      ],
+      [
+       "2ª Sobrinha",
+       "3ª Mãe + 4ª Mãe."
+      ],
+      [
+       "3ª Sobrinha",
+       "1ª Filha + 2ª Filha."
+      ],
+      [
+       "4ª Sobrinha",
+       "3ª Filha + 4ª Filha."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Combinar com a regra XOR é uma operação matemática exata: o resultado de cada Sobrinha se confere linha por linha."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que as Sobrinhas nascem do encontro de duas figuras anteriores, e que as Sobrinhas ocupam as casas de 9 a 12."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as Sobrinhas como as influências que cercam a questão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes verificam cada Sobrinha em binário antes de interpretá-la, para não errar o cálculo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a combinação exata das figuras prova que o resultado é verdadeiro é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras originam a 1ª Sobrinha?",
+     "o": [
+      "A 1ª e a 2ª Filha",
+      "A 3ª e a 4ª Mãe",
+      "As duas Testemunhas",
+      "A 1ª e a 2ª Mãe",
+      "O Juiz e a 1ª Mãe"
+     ],
+     "a": 3,
+     "e": "Mães 1 + 2."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a Sobrinha à sua origem:",
+     "pairs": [
+      [
+       "1ª Sobrinha",
+       "1ª Mãe + 2ª Mãe"
+      ],
+      [
+       "2ª Sobrinha",
+       "3ª Mãe + 4ª Mãe"
+      ],
+      [
+       "3ª Sobrinha",
+       "1ª Filha + 2ª Filha"
+      ],
+      [
+       "4ª Sobrinha",
+       "3ª Filha + 4ª Filha"
+      ]
+     ],
+     "e": "Duas Sobrinhas vêm das Mães e duas, das Filhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a 1ª Sobrinha do escudo de exemplo (Puer + Via)?",
+     "o": [
+      "Puer",
+      "Albus",
+      "Via",
+      "Carcer",
+      "Populus"
+     ],
+     "a": 1,
+     "e": "1101 ⊕ 1111 = 0010."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo da 3ª Sobrinha:",
+     "items": [
+      "Calcular a 1ª e a 2ª Filha",
+      "Escrever os códigos das duas Filhas",
+      "Aplicar o XOR linha por linha",
+      "Reconhecer a figura resultante"
+     ],
+     "e": "Das Filhas à Sobrinha."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Calcular as duas Testemunhas, o Juiz e o Reconciliador.",
+      "Entender que o Juiz tem sempre um número par de linhas de um ponto, e por quê.",
+      "Reconhecer que o Reconciliador depende da tradição adotada."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As Testemunhas"
+    },
+    {
+     "type": "p",
+     "text": "A Testemunha Direita combina a 1ª e a 2ª Sobrinha, e a Testemunha Esquerda combina a 3ª e a 4ª Sobrinha. No exemplo: 0010 ⊕ 1011 dá Carcer (1001), a Testemunha Direita; e 0001 ⊕ 1011 dá Amissio (1010), a Testemunha Esquerda. As tradições leem as Testemunhas de modos diferentes: algumas veem a Direita como o consulente e a Esquerda como o objeto da pergunta, outras como duas faces do mesmo tema; o Capítulo 10 estudará esses métodos."
+    },
+    {
+     "type": "h",
+     "text": "O Juiz"
+    },
+    {
+     "type": "p",
+     "text": "O Juiz combina as duas Testemunhas: 1001 ⊕ 1010 dá Fortuna Major (0011). Ele resume o escudo inteiro, e o Capítulo 10 mostrará como a tradição o usa. Uma propriedade verificável é que o Juiz sempre tem um número par de linhas de um ponto, ou seja, é uma das 8 figuras pares: Via, Populus, Fortuna Major, Fortuna Minor, Acquisitio, Amissio, Conjunctio ou Carcer. A razão é simples: as Filhas reúnem os mesmos bits das Mães, e o Juiz é a combinação de todos eles duas vezes; o que se repete se anula na paridade."
+    },
+    {
+     "type": "h",
+     "text": "O Reconciliador"
+    },
+    {
+     "type": "p",
+     "text": "Algumas tradições calculam ainda o Reconciliador, que combina o Juiz com a figura da 1ª Mãe (a figura da 1ª Casa): 0011 ⊕ 1101 dá Cauda Draconis (1110). Ele é um complemento, usado para equilibrar a leitura do Juiz com a figura do consulente. Nem todas as tradições o usam; o curso o apresenta, e a tradição adotada deve dizer se ele entra na leitura."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Origem",
+      "Cálculo no exemplo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Testemunha Direita",
+       "1ª + 2ª Sobrinha",
+       "0010 ⊕ 1011",
+       "Carcer (1001)"
+      ],
+      [
+       "Testemunha Esquerda",
+       "3ª + 4ª Sobrinha",
+       "0001 ⊕ 1011",
+       "Amissio (1010)"
+      ],
+      [
+       "Juiz",
+       "Testemunha Direita + Esquerda",
+       "1001 ⊕ 1010",
+       "Fortuna Major (0011)"
+      ],
+      [
+       "Reconciliador",
+       "Juiz + 1ª Mãe",
+       "0011 ⊕ 1101",
+       "Cauda Draconis (1110)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Testemunha Direita",
+       "1ª Sobrinha + 2ª Sobrinha."
+      ],
+      [
+       "Testemunha Esquerda",
+       "3ª Sobrinha + 4ª Sobrinha."
+      ],
+      [
+       "Juiz",
+       "Testemunha Direita + Testemunha Esquerda; sempre uma figura par."
+      ],
+      [
+       "Reconciliador",
+       "Juiz + 1ª Mãe, nas tradições que o usam."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Juiz tem sempre um número par de linhas de um ponto; por isso Laetitia, Tristitia, Albus, Rubeus, Puer, Puella, Caput Draconis e Cauda Draconis nunca podem ser o Juiz. Isso foi conferido em todas as 65.536 combinações possíveis de Mães."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição trata o Juiz como a figura que sintetiza a consulta e o Reconciliador como um complemento opcional."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura da Testemunha Direita como consulente e da Esquerda como o objeto da pergunta é uma interpretação de alguns autores, e não de todos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes conferem o Juiz: se ele for uma figura ímpar, houve erro no cálculo do escudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Juiz sempre dá a resposta definitiva é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras originam o Juiz?",
+     "o": [
+      "A Testemunha Direita e a Testemunha Esquerda",
+      "As duas primeiras Mães",
+      "A 1ª Mãe e o Reconciliador",
+      "As quatro Sobrinhas",
+      "As quatro Filhas"
+     ],
+     "a": 0,
+     "e": "Juiz = Testemunha Direita + Esquerda."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição à origem:",
+     "pairs": [
+      [
+       "Testemunha Direita",
+       "1ª Sobrinha + 2ª Sobrinha"
+      ],
+      [
+       "Testemunha Esquerda",
+       "3ª Sobrinha + 4ª Sobrinha"
+      ],
+      [
+       "Juiz",
+       "Testemunha Direita + Testemunha Esquerda"
+      ],
+      [
+       "Reconciliador",
+       "Juiz + 1ª Mãe"
+      ]
+     ],
+     "e": "As quatro últimas posições do escudo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual destas figuras nunca pode ser o Juiz?",
+     "o": [
+      "Via",
+      "Populus",
+      "Carcer",
+      "Acquisitio",
+      "Laetitia"
+     ],
+     "a": 4,
+     "e": "O Juiz tem sempre número par de linhas de um ponto, e Laetitia tem uma só."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo até o Reconciliador:",
+     "items": [
+      "Sobrinhas",
+      "Testemunhas",
+      "Juiz",
+      "Reconciliador"
+     ],
+     "e": "Do mais básico ao mais derivado."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir um escudo completo com as 16 posições a partir de quatro Mães.",
+      "Conferir cada posição e o Juiz par.",
+      "Reconstruir uma figura a partir de suas origens."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Passo a passo"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Anote as quatro Mães, na ordem em que foram geradas, da 1ª à 4ª.",
+      "Monte as Filhas: a Filha k reúne a linha k de cada Mãe.",
+      "Calcule as Sobrinhas: Mães 1+2, Mães 3+4, Filhas 1+2, Filhas 3+4.",
+      "Calcule as Testemunhas: Sobrinhas 1+2 (Direita) e 3+4 (Esquerda).",
+      "Calcule o Juiz: Testemunha Direita + Esquerda.",
+      "Se a tradição adotada usar o Reconciliador: Juiz + 1ª Mãe.",
+      "Confira: o Juiz deve ser uma figura par."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Segundo exemplo, com as Mães Acquisitio, Laetitia, Rubeus e Populus: as Filhas são Rubeus, Amissio, Populus e Laetitia; as Sobrinhas são Puer, Rubeus, Cauda Draconis e Laetitia; as Testemunhas são Carcer (Direita) e Conjunctio (Esquerda); o Juiz é Via e o Reconciliador é Amissio."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "acquisitio",
+      "laetitia",
+      "rubeus",
+      "populus"
+     ],
+     "caption": "Escudo completo com as Mães Acquisitio, Laetitia, Rubeus, Populus."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Figura",
+      "Código"
+     ],
+     "rows": [
+      [
+       "1ª Mãe",
+       "Acquisitio",
+       "0101"
+      ],
+      [
+       "2ª Mãe",
+       "Laetitia",
+       "1000"
+      ],
+      [
+       "3ª Mãe",
+       "Rubeus",
+       "0100"
+      ],
+      [
+       "4ª Mãe",
+       "Populus",
+       "0000"
+      ],
+      [
+       "1ª Filha",
+       "Rubeus",
+       "0100"
+      ],
+      [
+       "2ª Filha",
+       "Amissio",
+       "1010"
+      ],
+      [
+       "3ª Filha",
+       "Populus",
+       "0000"
+      ],
+      [
+       "4ª Filha",
+       "Laetitia",
+       "1000"
+      ],
+      [
+       "1ª Sobrinha",
+       "Puer",
+       "1101"
+      ],
+      [
+       "2ª Sobrinha",
+       "Rubeus",
+       "0100"
+      ],
+      [
+       "3ª Sobrinha",
+       "Cauda Draconis",
+       "1110"
+      ],
+      [
+       "4ª Sobrinha",
+       "Laetitia",
+       "1000"
+      ],
+      [
+       "Testemunha Direita",
+       "Carcer",
+       "1001"
+      ],
+      [
+       "Testemunha Esquerda",
+       "Conjunctio",
+       "0110"
+      ],
+      [
+       "Juiz",
+       "Via",
+       "1111"
+      ],
+      [
+       "Reconciliador",
+       "Amissio",
+       "1010"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Ordem de cálculo",
+       "Filhas, Sobrinhas, Testemunhas, Juiz, Reconciliador."
+      ],
+      [
+       "Conferência",
+       "O Juiz deve ser uma figura par."
+      ],
+      [
+       "Reconstrução",
+       "Qualquer figura derivada se refaz a partir de suas origens."
+      ],
+      [
+       "Escudo completo",
+       "16 posições, 4 delas sorteadas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dadas as quatro Mães, as outras 12 posições são determinadas: o mesmo conjunto de Mães sempre produz o mesmo escudo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina a ordem de cálculo acima e a leitura do escudo da direita para a esquerda."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A interpretação das figuras do escudo é objeto dos Capítulos 8 a 10, e depende da tradição adotada."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes preenchem um modelo de escudo em papel e conferem o resultado com um programa de computador."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um escudo bem calculado garante a verdade da leitura é alegação sem comprovação: o cálculo garante a consistência, e não a previsão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ordem se calculam as posições derivadas?",
+     "o": [
+      "Juiz, Testemunhas, Sobrinhas e Filhas",
+      "Filhas, Sobrinhas, Testemunhas, Juiz e Reconciliador",
+      "Testemunhas, Filhas, Juiz e Sobrinhas",
+      "Sobrinhas, Filhas, Juiz e Testemunhas",
+      "Qualquer ordem"
+     ],
+     "a": 1,
+     "e": "Cada posição depende das anteriores."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição à figura do segundo exemplo (Mães Acquisitio, Laetitia, Rubeus e Populus):",
+     "pairs": [
+      [
+       "1ª Filha",
+       "Rubeus"
+      ],
+      [
+       "2ª Filha",
+       "Amissio"
+      ],
+      [
+       "Juiz",
+       "Via"
+      ],
+      [
+       "Reconciliador",
+       "Amissio"
+      ]
+     ],
+     "e": "Confira no escudo calculado."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como conferir se um escudo foi calculado sem erro grave?",
+     "o": [
+      "Verificar se o Juiz é uma figura par",
+      "Ver se o Juiz é Via",
+      "Contar as Mães",
+      "Ver se as Filhas são iguais",
+      "Ver se há duas Populus"
+     ],
+     "a": 0,
+     "e": "Um Juiz ímpar indica erro de cálculo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas de construção do escudo:",
+     "items": [
+      "Anotar as quatro Mães",
+      "Montar as Filhas",
+      "Calcular as Sobrinhas",
+      "Calcular as Testemunhas e o Juiz",
+      "Conferir o Juiz par"
+     ],
+     "e": "Do gerado à conferência."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch06",
+ "questions": [
+  {
+   "id": "g06-01",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é o Juiz?",
+   "o": [
+    "Acquisitio",
+    "Laetitia",
+    "Fortuna Minor",
+    "Populus",
+    "Rubeus"
+   ],
+   "a": 2,
+   "e": "Juiz: 1100, Fortuna Minor."
+  },
+  {
+   "id": "g06-02",
+   "q": "Quais figuras originam a 3ª Sobrinha?",
+   "o": [
+    "A 1ª e a 2ª Filha",
+    "A 1ª e a 2ª Mãe",
+    "A 3ª e a 4ª Mãe",
+    "As Testemunhas",
+    "O Juiz e a 1ª Mãe"
+   ],
+   "a": 0,
+   "e": "Filhas 1 + 2."
+  },
+  {
+   "id": "g06-03",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é a 1ª Filha?",
+   "o": [
+    "Rubeus",
+    "Laetitia",
+    "Albus",
+    "Via",
+    "Puella"
+   ],
+   "a": 4,
+   "e": "1ª Filha: 1011, Puella."
+  },
+  {
+   "id": "g06-04",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Laetitia",
+    "Conjunctio",
+    "Amissio",
+    "Populus",
+    "Rubeus"
+   ],
+   "a": 1,
+   "e": "Testemunha Esquerda: 0110, Conjunctio."
+  },
+  {
+   "id": "g06-05",
+   "q": "Entre estas figuras, qual não pode ocorrer como Juiz em escudo algum?",
+   "o": [
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Amissio",
+    "Rubeus",
+    "Acquisitio"
+   ],
+   "a": 3,
+   "e": "Rubeus tem uma só linha de um ponto."
+  },
+  {
+   "id": "g06-06",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual é a Testemunha Direita?",
+   "o": [
+    "Laetitia",
+    "Amissio",
+    "Carcer",
+    "Acquisitio",
+    "Fortuna Minor"
+   ],
+   "a": 0,
+   "e": "Testemunha Direita: 1000, Laetitia."
+  },
+  {
+   "id": "g06-07",
+   "q": "Que operação origina as Sobrinhas?",
+   "o": [
+    "A transposição das linhas",
+    "O sorteio",
+    "A combinação de duas figuras por paridade (XOR)",
+    "A soma decimal",
+    "A leitura invertida"
+   ],
+   "a": 2,
+   "e": "Combinação linha por linha."
+  },
+  {
+   "id": "g06-08",
+   "q": "O mesmo conjunto de quatro Mães produz sempre o mesmo escudo?",
+   "o": [
+    "Não, há sorteio em cada posição",
+    "Só se a mesma Mãe se repetir",
+    "Depende da fase da Lua",
+    "Só com o método digital",
+    "Sim, pois as outras 12 posições são calculadas"
+   ],
+   "a": 4,
+   "e": "Não há acaso novo após as Mães."
+  },
+  {
+   "id": "g06-09",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual é a 3ª Filha?",
+   "o": [
+    "Tristitia",
+    "Fortuna Minor",
+    "Rubeus",
+    "Laetitia",
+    "Fortuna Major"
+   ],
+   "a": 1,
+   "e": "3ª Filha: 1100, Fortuna Minor."
+  },
+  {
+   "id": "g06-10",
+   "q": "Quantas posições tem o escudo no modelo ampliado?",
+   "o": [
+    "8",
+    "12",
+    "14",
+    "16",
+    "20"
+   ],
+   "a": 3,
+   "e": "4+4+4+2+1+1."
+  },
+  {
+   "id": "g06-11",
+   "q": "Como se calcula o Reconciliador, nas tradições que o usam?",
+   "o": [
+    "Combinando o Juiz com a 4ª Mãe",
+    "Copiando o Juiz",
+    "Combinando as Testemunhas",
+    "Sorteando uma figura",
+    "Combinando o Juiz com a 1ª Mãe"
+   ],
+   "a": 4,
+   "e": "Juiz + figura da 1ª Casa."
+  },
+  {
+   "id": "g06-12",
+   "q": "Mães, da 1ª à 4ª: Populus, Populus, Via, Carcer. Qual é a 2ª Sobrinha?",
+   "o": [
+    "Amissio",
+    "Caput Draconis",
+    "Conjunctio",
+    "Populus",
+    "Via"
+   ],
+   "a": 2,
+   "e": "2ª Sobrinha: 0110, Conjunctio."
+  },
+  {
+   "id": "g06-13",
+   "q": "Qual destas figuras nunca pode ser o Juiz?",
+   "o": [
+    "Puer",
+    "Via",
+    "Populus",
+    "Carcer",
+    "Conjunctio"
+   ],
+   "a": 0,
+   "e": "O Juiz tem sempre número par de linhas de um ponto."
+  },
+  {
+   "id": "g06-14",
+   "q": "Mães, da 1ª à 4ª: Populus, Populus, Via, Carcer. Qual é a 2ª Filha?",
+   "o": [
+    "Puer",
+    "Carcer",
+    "Via",
+    "Albus",
+    "Cauda Draconis"
+   ],
+   "a": 3,
+   "e": "2ª Filha: 0010, Albus."
+  },
+  {
+   "id": "g06-15",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é o Juiz?",
+   "o": [
+    "Tristitia",
+    "Fortuna Major",
+    "Populus",
+    "Cauda Draconis",
+    "Puella"
+   ],
+   "a": 1,
+   "e": "Juiz: 0011, Fortuna Major."
+  },
+  {
+   "id": "g06-16",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual é a 2ª Filha?",
+   "o": [
+    "Tristitia",
+    "Puer",
+    "Puella",
+    "Via",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "2ª Filha: 1011, Puella."
+  },
+  {
+   "id": "g06-17",
+   "q": "Como tratar a afirmação de que o escudo bem calculado garante a verdade da leitura?",
+   "o": [
+    "Como fato histórico",
+    "Como regra matemática",
+    "Como lei física",
+    "Como doutrina comprovada",
+    "Como alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "O cálculo garante consistência, e não previsão."
+  },
+  {
+   "id": "g06-18",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual é a 3ª Sobrinha?",
+   "o": [
+    "Albus",
+    "Fortuna Minor",
+    "Fortuna Major",
+    "Rubeus",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "3ª Sobrinha: 0010, Albus."
+  },
+  {
+   "id": "g06-19",
+   "q": "Como se formam as Filhas?",
+   "o": [
+    "Por sorteio",
+    "Combinando a 1ª e a 2ª Mãe",
+    "Copiando as Mães",
+    "Por transposição das linhas das Mães",
+    "Combinando as Testemunhas"
+   ],
+   "a": 3,
+   "e": "A Filha k reúne a linha k de cada Mãe."
+  },
+  {
+   "id": "g06-20",
+   "q": "Que linha das quatro Mães forma a 4ª Filha?",
+   "o": [
+    "A linha de Fogo",
+    "A linha de Terra",
+    "A linha de Ar",
+    "A linha de Água",
+    "Nenhuma linha"
+   ],
+   "a": 1,
+   "e": "4ª linha: Terra."
+  },
+  {
+   "id": "g06-21",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual é a 1ª Sobrinha?",
+   "o": [
+    "Populus",
+    "Fortuna Minor",
+    "Laetitia",
+    "Caput Draconis",
+    "Cauda Draconis"
+   ],
+   "a": 1,
+   "e": "1ª Sobrinha: 1100, Fortuna Minor."
+  },
+  {
+   "id": "g06-22",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual é o Reconciliador?",
+   "o": [
+    "Carcer",
+    "Populus",
+    "Tristitia",
+    "Rubeus",
+    "Fortuna Minor"
+   ],
+   "a": 3,
+   "e": "Reconciliador: 0100, Rubeus."
+  },
+  {
+   "id": "g06-23",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é a 4ª Filha?",
+   "o": [
+    "Rubeus",
+    "Conjunctio",
+    "Carcer",
+    "Cauda Draconis",
+    "Fortuna Major"
+   ],
+   "a": 2,
+   "e": "4ª Filha: 1001, Carcer."
+  },
+  {
+   "id": "g06-24",
+   "q": "Em que sentido se lê o escudo na disposição tradicional?",
+   "o": [
+    "Da esquerda para a direita",
+    "De baixo para cima apenas",
+    "Em espiral",
+    "Em ordem alfabética",
+    "Da direita para a esquerda"
+   ],
+   "a": 4,
+   "e": "A 1ª Mãe fica na extrema direita."
+  },
+  {
+   "id": "g06-25",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual é a Testemunha Direita?",
+   "o": [
+    "Albus",
+    "Via",
+    "Caput Draconis",
+    "Carcer",
+    "Amissio"
+   ],
+   "a": 0,
+   "e": "Testemunha Direita: 0010, Albus."
+  },
+  {
+   "id": "g06-26",
+   "q": "Quais figuras originam a Testemunha Direita?",
+   "o": [
+    "A 3ª e a 4ª Sobrinha",
+    "A 1ª e a 2ª Mãe",
+    "As Filhas",
+    "A 1ª e a 2ª Sobrinha",
+    "O Juiz e a 1ª Mãe"
+   ],
+   "a": 3,
+   "e": "Sobrinhas 1 + 2."
+  },
+  {
+   "id": "g06-27",
+   "q": "Onde fica a 1ª Mãe na disposição tradicional?",
+   "o": [
+    "Na extrema esquerda da primeira fileira",
+    "Na extrema direita da primeira fileira",
+    "No centro da última fileira",
+    "Ao lado do Juiz",
+    "Abaixo das Sobrinhas"
+   ],
+   "a": 1,
+   "e": "Leitura da direita para a esquerda."
+  },
+  {
+   "id": "g06-28",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Amissio",
+    "Cauda Draconis",
+    "Albus",
+    "Fortuna Minor",
+    "Tristitia"
+   ],
+   "a": 2,
+   "e": "Testemunha Esquerda: 0010, Albus."
+  },
+  {
+   "id": "g06-29",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é a 3ª Filha?",
+   "o": [
+    "Carcer",
+    "Populus",
+    "Fortuna Major",
+    "Puer",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "3ª Filha: 1001, Carcer."
+  },
+  {
+   "id": "g06-30",
+   "q": "Mães, da 1ª à 4ª: Populus, Populus, Via, Carcer. Qual é a 1ª Sobrinha?",
+   "o": [
+    "Puer",
+    "Cauda Draconis",
+    "Caput Draconis",
+    "Fortuna Minor",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "1ª Sobrinha: 0000, Populus."
+  },
+  {
+   "id": "g06-31",
+   "q": "O que o curso diz sobre o uso do Reconciliador?",
+   "o": [
+    "Algumas tradições o usam e outras não; deve-se declarar a tradição adotada",
+    "Todas as tradições o usam",
+    "Nenhuma tradição o usa",
+    "É obrigatório",
+    "É proibido"
+   ],
+   "a": 0,
+   "e": "Regra de citar a tradição."
+  },
+  {
+   "id": "g06-32",
+   "q": "Quantas figuras do escudo geomântico (modelo ampliado) são derivadas, e não geradas?",
+   "o": [
+    "4",
+    "8",
+    "16",
+    "2",
+    "12"
+   ],
+   "a": 4,
+   "e": "As 4 Mães são geradas, e as outras 12 são derivadas."
+  },
+  {
+   "id": "g06-33",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é o Reconciliador?",
+   "o": [
+    "Caput Draconis",
+    "Puer",
+    "Rubeus",
+    "Fortuna Minor",
+    "Albus"
+   ],
+   "a": 3,
+   "e": "Reconciliador: 1100, Fortuna Minor."
+  },
+  {
+   "id": "g06-34",
+   "q": "Por que o Juiz é sempre uma figura par?",
+   "o": [
+    "Porque o Juiz é sorteado",
+    "Porque as Filhas repetem os bits das Mães, e o que se repete se anula na paridade",
+    "Porque o Juiz é sempre Populus",
+    "Porque a tradição o impõe",
+    "Por acaso"
+   ],
+   "a": 1,
+   "e": "É uma consequência matemática."
+  },
+  {
+   "id": "g06-35",
+   "q": "Qual é a vantagem de conferir o Juiz após construir o escudo?",
+   "o": [
+    "Prova a previsão",
+    "Dispensa a interpretação",
+    "Um Juiz ímpar indica erro no cálculo",
+    "Muda o escudo",
+    "Escolhe a figura favorável"
+   ],
+   "a": 2,
+   "e": "Verificação estrutural."
+  },
+  {
+   "id": "g06-36",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é a 1ª Filha?",
+   "o": [
+    "Conjunctio",
+    "Via",
+    "Laetitia",
+    "Rubeus",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "1ª Filha: 1010, Amissio."
+  },
+  {
+   "id": "g06-37",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual é a 4ª Sobrinha?",
+   "o": [
+    "Puer",
+    "Laetitia",
+    "Albus",
+    "Rubeus",
+    "Amissio"
+   ],
+   "a": 0,
+   "e": "4ª Sobrinha: 1101, Puer."
+  },
+  {
+   "id": "g06-38",
+   "q": "Quais figuras originam a 2ª Sobrinha?",
+   "o": [
+    "A 1ª e a 2ª Mãe",
+    "A 3ª e a 4ª Mãe",
+    "A 1ª e a 2ª Filha",
+    "As Testemunhas",
+    "O Juiz e a 1ª Mãe"
+   ],
+   "a": 1,
+   "e": "Mães 3 + 4."
+  },
+  {
+   "id": "g06-39",
+   "q": "Qual a função das Mães em relação ao escudo?",
+   "o": [
+    "São apenas decorativas",
+    "São calculadas a partir do Juiz",
+    "São escolhidas pelas Testemunhas",
+    "São a origem de todas as demais figuras",
+    "Substituem as Filhas"
+   ],
+   "a": 3,
+   "e": "Só as Mães são geradas."
+  },
+  {
+   "id": "g06-40",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual é a 2ª Sobrinha?",
+   "o": [
+    "Rubeus",
+    "Fortuna Major",
+    "Amissio",
+    "Cauda Draconis",
+    "Acquisitio"
+   ],
+   "a": 2,
+   "e": "2ª Sobrinha: 1010, Amissio."
+  }
+ ]
+}

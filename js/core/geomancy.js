@@ -134,3 +134,37 @@ export function validateSetup(s = {}) {
   if (!METHODS.some(m => m.id === s.method)) e.push('Escolha um método válido.');
   return e;
 }
+
+// ---- Escudo: origem, disposição e explicação (Cap. 6) ----
+export const SHIELD_ORIGIN = Object.freeze({
+  m1: { from: [], rule: 'gerada' }, m2: { from: [], rule: 'gerada' }, m3: { from: [], rule: 'gerada' }, m4: { from: [], rule: 'gerada' },
+  d1: { from: ['m1', 'm2', 'm3', 'm4'], rule: 'transposição' }, d2: { from: ['m1', 'm2', 'm3', 'm4'], rule: 'transposição' },
+  d3: { from: ['m1', 'm2', 'm3', 'm4'], rule: 'transposição' }, d4: { from: ['m1', 'm2', 'm3', 'm4'], rule: 'transposição' },
+  n1: { from: ['m1', 'm2'], rule: 'combinação' }, n2: { from: ['m3', 'm4'], rule: 'combinação' },
+  n3: { from: ['d1', 'd2'], rule: 'combinação' }, n4: { from: ['d3', 'd4'], rule: 'combinação' },
+  rw: { from: ['n1', 'n2'], rule: 'combinação' }, lw: { from: ['n3', 'n4'], rule: 'combinação' },
+  judge: { from: ['rw', 'lw'], rule: 'combinação' }, reconciler: { from: ['judge', 'm1'], rule: 'combinação' },
+});
+// Disposição tradicional: lida da direita para a esquerda (a 1ª Mãe fica na extrema direita).
+export const SHIELD_ROWS = Object.freeze([['m4', 'm3', 'm2', 'm1'], ['d4', 'd3', 'd2', 'd1'], ['n4', 'n3', 'n2', 'n1'], ['lw', 'rw'], ['judge'], ['reconciler']].map(r => Object.freeze(r)));
+export function shieldFromIds(ids) {
+  if (!Array.isArray(ids) || ids.length !== 4) throw new Error('são necessárias quatro Mães');
+  return buildShield(ids.map(figure));
+}
+export function explainPosition(shield, id) {
+  const pos = SHIELD_POSITIONS.find(p => p.id === id);
+  if (!pos) throw new Error('posição desconhecida: ' + id);
+  const f = shield.byId[id]; const o = SHIELD_ORIGIN[id];
+  const label = x => SHIELD_POSITIONS.find(p => p.id === x).label;
+  const from = o.from.map(label);
+  let text;
+  if (o.rule === 'gerada') text = `${pos.label}: figura gerada pelo método de consulta (${f.la}, ${f.bits}).`;
+  else if (o.rule === 'transposição') {
+    const k = +id.slice(1) - 1;
+    text = `${pos.label}: lê-se a linha de ${LINE_NAMES[k]} (${k + 1}ª linha) de cada Mãe, da 1ª à 4ª: ${o.from.map(m => `${shield.byId[m].la} ${shield.byId[m].bits[k]}`).join(', ')}. Juntas formam ${f.bits}, que é ${f.la}.`;
+  } else {
+    const [a, b] = o.from.map(x => shield.byId[x]);
+    text = `${pos.label} = ${label(o.from[0])} + ${label(o.from[1])}: ${a.la} (${a.bits}) combinada com ${b.la} (${b.bits}) dá ${f.bits}, que é ${f.la}.`;
+  }
+  return { id, label: pos.label, kind: pos.kind, figure: f, from, rule: o.rule, text };
+}

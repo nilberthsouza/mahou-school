@@ -12,6 +12,8 @@ import { renderConsultation } from './consultview.js';
 import { renderSchoolSheet } from './schoolsheet.js';
 import { renderCaseStudy, renderDiaryEntry } from './casestudy.js';
 import { renderFigureSheet } from './figuresheet.js';
+import { renderShield } from './shieldview.js';
+import { shieldFromIds } from '../core/geomancy.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
 
@@ -55,6 +57,7 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'cardsheet': return renderCardSheet((data.sheets || {})[b.card], (data.cards || {})[b.card], data);
       case 'trigramsheet': return renderTrigramSheet((data.trigrams || {})[b.trigram], data);
       case 'figuresheet': return renderFigureSheet((data.figures || {})[b.figure], data);
+      case 'shield': return `<figure class="shieldfig">${renderShield(shieldFromIds(b.mothers))}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
       case 'consultation': return renderConsultation(b.cases, data);
       case 'relations': return renderRelations(b.hexagrams, data);
       case 'sequence': return renderSequence(b.kind, b.from, b.to, data);

@@ -167,9 +167,38 @@
     {
       "id": "ch06",
       "title": "O escudo geomântico",
-      "status": "planned",
+      "status": "ready",
       "summary": "Mães, Filhas por transposição, Sobrinhas, Testemunhas, Juiz e Reconciliador: as 16 posições do escudo.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Estrutura do escudo e as quatro Mães",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "As quatro Filhas: transposição",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "As quatro Sobrinhas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Testemunhas, Juiz e Reconciliador",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Construindo o escudo completo",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-06.json",
+      "questionsFile": "content/questions/geomancy-chapter-06.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-06-classify.json"
     },
     {
       "id": "ch07",

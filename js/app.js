@@ -11,7 +11,8 @@ import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 import { renderFigureSheet, figureDotsHtml } from './ui/figuresheet.js';
 import { filterFigures } from './core/geomancy-tools.js';
 import { renderMothers } from './ui/mothersview.js';
-import { METHODS, castMothersBy, validateMothers } from './core/geomancy.js';
+import { METHODS, castMothersBy, validateMothers, FIGURES, shieldFromIds, checkShield, explainPosition } from './core/geomancy.js';
+import { renderShield } from './ui/shieldview.js';
 import { figure as geoFigure } from './core/geomancy.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
@@ -95,7 +96,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -328,6 +329,26 @@ async function viewMothers() {
     const errs = validateMothers(r.mothers);
     $('mout').innerHTML = renderMothers(r) + `<p class="meta">${errs.length ? esc(errs.join(' ')) : 'Verificação: as quatro Mães são figuras válidas.'}</p>`;
   };
+}
+async function viewShield() {
+  crumbs([['Escudo geomântico']]);
+  const sel = i => `<label for="sm${i}" class="meta">${i}ª Mãe</label><select id="sm${i}">${FIGURES.map(f => `<option value="${esc(f.id)}">${esc(f.la)} (${esc(f.pt)})</option>`).join('')}</select>`;
+  show(`<h1>Escudo geomântico</h1><p class="lead">Escolha as quatro Mães, ou gere-as, e veja as outras 12 posições. Clique em uma figura para ver de onde ela vem. O escudo é lido da direita para a esquerda.</p>
+   <div class="filters">${[1, 2, 3, 4].map(sel).join('')}<button id="sc" class="btn" type="button">Calcular o escudo</button>
+   <label for="sg" class="meta">Ou gere as Mães (semente opcional)</label><select id="sgm">${METHODS.map(m => `<option value="${esc(m.id)}">${esc(m.label)}</option>`).join('')}</select><input id="sg" type="text" autocomplete="off" placeholder="semente"><button id="sr" class="btn secondary" type="button">Gerar e calcular</button></div>
+   <div id="sout" aria-live="polite"></div><div id="sexp" class="note interpretation" aria-live="polite" hidden></div>`);
+  let shield = null, selected = '';
+  const paint = () => {
+    $('sout').innerHTML = renderShield(shield, { selected }) + `<p class="meta">${checkShield(shield).length ? esc(checkShield(shield).join(' ')) : 'Verificação: as 16 posições conferem com as regras de derivação.'}</p>`;
+    const ex = $('sexp'); ex.hidden = !selected; if (selected) ex.innerHTML = `<span class="tag">Origem</span>${esc(explainPosition(shield, selected).text)}`;
+  };
+  const calc = ids => { shield = shieldFromIds(ids); selected = ''; paint(); };
+  $('sc').onclick = () => calc([1, 2, 3, 4].map(i => $('sm' + i).value));
+  $('sr').onclick = () => {
+    const seed = $('sg').value.trim(); const r = castMothersBy(makeRng(seed ? hashSeed(seed) : Date.now()), $('sgm').value);
+    r.mothers.forEach((m, i) => { $('sm' + (i + 1)).value = m.id; }); calc(r.mothers.map(m => m.id));
+  };
+  $('sout').onclick = e => { const b = e.target.closest('[data-pos]'); if (b && shield) { selected = b.dataset.pos; paint(); } };
 }
 async function viewFigure(id) {
   const { list, figures } = await figureData();
@@ -671,7 +692,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

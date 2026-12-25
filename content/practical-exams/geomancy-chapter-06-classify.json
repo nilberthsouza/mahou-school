@@ -1,0 +1,268 @@
+{
+ "kind": "classify",
+ "title": "Prática: construir o escudo geomântico",
+ "instructions": "Construa o escudo a partir das quatro Mães, com a regra de transposição para as Filhas e a combinação por paridade (XOR) para as demais posições.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é a 2ª Filha?",
+   "o": [
+    "Carcer",
+    "Rubeus",
+    "Fortuna Major",
+    "Puella",
+    "Tristitia"
+   ],
+   "a": 2,
+   "e": "2ª Filha: 0011, Fortuna Major."
+  },
+  {
+   "id": "p02",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual é a Testemunha Direita?",
+   "o": [
+    "Conjunctio",
+    "Carcer",
+    "Rubeus",
+    "Cauda Draconis",
+    "Laetitia"
+   ],
+   "a": 1,
+   "e": "Testemunha Direita: 1001, Carcer."
+  },
+  {
+   "id": "p03",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é o Juiz?",
+   "o": [
+    "Via",
+    "Populus",
+    "Conjunctio",
+    "Rubeus",
+    "Puer"
+   ],
+   "a": 2,
+   "e": "Juiz: 0110, Conjunctio."
+  },
+  {
+   "id": "p04",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é o Reconciliador?",
+   "o": [
+    "Puella",
+    "Tristitia",
+    "Conjunctio",
+    "Populus",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "Reconciliador: 0000, Populus."
+  },
+  {
+   "id": "p05",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual é a 2ª Sobrinha?",
+   "o": [
+    "Puer",
+    "Carcer",
+    "Via",
+    "Puella",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "2ª Sobrinha: 1101, Puer."
+  },
+  {
+   "id": "p06",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Fortuna Minor",
+    "Carcer",
+    "Fortuna Major",
+    "Rubeus",
+    "Conjunctio"
+   ],
+   "a": 2,
+   "e": "Testemunha Esquerda: 0011, Fortuna Major."
+  },
+  {
+   "id": "p07",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual é a 4ª Filha?",
+   "o": [
+    "Amissio",
+    "Rubeus",
+    "Conjunctio",
+    "Puella",
+    "Via"
+   ],
+   "a": 3,
+   "e": "4ª Filha: 1011, Puella."
+  },
+  {
+   "id": "p08",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é a 2ª Sobrinha?",
+   "o": [
+    "Via",
+    "Puer",
+    "Albus",
+    "Puella",
+    "Carcer"
+   ],
+   "a": 3,
+   "e": "2ª Sobrinha: 1011, Puella."
+  },
+  {
+   "id": "p09",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual é a 4ª Sobrinha?",
+   "o": [
+    "Albus",
+    "Tristitia",
+    "Via",
+    "Cauda Draconis",
+    "Rubeus"
+   ],
+   "a": 0,
+   "e": "4ª Sobrinha: 0010, Albus."
+  },
+  {
+   "id": "p10",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é a 3ª Sobrinha?",
+   "o": [
+    "Populus",
+    "Albus",
+    "Puer",
+    "Fortuna Minor",
+    "Rubeus"
+   ],
+   "a": 2,
+   "e": "3ª Sobrinha: 1101, Puer."
+  },
+  {
+   "id": "p11",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a 1ª Sobrinha?",
+   "o": [
+    "Conjunctio",
+    "Cauda Draconis",
+    "Via",
+    "Caput Draconis",
+    "Fortuna Minor"
+   ],
+   "a": 0,
+   "e": "1ª Sobrinha: 0110, Conjunctio."
+  },
+  {
+   "id": "p12",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual é o Reconciliador?",
+   "o": [
+    "Albus",
+    "Rubeus",
+    "Tristitia",
+    "Via",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "Reconciliador: 0100, Rubeus."
+  },
+  {
+   "id": "p13",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Amissio",
+    "Populus",
+    "Albus",
+    "Puella",
+    "Tristitia"
+   ],
+   "a": 0,
+   "e": "Testemunha Esquerda: 1010, Amissio."
+  },
+  {
+   "id": "p14",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Conjunctio",
+    "Fortuna Major",
+    "Rubeus",
+    "Laetitia"
+   ],
+   "a": 2,
+   "e": "Juiz: 0011, Fortuna Major."
+  },
+  {
+   "id": "p15",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é a 4ª Sobrinha?",
+   "o": [
+    "Laetitia",
+    "Carcer",
+    "Fortuna Minor",
+    "Rubeus",
+    "Cauda Draconis"
+   ],
+   "a": 4,
+   "e": "4ª Sobrinha: 1110, Cauda Draconis."
+  },
+  {
+   "id": "p16",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é a 3ª Filha?",
+   "o": [
+    "Amissio",
+    "Fortuna Major",
+    "Conjunctio",
+    "Laetitia",
+    "Rubeus"
+   ],
+   "a": 0,
+   "e": "3ª Filha: 1010, Amissio."
+  },
+  {
+   "id": "p17",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a 1ª Filha?",
+   "o": [
+    "Albus",
+    "Fortuna Minor",
+    "Populus",
+    "Acquisitio",
+    "Laetitia"
+   ],
+   "a": 1,
+   "e": "1ª Filha: 1100, Fortuna Minor."
+  },
+  {
+   "id": "p18",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a 3ª Filha?",
+   "o": [
+    "Albus",
+    "Fortuna Minor",
+    "Conjunctio",
+    "Puella",
+    "Puer"
+   ],
+   "a": 2,
+   "e": "3ª Filha: 0110, Conjunctio."
+  },
+  {
+   "id": "p19",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é a 1ª Filha?",
+   "o": [
+    "Fortuna Major",
+    "Puella",
+    "Albus",
+    "Fortuna Minor",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "1ª Filha: 1011, Puella."
+  },
+  {
+   "id": "p20",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a Testemunha Direita?",
+   "o": [
+    "Acquisitio",
+    "Fortuna Minor",
+    "Puella",
+    "Rubeus",
+    "Populus"
+   ],
+   "a": 0,
+   "e": "Testemunha Direita: 0101, Acquisitio."
+  }
+ ]
+}
