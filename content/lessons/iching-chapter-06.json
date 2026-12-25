@@ -1,0 +1,816 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nomear as seis posições de um hexagrama, da base ao topo.",
+      "Ler os nomes tradicionais das linhas (como 初九 e 六二).",
+      "Entender por que a interpretação não depende só do hexagrama inteiro."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do hexagrama à linha"
+    },
+    {
+     "type": "p",
+     "text": "Um hexagrama é lido de baixo para cima, e cada uma das seis linhas ocupa uma posição. Na tradição do Zhouyi, além do texto geral do hexagrama há um texto para cada linha. Por isso a mesma figura pode ser lida em dois níveis: o conjunto e a linha individual."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Referência didática",
+      "Nome yang",
+      "Nome yin"
+     ],
+     "rows": [
+      [
+       "1",
+       "início",
+       "初九",
+       "初六"
+      ],
+      [
+       "2",
+       "posição central inferior",
+       "九二",
+       "六二"
+      ],
+      [
+       "3",
+       "transição inferior",
+       "九三",
+       "六三"
+      ],
+      [
+       "4",
+       "transição superior",
+       "九四",
+       "六四"
+      ],
+      [
+       "5",
+       "posição central superior",
+       "九五",
+       "六五"
+      ],
+      [
+       "6",
+       "culminação",
+       "上九",
+       "上六"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A numeração das linhas vai da base (linha 1) ao topo (linha 6). Nos nomes tradicionais, 九 indica linha yang e 六 indica linha yin, e a posição vem antes (初 e 上, nas pontas) ou depois (二 a 五) do número."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Essas posições são referências didáticas, e não significados universais aplicáveis de forma mecânica a todos os hexagramas. O texto de cada linha dialoga com a posição, mas não se reduz a ela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição compara a sequência das linhas ao percurso de um processo: começo, desenvolvimento, passagem, aproximação do ápice, ápice e excesso. É uma leitura de comentadores, e as escolas variam em como a aplicam."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao estudar um hexagrama, escreva primeiro as seis posições com os nomes tradicionais. Só depois leia o texto do hexagrama e, em seguida, o de cada linha."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que a linha 1 de qualquer hexagrama 'sempre' indica o mesmo evento é uma alegação sem comprovação. A posição oferece um contexto de leitura, e não uma regra fixa."
+    },
+    {
+     "type": "h",
+     "text": "Análise de exemplos"
+    },
+    {
+     "type": "p",
+     "text": "A tabela abaixo mostra as seis linhas de dois hexagramas, com os nomes tradicionais, de cima para baixo."
+    },
+    {
+     "type": "linesanalysis",
+     "hexagrams": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição ao nome da linha yang:",
+     "pairs": [
+      [
+       "Linha 1",
+       "初九"
+      ],
+      [
+       "Linha 2",
+       "九二"
+      ],
+      [
+       "Linha 5",
+       "九五"
+      ],
+      [
+       "Linha 6",
+       "上九"
+      ]
+     ],
+     "e": "A posição vem antes do número nas pontas e depois nas linhas 2 a 5."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como são lidas as linhas de um hexagrama?",
+     "o": [
+      "De baixo para cima, da linha 1 à linha 6",
+      "De cima para baixo, da linha 6 à linha 1",
+      "Da esquerda para a direita",
+      "Sempre pela linha central primeiro",
+      "Em ordem aleatória a cada consulta"
+     ],
+     "a": 0,
+     "e": "A leitura vai da base ao topo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as posições da base ao topo:",
+     "items": [
+      "Linha 1",
+      "Linha 2",
+      "Linha 3",
+      "Linha 4",
+      "Linha 5",
+      "Linha 6"
+     ],
+     "e": "A ordem é numérica, de baixo para cima."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "As referências de início, transição e culminação das posições são:",
+     "o": [
+      "Regras fixas do texto original",
+      "Previsões comprovadas",
+      "Referências didáticas, e não significados universais",
+      "Significados idênticos em todos os hexagramas",
+      "Resultados de testes científicos"
+     ],
+     "a": 2,
+     "e": "O curso as trata como orientações de leitura."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir linha fixa e linha mutável, yin e yang.",
+      "Relacionar os valores 6, 7, 8 e 9 do lançamento com os quatro tipos de linha.",
+      "Calcular o hexagrama resultante quando uma ou mais linhas mudam."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os quatro tipos de linha"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Valor",
+      "Tipo",
+      "Estado",
+      "Passa a ser"
+     ],
+     "rows": [
+      [
+       "6",
+       "yin mutável (yin velho)",
+       "muda",
+       "yang"
+      ],
+      [
+       "7",
+       "yang fixo (yang jovem)",
+       "fixa",
+       "continua yang"
+      ],
+      [
+       "8",
+       "yin fixo (yin jovem)",
+       "fixa",
+       "continua yin"
+      ],
+      [
+       "9",
+       "yang mutável (yang velho)",
+       "muda",
+       "yin"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na consulta por moedas, três moedas produzem a soma 6, 7, 8 ou 9. Linhas fixas permanecem como estão; linhas mutáveis se transformam na linha oposta e formam um segundo hexagrama, o resultante."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O cálculo é mecânico: o hexagrama resultante se obtém trocando yang por yin (e vice-versa) apenas nas linhas mutáveis. Quando as seis mudam, o resultado é o complementar."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Segundo uma explicação comum da tradição, os números 9 e 6 dos nomes das linhas (九 e 六) lembram os valores das linhas mutáveis. Fontes variam ao explicar a origem desses termos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem a linha mutável como o ponto de tensão do hexagrama, onde a situação tende a se transformar. É uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao registrar uma consulta, anote cada linha com o seu valor (6, 7, 8 ou 9) e marque as mutáveis antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A ideia de que as linhas mutáveis indicam o que 'vai acontecer' é uma alegação sem comprovação. Elas funcionam como um recurso de leitura reflexiva."
+    },
+    {
+     "type": "h",
+     "text": "Exemplos calculados"
+    },
+    {
+     "type": "p",
+     "text": "No hexagrama 1 (O Criativo), mudar a linha 1 produz o hexagrama 44 (Encontro). Mudar as seis linhas produz o 2 (O Receptivo). No hexagrama 2 (O Receptivo), mudar apenas a linha 6 produz o 23 (Desintegração)."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o valor do lançamento ao tipo de linha:",
+     "pairs": [
+      [
+       "6",
+       "yin mutável"
+      ],
+      [
+       "7",
+       "yang fixo"
+      ],
+      [
+       "8",
+       "yin fixo"
+      ],
+      [
+       "9",
+       "yang mutável"
+      ]
+     ],
+     "e": "6 e 9 mudam; 7 e 8 permanecem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual hexagrama resulta de mudar a linha 1 do hexagrama 1 (O Criativo)?",
+     "o": [
+      "O Receptivo",
+      "Desintegração",
+      "A Paz",
+      "Encontro",
+      "A Estagnação"
+     ],
+     "a": 3,
+     "e": "Yang na base vira yin e o hexagrama passa a ser o 44."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual hexagrama resulta de mudar as seis linhas do hexagrama 11 (A Paz)?",
+     "o": [
+      "O Receptivo",
+      "A Estagnação",
+      "Desintegração",
+      "Encontro",
+      "Antes da Conclusão"
+     ],
+     "a": 1,
+     "e": "Todas as linhas trocadas resultam no complementar, o 12."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de registro de uma consulta:",
+     "items": [
+      "Anotar o valor de cada linha",
+      "Marcar as linhas mutáveis",
+      "Identificar o hexagrama original",
+      "Calcular o hexagrama resultante"
+     ],
+     "e": "Primeiro se registram os valores, depois se marcam as mutáveis, identifica-se o original e calcula-se o resultante."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar a regra da posição própria (correção).",
+      "Identificar as linhas centrais, 2 e 5.",
+      "Contar quantas linhas de um hexagrama estão em posição própria."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Posição própria e centralidade"
+    },
+    {
+     "type": "p",
+     "text": "Na leitura tradicional, uma linha yang está em posição própria nas posições ímpares (1, 3 e 5), e uma linha yin, nas posições pares (2, 4 e 6). As linhas 2 e 5 são as centrais: a 2 é o centro do trigrama inferior e a 5, o do superior."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Própria para",
+      "Central?"
+     ],
+     "rows": [
+      [
+       "1",
+       "yang",
+       "não"
+      ],
+      [
+       "2",
+       "yin",
+       "sim"
+      ],
+      [
+       "3",
+       "yang",
+       "não"
+      ],
+      [
+       "4",
+       "yin",
+       "não"
+      ],
+      [
+       "5",
+       "yang",
+       "sim"
+      ],
+      [
+       "6",
+       "yin",
+       "não"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Somando os 64 hexagramas, exatamente metade das 384 linhas, ou seja, 192, está em posição própria. O hexagrama 63 (Depois da Conclusão) tem as seis linhas em posição própria, e o 64 (Antes da Conclusão) não tem nenhuma."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os comentários tradicionais valorizam a centralidade: uma linha central costuma ser vista com mais estabilidade. A linha 5 yang (九五) e a linha 2 yin (六二) reúnem centralidade e posição própria."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estar fora da posição própria não é um 'defeito' do hexagrama: muitos textos favoráveis têm linhas fora de posição. A tradição de comentário trata esses casos como situações que pedem cautela ou adaptação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada hexagrama que estudar, marque as linhas em posição própria e as centrais e escreva em uma frase o que isso sugere. Compare depois com o texto de cada linha."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Prometer que uma linha em posição própria 'garante' um bom resultado é uma alegação sem comprovação."
+    },
+    {
+     "type": "h",
+     "text": "Quatro hexagramas"
+    },
+    {
+     "type": "linesanalysis",
+     "hexagrams": [
+      63,
+      64,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição à linha própria nela:",
+     "pairs": [
+      [
+       "Linha 1",
+       "yang"
+      ],
+      [
+       "Linha 2",
+       "yin"
+      ],
+      [
+       "Linha 4",
+       "yin"
+      ],
+      [
+       "Linha 5",
+       "yang"
+      ]
+     ],
+     "e": "Yang em posições ímpares e yin em posições pares."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais são as linhas centrais de um hexagrama?",
+     "o": [
+      "As linhas 1 e 6",
+      "As linhas 3 e 4",
+      "As linhas 1 e 4",
+      "As linhas 3 e 6",
+      "As linhas 2 e 5"
+     ],
+     "a": 4,
+     "e": "A 2 é o centro do trigrama inferior e a 5, o do superior."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas linhas do hexagrama 63 (Depois da Conclusão) estão em posição própria?",
+     "o": [
+      "0",
+      "2",
+      "6",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "e": "No 63 todas as linhas estão em posição própria."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas linhas do hexagrama 1 (O Criativo) estão em posição própria?",
+     "o": [
+      "3",
+      "0",
+      "1",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "As linhas 1, 3 e 5 são yang em posição ímpar."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os pares de correspondência 1-4, 2-5 e 3-6.",
+      "Distinguir correspondência e compatibilidade entre linhas.",
+      "Contar as correspondências de um hexagrama."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Correspondência"
+    },
+    {
+     "type": "p",
+     "text": "Há correspondência entre duas linhas quando uma é yang e a outra, yin, nos pares 1-4, 2-5 e 3-6. Cada par liga a mesma posição nos dois trigramas: a base do inferior com a base do superior, a central com a central e o topo com o topo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Par",
+      "Posições",
+      "Corresponde quando"
+     ],
+     "rows": [
+      [
+       "1-4",
+       "base do inferior e base do superior",
+       "uma é yang e a outra é yin"
+      ],
+      [
+       "2-5",
+       "centro do inferior e centro do superior",
+       "uma é yang e a outra é yin"
+      ],
+      [
+       "3-6",
+       "topo do inferior e topo do superior",
+       "uma é yang e a outra é yin"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "No hexagrama 11 (A Paz), as três linhas inferiores são yang e as três superiores, yin: os três pares correspondem, e as seis linhas têm correspondência. No hexagrama 1, nenhuma corresponde, porque todas são yang."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Compatibilidade, na tradição de comentário, é a relação de apoio entre linhas: uma yin e uma yang, em geral, se complementam. Algumas escolas examinam também as linhas vizinhas, além das correspondentes. Os critérios variam entre escolas e comentadores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando o texto de uma linha fala em ajuda, parceria ou isolamento, os comentadores costumam relacioná-lo à correspondência, mas essa relação é uma hipótese de leitura, e não uma regra do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Desenhe o hexagrama, ligue os pares 1-4, 2-5 e 3-6 e escreva ao lado de cada par se há ou não correspondência. Depois confira no texto da linha se há menção a ajuda ou isolamento."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que uma linha sem correspondência está 'condenada' ao isolamento é uma alegação sem comprovação."
+    },
+    {
+     "type": "h",
+     "text": "Comparando correspondências"
+    },
+    {
+     "type": "linesanalysis",
+     "hexagrams": [
+      11,
+      12,
+      63,
+      64
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o par de linhas ao que ele liga:",
+     "pairs": [
+      [
+       "1-4",
+       "bases dos dois trigramas"
+      ],
+      [
+       "2-5",
+       "centros dos dois trigramas"
+      ],
+      [
+       "3-6",
+       "topos dos dois trigramas"
+      ]
+     ],
+     "e": "Cada par liga a mesma posição nos dois trigramas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas linhas do hexagrama 11 (A Paz) têm correspondência?",
+     "o": [
+      "0",
+      "2",
+      "3",
+      "6",
+      "4"
+     ],
+     "a": 3,
+     "e": "Três yang embaixo e três yin em cima formam três pares correspondentes."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que o hexagrama 1 não tem nenhuma correspondência?",
+     "o": [
+      "Porque as linhas centrais são yin",
+      "Porque todas as linhas são yang",
+      "Porque está fora de posição própria",
+      "Porque é o primeiro da sequência",
+      "Porque o texto não menciona o tema"
+     ],
+     "a": 1,
+     "e": "A correspondência exige uma yang e uma yin."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas da análise de correspondência:",
+     "items": [
+      "Desenhar o hexagrama",
+      "Ligar os pares 1-4, 2-5 e 3-6",
+      "Verificar yang e yin em cada par",
+      "Contar as correspondências"
+     ],
+     "e": "Desenhar, ligar, verificar e contar."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir o julgamento geral do hexagrama e os textos individuais das linhas.",
+      "Relacionar texto, posição e contexto.",
+      "Reconhecer que comentários diferentes leem a mesma linha de maneiras distintas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os textos das linhas"
+    },
+    {
+     "type": "p",
+     "text": "O Zhouyi traz, para cada hexagrama, um texto geral (o julgamento) e seis textos de linha, 384 ao todo, mais os textos extras das linhas de Qian e Kun. Os comentários posteriores, reunidos nas Dez Asas, explicam esses textos e relacionam-nos à posição, à centralidade e à correspondência."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os 384 textos de linha são parte do núcleo do Zhouyi. As Dez Asas, comentários posteriores, ajudam a explicar as relações de posição, e estudaremos esse conjunto no próximo capítulo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O hexagrama 1 (Qian) usa a imagem do dragão para acompanhar as seis posições: dragão oculto, dragão no campo, o junzi que se esforça ao anoitecer, dragão que salta no abismo, dragão que voa no céu e dragão que foi longe demais. É uma paráfrase da tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Leitores contemporâneos usam a sequência do Qian como metáfora de um percurso: preparar-se, aparecer, perseverar, arriscar, realizar e conter-se. É uma leitura simbólica, e comentários diferentes enfatizam aspectos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em um estudo de caso, siga estes passos: leia o hexagrama, marque as linhas mutáveis, leia o texto de cada uma no contexto da posição e escreva a síntese, indicando o que é texto e o que é a sua interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um texto de linha 'comprova' um fato sobre a vida do consulente é uma alegação sem comprovação. O texto é uma imagem para reflexão."
+    },
+    {
+     "type": "h",
+     "text": "Estudo de caso guiado"
+    },
+    {
+     "type": "p",
+     "text": "Suponha uma consulta com o hexagrama 11 (A Paz) e as linhas 1 e 6 mutáveis. O hexagrama resultante é o 18 (Trabalho sobre o Corrompido). O estudo, nesta aula, é estrutural: descrever as linhas mutáveis, o resultado e as relações de posição, sem afirmar o que vai acontecer."
+    },
+    {
+     "type": "linesanalysis",
+     "hexagrams": [
+      11,
+      18
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a camada ao seu papel:",
+     "pairs": [
+      [
+       "Julgamento",
+       "texto geral do hexagrama"
+      ],
+      [
+       "Texto da linha",
+       "texto de uma posição específica"
+      ],
+      [
+       "Comentário",
+       "explicação posterior do texto"
+      ]
+     ],
+     "e": "O Zhouyi tem julgamento e textos de linha; os comentários vêm depois."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos textos de linha tem o conjunto dos 64 hexagramas?",
+     "o": [
+      "64",
+      "192",
+      "384",
+      "256",
+      "448"
+     ],
+     "a": 2,
+     "e": "64 hexagramas vezes 6 linhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual hexagrama resulta de mudar as linhas 1 e 6 do hexagrama 11?",
+     "o": [
+      "A Estagnação",
+      "O Receptivo",
+      "O Criativo",
+      "Depois da Conclusão",
+      "Trabalho sobre o Corrompido"
+     ],
+     "a": 4,
+     "e": "O resultado é o hexagrama 18."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o estudo de uma linha mutável:",
+     "items": [
+      "Ler o hexagrama original",
+      "Marcar as linhas mutáveis",
+      "Ler o texto da linha na posição",
+      "Escrever a síntese distinguindo texto e interpretação"
+     ],
+     "e": "Do geral ao particular, terminando pela síntese."
+    }
+   ]
+  }
+ }
+}

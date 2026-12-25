@@ -98,3 +98,33 @@ export function relations(n) {
   const num = lines => hexagramFromLines(lines).number;
   return { pair: pairOf(n), reverse: num(reverse(h.lines)), complement: num(complement(h.lines)), nuclear: num(nuclear(h.lines)) };
 }
+
+// ---- As seis linhas ----
+const POS_NAME = ['初', '二', '三', '四', '五', '上'];
+// Nome tradicional: 初九, 九二, 九三, 九四, 九五, 上九 (yang) e 初六, 六二, ... 上六 (yin).
+export function lineName(pos, yang) {
+  if (!Number.isInteger(pos) || pos < 1 || pos > 6) throw new Error('posição de linha inválida: ' + pos);
+  const v = yang ? '九' : '六';
+  return pos === 1 || pos === 6 ? POS_NAME[pos - 1] + v : v + POS_NAME[pos - 1];
+}
+// Posição própria: yang em posição ímpar (1, 3, 5), yin em posição par (2, 4, 6).
+// Centrais: linhas 2 e 5. Correspondência: 1-4, 2-5, 3-6, uma yang e outra yin.
+export function analyzeLines(n) {
+  const h = hexagram(n);
+  const lines = h.lines.map((b, i) => {
+    const pos = i + 1, partner = pos <= 3 ? pos + 3 : pos - 3;
+    return { pos, yang: b === 1, name: lineName(pos, b === 1), proper: (b === 1) === (pos % 2 === 1), central: pos === 2 || pos === 5, partner, corresponds: b !== h.lines[partner - 1] };
+  });
+  return {
+    lines,
+    properCount: lines.filter(l => l.proper).length,
+    correspondCount: lines.filter(l => l.corresponds).length,
+    idealCenters: lines.filter(l => l.central && l.proper).length,
+  };
+}
+// Hexagrama resultante quando as linhas nas posições indicadas mudam (yang vira yin e vice-versa).
+export function changedHexagram(n, positions) {
+  if (new Set(positions).size !== positions.length || positions.some(p => !Number.isInteger(p) || p < 1 || p > 6)) throw new Error('posições inválidas');
+  const h = hexagram(n);
+  return hexagramFromLines(h.lines.map((b, i) => (positions.includes(i + 1) ? 1 - b : b))).number;
+}

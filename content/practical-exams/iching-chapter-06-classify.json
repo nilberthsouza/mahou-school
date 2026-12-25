@@ -1,0 +1,503 @@
+{
+ "kind": "classify",
+ "title": "Prática: lendo as linhas",
+ "instructions": "Identifique o nome da linha, conte as posições e calcule o hexagrama resultante das linhas mutáveis.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "No hexagrama 46 (Ascensão), as linhas 2, 3, 5 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "A União",
+    "A Estagnação",
+    "Ascensão",
+    "Aumento",
+    "A Conduta"
+   ],
+   "a": 0,
+   "kind": "changed",
+   "of": 46,
+   "positions": [
+    2,
+    3,
+    5
+   ],
+   "e": "É o hexagrama 8."
+  },
+  {
+   "id": "p02",
+   "q": "No hexagrama 10 (A Conduta), as linhas 1, 4, 5, 6 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Duração",
+    "O Exército",
+    "O Caldeirão",
+    "A Insensatez Juvenil",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 1,
+   "kind": "changed",
+   "of": 10,
+   "positions": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 7."
+  },
+  {
+   "id": "p03",
+   "q": "No hexagrama 63 (Depois da Conclusão), as linhas 2, 6 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Irromper",
+    "Obscurecimento da Luz",
+    "Desenvolvimento Gradual",
+    "Revolução",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 4,
+   "kind": "changed",
+   "of": 63,
+   "positions": [
+    2,
+    6
+   ],
+   "e": "É o hexagrama 9."
+  },
+  {
+   "id": "p04",
+   "q": "Quantas linhas do hexagrama 53 (Desenvolvimento Gradual) têm correspondência?",
+   "o": [
+    "3",
+    "0",
+    "2",
+    "1",
+    "6"
+   ],
+   "a": 2,
+   "kind": "count",
+   "of": 53,
+   "what": "correspond",
+   "e": "São 2."
+  },
+  {
+   "id": "p05",
+   "q": "Qual é o nome tradicional da linha yin na posição 1?",
+   "o": [
+    "上六",
+    "初九",
+    "六五",
+    "初六",
+    "六二"
+   ],
+   "a": 3,
+   "kind": "name",
+   "pos": 1,
+   "yang": false,
+   "e": "É 初六."
+  },
+  {
+   "id": "p06",
+   "q": "No hexagrama 45 (Reunião), as linhas 5, 6 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Progresso",
+    "O Viajante",
+    "Inocência",
+    "Quietude",
+    "Modéstia"
+   ],
+   "a": 0,
+   "kind": "changed",
+   "of": 45,
+   "positions": [
+    5,
+    6
+   ],
+   "e": "É o hexagrama 35."
+  },
+  {
+   "id": "p07",
+   "q": "Quantas linhas do hexagrama 9 (O Poder de Domar do Pequeno) têm correspondência?",
+   "o": [
+    "0",
+    "2",
+    "6",
+    "1",
+    "3"
+   ],
+   "a": 1,
+   "kind": "count",
+   "of": 9,
+   "what": "correspond",
+   "e": "São 2."
+  },
+  {
+   "id": "p08",
+   "q": "Qual é o nome tradicional da linha yin na posição 6?",
+   "o": [
+    "上九",
+    "六四",
+    "上六",
+    "六五",
+    "初六"
+   ],
+   "a": 2,
+   "kind": "name",
+   "pos": 6,
+   "yang": false,
+   "e": "É 上六."
+  },
+  {
+   "id": "p09",
+   "q": "No hexagrama 19 (Aproximação), as linhas 2, 4 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Revolução",
+    "A Família",
+    "Reunião",
+    "O Incitar",
+    "Verdade Interior"
+   ],
+   "a": 3,
+   "kind": "changed",
+   "of": 19,
+   "positions": [
+    2,
+    4
+   ],
+   "e": "É o hexagrama 51."
+  },
+  {
+   "id": "p10",
+   "q": "Qual é o nome tradicional da linha yang na posição 1?",
+   "o": [
+    "九三",
+    "九二",
+    "九四",
+    "六五",
+    "初九"
+   ],
+   "a": 4,
+   "kind": "name",
+   "pos": 1,
+   "yang": true,
+   "e": "É 初九."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é o nome tradicional da linha yin na posição 2?",
+   "o": [
+    "初九",
+    "六二",
+    "初六",
+    "上九",
+    "上六"
+   ],
+   "a": 1,
+   "kind": "name",
+   "pos": 2,
+   "yang": false,
+   "e": "É 六二."
+  },
+  {
+   "id": "p12",
+   "q": "Quantas linhas do hexagrama 32 (Duração) estão em posição própria?",
+   "o": [
+    "3",
+    "2",
+    "6",
+    "5",
+    "1"
+   ],
+   "a": 1,
+   "kind": "count",
+   "of": 32,
+   "what": "proper",
+   "e": "São 2."
+  },
+  {
+   "id": "p13",
+   "q": "Quantas linhas do hexagrama 58 (O Sereno (Lago)) têm correspondência?",
+   "o": [
+    "0",
+    "4",
+    "6",
+    "3",
+    "2"
+   ],
+   "a": 0,
+   "kind": "count",
+   "of": 58,
+   "what": "correspond",
+   "e": "São 0."
+  },
+  {
+   "id": "p14",
+   "q": "Quantas linhas do hexagrama 2 (O Receptivo) têm correspondência?",
+   "o": [
+    "4",
+    "6",
+    "5",
+    "0",
+    "2"
+   ],
+   "a": 3,
+   "kind": "count",
+   "of": 2,
+   "what": "correspond",
+   "e": "São 0."
+  },
+  {
+   "id": "p15",
+   "q": "Quantas linhas do hexagrama 45 (Reunião) estão em posição própria?",
+   "o": [
+    "0",
+    "5",
+    "3",
+    "2",
+    "1"
+   ],
+   "a": 2,
+   "kind": "count",
+   "of": 45,
+   "what": "proper",
+   "e": "São 3."
+  },
+  {
+   "id": "p16",
+   "q": "Qual é o nome tradicional da linha yin na posição 4?",
+   "o": [
+    "六四",
+    "上九",
+    "上六",
+    "初六",
+    "六三"
+   ],
+   "a": 0,
+   "kind": "name",
+   "pos": 4,
+   "yang": false,
+   "e": "É 六四."
+  },
+  {
+   "id": "p17",
+   "q": "No hexagrama 2 (O Receptivo), as linhas 2, 3 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Obscurecimento da Luz",
+    "A Família",
+    "Ascensão",
+    "O Criativo",
+    "Quietude"
+   ],
+   "a": 2,
+   "kind": "changed",
+   "of": 2,
+   "positions": [
+    2,
+    3
+   ],
+   "e": "É o hexagrama 46."
+  },
+  {
+   "id": "p18",
+   "q": "No hexagrama 34 (O Poder do Grande), as linhas 5, 6 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Opressão",
+    "O Criativo",
+    "Limitação",
+    "A Conduta",
+    "Preponderância do Grande"
+   ],
+   "a": 1,
+   "kind": "changed",
+   "of": 34,
+   "positions": [
+    5,
+    6
+   ],
+   "e": "É o hexagrama 1."
+  },
+  {
+   "id": "p19",
+   "q": "Quantas linhas do hexagrama 29 (O Abismal) têm correspondência?",
+   "o": [
+    "6",
+    "1",
+    "2",
+    "5",
+    "0"
+   ],
+   "a": 4,
+   "kind": "count",
+   "of": 29,
+   "what": "correspond",
+   "e": "São 0."
+  },
+  {
+   "id": "p20",
+   "q": "Qual é o nome tradicional da linha yang na posição 5?",
+   "o": [
+    "六五",
+    "六四",
+    "初六",
+    "九五",
+    "上九"
+   ],
+   "a": 3,
+   "kind": "name",
+   "pos": 5,
+   "yang": true,
+   "e": "É 九五."
+  },
+  {
+   "id": "p21",
+   "q": "Quantas linhas do hexagrama 51 (O Incitar) estão em posição própria?",
+   "o": [
+    "6",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 4,
+   "kind": "count",
+   "of": 51,
+   "what": "proper",
+   "e": "São 3."
+  },
+  {
+   "id": "p22",
+   "q": "Qual é o nome tradicional da linha yin na posição 5?",
+   "o": [
+    "六五",
+    "九二",
+    "六二",
+    "六三",
+    "上六"
+   ],
+   "a": 0,
+   "kind": "name",
+   "pos": 5,
+   "yang": false,
+   "e": "É 六五."
+  },
+  {
+   "id": "p23",
+   "q": "Qual é o nome tradicional da linha yang na posição 2?",
+   "o": [
+    "九四",
+    "九二",
+    "九五",
+    "初九",
+    "九三"
+   ],
+   "a": 1,
+   "kind": "name",
+   "pos": 2,
+   "yang": true,
+   "e": "É 九二."
+  },
+  {
+   "id": "p24",
+   "q": "Quantas linhas do hexagrama 13 (Comunidade com os Homens) estão em posição própria?",
+   "o": [
+    "3",
+    "5",
+    "1",
+    "4",
+    "6"
+   ],
+   "a": 3,
+   "kind": "count",
+   "of": 13,
+   "what": "proper",
+   "e": "São 4."
+  },
+  {
+   "id": "p25",
+   "q": "No hexagrama 12 (A Estagnação), as linhas 2, 3, 4, 5 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "O Aderir",
+    "O Criativo",
+    "Nutrição",
+    "Trabalho sobre o Corrompido",
+    "O Viajante"
+   ],
+   "a": 3,
+   "kind": "changed",
+   "of": 12,
+   "positions": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "e": "É o hexagrama 18."
+  },
+  {
+   "id": "p26",
+   "q": "No hexagrama 61 (Verdade Interior), as linhas 6 são mutáveis. Qual é o hexagrama resultante?",
+   "o": [
+    "Retorno",
+    "Obstáculo",
+    "Limitação",
+    "Dificuldade Inicial",
+    "A Insensatez Juvenil"
+   ],
+   "a": 2,
+   "kind": "changed",
+   "of": 61,
+   "positions": [
+    6
+   ],
+   "e": "É o hexagrama 60."
+  },
+  {
+   "id": "p27",
+   "q": "Quantas linhas do hexagrama 41 (Diminuição) estão em posição própria?",
+   "o": [
+    "2",
+    "5",
+    "0",
+    "1",
+    "4"
+   ],
+   "a": 0,
+   "kind": "count",
+   "of": 41,
+   "what": "proper",
+   "e": "São 2."
+  },
+  {
+   "id": "p28",
+   "q": "Qual é o nome tradicional da linha yang na posição 3?",
+   "o": [
+    "九二",
+    "六三",
+    "九三",
+    "初九",
+    "六四"
+   ],
+   "a": 2,
+   "kind": "name",
+   "pos": 3,
+   "yang": true,
+   "e": "É 九三."
+  },
+  {
+   "id": "p29",
+   "q": "Qual é o nome tradicional da linha yang na posição 4?",
+   "o": [
+    "上九",
+    "初六",
+    "九二",
+    "九三",
+    "九四"
+   ],
+   "a": 4,
+   "kind": "name",
+   "pos": 4,
+   "yang": true,
+   "e": "É 九四."
+  }
+ ]
+}

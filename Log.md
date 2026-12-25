@@ -151,3 +151,14 @@
 - Verificado no navegador: lista de 64 e busca (número, nome, hanzi, sem resultado), ficha, página inexistente, 375 px sem rolagem horizontal, 32 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, sem erros no console.
 - Pendências de conteúdo: os julgamentos, as imagens, os caracteres e os tons de pinyin foram escritos de memória e precisam ser conferidos em fonte impressa antes de qualquer uso como referência.
 - Próximo: Cap. 6 (as seis linhas).
+
+## 2026-12-25 (18) — I Ching Cap. 6: As seis linhas e seus significados
+- TDD: `tests/iching-lines.test.mjs` (7), `tests/iching-linesview.test.mjs` (3) e `tests/iching-ch06.test.mjs` (6) antes do conteúdo; 161 testes passando.
+- Motor: `lineName` (初九, 九二, ... 上六), `analyzeLines` (posição própria, centralidade, correspondência 1-4, 2-5 e 3-6, contagens) e `changedHexagram` (hexagrama resultante das linhas mutáveis). Os testes conferem, por exemplo, que o 63 tem as seis linhas em posição própria, o 64 nenhuma, e que os 64 hexagramas somam 192 de 384.
+- UI: bloco `linesanalysis` (`js/ui/linesview.js`), com tabela por hexagrama (validado por `hexagramIds`); a tabela rola dentro do próprio quadro no celular.
+- Conteúdo: 5 aulas (posições e nomes; linhas fixas e mutáveis; posição própria e centralidade; correspondência; textos das linhas e estudos de caso), 40 questões (8 por posição; campo `check` conferido com o motor) e prática de 29 itens (nomes, contagens e linhas mutáveis).
+- Decisão: não foram escritos os 384 textos de linha, porque seriam produzidos de memória, com alto risco de erro. O capítulo ensina a estrutura (calculável) e o método de leitura; o único exemplo de texto é a paráfrase do dragão de Qian, rotulada como doutrina da tradição.
+- Rigor: referências de posição apresentadas como didáticas, e não universais; critérios de compatibilidade e de vizinhança descritos como variáveis entre escolas; origem dos termos 九 e 六 apresentada como explicação comum, com fontes que variam.
+- Verificado no navegador: 5 aulas com 20 exercícios resolvidos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal na página, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa a explicação de 九 e 六 e a leitura do Qian por posição.
+- Próximo: Cap. 7 (as Dez Asas).

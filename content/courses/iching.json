@@ -182,9 +182,38 @@
     {
       "id": "ch06",
       "title": "As seis linhas e seus significados",
-      "status": "planned",
+      "status": "ready",
       "summary": "Posições, linhas fixas e mutáveis, centralidade, correspondência e textos das linhas.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Posições e nomes das linhas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Linhas fixas e mutáveis",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Posição própria e centralidade",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Correspondência e relação entre linhas",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Textos das linhas e estudos de caso",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-06.json",
+      "questionsFile": "content/questions/iching-chapter-06.json",
+      "practicalFile": "content/practical-exams/iching-chapter-06-classify.json"
     },
     {
       "id": "ch07",

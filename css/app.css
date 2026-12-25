@@ -145,3 +145,7 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
   .matchrow{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.lines-analysis{margin:1.25rem 0}.lines-analysis figcaption{margin-bottom:.5rem}
+.lines-analysis-body{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;align-items:start}
+.lines-analysis tr[data-proper="false"] td:nth-child(4){color:var(--text-2)}
+@media (max-width:640px){.lines-analysis-body{grid-template-columns:minmax(0,1fr)}}

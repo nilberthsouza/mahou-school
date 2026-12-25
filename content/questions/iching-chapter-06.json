@@ -1,0 +1,708 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch06",
+ "questions": [
+  {
+   "id": "i06-01",
+   "q": "Qual é o nome tradicional de uma linha yin na posição 5?",
+   "o": [
+    "六四",
+    "六三",
+    "六五",
+    "上九",
+    "初九"
+   ],
+   "a": 2,
+   "e": "A linha yin na posição 5 chama-se 六五.",
+   "check": {
+    "name": {
+     "pos": 5,
+     "yang": false
+    }
+   }
+  },
+  {
+   "id": "i06-02",
+   "q": "Qual é o nome tradicional de uma linha yin na posição 1?",
+   "o": [
+    "初六",
+    "六三",
+    "九五",
+    "九三",
+    "六四"
+   ],
+   "a": 0,
+   "e": "A linha yin na posição 1 chama-se 初六.",
+   "check": {
+    "name": {
+     "pos": 1,
+     "yang": false
+    }
+   }
+  },
+  {
+   "id": "i06-03",
+   "q": "Qual é o nome tradicional de uma linha yin na posição 4?",
+   "o": [
+    "六五",
+    "上六",
+    "初六",
+    "六二",
+    "六四"
+   ],
+   "a": 4,
+   "e": "A linha yin na posição 4 chama-se 六四.",
+   "check": {
+    "name": {
+     "pos": 4,
+     "yang": false
+    }
+   }
+  },
+  {
+   "id": "i06-04",
+   "q": "Qual é o nome tradicional de uma linha yang na posição 3?",
+   "o": [
+    "上九",
+    "九三",
+    "六五",
+    "六三",
+    "初六"
+   ],
+   "a": 1,
+   "e": "A linha yang na posição 3 chama-se 九三.",
+   "check": {
+    "name": {
+     "pos": 3,
+     "yang": true
+    }
+   }
+  },
+  {
+   "id": "i06-05",
+   "q": "Qual é o nome tradicional de uma linha yang na posição 1?",
+   "o": [
+    "六四",
+    "九四",
+    "九二",
+    "初九",
+    "上九"
+   ],
+   "a": 3,
+   "e": "A linha yang na posição 1 chama-se 初九.",
+   "check": {
+    "name": {
+     "pos": 1,
+     "yang": true
+    }
+   }
+  },
+  {
+   "id": "i06-06",
+   "q": "Qual é o nome tradicional de uma linha yin na posição 6?",
+   "o": [
+    "上六",
+    "九四",
+    "九三",
+    "六四",
+    "初六"
+   ],
+   "a": 0,
+   "e": "A linha yin na posição 6 chama-se 上六.",
+   "check": {
+    "name": {
+     "pos": 6,
+     "yang": false
+    }
+   }
+  },
+  {
+   "id": "i06-07",
+   "q": "Qual é o nome tradicional de uma linha yang na posição 6?",
+   "o": [
+    "六二",
+    "九三",
+    "上九",
+    "初六",
+    "初九"
+   ],
+   "a": 2,
+   "e": "A linha yang na posição 6 chama-se 上九.",
+   "check": {
+    "name": {
+     "pos": 6,
+     "yang": true
+    }
+   }
+  },
+  {
+   "id": "i06-08",
+   "q": "Qual é o nome tradicional de uma linha yang na posição 5?",
+   "o": [
+    "上九",
+    "六二",
+    "六三",
+    "六四",
+    "九五"
+   ],
+   "a": 4,
+   "e": "A linha yang na posição 5 chama-se 九五.",
+   "check": {
+    "name": {
+     "pos": 5,
+     "yang": true
+    }
+   }
+  },
+  {
+   "id": "i06-09",
+   "q": "Quantas linhas do hexagrama 25 (Inocência) estão em posição própria?",
+   "o": [
+    "6",
+    "3",
+    "5",
+    "1",
+    "0"
+   ],
+   "a": 1,
+   "e": "O hexagrama 25 tem 3 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 25
+    }
+   }
+  },
+  {
+   "id": "i06-10",
+   "q": "Quantas linhas do hexagrama 33 (Retirada) estão em posição própria?",
+   "o": [
+    "5",
+    "2",
+    "6",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "e": "O hexagrama 33 tem 3 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 33
+    }
+   }
+  },
+  {
+   "id": "i06-11",
+   "q": "Quantas linhas do hexagrama 37 (A Família) estão em posição própria?",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "0",
+    "5"
+   ],
+   "a": 4,
+   "e": "O hexagrama 37 tem 5 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 37
+    }
+   }
+  },
+  {
+   "id": "i06-12",
+   "q": "Quantas linhas do hexagrama 42 (Aumento) estão em posição própria?",
+   "o": [
+    "1",
+    "5",
+    "4",
+    "6",
+    "2"
+   ],
+   "a": 2,
+   "e": "O hexagrama 42 tem 4 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 42
+    }
+   }
+  },
+  {
+   "id": "i06-13",
+   "q": "Quantas linhas do hexagrama 45 (Reunião) estão em posição própria?",
+   "o": [
+    "3",
+    "5",
+    "0",
+    "1",
+    "6"
+   ],
+   "a": 0,
+   "e": "O hexagrama 45 tem 3 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 45
+    }
+   }
+  },
+  {
+   "id": "i06-14",
+   "q": "Quantas linhas do hexagrama 58 (O Sereno (Lago)) estão em posição própria?",
+   "o": [
+    "0",
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "a": 3,
+   "e": "O hexagrama 58 tem 3 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 58
+    }
+   }
+  },
+  {
+   "id": "i06-15",
+   "q": "Quantas linhas do hexagrama 52 (Quietude) estão em posição própria?",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "6",
+    "1"
+   ],
+   "a": 1,
+   "e": "O hexagrama 52 tem 3 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 52
+    }
+   }
+  },
+  {
+   "id": "i06-16",
+   "q": "Quantas linhas do hexagrama 63 (Depois da Conclusão) estão em posição própria?",
+   "o": [
+    "1",
+    "3",
+    "6",
+    "0",
+    "4"
+   ],
+   "a": 2,
+   "e": "O hexagrama 63 tem 6 linhas em posição própria.",
+   "check": {
+    "properCount": {
+     "of": 63
+    }
+   }
+  },
+  {
+   "id": "i06-17",
+   "q": "Quantas linhas do hexagrama 2 (O Receptivo) têm correspondência (pares 1-4, 2-5 e 3-6)?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "1",
+    "0"
+   ],
+   "a": 4,
+   "e": "O hexagrama 2 tem 0 linhas com correspondência.",
+   "check": {
+    "correspondCount": {
+     "of": 2
+    }
+   }
+  },
+  {
+   "id": "i06-18",
+   "q": "Quantas linhas do hexagrama 41 (Diminuição) têm correspondência (pares 1-4, 2-5 e 3-6)?",
+   "o": [
+    "6",
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "a": 0,
+   "e": "O hexagrama 41 tem 6 linhas com correspondência.",
+   "check": {
+    "correspondCount": {
+     "of": 41
+    }
+   }
+  },
+  {
+   "id": "i06-19",
+   "q": "Quantas linhas do hexagrama 24 (Retorno) têm correspondência (pares 1-4, 2-5 e 3-6)?",
+   "o": [
+    "6",
+    "4",
+    "5",
+    "2",
+    "1"
+   ],
+   "a": 3,
+   "e": "O hexagrama 24 tem 2 linhas com correspondência.",
+   "check": {
+    "correspondCount": {
+     "of": 24
+    }
+   }
+  },
+  {
+   "id": "i06-20",
+   "q": "Quantas linhas do hexagrama 16 (Entusiasmo) têm correspondência (pares 1-4, 2-5 e 3-6)?",
+   "o": [
+    "0",
+    "2",
+    "5",
+    "4",
+    "1"
+   ],
+   "a": 1,
+   "e": "O hexagrama 16 tem 2 linhas com correspondência.",
+   "check": {
+    "correspondCount": {
+     "of": 16
+    }
+   }
+  },
+  {
+   "id": "i06-21",
+   "q": "No hexagrama 39 (Obstáculo), as linhas mutáveis são as de posição 4, 6. Qual é o hexagrama resultante?",
+   "o": [
+    "Preponderância do Pequeno",
+    "Retirada",
+    "O Conflito",
+    "Comunidade com os Homens",
+    "Revolução"
+   ],
+   "a": 1,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 33 (Retirada).",
+   "check": {
+    "changed": {
+     "of": 39,
+     "pos": [
+      4,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-22",
+   "q": "No hexagrama 28 (Preponderância do Grande), as linhas mutáveis são as de posição 3, 4, 5. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poço",
+    "Quietude",
+    "Depois da Conclusão",
+    "O Exército",
+    "Comunidade com os Homens"
+   ],
+   "a": 3,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 7 (O Exército).",
+   "check": {
+    "changed": {
+     "of": 28,
+     "pos": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-23",
+   "q": "No hexagrama 20 (Contemplação), as linhas mutáveis são as de posição 1. Qual é o hexagrama resultante?",
+   "o": [
+    "Progresso",
+    "A União",
+    "Aumento",
+    "Seguir",
+    "Oposição"
+   ],
+   "a": 2,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 42 (Aumento).",
+   "check": {
+    "changed": {
+     "of": 20,
+     "pos": [
+      1
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-24",
+   "q": "No hexagrama 23 (Desintegração), as linhas mutáveis são as de posição 2, 3. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poder do Grande",
+    "O Aderir",
+    "Desintegração",
+    "Verdade Interior",
+    "Trabalho sobre o Corrompido"
+   ],
+   "a": 4,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 18 (Trabalho sobre o Corrompido).",
+   "check": {
+    "changed": {
+     "of": 23,
+     "pos": [
+      2,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-25",
+   "q": "No hexagrama 38 (Oposição), as linhas mutáveis são as de posição 3, 4, 5. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "Diminuição",
+    "Retirada",
+    "Aproximação",
+    "Libertação"
+   ],
+   "a": 0,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 9 (O Poder de Domar do Pequeno).",
+   "check": {
+    "changed": {
+     "of": 38,
+     "pos": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-26",
+   "q": "No hexagrama 8 (A União), as linhas mutáveis são as de posição 4, 6. Qual é o hexagrama resultante?",
+   "o": [
+    "Retirada",
+    "A Conduta",
+    "O Poço",
+    "A Estagnação",
+    "O Poder de Domar do Grande"
+   ],
+   "a": 3,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 12 (A Estagnação).",
+   "check": {
+    "changed": {
+     "of": 8,
+     "pos": [
+      4,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-27",
+   "q": "No hexagrama 6 (O Conflito), as linhas mutáveis são as de posição 3, 4. Qual é o hexagrama resultante?",
+   "o": [
+    "Morder e Unir",
+    "O Suave",
+    "Retorno",
+    "Irromper",
+    "A Paz"
+   ],
+   "a": 1,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 57 (O Suave).",
+   "check": {
+    "changed": {
+     "of": 6,
+     "pos": [
+      3,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-28",
+   "q": "No hexagrama 57 (O Suave), as linhas mutáveis são as de posição 3, 4, 5. Qual é o hexagrama resultante?",
+   "o": [
+    "Morder e Unir",
+    "Aumento",
+    "Antes da Conclusão",
+    "O Poder de Domar do Grande",
+    "Depois da Conclusão"
+   ],
+   "a": 2,
+   "e": "Trocando essas linhas, o resultado é o hexagrama 64 (Antes da Conclusão).",
+   "check": {
+    "changed": {
+     "of": 57,
+     "pos": [
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "id": "i06-29",
+   "q": "Em que direção são numeradas e lidas as linhas de um hexagrama?",
+   "o": [
+    "Da base (linha 1) ao topo (linha 6)",
+    "Do topo à base",
+    "Do centro para as pontas",
+    "Das pontas para o centro",
+    "Em ordem definida pelo consulente"
+   ],
+   "a": 0,
+   "e": "A linha 1 é a de baixo."
+  },
+  {
+   "id": "i06-30",
+   "q": "Quais linhas ocupam a posição central de cada trigrama?",
+   "o": [
+    "A primeira e a sexta",
+    "A terceira e a quarta",
+    "A primeira e a quarta",
+    "A terceira e a sexta",
+    "A segunda e a quinta"
+   ],
+   "a": 4,
+   "e": "Cada uma é o centro de um trigrama."
+  },
+  {
+   "id": "i06-31",
+   "q": "Que tipo de linha está em posição própria nas posições ímpares?",
+   "o": [
+    "Yang",
+    "Yin",
+    "Yang mutável apenas",
+    "Qualquer linha",
+    "Nenhuma"
+   ],
+   "a": 0,
+   "e": "Yang nas posições 1, 3 e 5."
+  },
+  {
+   "id": "i06-32",
+   "q": "Que tipo de linha está em posição própria nas posições pares?",
+   "o": [
+    "Yang",
+    "Yang fixo apenas",
+    "Qualquer linha",
+    "Nenhuma",
+    "Yin"
+   ],
+   "a": 4,
+   "e": "Yin nas posições 2, 4 e 6."
+  },
+  {
+   "id": "i06-33",
+   "q": "Que relação liga as linhas 1 e 4, 2 e 5, 3 e 6?",
+   "o": [
+    "Sucessão",
+    "Inversão",
+    "Nuclearidade",
+    "Correspondência",
+    "Complementaridade"
+   ],
+   "a": 3,
+   "e": "São pares em que uma é yang e a outra yin."
+  },
+  {
+   "id": "i06-34",
+   "q": "Que valor do lançamento representa uma linha yang mutável?",
+   "o": [
+    "6",
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "a": 1,
+   "e": "9 é o yang velho, que muda."
+  },
+  {
+   "id": "i06-35",
+   "q": "Que valor do lançamento representa uma linha yin fixa?",
+   "o": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "a": 2,
+   "e": "8 é o yin jovem, que permanece."
+  },
+  {
+   "id": "i06-36",
+   "q": "Como o curso trata as referências de início, transição e culminação das posições?",
+   "o": [
+    "Como leis do texto original",
+    "Como provas científicas",
+    "Como previsões comprovadas",
+    "Como regras do hexagrama complementar",
+    "Como orientações didáticas, e não regras mecânicas"
+   ],
+   "a": 4,
+   "e": "A posição dá contexto de leitura."
+  },
+  {
+   "id": "i06-37",
+   "q": "Uma linha fora da posição própria significa que o hexagrama é desfavorável?",
+   "o": [
+    "Não, é apenas um elemento a considerar com o texto",
+    "Sim, o hexagrama é negativo",
+    "Sim, a consulta deve ser repetida",
+    "Depende apenas do lançamento",
+    "Sim, a linha deve ser ignorada"
+   ],
+   "a": 0,
+   "e": "Muitos textos favoráveis têm linhas fora de posição."
+  },
+  {
+   "id": "i06-38",
+   "q": "Qual é a diferença entre julgamento e texto da linha?",
+   "o": [
+    "São o mesmo texto",
+    "O julgamento é o texto geral e o texto da linha trata de uma posição",
+    "O julgamento só existe em Qian e Kun",
+    "O texto da linha é um comentário moderno",
+    "O julgamento trata de uma linha apenas"
+   ],
+   "a": 1,
+   "e": "Há um julgamento por hexagrama e seis textos de linha."
+  },
+  {
+   "id": "i06-39",
+   "q": "Por que comentários diferentes podem ler a mesma linha de modos distintos?",
+   "o": [
+    "Porque o texto muda a cada consulta",
+    "Porque há erros de impressão",
+    "Porque só um comentário é válido",
+    "Porque escolas e comentadores enfatizam critérios variados",
+    "Porque a linha muda de posição"
+   ],
+   "a": 3,
+   "e": "Os critérios de leitura variam."
+  },
+  {
+   "id": "i06-40",
+   "q": "Como deve ser tratada a afirmação de que uma linha mutável prevê um acontecimento?",
+   "o": [
+    "Como fato demonstrado",
+    "Como doutrina obrigatória",
+    "Como alegação sem comprovação, e a linha como imagem para reflexão",
+    "Como regra do cálculo",
+    "Como dado histórico"
+   ],
+   "a": 2,
+   "e": "O curso separa texto, interpretação e alegação."
+  }
+ ]
+}
