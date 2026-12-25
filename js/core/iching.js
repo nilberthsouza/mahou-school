@@ -155,3 +155,35 @@ export function checkCastRecord(values) {
   if (!Array.isArray(values) || values.length !== 6) return [{ problem: 'count', count: Array.isArray(values) ? values.length : 0 }];
   return values.map((v, i) => ([6, 7, 8, 9].includes(v) ? null : { pos: i + 1, problem: 'range', value: v })).filter(Boolean);
 }
+
+// ---- Transformação: hexagrama original → resultante (Cap. 9) ----
+export function transformation(n, positions) {
+  if (new Set(positions).size !== positions.length || positions.some(p => !Number.isInteger(p) || p < 1 || p > 6)) throw new Error('posições inválidas');
+  const original = hexagram(n);
+  const resulting = positions.length ? hexagram(changedHexagram(n, positions)) : null;
+  const sorted = positions.slice().sort((a, b) => a - b);
+  return { original, resulting, positions: sorted, trigramsChanged: { lower: sorted.some(p => p <= 3), upper: sorted.some(p => p >= 4) } };
+}
+// Número de hexagramas com k linhas mutáveis, ponderado: cada linha é mutável com probabilidade 1/4 (3/4 fixa),
+// nos dois métodos. Pesos sobre 4096 = 4^6: C(6,k) · 3^(6-k).
+export const CHANGING_DENOM = 4096;
+export function changingCountWeights() {
+  const c = [1, 6, 15, 20, 15, 6, 1];
+  return c.map((comb, k) => comb * 3 ** (6 - k));
+}
+// Convenção atribuída a Zhu Xi (séc. XII) para escolher os textos a ler, conforme o número de linhas mutáveis.
+// É uma convenção entre outras; as escolas variam.
+export function zhuXiRule(positions) {
+  if (new Set(positions).size !== positions.length || positions.some(p => !Number.isInteger(p) || p < 1 || p > 6)) throw new Error('posições inválidas');
+  const ps = positions.slice().sort((a, b) => a - b); const fixed = [1, 2, 3, 4, 5, 6].filter(p => !ps.includes(p));
+  const line = (from, pos) => ({ from, kind: 'line', pos });
+  switch (ps.length) {
+    case 0: return { code: 'original-judgment', texts: [{ from: 'original', kind: 'judgment' }], main: null };
+    case 1: return { code: 'one-line', texts: [line('original', ps[0])], main: ps[0] };
+    case 2: return { code: 'two-lines', texts: ps.map(p => line('original', p)), main: ps[1] };
+    case 3: return { code: 'both-judgments', texts: [{ from: 'original', kind: 'judgment' }, { from: 'resulting', kind: 'judgment' }], main: null };
+    case 4: return { code: 'resulting-two-lines', texts: fixed.map(p => line('resulting', p)), main: fixed[0] };
+    case 5: return { code: 'resulting-line', texts: [line('resulting', fixed[0])], main: fixed[0] };
+    default: return { code: 'resulting-judgment', texts: [{ from: 'resulting', kind: 'judgment' }], main: null };
+  }
+}

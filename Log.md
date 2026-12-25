@@ -182,3 +182,14 @@
 - Verificado no navegador: simulador com os dois métodos (passo a passo, as seis de uma vez, reiniciar), 6 aulas com 24 exercícios, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa a reconstrução das varetas (passos e a vareta de lado), a datação das moedas e as convenções de faces.
 - Próximo: Cap. 9 (hexagramas mutáveis e transformação).
+
+## 2026-12-25 (21) — I Ching Cap. 9: Hexagramas mutáveis e transformação
+- TDD: `tests/iching-transform.test.mjs` (6), `tests/iching-transformview.test.mjs` (3) e `tests/iching-ch09.test.mjs` (6) antes do conteúdo; 200 testes passando.
+- Motor: `transformation(n, posições)` (original, resultante, trigramas novos e quais trigramas mudam), `changingCountWeights` (distribuição binomial sobre 4096: 729, 1458, 1215, 540, 135, 18 e 1, porque a linha é mutável com probabilidade 1/4 nos dois métodos, o que também foi testado por simulação) e `zhuXiRule` (convenção atribuída a Zhu Xi para escolher os textos, de zero a seis linhas mutáveis).
+- UI: bloco `transformation` (`js/ui/transformview.js`) mostra original, linhas mutáveis marcadas, resultante e a mudança dos trigramas; validado por `hexagramIds`.
+- Conteúdo: 6 aulas (fixas e mutáveis; original e resultante; zero a seis linhas mutáveis; convenções; trigramas novos; estudos de caso), 40 questões (8 por posição; 28 com campo `check` conferido com o motor) e prática de 32 itens (resultante, trigrama novo e convenção).
+- Decisão de infraestrutura: `npm test` passou a usar `--test-concurrency=4`, porque com 36 arquivos de teste o Windows falhou ao criar processos (`spawn UNKNOWN`) em uma execução, sem relação com o código.
+- Rigor: a convenção atribuída a Zhu Xi é apresentada como uma entre várias, sem regra universal, com a atribuição a conferir em fonte impressa; o caso especial de seis linhas em Qian e Kun é citado apenas de modo geral; alegações de futuro certo são rotuladas como sem comprovação.
+- Verificado no navegador: 6 aulas com 24 exercícios e as figuras de transformação, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa as regras atribuídas a Zhu Xi (inclusive qual linha é a principal) e os textos especiais de Qian e Kun para seis linhas mutáveis.
+- Próximo: Cap. 10 (relações e estruturas avançadas). A questão do 'hexagrama oposto' (invertido ou complementar) continua em aberto e precisa ser decidida lá.

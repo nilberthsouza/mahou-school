@@ -300,9 +300,43 @@
     {
       "id": "ch09",
       "title": "Hexagramas mutáveis e transformação",
-      "status": "planned",
+      "status": "ready",
       "summary": "Hexagrama original e resultante, de zero a seis linhas mutáveis e convenções de leitura.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Linhas fixas e mutáveis",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Hexagrama original e resultante",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Quantidade de linhas mutáveis",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Convenções de interpretação",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Os trigramas novos",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Estudos de caso de transformação",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-09.json",
+      "questionsFile": "content/questions/iching-chapter-09.json",
+      "practicalFile": "content/practical-exams/iching-chapter-09-classify.json"
     },
     {
       "id": "ch10",

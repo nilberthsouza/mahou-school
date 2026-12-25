@@ -1,0 +1,633 @@
+{
+ "kind": "classify",
+ "title": "Prática: transformando hexagramas",
+ "instructions": "Construa o hexagrama resultante, identifique os trigramas novos e escolha os textos pela convenção indicada.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "No hexagrama 18 (Trabalho sobre o Corrompido), as linhas 4, 5, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Dui (Lago)"
+   ],
+   "a": 4,
+   "kind": "trigram",
+   "of": 18,
+   "positions": [
+    4,
+    5,
+    6
+   ],
+   "part": "upper",
+   "e": "É Dui (Lago)."
+  },
+  {
+   "id": "p02",
+   "q": "No hexagrama 61 (Verdade Interior), as linhas 1, 5, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Qian (Céu)",
+    "Zhen (Trovão)",
+    "Kan (Água)"
+   ],
+   "a": 0,
+   "kind": "trigram",
+   "of": 61,
+   "positions": [
+    1,
+    5,
+    6
+   ],
+   "part": "upper",
+   "e": "É Kun (Terra)."
+  },
+  {
+   "id": "p03",
+   "q": "No hexagrama 52 (Quietude), as linhas 1, 3 são mutáveis. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Xun (Vento / Madeira)",
+    "Kan (Água)"
+   ],
+   "a": 2,
+   "kind": "trigram",
+   "of": 52,
+   "positions": [
+    1,
+    3
+   ],
+   "part": "lower",
+   "e": "É Zhen (Trovão)."
+  },
+  {
+   "id": "p04",
+   "q": "No hexagrama 61 (Verdade Interior), as linhas 1, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Libertação",
+    "Obscurecimento da Luz",
+    "A Estagnação",
+    "Oposição",
+    "Influência"
+   ],
+   "a": 0,
+   "kind": "resulting",
+   "of": 61,
+   "positions": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 40."
+  },
+  {
+   "id": "p05",
+   "q": "No hexagrama 4 (A Insensatez Juvenil), as linhas 2, 4, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "A Jovem que se Casa",
+    "Depois da Conclusão",
+    "Inocência",
+    "Entusiasmo",
+    "O Poço"
+   ],
+   "a": 3,
+   "kind": "resulting",
+   "of": 4,
+   "positions": [
+    2,
+    4,
+    6
+   ],
+   "e": "É o hexagrama 16."
+  },
+  {
+   "id": "p06",
+   "q": "No hexagrama 50 (O Caldeirão), as linhas 2, 3, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Dui (Lago)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 2,
+   "kind": "trigram",
+   "of": 50,
+   "positions": [
+    2,
+    3,
+    6
+   ],
+   "part": "upper",
+   "e": "É Zhen (Trovão)."
+  },
+  {
+   "id": "p07",
+   "q": "No hexagrama 29 (O Abismal), a linha 6 é mutável. Qual é o resultante?",
+   "o": [
+    "Dispersão",
+    "Trabalho sobre o Corrompido",
+    "Contemplação",
+    "Dificuldade Inicial",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 0,
+   "kind": "resulting",
+   "of": 29,
+   "positions": [
+    6
+   ],
+   "e": "É o hexagrama 59."
+  },
+  {
+   "id": "p08",
+   "q": "No hexagrama 24 (Retorno), as linhas 2, 3, 5, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Dui (Lago)"
+   ],
+   "a": 0,
+   "kind": "trigram",
+   "of": 24,
+   "positions": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "part": "upper",
+   "e": "É Xun (Vento / Madeira)."
+  },
+  {
+   "id": "p09",
+   "q": "No hexagrama 2 (O Receptivo), as linhas 1, 3, 4, 5 são mutáveis. Qual é o resultante?",
+   "o": [
+    "O Poder do Grande",
+    "A Insensatez Juvenil",
+    "Desenvolvimento Gradual",
+    "Nutrição",
+    "Revolução"
+   ],
+   "a": 4,
+   "kind": "resulting",
+   "of": 2,
+   "positions": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "e": "É o hexagrama 49."
+  },
+  {
+   "id": "p10",
+   "q": "No hexagrama 58 (O Sereno (Lago)), as linhas 2, 3 são mutáveis. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Qian (Céu)",
+    "Dui (Lago)",
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "kind": "trigram",
+   "of": 58,
+   "positions": [
+    2,
+    3
+   ],
+   "part": "lower",
+   "e": "É Li (Fogo)."
+  },
+  {
+   "id": "p11",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 2, 3, 5, 6 mutáveis, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama original",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da única linha fixa, no hexagrama resultante"
+   ],
+   "a": 4,
+   "kind": "rule",
+   "positions": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p12",
+   "q": "Pela convenção atribuída a Zhu Xi, com nenhuma linha mutável, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama resultante",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "O texto da linha mutável, no hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante"
+   ],
+   "a": 2,
+   "kind": "rule",
+   "positions": [],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p13",
+   "q": "No hexagrama 4 (A Insensatez Juvenil), as linhas 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Opressão",
+    "A Espera",
+    "Ascensão",
+    "O Receptivo",
+    "O Incitar"
+   ],
+   "a": 0,
+   "kind": "resulting",
+   "of": 4,
+   "positions": [
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 47."
+  },
+  {
+   "id": "p14",
+   "q": "No hexagrama 4 (A Insensatez Juvenil), as linhas 2, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "O Conflito",
+    "Entusiasmo",
+    "Diminuição",
+    "Reunião",
+    "O Suave"
+   ],
+   "a": 3,
+   "kind": "resulting",
+   "of": 4,
+   "positions": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 45."
+  },
+  {
+   "id": "p15",
+   "q": "No hexagrama 18 (Trabalho sobre o Corrompido), a linha 1 é mutável. Qual é o resultante?",
+   "o": [
+    "Retirada",
+    "Ascensão",
+    "O Poder de Domar do Grande",
+    "Influência",
+    "A Insensatez Juvenil"
+   ],
+   "a": 2,
+   "kind": "resulting",
+   "of": 18,
+   "positions": [
+    1
+   ],
+   "e": "É o hexagrama 26."
+  },
+  {
+   "id": "p16",
+   "q": "Pela convenção atribuída a Zhu Xi, com a linha 5 mutável, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama resultante",
+    "O julgamento do hexagrama original"
+   ],
+   "a": 0,
+   "kind": "rule",
+   "positions": [
+    5
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p17",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 2, 3, 4, 5, 6 mutáveis, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama resultante"
+   ],
+   "a": 4,
+   "kind": "rule",
+   "positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p18",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 2, 3, 4, 5, 6 mutáveis, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama resultante",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal"
+   ],
+   "a": 0,
+   "kind": "rule",
+   "positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p19",
+   "q": "Pela convenção atribuída a Zhu Xi, com nenhuma linha mutável, o que se lê?",
+   "o": [
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama original",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O texto da única linha fixa, no hexagrama resultante"
+   ],
+   "a": 1,
+   "kind": "rule",
+   "positions": [],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p20",
+   "q": "Pela convenção atribuída a Zhu Xi, com nenhuma linha mutável, o que se lê?",
+   "o": [
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O julgamento do hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "O texto da única linha fixa, no hexagrama resultante"
+   ],
+   "a": 3,
+   "kind": "rule",
+   "positions": [],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p21",
+   "q": "No hexagrama 2 (O Receptivo), as linhas 2, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Abundância",
+    "O Conflito",
+    "Duração",
+    "A União",
+    "A Conduta"
+   ],
+   "a": 1,
+   "kind": "resulting",
+   "of": 2,
+   "positions": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 6."
+  },
+  {
+   "id": "p22",
+   "q": "No hexagrama 2 (O Receptivo), as linhas 1, 3, 4 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Kan (Água)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Gen (Montanha)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 1,
+   "kind": "trigram",
+   "of": 2,
+   "positions": [
+    1,
+    3,
+    4
+   ],
+   "part": "upper",
+   "e": "É Zhen (Trovão)."
+  },
+  {
+   "id": "p23",
+   "q": "Pela convenção atribuída a Zhu Xi, com nenhuma linha mutável, o que se lê?",
+   "o": [
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O texto da linha mutável, no hexagrama original"
+   ],
+   "a": 2,
+   "kind": "rule",
+   "positions": [],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p24",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 4, 6 mutáveis, o que se lê?",
+   "o": [
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante"
+   ],
+   "a": 1,
+   "kind": "rule",
+   "positions": [
+    4,
+    6
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p25",
+   "q": "No hexagrama 43 (Irromper), a linha 3 é mutável. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Zhen (Trovão)",
+    "Kun (Terra)",
+    "Qian (Céu)",
+    "Dui (Lago)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "kind": "trigram",
+   "of": 43,
+   "positions": [
+    3
+   ],
+   "part": "lower",
+   "e": "É Dui (Lago)."
+  },
+  {
+   "id": "p26",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 3, 4, 5 mutáveis, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama resultante"
+   ],
+   "a": 3,
+   "kind": "rule",
+   "positions": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "e": "A escolha depende da quantidade de linhas mutáveis."
+  },
+  {
+   "id": "p27",
+   "q": "No hexagrama 2 (O Receptivo), a linha 1 é mutável. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Dui (Lago)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Kun (Terra)",
+    "Qian (Céu)"
+   ],
+   "a": 1,
+   "kind": "trigram",
+   "of": 2,
+   "positions": [
+    1
+   ],
+   "part": "lower",
+   "e": "É Zhen (Trovão)."
+  },
+  {
+   "id": "p28",
+   "q": "No hexagrama 11 (A Paz), as linhas 1, 3, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Libertação",
+    "Dificuldade Inicial",
+    "O Exército",
+    "Grandes Posses",
+    "O Conflito"
+   ],
+   "a": 4,
+   "kind": "resulting",
+   "of": 11,
+   "positions": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 6."
+  },
+  {
+   "id": "p29",
+   "q": "No hexagrama 2 (O Receptivo), a linha 3 é mutável. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Qian (Céu)",
+    "Zhen (Trovão)",
+    "Xun (Vento / Madeira)",
+    "Gen (Montanha)",
+    "Kun (Terra)"
+   ],
+   "a": 3,
+   "kind": "trigram",
+   "of": 2,
+   "positions": [
+    3
+   ],
+   "part": "lower",
+   "e": "É Gen (Montanha)."
+  },
+  {
+   "id": "p30",
+   "q": "No hexagrama 58 (O Sereno (Lago)), as linhas 2, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "A Insensatez Juvenil",
+    "A Espera",
+    "Inocência",
+    "A União",
+    "O Exército"
+   ],
+   "a": 2,
+   "kind": "resulting",
+   "of": 58,
+   "positions": [
+    2,
+    6
+   ],
+   "e": "É o hexagrama 25."
+  },
+  {
+   "id": "p31",
+   "q": "No hexagrama 4 (A Insensatez Juvenil), as linhas 1, 3, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Aumento",
+    "Irromper",
+    "Progresso",
+    "O Sereno (Lago)",
+    "A Família"
+   ],
+   "a": 1,
+   "kind": "resulting",
+   "of": 4,
+   "positions": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "e": "É o hexagrama 43."
+  },
+  {
+   "id": "p32",
+   "q": "No hexagrama 1 (O Criativo), a linha 1 é mutável. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)",
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Dui (Lago)"
+   ],
+   "a": 1,
+   "kind": "trigram",
+   "of": 1,
+   "positions": [
+    1
+   ],
+   "part": "lower",
+   "e": "É Xun (Vento / Madeira)."
+  }
+ ]
+}

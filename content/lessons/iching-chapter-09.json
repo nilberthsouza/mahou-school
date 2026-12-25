@@ -1,0 +1,1010 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir linha fixa e linha mutável.",
+      "Explicar como yin se transforma em yang e yang em yin.",
+      "Reconhecer que o resultante só existe quando há linhas mutáveis."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Fixa ou mutável"
+    },
+    {
+     "type": "p",
+     "text": "Cada linha lançada é fixa ou mutável. A linha fixa permanece como está. A linha mutável está em movimento: o yin mutável (6) torna-se yang, e o yang mutável (9) torna-se yin. O conjunto das linhas depois da mudança forma o hexagrama resultante."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Valor",
+      "Linha",
+      "Estado",
+      "Depois da mudança"
+     ],
+     "rows": [
+      [
+       "6",
+       "yin",
+       "mutável",
+       "yang"
+      ],
+      [
+       "7",
+       "yang",
+       "fixa",
+       "yang"
+      ],
+      [
+       "8",
+       "yin",
+       "fixa",
+       "yin"
+      ],
+      [
+       "9",
+       "yang",
+       "mutável",
+       "yin"
+      ]
+     ]
+    },
+    {
+     "type": "transformation",
+     "cases": [
+      {
+       "of": 5,
+       "positions": []
+      },
+      {
+       "of": 1,
+       "positions": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A transformação é um cálculo: troca-se yang por yin, e yin por yang, apenas nas linhas mutáveis. Se nenhuma linha é mutável, a consulta tem um só hexagrama, sem resultante."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição vê a linha mutável como a linha 'velha', que atingiu o extremo e se converte no oposto. Essa imagem acompanha a ideia de mudança do Yijing, e as fontes a formulam de modos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem o hexagrama original como a situação e o resultante como a tendência ou o desdobramento possível. É uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada lançamento, escreva os seis valores, marque com um círculo os 6 e 9 e só depois desenhe o resultante."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o hexagrama resultante é o futuro 'certo' da pessoa é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o valor à transformação:",
+     "pairs": [
+      [
+       "6",
+       "yin mutável: vira yang"
+      ],
+      [
+       "7",
+       "yang fixo: continua yang"
+      ],
+      [
+       "8",
+       "yin fixo: continua yin"
+      ],
+      [
+       "9",
+       "yang mutável: vira yin"
+      ]
+     ],
+     "e": "6 e 9 mudam; 7 e 8 permanecem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando um lançamento não tem linhas mutáveis, o que acontece?",
+     "o": [
+      "Não há hexagrama resultante",
+      "O resultante é o complementar",
+      "O resultante é o invertido",
+      "A consulta se repete",
+      "O resultante é o nuclear"
+     ],
+     "a": 0,
+     "e": "Sem linhas em movimento, só há o original."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Mudando só a linha 1 do hexagrama 1 (O Criativo), qual é o resultante?",
+     "o": [
+      "O Receptivo",
+      "A Paz",
+      "Encontro",
+      "A Estagnação",
+      "Desintegração"
+     ],
+     "a": 2,
+     "e": "É o hexagrama 44."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de transformação:",
+     "items": [
+      "Marcar as linhas mutáveis (6 e 9)",
+      "Trocar yin e yang nessas linhas",
+      "Manter as linhas fixas",
+      "Ler o hexagrama resultante"
+     ],
+     "e": "Das marcas à leitura."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir o hexagrama original a partir dos seis lançamentos.",
+      "Construir o resultante alterando as linhas mutáveis.",
+      "Descrever a transformação linha a linha."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do original ao resultante"
+    },
+    {
+     "type": "p",
+     "text": "O hexagrama original é lido com as linhas tal como saíram, com yang nos valores 7 e 9 e yin nos valores 6 e 8. O resultante é construído mudando só as linhas mutáveis. As linhas fixas se mantêm."
+    },
+    {
+     "type": "transformation",
+     "cases": [
+      {
+       "of": 11,
+       "positions": [
+        1,
+        6
+       ]
+      },
+      {
+       "of": 63,
+       "positions": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mudar uma linha altera um dos dois trigramas. Mudar duas linhas pode alterar um ou os dois trigramas, conforme as linhas estejam no mesmo trigrama ou em trigramas diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição de leitura relaciona o original ao 'de onde se parte' e o resultante ao 'para onde se vai'. Essa linguagem varia entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando muitos trigramas mudam, os leitores costumam ver uma transformação mais profunda; quando poucos mudam, uma mudança mais localizada. É uma leitura, e não uma regra do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada exemplo, escreva: valores, original, linhas mutáveis, resultante e trigramas novos. Use a página dos hexagramas para conferir os nomes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma transformação 'obriga' a pessoa a agir de determinada forma é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a etapa ao que ela envolve:",
+     "pairs": [
+      [
+       "Original",
+       "linhas como saíram"
+      ],
+      [
+       "Mutáveis",
+       "6 e 9 trocam yin e yang"
+      ],
+      [
+       "Resultante",
+       "original com as mutáveis trocadas"
+      ]
+     ],
+     "e": "A transformação tem três passos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais linhas formam o trigrama inferior?",
+     "o": [
+      "As linhas 4, 5 e 6",
+      "As linhas 1, 2 e 3",
+      "As linhas 2, 3 e 4",
+      "As linhas 1, 3 e 5",
+      "As linhas 2, 4 e 6"
+     ],
+     "a": 1,
+     "e": "As três de baixo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Mudando as linhas 1 e 6 do hexagrama 11, qual é o resultante?",
+     "o": [
+      "A Estagnação",
+      "O Receptivo",
+      "O Criativo",
+      "Trabalho sobre o Corrompido",
+      "Depois da Conclusão"
+     ],
+     "a": 3,
+     "e": "É o hexagrama 18."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a descrição de uma transformação:",
+     "items": [
+      "Escrever os seis valores",
+      "Desenhar o original",
+      "Mudar as linhas mutáveis",
+      "Desenhar o resultante"
+     ],
+     "e": "Do valor ao resultante."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as situações com zero a seis linhas mutáveis.",
+      "Calcular a probabilidade de cada quantidade de linhas mutáveis.",
+      "Reconhecer o caso especial de seis linhas mutáveis."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "De nenhuma a seis"
+    },
+    {
+     "type": "p",
+     "text": "Com moedas ou com varetas, cada linha é mutável com probabilidade 1/4. As quantidades de linhas mutáveis seguem, portanto, uma distribuição binomial. Em 4096 casos igualmente ponderados, há 729 sem nenhuma linha mutável, 1458 com uma, 1215 com duas, 540 com três, 135 com quatro, 18 com cinco e 1 com seis."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linhas mutáveis",
+      "Peso (sobre 4096)",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "0",
+       "729/4096",
+       "só o original"
+      ],
+      [
+       "1",
+       "1458/4096",
+       "uma linha em movimento"
+      ],
+      [
+       "2",
+       "1215/4096",
+       "duas linhas em movimento"
+      ],
+      [
+       "3",
+       "540/4096",
+       "metade das linhas em movimento"
+      ],
+      [
+       "4",
+       "135/4096",
+       "quatro linhas em movimento"
+      ],
+      [
+       "5",
+       "18/4096",
+       "cinco linhas em movimento"
+      ],
+      [
+       "6",
+       "1/4096",
+       "todas as linhas em movimento"
+      ]
+     ]
+    },
+    {
+     "type": "transformation",
+     "cases": [
+      {
+       "of": 29,
+       "positions": []
+      },
+      {
+       "of": 3,
+       "positions": [
+        1,
+        2
+       ]
+      },
+      {
+       "of": 31,
+       "positions": [
+        1,
+        3,
+        5
+       ]
+      },
+      {
+       "of": 12,
+       "positions": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "of": 50,
+       "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "of": 1,
+       "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os métodos de moedas e de varetas têm a mesma probabilidade de linha mutável: 1/8 + 1/8 = 1/4 nas moedas, e 1/16 + 3/16 = 1/4 nas varetas. A probabilidade de nenhuma linha mutável é 729/4096, cerca de 17,8%."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Com seis linhas mutáveis, o resultante é o complementar do original, por exemplo, o 11 passa ao 12 e o 1 passa ao 2."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição trata o hexagrama de seis linhas mutáveis como um caso extremo. Para Qian e Kun, os textos tradicionais trazem um comentário especial para o caso de todas as linhas mudarem. As convenções variam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem poucas linhas mutáveis como estabilidade com um foco de mudança, e muitas como uma situação em transição acentuada. É uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registre quantas linhas mutáveis aparecem em dez consultas simuladas e compare com a distribuição teórica, lembrando que amostras pequenas variam bastante."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Atribuir significado profético a uma quantidade rara de linhas mutáveis, como cinco ou seis, é uma alegação sem comprovação. É apenas uma configuração pouco provável."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a quantidade de linhas mutáveis ao peso sobre 4096:",
+     "pairs": [
+      [
+       "0",
+       "729"
+      ],
+      [
+       "1",
+       "1458"
+      ],
+      [
+       "2",
+       "1215"
+      ],
+      [
+       "6",
+       "1"
+      ]
+     ],
+     "e": "Binomial com 1/4 de chance por linha."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a probabilidade de uma linha ser mutável, com moedas ou varetas?",
+     "o": [
+      "1/8",
+      "3/16",
+      "1/2",
+      "1/16",
+      "1/4"
+     ],
+     "a": 4,
+     "e": "1/8 + 1/8, ou 1/16 + 3/16."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando as seis linhas são mutáveis, o resultante é:",
+     "o": [
+      "O complementar do original",
+      "O mesmo hexagrama",
+      "O invertido",
+      "O nuclear",
+      "O par na sequência"
+     ],
+     "a": 0,
+     "e": "Todas as linhas trocam."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da quantidade mais provável à menos provável de linhas mutáveis (0 a 6, do mais provável ao menos):",
+     "items": [
+      "1 linha",
+      "2 linhas",
+      "0 linhas",
+      "3 linhas",
+      "4 linhas",
+      "5 linhas",
+      "6 linhas"
+     ],
+     "e": "Os pesos são 1458, 1215, 729, 540, 135, 18 e 1."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever uma convenção tradicional para ler as linhas mutáveis.",
+      "Explicar por que não há uma regra universal.",
+      "Aplicar a convenção atribuída a Zhu Xi a diferentes quantidades de linhas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Convenções de leitura"
+    },
+    {
+     "type": "p",
+     "text": "A tradição e a prática contemporânea oferecem diferentes convenções para decidir quais textos ler. Uma das mais citadas é atribuída a Zhu Xi, pensador do século XII, e organiza a escolha pela quantidade de linhas mutáveis. Outros leitores leem os textos de todas as linhas mutáveis, ou apenas o julgamento do resultante, ou só a linha mais alta. As escolas variam, e não há uma regra única."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linhas mutáveis",
+      "Convenção atribuída a Zhu Xi"
+     ],
+     "rows": [
+      [
+       "0",
+       "O julgamento do hexagrama original"
+      ],
+      [
+       "1",
+       "O texto da linha mutável, no hexagrama original"
+      ],
+      [
+       "2",
+       "Os textos das duas linhas mutáveis, com a superior como principal"
+      ],
+      [
+       "3",
+       "Os julgamentos do hexagrama original e do resultante"
+      ],
+      [
+       "4",
+       "Os textos das duas linhas fixas, no hexagrama resultante, com a inferior como principal"
+      ],
+      [
+       "5",
+       "O texto da única linha fixa, no hexagrama resultante"
+      ],
+      [
+       "6",
+       "O julgamento do hexagrama resultante"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A convenção é um procedimento de escolha de textos: depende só da quantidade e das posições das linhas mutáveis, e pode ser aplicada mecanicamente depois de escolhida."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A convenção atribuída a Zhu Xi aparece em obras ligadas ao seu nome. A atribuição e os detalhes devem ser conferidos em fonte impressa, e outras escolas adotam regras diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem lê todas as linhas mutáveis costuma ver cada uma como uma camada do mesmo processo. Quem prefere o resultante enfatiza o desfecho. Nenhuma abordagem é consenso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha uma convenção antes de ler, anote qual foi e aplique a mesma a todas as consultas de um mesmo estudo, para poder comparar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que uma convenção é a única 'correta' e que as outras produzem respostas falsas é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a quantidade de linhas mutáveis ao texto lido, na convenção atribuída a Zhu Xi:",
+     "pairs": [
+      [
+       "0",
+       "O julgamento do hexagrama original"
+      ],
+      [
+       "1",
+       "O texto da linha mutável, no hexagrama original"
+      ],
+      [
+       "3",
+       "Os julgamentos do hexagrama original e do resultante"
+      ],
+      [
+       "6",
+       "O julgamento do hexagrama resultante"
+      ]
+     ],
+     "e": "A convenção depende da quantidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como o curso trata a convenção atribuída a Zhu Xi?",
+     "o": [
+      "Como a única regra correta",
+      "Como regra do Xici",
+      "Como uma convenção entre outras, sem regra universal",
+      "Como fato comprovado",
+      "Como invenção moderna"
+     ],
+     "a": 2,
+     "e": "As escolas variam."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Na convenção atribuída a Zhu Xi, com duas linhas mutáveis, qual é a principal?",
+     "o": [
+      "A inferior",
+      "A superior",
+      "A central",
+      "A que sair primeiro",
+      "Nenhuma"
+     ],
+     "a": 1,
+     "e": "A superior é a principal."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de leitura:",
+     "items": [
+      "Escolher a convenção antes de ler",
+      "Contar as linhas mutáveis",
+      "Escolher os textos conforme a convenção",
+      "Anotar a convenção usada"
+     ],
+     "e": "A convenção precede a leitura."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Identificar os trigramas novos do hexagrama resultante.",
+      "Dizer se mudam o trigrama superior, o inferior ou os dois.",
+      "Descrever a transformação em termos de imagens dos trigramas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os trigramas novos"
+    },
+    {
+     "type": "p",
+     "text": "As linhas 1 a 3 formam o trigrama inferior, e as linhas 4 a 6, o superior. Se pelo menos uma linha mutável está entre 1 e 3, o inferior muda. Se pelo menos uma está entre 4 e 6, o superior muda. Compare então as imagens dos trigramas antes e depois (por exemplo, céu e vento no hexagrama 44, depois da mudança da linha 1 do hexagrama 1)."
+    },
+    {
+     "type": "transformation",
+     "cases": [
+      {
+       "of": 12,
+       "positions": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "of": 46,
+       "positions": [
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "of": 24,
+       "positions": [
+        1,
+        6
+       ]
+      },
+      {
+       "of": 49,
+       "positions": [
+        2,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O trigrama inferior muda quando alguma das linhas 1, 2 ou 3 é mutável. O trigrama superior muda quando alguma das linhas 4, 5 ou 6 é mutável. Os dois podem mudar ao mesmo tempo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os atributos de cada trigrama vêm do Shuogua (Cap. 4 e Cap. 7), e a tradição lê a transformação como uma passagem de imagens, por exemplo, de montanha a trovão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Contar a história da transformação pelas imagens dos trigramas é um método de leitura frequente: 'de A, passa-se a B'. É uma leitura simbólica, e as imagens das fichas variam entre traduções."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada transformação, escreva uma frase no formato: 'o trigrama inferior passa de X a Y, e o superior continua Z'. Depois leia as fichas dos trigramas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Atribuir a um trigrama novo um efeito causal sobre a vida de alguém é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a linha mutável ao trigrama que muda:",
+     "pairs": [
+      [
+       "Linha 1",
+       "inferior"
+      ],
+      [
+       "Linha 3",
+       "inferior"
+      ],
+      [
+       "Linha 4",
+       "superior"
+      ],
+      [
+       "Linha 6",
+       "superior"
+      ]
+     ],
+     "e": "1 a 3 formam o inferior; 4 a 6, o superior."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando mudam os dois trigramas?",
+     "o": [
+      "Quando há duas linhas mutáveis",
+      "Quando há linha mutável em 2 e 5",
+      "Nunca",
+      "Quando há linhas mutáveis em 1 a 3 e em 4 a 6",
+      "Quando só há uma linha mutável"
+     ],
+     "a": 3,
+     "e": "É preciso ter uma linha em cada metade."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Mudando a linha 1 do hexagrama 1, qual trigrama muda?",
+     "o": [
+      "O inferior, de Qian (Céu) para Xun (Vento / Madeira)",
+      "O superior",
+      "Os dois",
+      "Nenhum",
+      "O inferior, de Qian para Kun (Terra)"
+     ],
+     "a": 0,
+     "e": "A linha 1 é do trigrama inferior."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento para achar os trigramas novos:",
+     "items": [
+      "Identificar as linhas mutáveis",
+      "Dizer quais trigramas elas atingem",
+      "Construir o resultante",
+      "Nomear os trigramas novos"
+     ],
+     "e": "Das linhas aos trigramas."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Realizar o procedimento completo de transformação em um caso.",
+      "Descrever em palavras a transformação sem prever eventos.",
+      "Registrar a convenção usada."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos de caso"
+    },
+    {
+     "type": "p",
+     "text": "Em cada caso, siga os cinco passos: identificar as linhas mutáveis, mudar as linhas, construir o resultante, identificar os trigramas novos e interpretar a transformação. A interpretação deve descrever a passagem simbólica, e não prever acontecimentos."
+    },
+    {
+     "type": "transformation",
+     "cases": [
+      {
+       "of": 11,
+       "positions": [
+        1,
+        2
+       ]
+      },
+      {
+       "of": 36,
+       "positions": [
+        3
+       ]
+      },
+      {
+       "of": 57,
+       "positions": [
+        1,
+        4,
+        5
+       ]
+      },
+      {
+       "of": 28,
+       "positions": [
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada caso é calculado pelo motor do curso, e os resultados podem ser conferidos nas páginas de hexagramas e nas relações da ficha."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A leitura de transformações é prática central nas tradições de consulta. Cada escola tem preferências sobre quais textos usar, e essas preferências variam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma boa interpretação cita a estrutura (linhas e trigramas), o texto escolhido pela convenção e a imagem; e diz explicitamente o que é leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva um parágrafo para cada caso, dizendo: convenção usada, linhas mutáveis, trigramas que mudam e a imagem central da transformação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a interpretação de um caso 'prova' o que acontecerá é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo à ação:",
+     "pairs": [
+      [
+       "1",
+       "identificar as linhas mutáveis"
+      ],
+      [
+       "2",
+       "modificar as linhas"
+      ],
+      [
+       "3",
+       "construir o resultante"
+      ],
+      [
+       "5",
+       "interpretar a transformação"
+      ]
+     ],
+     "e": "São cinco passos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual deve ser o foco da interpretação de uma transformação, segundo o curso?",
+     "o": [
+      "Anunciar o que acontecerá",
+      "Descrever a passagem simbólica, sem prever eventos",
+      "Dar ordens ao consulente",
+      "Dispensar a estrutura",
+      "Escolher só as boas notícias"
+     ],
+     "a": 1,
+     "e": "A interpretação é simbólica."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que registrar a convenção usada?",
+     "o": [
+      "Porque a convenção altera o resultante",
+      "Porque é exigido pelo hexagrama",
+      "Para poder comparar leituras entre si",
+      "Porque muda os trigramas",
+      "Porque protege contra o acaso"
+     ],
+     "a": 2,
+     "e": "A convenção é parte do método."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os cinco passos dos estudos de caso:",
+     "items": [
+      "Identificar as linhas mutáveis",
+      "Modificar as linhas",
+      "Construir o resultante",
+      "Identificar os trigramas novos",
+      "Interpretar a transformação"
+     ],
+     "e": "É a sequência do capítulo."
+    }
+   ]
+  }
+ }
+}

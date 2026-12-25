@@ -1,0 +1,763 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch09",
+ "questions": [
+  {
+   "id": "i09-01",
+   "q": "No hexagrama 60 (Limitação), as linhas 1, 2, 3, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Graça",
+    "Retirada",
+    "Quietude",
+    "O Aderir",
+    "Dispersão"
+   ],
+   "a": 2,
+   "e": "O resultante é o 52.",
+   "check": {
+    "resulting": {
+     "of": 60,
+     "pos": [
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-02",
+   "q": "No hexagrama 11 (A Paz), as linhas 1, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "O Suave",
+    "Opressão",
+    "Inocência",
+    "A Paz",
+    "Ascensão"
+   ],
+   "a": 0,
+   "e": "O resultante é o 57.",
+   "check": {
+    "resulting": {
+     "of": 11,
+     "pos": [
+      1,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-03",
+   "q": "No hexagrama 58 (O Sereno (Lago)), as linhas 1, 2, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "A União",
+    "O Poder de Domar do Pequeno",
+    "Retirada",
+    "O Suave",
+    "Progresso"
+   ],
+   "a": 4,
+   "e": "O resultante é o 35.",
+   "check": {
+    "resulting": {
+     "of": 58,
+     "pos": [
+      1,
+      2,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-04",
+   "q": "No hexagrama 9 (O Poder de Domar do Pequeno), as linhas 1, 3, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "Reunião",
+    "O Exército",
+    "Entusiasmo",
+    "O Poço",
+    "Quietude"
+   ],
+   "a": 1,
+   "e": "O resultante é o 7.",
+   "check": {
+    "resulting": {
+     "of": 9,
+     "pos": [
+      1,
+      3,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-05",
+   "q": "No hexagrama 54 (A Jovem que se Casa), a linha 3 é mutável. Qual é o resultante?",
+   "o": [
+    "Limitação",
+    "Grandes Posses",
+    "O Poder de Domar do Grande",
+    "O Poder do Grande",
+    "Trabalho sobre o Corrompido"
+   ],
+   "a": 3,
+   "e": "O resultante é o 34.",
+   "check": {
+    "resulting": {
+     "of": 54,
+     "pos": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-06",
+   "q": "No hexagrama 44 (Encontro), a linha 2 é mutável. Qual é o resultante?",
+   "o": [
+    "Retirada",
+    "Opressão",
+    "O Sereno (Lago)",
+    "O Criativo",
+    "Nutrição"
+   ],
+   "a": 0,
+   "e": "O resultante é o 33.",
+   "check": {
+    "resulting": {
+     "of": 44,
+     "pos": [
+      2
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-07",
+   "q": "No hexagrama 8 (A União), as linhas 1, 2, 4, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "O Abismal",
+    "Revolução",
+    "A Conduta",
+    "Limitação",
+    "O Viajante"
+   ],
+   "a": 2,
+   "e": "O resultante é o 10.",
+   "check": {
+    "resulting": {
+     "of": 8,
+     "pos": [
+      1,
+      2,
+      4,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-08",
+   "q": "No hexagrama 15 (Modéstia), as linhas 1, 2, 4, 5, 6 são mutáveis. Qual é o resultante?",
+   "o": [
+    "O Receptivo",
+    "Dispersão",
+    "O Exército",
+    "A Conduta",
+    "O Criativo"
+   ],
+   "a": 4,
+   "e": "O resultante é o 1.",
+   "check": {
+    "resulting": {
+     "of": 15,
+     "pos": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-09",
+   "q": "No hexagrama 3 (Dificuldade Inicial), as linhas 1, 2, 4, 5 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Zhen (Trovão)",
+    "Dui (Lago)",
+    "Qian (Céu)",
+    "Gen (Montanha)"
+   ],
+   "a": 1,
+   "e": "O trigrama superior do resultante é Zhen (Trovão).",
+   "check": {
+    "trigram": {
+     "of": 3,
+     "pos": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-10",
+   "q": "No hexagrama 23 (Desintegração), as linhas 3, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Kan (Água)",
+    "Xun (Vento / Madeira)",
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Gen (Montanha)"
+   ],
+   "a": 3,
+   "e": "O trigrama superior do resultante é Kun (Terra).",
+   "check": {
+    "trigram": {
+     "of": 23,
+     "pos": [
+      3,
+      6
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-11",
+   "q": "No hexagrama 52 (Quietude), as linhas 5, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Qian (Céu)",
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Kun (Terra)",
+    "Kan (Água)"
+   ],
+   "a": 4,
+   "e": "O trigrama superior do resultante é Kan (Água).",
+   "check": {
+    "trigram": {
+     "of": 52,
+     "pos": [
+      5,
+      6
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-12",
+   "q": "No hexagrama 45 (Reunião), as linhas 2, 4, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Dui (Lago)",
+    "Kan (Água)",
+    "Xun (Vento / Madeira)",
+    "Qian (Céu)",
+    "Zhen (Trovão)"
+   ],
+   "a": 2,
+   "e": "O trigrama superior do resultante é Xun (Vento / Madeira).",
+   "check": {
+    "trigram": {
+     "of": 45,
+     "pos": [
+      2,
+      4,
+      6
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-13",
+   "q": "No hexagrama 43 (Irromper), as linhas 1, 2, 4, 5 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Gen (Montanha)",
+    "Qian (Céu)",
+    "Kan (Água)"
+   ],
+   "a": 0,
+   "e": "O trigrama superior do resultante é Kun (Terra).",
+   "check": {
+    "trigram": {
+     "of": 43,
+     "pos": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-14",
+   "q": "No hexagrama 37 (A Família), as linhas 2, 4, 5, 6 são mutáveis. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Gen (Montanha)",
+    "Dui (Lago)",
+    "Kan (Água)",
+    "Zhen (Trovão)",
+    "Qian (Céu)"
+   ],
+   "a": 3,
+   "e": "O trigrama superior do resultante é Zhen (Trovão).",
+   "check": {
+    "trigram": {
+     "of": 37,
+     "pos": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-15",
+   "q": "No hexagrama 55 (Abundância), a linha 4 é mutável. Qual é o trigrama superior do resultante?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Gen (Montanha)",
+    "Kan (Água)"
+   ],
+   "a": 1,
+   "e": "O trigrama superior do resultante é Kun (Terra).",
+   "check": {
+    "trigram": {
+     "of": 55,
+     "pos": [
+      4
+     ],
+     "part": "upper"
+    }
+   }
+  },
+  {
+   "id": "i09-16",
+   "q": "No hexagrama 18 (Trabalho sobre o Corrompido), as linhas 3, 6 são mutáveis. Qual é o trigrama inferior do resultante?",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Kan (Água)",
+    "Dui (Lago)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "e": "O trigrama inferior do resultante é Kan (Água).",
+   "check": {
+    "trigram": {
+     "of": 18,
+     "pos": [
+      3,
+      6
+     ],
+     "part": "lower"
+    }
+   }
+  },
+  {
+   "id": "i09-17",
+   "q": "Em 4096 casos ponderados, quantos têm nenhuma linha mutável?",
+   "o": [
+    "1215/4096",
+    "1458/4096",
+    "1/4096",
+    "18/4096",
+    "729/4096"
+   ],
+   "a": 4,
+   "e": "O peso é 729/4096.",
+   "check": {
+    "count": 0
+   }
+  },
+  {
+   "id": "i09-18",
+   "q": "Em 4096 casos ponderados, quantos têm exatamente uma linha mutável?",
+   "o": [
+    "1458/4096",
+    "729/4096",
+    "1/4096",
+    "135/4096",
+    "18/4096"
+   ],
+   "a": 0,
+   "e": "O peso é 1458/4096.",
+   "check": {
+    "count": 1
+   }
+  },
+  {
+   "id": "i09-19",
+   "q": "Em 4096 casos ponderados, quantos têm exatamente duas linhas mutáveis?",
+   "o": [
+    "135/4096",
+    "540/4096",
+    "729/4096",
+    "1215/4096",
+    "1458/4096"
+   ],
+   "a": 3,
+   "e": "O peso é 1215/4096.",
+   "check": {
+    "count": 2
+   }
+  },
+  {
+   "id": "i09-20",
+   "q": "Em 4096 casos ponderados, quantos têm exatamente três linhas mutáveis?",
+   "o": [
+    "1215/4096",
+    "540/4096",
+    "1458/4096",
+    "135/4096",
+    "1/4096"
+   ],
+   "a": 1,
+   "e": "O peso é 540/4096.",
+   "check": {
+    "count": 3
+   }
+  },
+  {
+   "id": "i09-21",
+   "q": "Em 4096 casos ponderados, quantos têm exatamente cinco linhas mutáveis?",
+   "o": [
+    "1215/4096",
+    "18/4096",
+    "1458/4096",
+    "729/4096",
+    "1/4096"
+   ],
+   "a": 1,
+   "e": "O peso é 18/4096.",
+   "check": {
+    "count": 5
+   }
+  },
+  {
+   "id": "i09-22",
+   "q": "Em 4096 casos ponderados, quantos têm as seis linhas mutáveis?",
+   "o": [
+    "135/4096",
+    "1215/4096",
+    "729/4096",
+    "1/4096",
+    "540/4096"
+   ],
+   "a": 3,
+   "e": "O peso é 1/4096.",
+   "check": {
+    "count": 6
+   }
+  },
+  {
+   "id": "i09-23",
+   "q": "Pela convenção atribuída a Zhu Xi, com nenhuma linha mutável, o que se lê?",
+   "o": [
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "Os julgamentos do hexagrama original e do resultante"
+   ],
+   "a": 2,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": []
+    }
+   }
+  },
+  {
+   "id": "i09-24",
+   "q": "Pela convenção atribuída a Zhu Xi, com a linha 4 mutável, o que se lê?",
+   "o": [
+    "O texto da única linha fixa, no hexagrama resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "Os julgamentos do hexagrama original e do resultante",
+    "O texto da linha mutável, no hexagrama original"
+   ],
+   "a": 4,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": [
+      4
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-25",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 5 mutáveis, o que se lê?",
+   "o": [
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "O julgamento do hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O texto da linha mutável, no hexagrama original"
+   ],
+   "a": 0,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": [
+      1,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-26",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 2, 3, 6 mutáveis, o que se lê?",
+   "o": [
+    "O julgamento do hexagrama original",
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "Os julgamentos do hexagrama original e do resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante"
+   ],
+   "a": 3,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": [
+      2,
+      3,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-27",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 3, 4, 6 mutáveis, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O julgamento do hexagrama resultante",
+    "O julgamento do hexagrama original",
+    "Os julgamentos do hexagrama original e do resultante"
+   ],
+   "a": 1,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": [
+      1,
+      3,
+      4,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-28",
+   "q": "Pela convenção atribuída a Zhu Xi, com as linhas 1, 2, 3, 5, 6 mutáveis, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "O julgamento do hexagrama original",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "O julgamento do hexagrama resultante",
+    "Os textos das duas linhas fixas, no hexagrama resultante"
+   ],
+   "a": 2,
+   "e": "A escolha depende da quantidade de linhas mutáveis.",
+   "check": {
+    "rule": {
+     "positions": [
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i09-29",
+   "q": "O que é uma linha mutável?",
+   "o": [
+    "Uma linha de valor 6 ou 9, que se transforma na oposta",
+    "Uma linha de valor 7 ou 8",
+    "Uma linha sem texto",
+    "Uma linha do trigrama nuclear",
+    "Uma linha do hexagrama invertido"
+   ],
+   "a": 0,
+   "e": "6 e 9 mudam."
+  },
+  {
+   "id": "i09-30",
+   "q": "Em que se transforma um yang mutável?",
+   "o": [
+    "Em yang fixo",
+    "Em yang mutável",
+    "Em um trigrama",
+    "Em nada",
+    "Em yin"
+   ],
+   "a": 4,
+   "e": "O 9 vira yin."
+  },
+  {
+   "id": "i09-31",
+   "q": "Em que se transforma um yin mutável?",
+   "o": [
+    "Em yang",
+    "Em yin fixo",
+    "Em yin mutável",
+    "Em um trigrama",
+    "Em nada"
+   ],
+   "a": 0,
+   "e": "O 6 vira yang."
+  },
+  {
+   "id": "i09-32",
+   "q": "O que ocorre com as linhas fixas na transformação?",
+   "o": [
+    "Mudam também",
+    "Desaparecem",
+    "Viram trigramas",
+    "São lidas de trás para frente",
+    "Permanecem como estão"
+   ],
+   "a": 4,
+   "e": "Só as mutáveis mudam."
+  },
+  {
+   "id": "i09-33",
+   "q": "Quando se obtém um hexagrama resultante?",
+   "o": [
+    "Em toda consulta",
+    "Apenas com seis linhas mutáveis",
+    "Apenas com varetas",
+    "Quando há ao menos uma linha mutável",
+    "Apenas com moedas"
+   ],
+   "a": 3,
+   "e": "O resultante exige mudança."
+  },
+  {
+   "id": "i09-34",
+   "q": "Qual é a probabilidade de uma linha ser mutável, nos dois métodos?",
+   "o": [
+    "1/8",
+    "1/4",
+    "1/2",
+    "1/16",
+    "3/8"
+   ],
+   "a": 1,
+   "e": "1/8 + 1/8 e 1/16 + 3/16."
+  },
+  {
+   "id": "i09-35",
+   "q": "Qual é a quantidade mais provável de linhas mutáveis?",
+   "o": [
+    "Nenhuma",
+    "Três",
+    "Uma",
+    "Seis",
+    "Cinco"
+   ],
+   "a": 2,
+   "e": "1458 de 4096."
+  },
+  {
+   "id": "i09-36",
+   "q": "Como o curso trata a escolha de textos para ler nas linhas mutáveis?",
+   "o": [
+    "Como regra única do texto",
+    "Como erro de tradução",
+    "Como invenção moderna sem base",
+    "Como fato demonstrado",
+    "Como convenções que variam entre escolas"
+   ],
+   "a": 4,
+   "e": "Não há regra universal."
+  },
+  {
+   "id": "i09-37",
+   "q": "A que época é atribuída a convenção mais citada para a escolha dos textos?",
+   "o": [
+    "Ao pensador Zhu Xi, do século XII",
+    "Ao rei Wen",
+    "A Fu Xi",
+    "A Confúcio",
+    "Ao século XX"
+   ],
+   "a": 0,
+   "e": "A atribuição a Zhu Xi deve ser conferida em fonte impressa."
+  },
+  {
+   "id": "i09-38",
+   "q": "Como se identifica o trigrama inferior do resultante?",
+   "o": [
+    "Pelas linhas 4 a 6",
+    "Pelas linhas 1 a 3, depois da mudança",
+    "Pelas linhas 2, 3 e 4",
+    "Pelas linhas 3, 4 e 5",
+    "Pelas linhas fixas apenas"
+   ],
+   "a": 1,
+   "e": "O inferior são as três de baixo."
+  },
+  {
+   "id": "i09-39",
+   "q": "Como deve ser a interpretação de uma transformação, segundo o curso?",
+   "o": [
+    "Uma previsão exata",
+    "Uma ordem ao consulente",
+    "Uma prova científica",
+    "Uma leitura simbólica, sem previsão de eventos",
+    "Uma sentença sobre o caráter"
+   ],
+   "a": 3,
+   "e": "Previsão é alegação sem comprovação."
+  },
+  {
+   "id": "i09-40",
+   "q": "O que ocorre se as seis linhas são mutáveis?",
+   "o": [
+    "O resultante é o mesmo hexagrama",
+    "O resultante é o nuclear",
+    "O resultante é o complementar do original",
+    "Não há resultante",
+    "O resultante é o invertido"
+   ],
+   "a": 2,
+   "e": "Todas as linhas trocam."
+  }
+ ]
+}

@@ -63,6 +63,7 @@ export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, t
       if (b.type === 'note' && !['fact', 'doctrine', 'interpretation', 'practice', 'claim'].includes(b.kind)) e.push(`aula ${l.id}: nota sem kind válido`);
       if (b.type === 'cardsheet' && sheetIds && !sheetIds.has(b.card)) e.push(`aula ${l.id}: cardsheet sem ficha para ${b.card}`);
       if (b.type === 'trigramsheet' && trigramIds && !trigramIds.has(b.trigram)) e.push(`aula ${l.id}: trigramsheet sem ficha para ${b.trigram}`);
+      if (b.type === 'transformation' && hexagramIds) for (const c of b.cases || []) if (!hexagramIds.has(c.of)) e.push(`aula ${l.id}: transformation com hexagrama inexistente ${c.of}`);
       if (b.type === 'wingsheet' && wingIds && !wingIds.has(b.wing)) e.push(`aula ${l.id}: wingsheet sem ficha para ${b.wing}`);
       if ((b.type === 'hexagramlist' || b.type === 'linesanalysis') && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: ${b.type} com hexagrama inexistente ${n}`);
       if (b.type === 'exercise') {
