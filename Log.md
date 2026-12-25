@@ -275,3 +275,12 @@
 - Decisão: o Reconciliador usa a regra Juiz + 1ª Mãe; a especificação diz "quando utilizada pela tradição adotada", e o Cap. 6 deverá registrar que nem toda tradição o usa.
 - Pendência de conteúdo: a tabela de bits de cada figura foi escrita de memória, validada pelos invariantes acima (pares invertidos, Juiz par), mas deve ser conferida em Skinner ou Greer antes do Cap. 3.
 - Próximo: Cap. 1 (história e origens), com a spec em `docs/geomancia-spec.md`.
+
+## 2026-12-25 (30) — Geomancia Cap. 1: História e origens
+- TDD: `tests/geomancy-ch01.test.mjs` (8) antes do conteúdo; 289 testes passando.
+- 4 aulas (etimologia e feng shui; origens árabes; Europa medieval; Renascimento e ocultismo moderno, com linha do tempo e bibliografia inicial), 16 exercícios (mcq, associação, ordenação), 40 questões (g01-01…g01-40, 8 por posição de resposta) e prática de classificação (21 afirmações, 10 sorteadas, 5 categorias).
+- Tratamento de fontes: Idris e Tumtum al-Hindi tratados como atribuição lendária; autoria do tratado atribuído a Agrippa e da Geomantia de Gerard of Cremona marcada como debatida; origem exata e datação do raml como debatidas; relação do raml com o sikidy como sem consenso; geomancia divinatória distinta do feng shui.
+- Decisão: a disciplina passa a `ready` na trilha (tools/build-tracks.mjs) porque há capítulo com conteúdo; os capítulos 2–13 seguem `planned`.
+- Pendência de conteúdo: conferir em fonte impressa datas e títulos citados (Cattan 1558, Turner 1655, Heydon 1664, Skinner 1980, Greer 2009; Hugh of Santalla e Gerard of Cremona) antes da versão final.
+- Verificado no navegador: 4 aulas com exercícios corretos, prova teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Próximo: Cap. 2 (fundamentos matemáticos e simbólicos).

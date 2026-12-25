@@ -7,9 +7,33 @@
     {
       "id": "ch01",
       "title": "História e origens da Geomancia",
-      "status": "planned",
+      "status": "ready",
       "summary": "Etimologia (raml, ʿilm al-raml, khatt al-raml), origens árabes, chegada à Europa nos séculos XII e XIII, Renascimento e ocultismo moderno.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Etimologia: geomancia, raml e a ciência da areia",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Origens árabes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "A geomancia na Europa medieval",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Renascimento e ocultismo moderno",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-01.json",
+      "questionsFile": "content/questions/geomancy-chapter-01.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-01-classify.json"
     },
     {
       "id": "ch02",

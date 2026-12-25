@@ -1,0 +1,742 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a etimologia da palavra geomancia e dos termos árabes raml, ʿilm al-raml e khatt al-raml.",
+      "Entender a imagem da ciência da areia.",
+      "Distinguir a geomancia divinatória do feng shui."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A palavra geomancia"
+    },
+    {
+     "type": "p",
+     "text": "Geomancia vem do grego: gê, \"terra\", e manteia, \"adivinhação\". O termo grego geomanteia significa, portanto, adivinhação pela terra. É o nome que o latim e as línguas europeias herdaram para uma arte divinatória cujas raízes estão no mundo árabe."
+    },
+    {
+     "type": "h",
+     "text": "Os nomes árabes"
+    },
+    {
+     "type": "p",
+     "text": "Em árabe, raml significa \"areia\". A arte é chamada de ʿilm al-raml, \"ciência da areia\", e também de khatt al-raml, algo como \"traçado na areia\" (khatt designa linha, traço ou escrita). A imagem é a de marcar pontos e linhas em uma superfície de areia ou de terra, sobre a qual se forma a figura. Com o tempo, o papel substituiu a areia, e o nome ficou."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Língua",
+      "Sentido"
+     ],
+     "rows": [
+      [
+       "Geomanteia",
+       "Grego",
+       "Adivinhação pela terra (gê + manteia)"
+      ],
+      [
+       "Raml",
+       "Árabe",
+       "Areia"
+      ],
+      [
+       "ʿIlm al-raml",
+       "Árabe",
+       "Ciência da areia"
+      ],
+      [
+       "Khatt al-raml",
+       "Árabe",
+       "Traçado na areia"
+      ],
+      [
+       "Geomantia",
+       "Latim medieval",
+       "Nome latino da arte, que deu geomancia nas línguas modernas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Geomanteia",
+       "Termo grego para adivinhação pela terra (gê, terra; manteia, adivinhação)."
+      ],
+      [
+       "Raml",
+       "Palavra árabe para \"areia\", que nomeia a arte."
+      ],
+      [
+       "ʿIlm al-raml",
+       "\"Ciência da areia\": a geomancia árabe."
+      ],
+      [
+       "Khatt al-raml",
+       "\"Traçado na areia\": a ideia de marcar linhas e pontos na areia."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Geomancia divinatória e feng shui"
+    },
+    {
+     "type": "p",
+     "text": "Em inglês, a palavra geomancy às vezes é usada também para o feng shui, que trata da disposição de edifícios e lugares segundo princípios chineses. O feng shui é outra prática, com outra história e outros métodos. Este curso estuda apenas a geomancia divinatória, que gera figuras de quatro linhas de pontos, e não se confunde com o feng shui."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Raml é \"areia\" em árabe; geomanteia vem do grego gê (terra) e manteia (adivinhação). Esses são fatos linguísticos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais apresentam a geomancia como uma ciência, ʿilm, com regras próprias de geração e de leitura das figuras, ligada à astrologia."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A imagem da areia costuma ser lida como símbolo de algo que se marca, se lê e se apaga, ligado à ideia de uma pergunta que \"toca a terra\"."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a prática é feita em papel, com caneta, e muitos praticantes preferem programas de computador para gerar as figuras."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o nome \"ciência\" prova a validade científica da geomancia é uma alegação sem comprovação: ʿilm é o termo árabe para \"saber\" ou \"disciplina\"."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que significa raml em árabe?",
+     "o": [
+      "Terra fértil",
+      "Areia",
+      "Figura",
+      "Estrela",
+      "Ponto"
+     ],
+     "a": 1,
+     "e": "Raml é areia, e dá nome à arte."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao sentido:",
+     "pairs": [
+      [
+       "Geomanteia",
+       "Adivinhação pela terra"
+      ],
+      [
+       "Raml",
+       "Areia"
+      ],
+      [
+       "ʿIlm al-raml",
+       "Ciência da areia"
+      ],
+      [
+       "Khatt al-raml",
+       "Traçado na areia"
+      ]
+     ],
+     "e": "Os quatro termos do capítulo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual afirmação distingue a geomancia divinatória do feng shui?",
+     "o": [
+      "São a mesma prática",
+      "O feng shui usa o escudo geomântico",
+      "A divinatória gera figuras de quatro linhas de pontos; o feng shui trata da organização de lugares",
+      "A geomancia divinatória organiza móveis",
+      "Ambos geram figuras de quatro linhas"
+     ],
+     "a": 2,
+     "e": "São práticas diferentes, com histórias e métodos diferentes."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a formação do nome da arte:",
+     "items": [
+      "Grego: geomanteia, adivinhação pela terra",
+      "Árabe: raml, areia",
+      "Árabe: ʿilm al-raml, ciência da areia",
+      "Latim medieval: geomantia"
+     ],
+     "e": "Dos termos de base ao nome latino."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Situar a geomancia no mundo islâmico medieval.",
+      "Relacionar a formação das figuras, a transmissão por manuscritos e a ligação com a astrologia.",
+      "Tratar as atribuições lendárias de origem como lenda."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O mundo islâmico medieval"
+    },
+    {
+     "type": "p",
+     "text": "A geomancia se desenvolveu como arte constituída no mundo islâmico medieval, um ambiente de intenso intercâmbio intelectual, em que a astrologia, a matemática e outras ciências tradicionais eram cultivadas e traduzidas. As fontes situam a formação da arte nesse mundo; a data exata é debatida."
+    },
+    {
+     "type": "h",
+     "text": "A areia e as figuras"
+    },
+    {
+     "type": "p",
+     "text": "A prática descrita nas fontes consistia em marcar linhas de pontos na areia ou na terra, sem contar previamente, e depois contar os pontos de cada linha para ver se o número era ímpar ou par. De quatro linhas assim obtidas se formava uma figura, e de várias figuras se montava um quadro. A matemática dessas figuras será estudada no Capítulo 2."
+    },
+    {
+     "type": "h",
+     "text": "Manuscritos e transmissão"
+    },
+    {
+     "type": "p",
+     "text": "A arte foi transmitida por tratados escritos e por mestres. Manuscritos árabes descrevem a geração das figuras, suas correspondências e sua leitura, e relacionam a geomancia à astrologia, com planetas e signos associados às figuras. Os detalhes variam entre os autores, e o curso sempre dirá de qual tradição vem cada correspondência."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Na geomancia árabe"
+     ],
+     "rows": [
+      [
+       "Superfície",
+       "Areia ou terra, depois papel"
+      ],
+      [
+       "Unidade",
+       "Linhas de pontos, contadas em ímpar ou par"
+      ],
+      [
+       "Resultado",
+       "Figuras de quatro linhas e quadros com várias figuras"
+      ],
+      [
+       "Registro",
+       "Tratados e manuscritos"
+      ],
+      [
+       "Ciências ligadas",
+       "Astrologia e outras ciências tradicionais"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Origens lendárias"
+    },
+    {
+     "type": "p",
+     "text": "Fontes medievais atribuem a invenção da geomancia a figuras lendárias, entre elas o profeta Idris, identificado na tradição com Hermes e Enoque, e um mestre de nome Tumtum al-Hindi. Essas atribuições pertencem à lenda: não há evidência histórica de que essas figuras tenham criado a arte."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuscritos árabes medievais tratam da geomancia, e a arte foi traduzida para outras línguas. Esses manuscritos são a evidência documental dessa transmissão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição árabe ensina que as figuras refletem o momento da pergunta e se relacionam com planetas e signos. É uma doutrina da tradição, e não um resultado empírico."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos estudiosos veem na geomancia uma ponte entre a astrologia, que exige cálculos complexos, e uma técnica mais simples, de contar pontos, o que ajudaria a explicar sua difusão. É uma interpretação histórica, discutida."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se pode treinar o método dos pontos em papel: marque quatro linhas de pontos sem contar, depois conte e anote ímpar ou par."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a geomancia foi \"revelada\" ao profeta Idris e por isso é infalível é alegação sem comprovação, e a revelação é atribuição lendária."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que contexto se formou a geomancia como arte constituída?",
+     "o": [
+      "No mundo islâmico medieval",
+      "Na Grécia clássica",
+      "Na China Zhou",
+      "Na Roma imperial",
+      "Na Europa do século XIX"
+     ],
+     "a": 0,
+     "e": "As fontes situam a formação no mundo islâmico medieval; a data exata é debatida."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a afirmação à sua natureza:",
+     "pairs": [
+      [
+       "Manuscritos árabes tratam da geomancia",
+       "Fato documentado"
+      ],
+      [
+       "Idris teria criado a geomancia",
+       "Atribuição lendária"
+      ],
+      [
+       "As figuras refletem o momento da pergunta",
+       "Doutrina da tradição"
+      ],
+      [
+       "A geomancia prevê o futuro",
+       "Alegação sem comprovação"
+      ]
+     ],
+     "e": "É preciso distinguir cada natureza."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a atribuição da geomancia ao profeta Idris?",
+     "o": [
+      "Como fato histórico documentado",
+      "Como prova de origem divina",
+      "Como atribuição lendária, sem evidência histórica",
+      "Como erro de tradução",
+      "Como invenção de Agrippa"
+     ],
+     "a": 2,
+     "e": "Atribuições lendárias não são história."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento descrito nas fontes:",
+     "items": [
+      "Marcar linhas de pontos sem contar",
+      "Contar os pontos de cada linha",
+      "Anotar ímpar ou par",
+      "Formar a figura de quatro linhas"
+     ],
+     "e": "Da marcação à figura."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a chegada da geomancia à Europa nos séculos XII e XIII.",
+      "Reconhecer o papel da Península Ibérica, dos tradutores e dos manuscritos latinos.",
+      "Relacionar a geomancia medieval com a astrologia."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A Península Ibérica e as traduções"
+    },
+    {
+     "type": "p",
+     "text": "Nos séculos XII e XIII, a Península Ibérica foi um dos principais pontos de contato entre os mundos árabe e latino, e dali muitos textos de astrologia, de matemática e de outras ciências passaram ao latim. A geomancia seguiu o mesmo caminho. Hugh of Santalla, ativo no século XII em Tarazona, é associado à tradução latina de textos de astrologia e de geomancia. Gerard of Cremona, tradutor de Toledo no século XII, é frequentemente associado a uma Geomantia latina, mas essa autoria é debatida."
+    },
+    {
+     "type": "h",
+     "text": "Manuscritos latinos"
+    },
+    {
+     "type": "p",
+     "text": "A geomancia circulou na Europa medieval em manuscritos latinos, depois traduzidos para línguas locais. Esses manuscritos reúnem tratados, tabelas de figuras e instruções de uso. Eles permitem acompanhar como o saber árabe foi adaptado: nomes árabes das figuras foram substituídos por nomes latinos, como Via, Populus e Fortuna Major."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Na Europa medieval"
+     ],
+     "rows": [
+      [
+       "Séculos",
+       "XII e XIII"
+      ],
+      [
+       "Ponto de contato",
+       "Península Ibérica"
+      ],
+      [
+       "Língua dos textos",
+       "Latim, depois línguas locais"
+      ],
+      [
+       "Transmissão",
+       "Traduções e manuscritos copiados à mão"
+      ],
+      [
+       "Relação com a astrologia",
+       "Figuras associadas a planetas e signos"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Geomancia e astrologia"
+    },
+    {
+     "type": "p",
+     "text": "Na Europa medieval, a geomancia era tratada como uma arte aliada da astrologia: as figuras recebiam correspondências planetárias e zodiacais, e o quadro de casas lembrava o mapa astrológico. A ligação será estudada nos Capítulos 4, 8 e 9."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Houve traduções latinas de textos árabes de astrologia, de matemática e de geomancia nos séculos XII e XIII, em especial na Península Ibérica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados medievais ensinam que a geomancia é parente da astrologia, com figuras associadas a planetas e signos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns estudiosos veem na simplicidade do método de pontos uma razão para a rápida difusão da geomancia entre leitores letrados da Europa. É uma interpretação histórica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Quem estuda os manuscritos hoje compara edições modernas dos tratados e confere cada correspondência na tradição de origem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A autoria de uma Geomantia latina atribuída a Gerard of Cremona é debatida. Tratá-la como fato seria um erro."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Sistemas de 16 figuras existem também na África Ocidental e em Madagascar (o sikidy). A relação histórica deles com o raml é discutida pelos estudiosos, e não há consenso."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em quais séculos a geomancia chegou à Europa por traduções?",
+     "o": [
+      "Séculos V e VI",
+      "Séculos IX e X",
+      "Séculos XVIII e XIX",
+      "Séculos XII e XIII",
+      "Séculos XX e XXI"
+     ],
+     "a": 3,
+     "e": "As traduções latinas são dos séculos XII e XIII."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o nome ao papel:",
+     "pairs": [
+      [
+       "Hugh of Santalla",
+       "Tradutor do século XII na Península Ibérica"
+      ],
+      [
+       "Gerard of Cremona",
+       "Tradutor de Toledo, com autoria de uma Geomantia debatida"
+      ],
+      [
+       "Península Ibérica",
+       "Ponto de contato entre mundos árabe e latino"
+      ],
+      [
+       "Manuscritos latinos",
+       "Cópias que mostram a transmissão do saber"
+      ]
+     ],
+     "e": "Os quatro elementos da chegada à Europa."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a geomancia medieval se relacionava com a astrologia?",
+     "o": [
+      "Era vista como rival que a refutava",
+      "As figuras eram associadas a planetas e signos, e a arte era tratada como aliada da astrologia",
+      "Não tinha relação",
+      "Servia só para medir terras",
+      "Era um ramo da alquimia exclusivamente"
+     ],
+     "a": 1,
+     "e": "A ligação é central na tradição."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a transmissão:",
+     "items": [
+      "Textos árabes sobre geomancia",
+      "Traduções na Península Ibérica",
+      "Manuscritos latinos",
+      "Línguas locais"
+     ],
+     "e": "Da origem árabe às línguas locais."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conhecer Agrippa, Cattan e Heydon e as práticas renascentistas.",
+      "Situar a Golden Dawn e a geomancia contemporânea.",
+      "Montar a linha do tempo e identificar fatos e atribuições."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Renascimento"
+    },
+    {
+     "type": "p",
+     "text": "A imprensa e o interesse pela magia natural ampliaram a circulação de tratados de geomancia. Cornelius Agrippa (1486–1535) é ligado à geomancia por um tratado de autoria debatida, atribuído a ele e publicado em inglês em 1655 por Robert Turner. Christopher Cattan publicou em 1558 uma obra de geomancia que circulou em várias línguas. John Heydon, no século XVII, tratou da geomancia na Theomagia (1664). Esses livros descrevem figuras, correspondências planetárias e zodiacais e métodos de consulta; muitos aparecem em coletâneas ou grimórios, livros de práticas mágicas."
+    },
+    {
+     "type": "h",
+     "text": "Ocultismo moderno"
+    },
+    {
+     "type": "p",
+     "text": "A Golden Dawn, ordem fundada em 1888, incluiu a geomancia em seu ensino, com correspondências próprias, ligadas à Cabala hermética e à magia cerimonial. No século XX e hoje, a geomancia foi estudada e reconstruída por autores como Stephen Skinner (Geomancy in Theory and Practice, 1980) e John Michael Greer (The Art and Practice of Geomancy, 2009), e é praticada por grupos de estudo, em papel ou com programas de computador."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Data aproximada",
+      "Marco",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "Séculos IX a XII",
+       "Formação e registro da geomancia no mundo islâmico",
+       "Fato com data debatida"
+      ],
+      [
+       "Século XII",
+       "Traduções latinas na Península Ibérica (Hugh of Santalla; Gerard of Cremona, autoria debatida)",
+       "Fato documentado"
+      ],
+      [
+       "Séculos XII e XIII",
+       "Circulação de manuscritos latinos",
+       "Fato documentado"
+      ],
+      [
+       "1558",
+       "Obra de Christopher Cattan",
+       "Fato documentado"
+      ],
+      [
+       "1655",
+       "Tradução inglesa de Robert Turner de tratado atribuído a Agrippa",
+       "Fato documentado, com autoria debatida"
+      ],
+      [
+       "1664",
+       "Theomagia, de John Heydon",
+       "Fato documentado"
+      ],
+      [
+       "1888",
+       "Fundação da Golden Dawn",
+       "Fato documentado"
+      ],
+      [
+       "1980 e 2009",
+       "Skinner e Greer",
+       "Fato documentado"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Esta é a linha do tempo do curso. Ela serve de mapa para os próximos capítulos."
+    },
+    {
+     "type": "h",
+     "text": "Bibliografia inicial"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Stephen Skinner, Geomancy in Theory and Practice.",
+      "John Michael Greer, The Art and Practice of Geomancy.",
+      "Cornelius Agrippa, Three Books of Occult Philosophy (e o tratado de geomancia a ele atribuído, de autoria debatida).",
+      "Christopher Cattan, The Geomancie.",
+      "John Heydon, Theomagia.",
+      "Martin of Spain, De geomantia.",
+      "Richard Kieckhefer, Magic in the Middle Ages."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Golden Dawn foi fundada em 1888 e incluiu a geomancia em seu currículo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para a Golden Dawn, a geomancia fazia parte de um sistema de correspondências com a Cabala hermética, os planetas e os signos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores contemporâneos veem a geomancia como uma linguagem simbólica de reflexão, mais do que um método de previsão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a geomancia é estudada em grupos, com tratados antigos e modernos; muitos praticantes registram cada consulta em um diário."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a geomancia é milenar e comprovadamente exata é alegação sem comprovação: há textos medievais documentados, mas nenhuma prova de previsão sobrenatural."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ano foi fundada a Golden Dawn?",
+     "o": [
+      "1688",
+      "1788",
+      "1922",
+      "1980",
+      "1888"
+     ],
+     "a": 4,
+     "e": "Fundada em 1888."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o autor à obra:",
+     "pairs": [
+      [
+       "Christopher Cattan",
+       "Obra de geomancia de 1558"
+      ],
+      [
+       "John Heydon",
+       "Theomagia"
+      ],
+      [
+       "Stephen Skinner",
+       "Geomancy in Theory and Practice"
+      ],
+      [
+       "John Michael Greer",
+       "The Art and Practice of Geomancy"
+      ]
+     ],
+     "e": "Autores e obras da linha do tempo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que se diz sobre o tratado de geomancia atribuído a Agrippa?",
+     "o": [
+      "Sua autoria é debatida",
+      "Foi escrito por Agrippa, e isso está provado",
+      "Foi escrito por Skinner",
+      "É um manuscrito árabe do século IX",
+      "Foi escrito pela Golden Dawn"
+     ],
+     "a": 0,
+     "e": "A atribuição é debatida."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Traduções latinas na Península Ibérica",
+      "Obra de Christopher Cattan (1558)",
+      "Theomagia, de John Heydon (1664)",
+      "Fundação da Golden Dawn (1888)"
+     ],
+     "e": "Do século XII ao XIX."
+    }
+   ]
+  }
+ }
+}

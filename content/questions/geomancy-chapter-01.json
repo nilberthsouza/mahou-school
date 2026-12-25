@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "g01-01",
+   "q": "O que significa raml em árabe?",
+   "o": [
+    "Terra fértil",
+    "Figura",
+    "Areia",
+    "Estrela",
+    "Ponto"
+   ],
+   "a": 2,
+   "e": "Raml é areia."
+  },
+  {
+   "id": "g01-02",
+   "q": "Por que a expressão ciência da areia é uma boa imagem para a arte?",
+   "o": [
+    "Porque o nome remete a marcar pontos e linhas na areia ou na terra",
+    "Porque a areia é um instrumento científico moderno",
+    "Porque a arte mede grãos de areia",
+    "Porque só se pratica em desertos",
+    "Porque a areia prevê o futuro"
+   ],
+   "a": 0,
+   "e": "O nome liga a prática à marcação na areia."
+  },
+  {
+   "id": "g01-03",
+   "q": "Por que as correspondências planetárias das figuras variam entre autores?",
+   "o": [
+    "Porque os planetas mudam de nome",
+    "Porque as figuras mudam de forma",
+    "Porque há uma única versão correta perdida",
+    "Porque o escudo muda",
+    "Porque tradições e autores adotaram associações diferentes"
+   ],
+   "a": 4,
+   "e": "Por isso o curso sempre cita a tradição."
+  },
+  {
+   "id": "g01-04",
+   "q": "Que tradutor é frequentemente associado, com debate sobre a autoria, a uma Geomantia latina?",
+   "o": [
+    "Cornelius Agrippa",
+    "Gerard of Cremona",
+    "Christopher Cattan",
+    "John Heydon",
+    "Israel Regardie"
+   ],
+   "a": 1,
+   "e": "A atribuição é debatida."
+  },
+  {
+   "id": "g01-05",
+   "q": "A que sistema simbólico a Golden Dawn relacionava a geomancia?",
+   "o": [
+    "À astronomia observacional",
+    "À heráldica",
+    "Ao xamanismo siberiano",
+    "À Cabala hermética",
+    "À química industrial"
+   ],
+   "a": 3,
+   "e": "Fazia parte de um sistema de correspondências."
+  },
+  {
+   "id": "g01-06",
+   "q": "Quem é associado, no século XII, à tradução latina de textos de geomancia na Espanha?",
+   "o": [
+    "Hugh of Santalla",
+    "Cornelius Agrippa",
+    "Christopher Cattan",
+    "John Heydon",
+    "Stephen Skinner"
+   ],
+   "a": 0,
+   "e": "Hugh traduziu textos de astrologia e geomancia."
+  },
+  {
+   "id": "g01-07",
+   "q": "De que língua vêm os elementos da palavra geomancia?",
+   "o": [
+    "Do latim: terra e arte",
+    "Do árabe: areia e ciência",
+    "Do grego: gê (terra) e manteia (adivinhação)",
+    "Do hebraico: terra e nome",
+    "Do sânscrito: terra e sorte"
+   ],
+   "a": 2,
+   "e": "Geomanteia é adivinhação pela terra."
+  },
+  {
+   "id": "g01-08",
+   "q": "Que região foi especialmente importante na circulação de textos árabes para o latim?",
+   "o": [
+    "A Escandinávia",
+    "A Polinésia",
+    "A Britânia céltica",
+    "A Índia",
+    "A Península Ibérica"
+   ],
+   "a": 4,
+   "e": "Ali estavam os pontos de contato entre os mundos árabe e latino."
+  },
+  {
+   "id": "g01-09",
+   "q": "Como diferenciar história documentada de atribuição lendária em um tratado renascentista?",
+   "o": [
+    "Aceitando o nome da capa como prova",
+    "Verificando se há edição, data e autor identificáveis e se a atribuição é discutida pelos estudiosos",
+    "Escolhendo a versão mais antiga",
+    "Seguindo a opinião mais famosa",
+    "Ignorando as datas"
+   ],
+   "a": 1,
+   "e": "Método crítico de leitura."
+  },
+  {
+   "id": "g01-10",
+   "q": "Que efeito teve a imprensa sobre a geomancia no Renascimento?",
+   "o": [
+    "Acabou com a astrologia",
+    "Impediu as traduções",
+    "Fez a arte desaparecer",
+    "Ampliou a circulação de tratados em várias línguas",
+    "Comprovou cientificamente a arte"
+   ],
+   "a": 3,
+   "e": "A circulação aumentou."
+  },
+  {
+   "id": "g01-11",
+   "q": "Quem publicou em 1558 uma obra de geomancia que circulou em várias línguas?",
+   "o": [
+    "Cornelius Agrippa",
+    "John Heydon",
+    "Hugh of Santalla",
+    "Gerard of Cremona",
+    "Christopher Cattan"
+   ],
+   "a": 4,
+   "e": "Cattan, 1558."
+  },
+  {
+   "id": "g01-12",
+   "q": "O que a linha do tempo da geomancia mostra?",
+   "o": [
+    "Que a arte nasceu na Europa",
+    "Que a arte surgiu no século XX",
+    "A passagem do mundo árabe medieval à Europa, ao Renascimento e ao ocultismo moderno",
+    "Que não houve mudanças",
+    "Que a arte foi sempre igual"
+   ],
+   "a": 2,
+   "e": "É o mapa do capítulo."
+  },
+  {
+   "id": "g01-13",
+   "q": "O que são os manuscritos latinos de geomancia?",
+   "o": [
+    "Cópias medievais de tratados e traduções, que permitem acompanhar a transmissão do saber",
+    "Mapas de navegação",
+    "Livros impressos modernos",
+    "Tabelas astronômicas sem figuras",
+    "Registros de impostos"
+   ],
+   "a": 0,
+   "e": "São fonte documental."
+  },
+  {
+   "id": "g01-14",
+   "q": "Como tratar a afirmação de que a geomancia é milenar?",
+   "o": [
+    "Aceitando sem conferência",
+    "Rejeitando qualquer texto antigo",
+    "Usando a data mais antiga encontrada",
+    "Conferindo as fontes: há textos medievais documentados, e a antiguidade maior é atribuição",
+    "Atribuindo a datação à Golden Dawn"
+   ],
+   "a": 3,
+   "e": "Documentação e atribuição são coisas diferentes."
+  },
+  {
+   "id": "g01-15",
+   "q": "Em que contexto cultural a geomancia se desenvolveu como arte constituída?",
+   "o": [
+    "Na Grécia clássica",
+    "No mundo islâmico medieval",
+    "Na China Zhou",
+    "Na Roma imperial",
+    "Na Europa renascentista"
+   ],
+   "a": 1,
+   "e": "A data exata é debatida."
+  },
+  {
+   "id": "g01-16",
+   "q": "Como a geomancia medieval se relacionava com a astrologia?",
+   "o": [
+    "Era vista como rival que a refutava",
+    "Não tinha relação",
+    "As figuras eram associadas a planetas e signos, e a arte era tratada como aliada da astrologia",
+    "Servia só para medir terras",
+    "Era um ramo da alquimia exclusivamente"
+   ],
+   "a": 2,
+   "e": "A ligação é central."
+  },
+  {
+   "id": "g01-17",
+   "q": "Como a geomancia era transmitida no mundo árabe?",
+   "o": [
+    "Apenas por tradição oral, sem textos",
+    "Por tipografia em massa",
+    "Por tabuletas da Mesopotâmia",
+    "Por jornais",
+    "Por tratados escritos e manuscritos, além do ensino de mestres"
+   ],
+   "a": 4,
+   "e": "Há manuscritos árabes."
+  },
+  {
+   "id": "g01-18",
+   "q": "O que se diz sobre o tratado de geomancia atribuído a Agrippa?",
+   "o": [
+    "Sua autoria é debatida",
+    "Foi escrito por Agrippa, e isso está provado",
+    "Foi escrito por Skinner",
+    "É um manuscrito árabe do século IX",
+    "Foi escrito pela Golden Dawn"
+   ],
+   "a": 0,
+   "e": "A atribuição é debatida."
+  },
+  {
+   "id": "g01-19",
+   "q": "Que correspondências aparecem nos tratados renascentistas de geomancia?",
+   "o": [
+    "Mapas de ruas",
+    "Números de loteria",
+    "Letras de um alfabeto secreto",
+    "Planetas, signos e elementos associados às figuras",
+    "Cores de uniformes"
+   ],
+   "a": 3,
+   "e": "O Capítulo 4 estuda as correspondências."
+  },
+  {
+   "id": "g01-20",
+   "q": "O que é a geomancia divinatória estudada neste curso?",
+   "o": [
+    "A arte de escolher o local de uma construção, como o feng shui",
+    "Um sistema de adivinhação baseado em figuras de quatro linhas de pontos",
+    "A leitura das linhas das mãos",
+    "Um método de estudar o solo com instrumentos científicos",
+    "Uma prática de interpretação de sonhos"
+   ],
+   "a": 1,
+   "e": "É distinta do feng shui."
+  },
+  {
+   "id": "g01-21",
+   "q": "Em que século foi publicada a Theomagia, de Heydon?",
+   "o": [
+    "XII",
+    "XVII",
+    "XIV",
+    "XIX",
+    "XXI"
+   ],
+   "a": 1,
+   "e": "Foi publicada em 1664."
+  },
+  {
+   "id": "g01-22",
+   "q": "A que áreas do saber tradicional a geomancia árabe costumava ser ligada?",
+   "o": [
+    "À cartografia moderna",
+    "À química industrial",
+    "À ótica experimental",
+    "À astrologia e a outras ciências tradicionais",
+    "À engenharia civil moderna"
+   ],
+   "a": 3,
+   "e": "A ligação com a astrologia é central."
+  },
+  {
+   "id": "g01-23",
+   "q": "O que quer dizer ʿilm al-raml?",
+   "o": [
+    "Ciência dos números",
+    "Arte dos pontos",
+    "Ciência da areia",
+    "Ciência das estrelas",
+    "Escrita sagrada"
+   ],
+   "a": 2,
+   "e": "É a geomancia árabe."
+  },
+  {
+   "id": "g01-24",
+   "q": "Em que ano foi fundada a Golden Dawn?",
+   "o": [
+    "1688",
+    "1788",
+    "1922",
+    "1980",
+    "1888"
+   ],
+   "a": 4,
+   "e": "Fundada em 1888."
+  },
+  {
+   "id": "g01-25",
+   "q": "Como tratar a atribuição da geomancia ao profeta Idris?",
+   "o": [
+    "Como atribuição lendária, sem evidência histórica",
+    "Como fato histórico documentado",
+    "Como prova de origem divina",
+    "Como erro de tradução apenas",
+    "Como invenção de Agrippa"
+   ],
+   "a": 0,
+   "e": "Lenda não é história."
+  },
+  {
+   "id": "g01-26",
+   "q": "Qual é a diferença entre a geomancia divinatória e o feng shui?",
+   "o": [
+    "São o mesmo método com nomes diferentes",
+    "O feng shui usa figuras de quatro linhas",
+    "A geomancia divinatória organiza móveis",
+    "A divinatória usa figuras geradas por pontos; o feng shui trata da organização de espaços e lugares",
+    "Ambos usam o escudo geomântico"
+   ],
+   "a": 3,
+   "e": "São práticas diferentes."
+  },
+  {
+   "id": "g01-27",
+   "q": "Qual obra de John Heydon, do século XVII, trata de geomancia?",
+   "o": [
+    "Elementa Geomantiae",
+    "Theomagia",
+    "De geomantia",
+    "Magia Naturalis",
+    "Geomancy in Theory and Practice"
+   ],
+   "a": 1,
+   "e": "Theomagia é de 1664."
+  },
+  {
+   "id": "g01-28",
+   "q": "Como a geomancia é praticada hoje?",
+   "o": [
+    "Apenas na areia do deserto",
+    "Só por clérigos",
+    "Em papel ou com programas de computador, em grupos de estudo e com diários de consulta",
+    "Só por instituições científicas",
+    "Apenas em manuscritos"
+   ],
+   "a": 2,
+   "e": "A prática contemporânea é variada."
+  },
+  {
+   "id": "g01-29",
+   "q": "Em quais séculos a geomancia chegou à Europa por traduções?",
+   "o": [
+    "Séculos XII e XIII",
+    "Séculos V e VI",
+    "Séculos IX e X",
+    "Séculos XV e XVI apenas",
+    "Séculos XIX e XX"
+   ],
+   "a": 0,
+   "e": "Traduções latinas medievais."
+  },
+  {
+   "id": "g01-30",
+   "q": "Como a tradição apresenta a origem da geomancia?",
+   "o": [
+    "Com documentos de fundação datados",
+    "Com um inventor europeu do século XIX",
+    "Com um único autor histórico confirmado",
+    "Com uma lei de um califa",
+    "Com figuras lendárias, como o profeta Idris e Tumtum al-Hindi"
+   ],
+   "a": 4,
+   "e": "São atribuições lendárias."
+  },
+  {
+   "id": "g01-31",
+   "q": "Quem escreveu The Art and Practice of Geomancy, de 2009?",
+   "o": [
+    "John Michael Greer",
+    "Stephen Skinner",
+    "Cornelius Agrippa",
+    "John Heydon",
+    "Israel Regardie"
+   ],
+   "a": 0,
+   "e": "Greer reconstruiu a prática."
+  },
+  {
+   "id": "g01-32",
+   "q": "O que ocorreu com os conhecimentos geomânticos árabes na Idade Média?",
+   "o": [
+    "Foram esquecidos até o século XX",
+    "Foram abolidos por decreto",
+    "Ficaram restritos à Grécia",
+    "Foram queimados em Toledo",
+    "Foram transmitidos e traduzidos para outras línguas, inclusive o latim"
+   ],
+   "a": 4,
+   "e": "As traduções levaram a arte à Europa."
+  },
+  {
+   "id": "g01-33",
+   "q": "Qual afirmação sobre a origem árabe da geomancia é a mais cuidadosa?",
+   "o": [
+    "A data exata está resolvida e documentada",
+    "A origem é europeia",
+    "A geomancia vem da China",
+    "As fontes situam a formação no mundo islâmico medieval, e a data exata é debatida",
+    "Não existe nenhuma evidência de origem"
+   ],
+   "a": 3,
+   "e": "Há evidência, com datação debatida."
+  },
+  {
+   "id": "g01-34",
+   "q": "Que papel teve a Golden Dawn para a geomancia moderna?",
+   "o": [
+    "Provou sua eficácia em laboratório",
+    "Incluiu a geomancia em seu ensino, com correspondências próprias",
+    "Proibiu a prática",
+    "Criou a geomancia árabe",
+    "Substituiu-a pelo Tarot"
+   ],
+   "a": 1,
+   "e": "Marca o ocultismo moderno."
+  },
+  {
+   "id": "g01-35",
+   "q": "Que termo árabe sugere o traçado de linhas na areia?",
+   "o": [
+    "ʿIlm al-nujūm",
+    "Geomanteia",
+    "Khatt al-raml",
+    "Ars notoria",
+    "Kitāb al-ḥurūf"
+   ],
+   "a": 2,
+   "e": "Khatt é linha ou traço."
+  },
+  {
+   "id": "g01-36",
+   "q": "O que é um grimório no contexto do curso?",
+   "o": [
+    "Um mapa astrológico",
+    "Um dicionário árabe",
+    "Uma tabela de multiplicação",
+    "Um tratado de agricultura",
+    "Um livro de práticas mágicas, que às vezes reúne geomancia e outras artes"
+   ],
+   "a": 4,
+   "e": "A geomancia aparece em coletâneas mágicas."
+  },
+  {
+   "id": "g01-37",
+   "q": "O que se pode dizer dos sistemas de 16 figuras da África Ocidental e de Madagascar (sikidy)?",
+   "o": [
+    "Parecem relacionados, e a relação histórica com o raml é discutida",
+    "Provam que a geomancia é africana, sem debate",
+    "São cópias do escudo europeu do século XX",
+    "Não têm nenhuma semelhança estrutural",
+    "Foram criados por Agrippa"
+   ],
+   "a": 0,
+   "e": "Não há consenso."
+  },
+  {
+   "id": "g01-38",
+   "q": "Que autor publicou Geomancy in Theory and Practice em 1980?",
+   "o": [
+    "John Michael Greer",
+    "Stephen Skinner",
+    "Cornelius Agrippa",
+    "Christopher Cattan",
+    "John Heydon"
+   ],
+   "a": 1,
+   "e": "Skinner é referência do estudo moderno."
+  },
+  {
+   "id": "g01-39",
+   "q": "O que o termo khatt sugere sobre a técnica?",
+   "o": [
+    "A leitura das estrelas",
+    "A mistura de ervas",
+    "A contagem de moedas",
+    "O traçado de linhas ou marcas",
+    "A interpretação de sonhos"
+   ],
+   "a": 3,
+   "e": "Khatt é linha, traço, escrita."
+  },
+  {
+   "id": "g01-40",
+   "q": "O que o curso afirma sobre a capacidade da geomancia de prever o futuro?",
+   "o": [
+    "Está comprovada pelos manuscritos",
+    "Foi demonstrada por Skinner",
+    "Não há comprovação científica de previsão sobrenatural",
+    "É um fato histórico",
+    "Foi provada pela Golden Dawn"
+   ],
+   "a": 2,
+   "e": "A crença é tratada como crença."
+  }
+ ]
+}

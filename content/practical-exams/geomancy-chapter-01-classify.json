@@ -1,0 +1,281 @@
+{
+ "kind": "classify",
+ "title": "Prática: lenda, história, doutrina e prática",
+ "instructions": "Classifique cada afirmação em uma das cinco categorias usadas no curso.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Praticantes atuais fazem geomancia em papel, com caneta, em vez de areia.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Prática contemporânea."
+  },
+  {
+   "id": "p02",
+   "q": "Cada figura se associa a um planeta e a um signo, e a correspondência varia entre autores.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Doutrina da tradição, com variações."
+  },
+  {
+   "id": "p03",
+   "q": "Robert Turner publicou em 1655 uma tradução inglesa de um tratado atribuído a Agrippa.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "A publicação é documentada; a autoria é debatida."
+  },
+  {
+   "id": "p04",
+   "q": "Christopher Cattan publicou um tratado de geomancia em 1558.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Obra datada e documentada."
+  },
+  {
+   "id": "p05",
+   "q": "A geomancia prevê com certeza o futuro de quem consulta.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "Alegação sem comprovação."
+  },
+  {
+   "id": "p06",
+   "q": "Stephen Skinner publicou Geomancy in Theory and Practice em 1980.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Obra moderna datada."
+  },
+  {
+   "id": "p07",
+   "q": "Grupos de estudo atuais registram cada consulta em um diário.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Prática contemporânea."
+  },
+  {
+   "id": "p08",
+   "q": "Um mestre chamado Tumtum al-Hindi teria transmitido a arte, segundo a tradição.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Atribuição lendária."
+  },
+  {
+   "id": "p09",
+   "q": "O termo árabe raml significa areia e dá nome a uma forma de adivinhação.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Fato linguístico documentado."
+  },
+  {
+   "id": "p10",
+   "q": "Para a Golden Dawn, a geomancia fazia parte de um sistema de correspondências com a Cabala hermética.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Interpretação da ordem."
+  },
+  {
+   "id": "p11",
+   "q": "Quem domina o escudo geomântico consegue saber o que acontecerá.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "Alegação sem comprovação."
+  },
+  {
+   "id": "p12",
+   "q": "Hoje muitos praticantes geram as Mães com programas de computador.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Prática contemporânea."
+  },
+  {
+   "id": "p13",
+   "q": "Textos geomânticos árabes foram traduzidos para o latim na Europa medieval.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Há traduções e manuscritos latinos."
+  },
+  {
+   "id": "p14",
+   "q": "O profeta Idris teria sido o primeiro a ensinar a geomancia, segundo fontes medievais.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Atribuição lendária: sem evidência histórica."
+  },
+  {
+   "id": "p15",
+   "q": "A Golden Dawn, fundada em 1888, incluiu a geomancia em seu ensino.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Fato histórico da ordem."
+  },
+  {
+   "id": "p16",
+   "q": "Alguns grupos adaptam o método dos pontos para três moedas.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Adaptação contemporânea."
+  },
+  {
+   "id": "p17",
+   "q": "Muitos leitores veem a geomancia como linguagem simbólica de reflexão.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Interpretação contemporânea."
+  },
+  {
+   "id": "p18",
+   "q": "Segundo a tradição, a arte teria vindo por revelação a figuras como Idris.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Origem lendária."
+  },
+  {
+   "id": "p19",
+   "q": "Segundo a doutrina dos tratados, a figura obtida reflete o momento da pergunta.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Doutrina, e não resultado empírico."
+  },
+  {
+   "id": "p20",
+   "q": "As figuras sorteadas comprovam a vontade de espíritos ou planetas.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "Alegação sem comprovação."
+  },
+  {
+   "id": "p21",
+   "q": "A geomancia acerta mais do que o acaso, por ser uma ciência.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "Alegação sem comprovação."
+  }
+ ]
+}

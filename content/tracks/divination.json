@@ -24,10 +24,10 @@
   },
   {
    "id": "geomancy",
-   "title": "Geomancia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "title": "Geomancia — A Ciência das Figuras",
+   "description": "História, matemática, as 16 figuras, o escudo geomântico, as doze casas e a interpretação da geomancia divinatória, com provas teórica e prática.",
    "level": "Iniciante",
-   "status": "planned",
+   "status": "ready",
    "prerequisites": []
   },
   {

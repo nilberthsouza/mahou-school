@@ -48,7 +48,7 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - Próximo: Geomancia (spec na memória do projeto).
 - Critério: igual ao Tarot; disciplina só `ready` na trilha quando houver capítulo `ready`.
 
-## M8 — Geomancia — **Em andamento (fundação pronta; capítulos `planned`)**
+## M8 — Geomancia — **Em andamento (fundação + Cap. 1 prontos)**
 - Especificação completa em `docs/geomancia-spec.md`.
-- Tarefas: [x] motor `js/core/geomancy.js` (16 figuras, convenção de pontos e bits, invertida e oposta, combinação/XOR, escudo de 16 posições, verificação, geração por pontos) com testes, inclusive o Juiz sempre par nas 65 536 combinações de Mães; [x] esqueleto dos 13 capítulos em `content/courses/geomancy.json` (todos `planned`; a trilha segue `planned` até haver capítulo `ready`); [ ] Cap. 1–13; [ ] ferramentas (enciclopédia das 16 figuras, laboratório de figura, gerador de escudo, mapa das 12 casas, laboratório de XOR, diário geomântico).
-- Próximo: Cap. 1 (história e origens).
+- Tarefas: [x] motor `js/core/geomancy.js` (16 figuras, convenção de pontos e bits, invertida e oposta, combinação/XOR, escudo de 16 posições, verificação, geração por pontos) com testes, inclusive o Juiz sempre par nas 65 536 combinações de Mães; [x] esqueleto dos 13 capítulos em `content/courses/geomancy.json` (todos `planned`; a trilha segue `planned` até haver capítulo `ready`); [x] Cap. 1 (4 aulas, 40 questões, prática de classificação; disciplina `ready` na trilha); [ ] Cap. 2–13; [ ] ferramentas (enciclopédia das 16 figuras, laboratório de figura, gerador de escudo, mapa das 12 casas, laboratório de XOR, diário geomântico).
+- Próximo: Cap. 2 (fundamentos matemáticos e simbólicos).
