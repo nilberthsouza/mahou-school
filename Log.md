@@ -103,3 +103,13 @@
 - Geomancia: especificação completa guardada na memória do projeto (13 capítulos, escudo, 16 figuras, provas e ferramentas). Ordem decidida pelo usuário: I Ching primeiro.
 - README.md criado com prints do Tarot (dashboard, biblioteca, disciplina, ficha de carta) em `docs/img/`. O I Ching não tem interface, então não há print próprio: o README diz isso e aponta o cartão "Em breve" na biblioteca; os prints entram quando houver a primeira tela.
 - Próximo: Cap. 1 a 3 do I Ching (aulas, 40 questões, prática) e, em paralelo ao Cap. 4, a primeira tela (construtor de hexagramas e simulador de moedas), que também gera os prints.
+
+## 2026-12-24 (13) — I Ching Cap. 1: História e origens
+- TDD: `tests/iching-ch01.test.mjs` (8 testes) escrito antes do conteúdo; 95 testes passando.
+- Conteúdo: 4 aulas (Zhouyi e mundo Zhou; Fu Xi, Rei Wen, Duque de Zhou e Confúcio; camadas do texto; I Ching no Ocidente), banco de 40 questões (8 respostas por posição) e prática de classificação (18 afirmações em 5 categorias fixas, 10 por tentativa).
+- Rigor: atribuições tradicionais aparecem como "tradição/teria", nunca como fato; as Dez Asas são tratadas como camada posterior; datações com ressalva; sincronicidade de Jung rotulada como alegação sem comprovação. O teste proíbe "Confúcio escreveu as Dez Asas" e "Fu Xi criou".
+- Ajuste de teste: a checagem de palavras absolutas (`sempre/nunca/garante/comprova`) usava `\b`, que não reconhece letras acentuadas (casou "comprovação"); trocada por fronteira Unicode.
+- Disciplina marcada `ready` na trilha; `tools/build-tracks.mjs` passou a manter o I Ching `ready` ao regerar (antes só o Tarot).
+- Verificado no navegador: aulas com exercícios obrigatórios, prova teórica reprovada com 50% e aprovada com 100%, prática 100%, capítulo concluído, Cap. 2 bloqueado, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa as datas e grafias (Analectas 13.22, Lao Naixuan, Shao Yong, Music of Changes, pinyin sem tons) antes de divulgar.
+- Próximo: Cap. 2 (fundamentos filosóficos: yin e yang, Dao, Wuxing, Taiji).

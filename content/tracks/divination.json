@@ -16,10 +16,10 @@
   },
   {
    "id": "iching",
-   "title": "I Ching",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
+   "title": "I Ching — O Livro das Mutações",
+   "description": "História, filosofia, estrutura matemática, trigramas, 64 hexagramas, métodos de consulta e interpretação do clássico chinês das mutações.",
    "level": "Iniciante",
-   "status": "planned",
+   "status": "ready",
    "prerequisites": []
   },
   {

@@ -1,0 +1,242 @@
+{
+ "kind": "classify",
+ "title": "Prática: lenda, história, interpretação e prática",
+ "instructions": "Classifique cada afirmação em uma das cinco categorias usadas no curso.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Ossos e carapaças com inscrições da dinastia Shang foram encontrados em escavações.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Evidência arqueológica documentada."
+  },
+  {
+   "id": "p02",
+   "q": "Fu Xi teria criado os oito trigramas ao observar o céu e a terra.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Atribuição lendária: Fu Xi é figura mítica."
+  },
+  {
+   "id": "p03",
+   "q": "O manuscrito em seda de Mawangdui, de uma tumba selada em 168 a.C., contém o texto do Yi.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Manuscrito documentado, com variantes do texto."
+  },
+  {
+   "id": "p04",
+   "q": "Confúcio teria escrito as Dez Asas.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Atribuição da tradição que a pesquisa moderna não aceita."
+  },
+  {
+   "id": "p05",
+   "q": "Em 136 a.C., a corte Han instituiu eruditos oficiais para os Cinco Clássicos, entre eles o Yijing.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Fato histórico registrado nas fontes Han."
+  },
+  {
+   "id": "p06",
+   "q": "O Rei Wen teria composto os julgamentos dos hexagramas durante o cativeiro.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Atribuição da tradição, sem prova."
+  },
+  {
+   "id": "p07",
+   "q": "Leibniz reconheceu uma notação binária na disposição dos hexagramas atribuída a Fu Xi (1703).",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Documentado em seu texto de 1703."
+  },
+  {
+   "id": "p08",
+   "q": "O hexagrama obtido na consulta revela com certeza o futuro de quem pergunta.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "Alegação sem comprovação científica."
+  },
+  {
+   "id": "p09",
+   "q": "Aplicativos que sorteiam hexagramas servem de apoio à reflexão sobre decisões do dia.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Prática contemporânea, adaptação moderna."
+  },
+  {
+   "id": "p10",
+   "q": "A leitura junguiana vê o hexagrama como um espelho de conteúdos do inconsciente do consulente.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Interpretação psicológica."
+  },
+  {
+   "id": "p11",
+   "q": "Wang Bi, no século III, comentou o Yi com ênfase filosófica.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Fato histórico: Wang Bi foi um dos principais comentadores."
+  },
+  {
+   "id": "p12",
+   "q": "A leitura confucionista vê nos hexagramas orientações para a conduta do cavalheiro.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Interpretação filosófica da escola confucionista."
+  },
+  {
+   "id": "p13",
+   "q": "A leitura taoista vê nos hexagramas a naturalidade da mudança e a adaptação às circunstâncias.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 2,
+   "e": "Interpretação filosófica da escola taoista."
+  },
+  {
+   "id": "p14",
+   "q": "Richard Wilhelm publicou sua tradução alemã em 1924, e Cary F. Baynes a verteu para o inglês em 1950.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Fato bibliográfico."
+  },
+  {
+   "id": "p15",
+   "q": "Os 64 hexagramas teriam sido revelados a Fu Xi por um cavalo-dragão saído de um rio.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 1,
+   "e": "Lenda associada a Fu Xi."
+  },
+  {
+   "id": "p16",
+   "q": "O Xici descreve o procedimento de consulta com varetas de milefólio.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 0,
+   "e": "Texto conservado do comentário Xici."
+  },
+  {
+   "id": "p17",
+   "q": "Garantir decisões financeiras acertadas pela consulta diária é uma promessa sem base científica.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "É uma alegação sem comprovação; a leitura serve à reflexão."
+  },
+  {
+   "id": "p18",
+   "q": "Artistas usam operações de acaso inspiradas no I Ching para compor, como John Cage em Music of Changes.",
+   "o": [
+    "Fato histórico documentado",
+    "Atribuição lendária da tradição",
+    "Doutrina ou interpretação filosófica",
+    "Prática contemporânea",
+    "Alegação sem comprovação científica"
+   ],
+   "a": 3,
+   "e": "Uso contemporâneo do I Ching como gerador de acaso."
+  }
+ ]
+}

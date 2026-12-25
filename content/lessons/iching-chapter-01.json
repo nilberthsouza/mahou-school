@@ -1,0 +1,201 @@
+{
+  "lessons": {
+    "l1": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Situar o Zhouyi na China antiga, na dinastia Zhou.",
+          "Distinguir a adivinhação por ossos oraculares da consulta com varetas de milefólio.",
+          "Explicar o que é o Zhouyi e por que o nome I Ching (Yijing) vem depois dele."
+        ] },
+        { "type": "h", "text": "Um oráculo do mundo Zhou" },
+        { "type": "p", "text": "A dinastia Zhou governou a China por cerca de oito séculos (a data convencional da conquista dos Shang é c. 1046 a.C.; a dinastia termina em 256 a.C.). Seu período inicial, o dos Zhou Ocidentais, é o ambiente em que se formou o Zhouyi, o \"Livro das Mutações dos Zhou\". Nessa sociedade, decisões de Estado, guerra, caça e sacrifícios costumavam ser precedidas por consultas a poderes ancestrais e naturais." },
+        { "type": "h", "text": "Antes do I Ching: ossos oraculares e carapaças" },
+        { "type": "p", "text": "Na dinastia Shang (anterior aos Zhou), a adivinhação era feita com omoplatas de bois e carapaças de tartaruga. A superfície era preparada e aquecida até rachar; o adivinho lia as rachaduras e, muitas vezes, gravava no osso a pergunta e, às vezes, o resultado. Milhares desses ossos foram encontrados em escavações, e são uma das fontes mais antigas de escrita chinesa." },
+        { "type": "note", "kind": "fact", "text": "Os ossos e carapaças com inscrições são evidência arqueológica documentada da adivinhação Shang. As inscrições Shang não contêm o sistema de hexagramas: é outra técnica, que serve de contexto e de contraste. Grupos de seis números, que muitos estudiosos leem como precursores dos hexagramas, aparecem em objetos de época Zhou." },
+        { "type": "h", "text": "A consulta com milefólio" },
+        { "type": "p", "text": "O Zhouyi está ligado a uma técnica diferente: a manipulação de varetas de milefólio (Achillea), contadas e divididas segundo um procedimento numérico até produzir linhas inteiras ou partidas. O resultado era um conjunto de seis linhas, o hexagrama, ao qual correspondiam um nome, um julgamento e textos para cada linha. A descrição mais antiga conservada do procedimento está no comentário chamado Xici (um dos comentários que estudaremos no Capítulo 7)." },
+        { "type": "table", "head": ["Aspecto", "Ossos oraculares (Shang)", "Milefólio e Zhouyi (Zhou)"], "rows": [
+          ["Material", "Omoplatas de boi e carapaças de tartaruga", "Varetas de milefólio"],
+          ["Como se produz o sinal", "Aquecimento até rachar, lido nas fissuras", "Contagem e divisão das varetas, que produzem linhas"],
+          ["Registro", "Inscrições gravadas no osso", "Texto escrito: nome, julgamento e textos das linhas"],
+          ["Número de resultados", "Rachaduras de formato variável", "64 hexagramas, de estrutura fixa"]
+        ] },
+        { "type": "h", "text": "O que é o Zhouyi" },
+        { "type": "p", "text": "O Zhouyi é o núcleo do texto: 64 hexagramas, cada um com um nome, um julgamento e seis textos de linha. Seu estilo é o de uma coletânea de presságios e fórmulas de adivinhação (\"auspicioso\", \"sem culpa\", \"arrependimento\"), com imagens concretas como o dragão, a raposa que atravessa o rio e o viajante." },
+        { "type": "note", "kind": "fact", "text": "A datação do Zhouyi é discutida entre os estudiosos: costuma-se situar sua formação nos séculos X a IX a.C. (final dos Zhou Ocidentais), com camadas posteriores. Não há uma data única aceita por todos." },
+        { "type": "note", "kind": "interpretation", "text": "Chamar o I Ching de \"livro de sabedoria\" é uma leitura posterior, feita sobre o texto por comentadores e filósofos. O núcleo antigo é, antes de tudo, um manual de adivinhação." },
+        { "type": "flashcards", "id": "fc1", "cards": [
+          ["Zhouyi", "\"Mutações dos Zhou\": o núcleo antigo, com hexagramas, julgamentos e textos das linhas."],
+          ["Ossos oraculares", "Omoplatas e carapaças aquecidas e lidas pelas rachaduras, na dinastia Shang."],
+          ["Milefólio", "Planta cujas varetas eram usadas na consulta do Zhouyi."],
+          ["Zhou", "Dinastia chinesa (c. 1046–256 a.C.) em cujo ambiente se formou o texto."]
+        ] },
+        { "type": "exercise", "id": "e1", "ex": "mcq", "required": true, "q": "Qual técnica de adivinhação é associada à dinastia Shang e deixou milhares de inscrições?", "o": [
+          "Consulta com varetas de milefólio",
+          "Rachaduras em ossos e carapaças aquecidos",
+          "Lançamento de três moedas",
+          "Cartas de trunfo",
+          "Observação de hexagramas"
+        ], "a": 1, "e": "Os ossos oraculares são evidência da adivinhação Shang; o milefólio está ligado ao Zhouyi." },
+        { "type": "exercise", "id": "e2", "ex": "match", "required": true, "q": "Associe o termo à sua descrição:", "pairs": [
+          ["Zhouyi", "Mutações dos Zhou: núcleo antigo do texto"],
+          ["Ossos oraculares", "Adivinhação Shang por rachaduras"],
+          ["Milefólio", "Varetas usadas na consulta"],
+          ["Zhou", "Dinastia em que o Zhouyi se formou"]
+        ], "e": "São os quatro termos-base deste capítulo." },
+        { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Qual afirmação sobre o núcleo antigo do I Ching é a mais cuidadosa?", "o": [
+          "É uma obra filosófica escrita por um único sábio",
+          "É um manual de adivinhação com camadas posteriores de interpretação",
+          "É uma tradução de um livro indiano",
+          "Foi escrito no século XX",
+          "Não tem relação com a dinastia Zhou"
+        ], "a": 1, "e": "O núcleo é um manual de presságios; a leitura filosófica vem depois, nos comentários." }
+      ]
+    },
+    "l2": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Conhecer os quatro nomes tradicionalmente ligados ao I Ching: Fu Xi, Rei Wen, Duque de Zhou e Confúcio.",
+          "Separar atribuição lendária de evidência histórica.",
+          "Usar uma tabela comparativa para estudar tradições de autoria."
+        ] },
+        { "type": "p", "text": "A tradição chinesa associou o texto a figuras exemplares. Essa atribuição de autoria é parte da história cultural do livro, mas é preciso rotulá-la como tradição, e não como fato." },
+        { "type": "table", "head": ["Personagem", "Atribuição tradicional", "O que as evidências permitem dizer"], "rows": [
+          ["Fu Xi", "Soberano mítico que teria observado o céu e a terra e criado os oito trigramas", "Figura lendária, sem evidência arqueológica de uma pessoa histórica; a atribuição aparece em comentários tardios (Xici)"],
+          ["Rei Wen de Zhou", "Teria ordenado os 64 hexagramas e redigido os julgamentos, segundo a tradição, durante um cativeiro imposto pelos Shang", "Foi uma figura histórica ligada à fundação dos Zhou; que tenha escrito os julgamentos é tradição, sem prova"],
+          ["Duque de Zhou", "Teria escrito os textos das linhas; era filho do Rei Wen", "Figura histórica importante na consolidação da dinastia; a autoria dos textos das linhas é tradição"],
+          ["Confúcio (551–479 a.C.)", "Teria estudado o Yi na velhice e escrito os comentários conhecidos como Dez Asas", "Figura histórica; os estudiosos modernos não aceitam que tenha escrito as Dez Asas, compostas depois de sua época"]
+        ] },
+        { "type": "note", "kind": "fact", "text": "O Yi é citado nas Analectas, e uma de suas fórmulas aparece em uma passagem sobre constância (Analectas 13.22). Isso mostra que o texto circulava no mundo confuciano, mas não prova a autoria de Confúcio sobre os comentários." },
+        { "type": "note", "kind": "claim", "text": "A ideia de que o I Ching foi \"revelado\" por seres míticos ou de que contém conhecimento transmitido por sábios perfeitos é uma crença da tradição, e não um resultado histórico demonstrado." },
+        { "type": "note", "kind": "interpretation", "text": "A tradição das \"três épocas\" (Fu Xi, Wen e Confúcio) deu ao livro prestígio e uma narrativa de continuidade, o que também explica por que foi reconhecido como clássico." },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe o personagem à atribuição tradicional:", "pairs": [
+          ["Fu Xi", "Os oito trigramas"],
+          ["Rei Wen de Zhou", "Os julgamentos dos hexagramas"],
+          ["Duque de Zhou", "Os textos das linhas"],
+          ["Confúcio", "As Dez Asas"]
+        ], "e": "Essas são atribuições da tradição, não fatos comprovados." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "Como um historiador cuidadoso trata a afirmação de que Fu Xi teria criado os oito trigramas?", "o": [
+          "Como fato histórico documentado",
+          "Como atribuição lendária da tradição, sem evidência de uma pessoa histórica",
+          "Como erro de tradução",
+          "Como invenção do século XX",
+          "Como resultado de escavações Shang"
+        ], "a": 1, "e": "Fu Xi é figura lendária; a atribuição pertence à tradição." },
+        { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Por que os estudiosos modernos não aceitam que Confúcio tenha escrito as Dez Asas?", "o": [
+          "Porque Confúcio nunca existiu",
+          "Porque os comentários foram compostos depois da época dele, em camadas",
+          "Porque Confúcio estudava apenas música",
+          "Porque as Dez Asas são um livro ocidental",
+          "Porque Confúcio escreveu o Zhouyi inteiro"
+        ], "a": 1, "e": "As Dez Asas são do período dos Estados Combatentes ao início dos Han, com debate sobre a datação de cada parte." },
+        { "type": "exercise", "id": "e4", "ex": "order", "required": true, "q": "Ordene as figuras pelo período em que a tradição as situa (da mais antiga à mais recente):", "items": ["Fu Xi (lendário)", "Rei Wen de Zhou", "Duque de Zhou", "Confúcio"], "e": "Fu Xi é mítico e muito anterior; Wen e seu filho Dan, o Duque de Zhou, são do início dos Zhou; Confúcio viveu no século VI–V a.C." }
+      ]
+    },
+    "l3": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Identificar as camadas do texto: Zhouyi e Dez Asas.",
+          "Explicar como o livro passou de manual de adivinhação a clássico (Yijing).",
+          "Reconhecer as leituras confucionista e taoista e a evidência material dos manuscritos."
+        ] },
+        { "type": "h", "text": "Duas camadas principais" },
+        { "type": "table", "head": ["Camada", "Conteúdo", "Natureza"], "rows": [
+          ["Zhouyi", "64 hexagramas, nomes, julgamentos e textos das linhas", "Núcleo antigo, de adivinhação"],
+          ["Yizhuan, as Dez Asas (Shi Yi)", "Dez conjuntos de comentários: Tuanzhuan I e II, Xiangzhuan I e II, Xici I e II, Wenyan, Shuogua, Xugua e Zagua", "Comentários filosóficos posteriores, compostos entre os Estados Combatentes e o início dos Han"]
+        ] },
+        { "type": "p", "text": "O nome Yijing (\"Clássico das Mutações\") designa o conjunto: o texto antigo reunido aos comentários, já reconhecido como um dos Cinco Clássicos da tradição confuciana. Foi esse corpo que se tornou objeto de estudo filosófico e de comentários de várias escolas." },
+        { "type": "note", "kind": "fact", "text": "Em 136 a.C., o imperador Wu, da dinastia Han, instituiu eruditos oficiais para os Cinco Clássicos, e o Yijing estava entre eles. Foi essa decisão que consolidou o livro como clássico de Estado." },
+        { "type": "h", "text": "Evidência material" },
+        { "type": "p", "text": "Escavações em tumbas revelaram manuscritos antigos do texto: tiras de bambu do Museu de Xangai (c. 300 a.C., em escrita de Chu) e os manuscritos em seda de Mawangdui (tumba selada em 168 a.C.), que contêm o Yi e comentários. Eles mostram que o texto circulava antes dos Han, com variações em relação à versão transmitida." },
+        { "type": "note", "kind": "fact", "text": "Os manuscritos de Mawangdui e do Museu de Xangai documentam variantes do texto. Esse é um dos motivos pelos quais traduções diferentes do I Ching podem divergir." },
+        { "type": "h", "text": "Duas grandes leituras" },
+        { "type": "note", "kind": "doctrine", "text": "Na leitura confucionista, o Yi ensina a conduta do cavalheiro (junzi): agir segundo o momento, cultivar a virtude e assumir a responsabilidade social." },
+        { "type": "note", "kind": "doctrine", "text": "Na leitura taoista, o Yi mostra a naturalidade da mudança: adaptar-se ao fluxo das circunstâncias, sem forçar. Comentadores como Wang Bi (séc. III) leram o texto com categorias que dialogam com o taoismo." },
+        { "type": "note", "kind": "doctrine", "text": "Dois eixos de comentário atravessam a história do livro: o Xiangshu (imagens e números), que explica o texto pela estrutura dos hexagramas e por correspondências cosmológicas, forte na dinastia Han; e o Yili (significado e princípios), que lê o texto como filosofia e ética, como em Wang Bi e, mais tarde, em Cheng Yi (séc. XI). Voltaremos às duas escolas nos Capítulos 2 e 12." },
+        { "type": "note", "kind": "interpretation", "text": "As duas leituras coexistem porque os textos das linhas são curtos, simbólicos e abertos, o que permite aplicações éticas, cosmológicas e pessoais diferentes." },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe a camada textual ou o conceito à descrição:", "pairs": [
+          ["Zhouyi", "Núcleo antigo: hexagramas, julgamentos e linhas"],
+          ["Dez Asas", "Comentários filosóficos posteriores"],
+          ["Yijing", "O clássico: texto antigo mais comentários"],
+          ["Mawangdui", "Manuscritos em seda de uma tumba selada em 168 a.C."]
+        ], "e": "O Zhouyi é o núcleo; as Dez Asas, os comentários; o Yijing, o conjunto como clássico." },
+        { "type": "exercise", "id": "e2", "ex": "mcq", "required": true, "q": "O que o imperador Wu, dos Han, fez em 136 a.C. em relação ao Yijing?", "o": [
+          "Queimou o texto",
+          "Instituiu eruditos oficiais para os Cinco Clássicos, entre eles o Yijing",
+          "Traduziu o livro para o latim",
+          "Proibiu seu estudo",
+          "Escreveu as Dez Asas"
+        ], "a": 1, "e": "Foi um marco na consolidação do livro como clássico oficial." },
+        { "type": "exercise", "id": "e3", "ex": "order", "required": true, "q": "Ordene do mais antigo ao mais recente:", "items": [
+          "Adivinhação por ossos oraculares (Shang)",
+          "Formação do Zhouyi (Zhou Ocidentais)",
+          "Composição dos comentários (Dez Asas)",
+          "Eruditos oficiais para os Cinco Clássicos (136 a.C.)"
+        ], "e": "Shang, depois o Zhouyi, depois os comentários e, por fim, a consagração oficial na dinastia Han." },
+        { "type": "exercise", "id": "e4", "ex": "mcq", "required": true, "q": "O que os manuscritos de Mawangdui e do Museu de Xangai mostram?", "o": [
+          "Que o texto foi inventado no século XIX",
+          "Que o texto circulava antes dos Han, com variantes em relação à versão transmitida",
+          "Que não existiam comentários",
+          "Que Fu Xi existiu historicamente",
+          "Que o I Ching é um livro ocidental"
+        ], "a": 1, "e": "Os manuscritos documentam variantes e a circulação antiga do texto." }
+      ]
+    },
+    "l4": {
+      "blocks": [
+        { "type": "h", "text": "Objetivos de aprendizagem" },
+        { "type": "list", "items": [
+          "Reconstituir como o I Ching chegou ao Ocidente: jesuítas, Leibniz, Legge, Wilhelm e Baynes.",
+          "Explicar o papel de Jung e distinguir a ideia de sincronicidade de evidência científica.",
+          "Diferenciar tradição histórica de interpretação contemporânea."
+        ] },
+        { "type": "h", "text": "Primeiros contatos" },
+        { "type": "p", "text": "Missionários jesuítas na China, no final do século XVII e no XVIII, estudaram o texto e enviaram notícias à Europa. Joachim Bouvet escreveu a Leibniz em 1701 sobre a disposição dos hexagramas atribuída a Fu Xi, e Leibniz, que desenvolvia a aritmética binária, reconheceu nela uma notação binária (1703)." },
+        { "type": "note", "kind": "fact", "text": "O reconhecimento de Leibniz é documentado em sua correspondência e em seu texto de 1703 sobre a aritmética binária. A disposição de Fu Xi, na forma conhecida, vem de Shao Yong (séc. XI), e não de uma antiguidade mítica." },
+        { "type": "h", "text": "Traduções" },
+        { "type": "table", "head": ["Tradutor", "Obra", "Observações"], "rows": [
+          ["James Legge", "The Yi King (1882), em Sacred Books of the East", "Primeira grande tradução inglesa, de abordagem acadêmica e filológica"],
+          ["Richard Wilhelm", "Das Buch der Wandlungen (alemão, 1924)", "Feita com um mestre chinês, Lao Naixuan, inclui comentários na tradição chinesa"],
+          ["Cary F. Baynes", "The I Ching or Book of Changes (inglês, 1950)", "Tradução da versão alemã de Wilhelm, com prefácio de Jung; difundiu a obra no mundo de língua inglesa"]
+        ] },
+        { "type": "h", "text": "Jung e a popularização" },
+        { "type": "p", "text": "O psiquiatra Carl Gustav Jung escreveu em 1949 o prefácio da edição de Baynes e usou o I Ching como exemplo do que chamou de sincronicidade, a ideia de coincidências significativas sem relação causal. A obra se difundiu muito a partir da década de 1960, na contracultura, nas artes e em práticas pessoais de reflexão." },
+        { "type": "note", "kind": "interpretation", "text": "Na leitura junguiana, o hexagrama funciona como um espelho de conteúdos inconscientes do consulente, e o valor da consulta está na reflexão que provoca." },
+        { "type": "note", "kind": "claim", "text": "A sincronicidade não é um mecanismo demonstrado pela ciência. Que um hexagrama \"acerte\" o futuro ou revele algo oculto é uma alegação sem comprovação; coincidências lembradas depois não constituem prova." },
+        { "type": "note", "kind": "practice", "text": "Hoje o I Ching é usado como instrumento de reflexão, em aplicativos de sorteio de hexagramas, em estudos acadêmicos e em criação artística. O compositor John Cage, por exemplo, usou operações de acaso inspiradas no I Ching em obras como Music of Changes (1951)." },
+        { "type": "note", "kind": "fact", "text": "Os termos tradicionais, os nomes dos hexagramas e muitos conceitos variam conforme o tradutor. Ao comparar edições, confira sempre quem traduziu e a partir de qual texto." },
+        { "type": "h", "text": "Para aprofundar" },
+        { "type": "list", "items": [
+          "Richard Wilhelm, I Ching: O Livro das Mutações.",
+          "James Legge, The I Ching.",
+          "Geoffrey Redmond e Tze-Ki Hon, Teaching the I Ching.",
+          "Joseph A. Adler, The Yijing: A Guide.",
+          "Richard J. Smith, Fathoming the Cosmos and Ordering the World."
+        ] },
+        { "type": "exercise", "id": "e1", "ex": "match", "required": true, "q": "Associe o nome à contribuição:", "pairs": [
+          ["James Legge", "The Yi King (1882)"],
+          ["Richard Wilhelm", "Tradução alemã de 1924"],
+          ["Cary F. Baynes", "Versão inglesa de 1950 com prefácio de Jung"],
+          ["Leibniz", "Reconheceu notação binária nos hexagramas"]
+        ], "e": "Cada nome marca uma etapa da recepção ocidental." },
+        { "type": "exercise", "id": "e2", "ex": "order", "required": true, "q": "Ordene a recepção ocidental do mais antigo ao mais recente:", "items": [
+          "Carta de Bouvet a Leibniz sobre os hexagramas (1701)",
+          "The Yi King, de Legge (1882)",
+          "Tradução alemã de Wilhelm (1924)",
+          "Edição inglesa de Baynes, com prefácio de Jung (1950)"
+        ], "e": "1701, 1882, 1924 e 1950." },
+        { "type": "exercise", "id": "e3", "ex": "mcq", "required": true, "q": "Como tratar a sincronicidade em uma leitura responsável do I Ching?", "o": [
+          "Como mecanismo comprovado que prova a previsão do futuro",
+          "Como conceito de Jung para pensar coincidências significativas, sem comprovação científica de poder preditivo",
+          "Como regra de matemática dos hexagramas",
+          "Como método de lançamento com moedas",
+          "Como doutrina confucionista"
+        ], "a": 1, "e": "A sincronicidade é uma ideia interpretativa; não é evidência de previsão." }
+      ]
+    }
+  }
+}

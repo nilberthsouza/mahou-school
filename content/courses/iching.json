@@ -7,9 +7,33 @@
     {
       "id": "ch01",
       "title": "História e origens do I Ching",
-      "status": "planned",
+      "status": "ready",
       "summary": "Zhou, ossos oraculares e milefólio, personagens lendários e evidências, Dez Asas, traduções ocidentais.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O Zhouyi e o mundo Zhou: ossos oraculares e milefólio",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Fu Xi, Rei Wen, Duque de Zhou e Confúcio: lenda e evidência",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Camadas do texto: do Zhouyi ao Yijing",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "O I Ching no Ocidente: Legge, Wilhelm, Baynes e Jung",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-01.json",
+      "questionsFile": "content/questions/iching-chapter-01.json",
+      "practicalFile": "content/practical-exams/iching-chapter-01-classify.json"
     },
     {
       "id": "ch02",

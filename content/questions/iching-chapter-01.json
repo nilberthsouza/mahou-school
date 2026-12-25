@@ -1,0 +1,526 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "i01-01",
+   "q": "Em qual dinastia se formou o Zhouyi?",
+   "o": [
+    "Shang",
+    "Han",
+    "Zhou",
+    "Qin",
+    "Tang"
+   ],
+   "a": 2,
+   "e": "O Zhouyi se formou no ambiente dos Zhou Ocidentais; Shang é a dinastia anterior."
+  },
+  {
+   "id": "i01-02",
+   "q": "Qual técnica de adivinhação deixou milhares de inscrições em omoplatas e carapaças?",
+   "o": [
+    "Rachaduras em ossos e carapaças aquecidos (Shang)",
+    "Varetas de milefólio",
+    "Cartas de trunfo",
+    "Moedas de bronze lançadas",
+    "Observação de hexagramas"
+   ],
+   "a": 0,
+   "e": "Os ossos oraculares Shang eram lidos pelas rachaduras e depois gravados."
+  },
+  {
+   "id": "i01-03",
+   "q": "O que o Zhouyi contém em seu núcleo?",
+   "o": [
+    "Dez comentários filosóficos",
+    "Somente os oito trigramas",
+    "Um tratado de astronomia",
+    "A tradução de Wilhelm",
+    "64 hexagramas com nomes, julgamentos e textos de linha"
+   ],
+   "a": 4,
+   "e": "As Dez Asas são uma camada posterior de comentários."
+  },
+  {
+   "id": "i01-04",
+   "q": "Com que planta eram feitas as varetas da consulta ligada ao Zhouyi?",
+   "o": [
+    "Bambu-gigante",
+    "Milefólio (Achillea)",
+    "Salgueiro",
+    "Papoula",
+    "Gengibre"
+   ],
+   "a": 1,
+   "e": "A consulta clássica usa varetas de milefólio."
+  },
+  {
+   "id": "i01-05",
+   "q": "Qual afirmação é a mais cuidadosa sobre a datação do Zhouyi?",
+   "o": [
+    "Foi escrito em 1949 por Jung",
+    "Tem data exata consensual no século XX a.C.",
+    "Foi escrito por Confúcio no século V a.C.",
+    "Costuma-se situá-lo nos séculos X a IX a.C., com debate e camadas posteriores",
+    "Foi composto no século XIX"
+   ],
+   "a": 3,
+   "e": "A datação é discutida entre os estudiosos e não há uma data única."
+  },
+  {
+   "id": "i01-06",
+   "q": "Qual é a diferença central entre os ossos oraculares e a consulta com milefólio?",
+   "o": [
+    "Os ossos eram lidos nas rachaduras após aquecimento; o milefólio produz linhas por contagem de varetas",
+    "Os ossos usam números; o milefólio usa rachaduras",
+    "Ambos usam rachaduras",
+    "Ambos usam moedas",
+    "Os ossos pertencem à dinastia Han"
+   ],
+   "a": 0,
+   "e": "São técnicas diferentes: rachaduras de um lado, contagem e linhas do outro."
+  },
+  {
+   "id": "i01-07",
+   "q": "Por que chamar o I Ching de livro de sabedoria é uma leitura posterior?",
+   "o": [
+    "O livro foi escrito no século XX",
+    "Não existem comentários",
+    "O núcleo antigo é um manual de adivinhação, e a leitura filosófica vem nos comentários",
+    "É um texto ocidental",
+    "Foi proibido pelos Zhou"
+   ],
+   "a": 2,
+   "e": "A dimensão filosófica é desenvolvida pelos comentadores depois do núcleo."
+  },
+  {
+   "id": "i01-08",
+   "q": "O que significa Zhouyi?",
+   "o": [
+    "Clássico dos Cinco Livros",
+    "Dez Asas",
+    "Rios e Montanhas",
+    "Livro dos Mortos",
+    "Mutações dos Zhou"
+   ],
+   "a": 4,
+   "e": "Zhou é a dinastia; yi quer dizer mutações."
+  },
+  {
+   "id": "i01-09",
+   "q": "O que se pode dizer das inscrições em ossos oraculares Shang em relação ao I Ching?",
+   "o": [
+    "Contêm o texto completo do Zhouyi",
+    "São outra técnica de adivinhação e não contêm o sistema de hexagramas",
+    "Foram escritas por Confúcio",
+    "Provam que Fu Xi existiu",
+    "São da dinastia Han"
+   ],
+   "a": 1,
+   "e": "Servem de contexto histórico; o sistema de hexagramas é outra tradição."
+  },
+  {
+   "id": "i01-10",
+   "q": "Qual é a melhor definição de Yijing?",
+   "o": [
+    "Somente o julgamento do hexagrama 1",
+    "Uma técnica de moedas",
+    "Um calendário",
+    "Clássico das Mutações: o texto antigo reunido aos comentários",
+    "Um sinônimo de Fu Xi"
+   ],
+   "a": 3,
+   "e": "O Yijing é o conjunto, reconhecido como clássico."
+  },
+  {
+   "id": "i01-11",
+   "q": "Qual atribuição tradicional é feita a Fu Xi?",
+   "o": [
+    "As Dez Asas",
+    "Os textos das linhas",
+    "A tradução de 1924",
+    "A conquista dos Shang",
+    "Os oito trigramas"
+   ],
+   "a": 4,
+   "e": "A tradição atribui a Fu Xi a criação dos trigramas; é uma atribuição lendária."
+  },
+  {
+   "id": "i01-12",
+   "q": "A quem a tradição atribui os julgamentos dos hexagramas?",
+   "o": [
+    "Fu Xi",
+    "Confúcio",
+    "Rei Wen de Zhou",
+    "Leibniz",
+    "Cary Baynes"
+   ],
+   "a": 2,
+   "e": "Segundo a tradição, Wen redigiu os julgamentos; não há prova."
+  },
+  {
+   "id": "i01-13",
+   "q": "Segundo a versão mais difundida da tradição, quem escreveu os textos das linhas?",
+   "o": [
+    "Duque de Zhou",
+    "Rei Wen de Zhou",
+    "Wilhelm",
+    "Fu Xi",
+    "Jung"
+   ],
+   "a": 0,
+   "e": "A versão mais comum atribui as linhas ao Duque de Zhou, filho de Wen."
+  },
+  {
+   "id": "i01-14",
+   "q": "Quem é o Duque de Zhou na tradição?",
+   "o": [
+    "Um jesuíta do século XVII",
+    "Pai de Confúcio",
+    "Primeiro imperador Han",
+    "Filho do Rei Wen e figura importante na consolidação dos Zhou",
+    "O tradutor de 1882"
+   ],
+   "a": 3,
+   "e": "É uma figura histórica; a autoria dos textos das linhas é tradição."
+  },
+  {
+   "id": "i01-15",
+   "q": "Qual atribuição tradicional é feita a Confúcio em relação ao I Ching?",
+   "o": [
+    "Os oito trigramas",
+    "As Dez Asas",
+    "Os julgamentos",
+    "As moedas",
+    "A matemática binária"
+   ],
+   "a": 1,
+   "e": "A tradição o associava às Dez Asas, o que a pesquisa moderna não aceita."
+  },
+  {
+   "id": "i01-16",
+   "q": "Como tratar a afirmação de que o Rei Wen escreveu os julgamentos no cativeiro?",
+   "o": [
+    "Como fato documentado por inscrições",
+    "Como invenção ocidental",
+    "Como tradição sem prova, e não como fato",
+    "Como erro de Leibniz",
+    "Como dado arqueológico dos Han"
+   ],
+   "a": 2,
+   "e": "É atribuição da tradição, sem documentação que a confirme."
+  },
+  {
+   "id": "i01-17",
+   "q": "Por que os estudiosos modernos duvidam que Confúcio tenha escrito as Dez Asas?",
+   "o": [
+    "Confúcio era analfabeto",
+    "As Dez Asas são do século XX",
+    "Confúcio nunca estudou textos antigos",
+    "Elas foram escritas por Leibniz",
+    "Os comentários foram compostos depois da época dele, em camadas"
+   ],
+   "a": 4,
+   "e": "A composição vai do período dos Estados Combatentes ao início dos Han."
+  },
+  {
+   "id": "i01-18",
+   "q": "O que as Analectas mostram sobre o Yi?",
+   "o": [
+    "Que o texto circulava no mundo confuciano, sem provar que Confúcio escreveu os comentários",
+    "Que Confúcio escreveu as Dez Asas",
+    "Que Fu Xi existiu",
+    "Que o texto surgiu na dinastia Han",
+    "Que o Yi era proibido"
+   ],
+   "a": 0,
+   "e": "A citação mostra circulação do texto, não autoria."
+  },
+  {
+   "id": "i01-19",
+   "q": "Qual figura é considerada lendária, sem evidência de uma pessoa histórica?",
+   "o": [
+    "Rei Wen",
+    "Duque de Zhou",
+    "Confúcio",
+    "Fu Xi",
+    "Legge"
+   ],
+   "a": 3,
+   "e": "Os outros três são figuras históricas ou tradutores reais."
+  },
+  {
+   "id": "i01-20",
+   "q": "Qual sequência está em ordem do mais antigo ao mais recente?",
+   "o": [
+    "Confúcio, Fu Xi, Rei Wen, Duque de Zhou",
+    "Fu Xi (lendário), Rei Wen, Duque de Zhou, Confúcio",
+    "Duque de Zhou, Fu Xi, Confúcio, Rei Wen",
+    "Rei Wen, Confúcio, Fu Xi, Duque de Zhou",
+    "Fu Xi, Confúcio, Rei Wen, Duque de Zhou"
+   ],
+   "a": 1,
+   "e": "Fu Xi é mítico; Wen e Dan são do início dos Zhou; Confúcio vive no século VI–V a.C."
+  },
+  {
+   "id": "i01-21",
+   "q": "Quais são as duas camadas principais do texto?",
+   "o": [
+    "Os Cinco Clássicos e o Zhouyi",
+    "O Zhouyi (núcleo) e as Dez Asas (comentários)",
+    "O Xiangshu e o Yili",
+    "As Analectas e o Zuozhuan",
+    "Os trigramas e as moedas"
+   ],
+   "a": 1,
+   "e": "Zhouyi e Dez Asas formam o Yijing."
+  },
+  {
+   "id": "i01-22",
+   "q": "Qual destes é um dos comentários que formam as Dez Asas?",
+   "o": [
+    "Zhouyi",
+    "Shiji",
+    "Mawangdui",
+    "Xici (Grande Comentário)",
+    "Yijing"
+   ],
+   "a": 3,
+   "e": "O Xici é um dos dez segmentos das Dez Asas."
+  },
+  {
+   "id": "i01-23",
+   "q": "O que fez o imperador Wu, dos Han, em 136 a.C.?",
+   "o": [
+    "Proibiu o Yijing",
+    "Traduziu o Yijing para o latim",
+    "Instituiu eruditos oficiais para os Cinco Clássicos, incluindo o Yijing",
+    "Escreveu as Dez Asas",
+    "Fundou a dinastia Zhou"
+   ],
+   "a": 2,
+   "e": "Foi um marco na consagração do Yijing como clássico de Estado."
+  },
+  {
+   "id": "i01-24",
+   "q": "O que são os manuscritos de Mawangdui?",
+   "o": [
+    "Uma tradução de Legge",
+    "Os ossos oraculares Shang",
+    "Cartas de Bouvet a Leibniz",
+    "Um tratado jesuíta",
+    "Manuscritos em seda de uma tumba selada em 168 a.C., com o Yi e comentários"
+   ],
+   "a": 4,
+   "e": "Mostram que o texto circulava antes da versão transmitida."
+  },
+  {
+   "id": "i01-25",
+   "q": "Por que as traduções do I Ching podem divergir entre si?",
+   "o": [
+    "Há variantes do texto, escolas de interpretação e escolhas de tradução",
+    "O texto foi escrito em seis idiomas",
+    "O original foi perdido por completo",
+    "Todo tradutor inventa o texto",
+    "Os hexagramas mudam de número"
+   ],
+   "a": 0,
+   "e": "A divergência vem de manuscritos, escolas e decisões de quem traduz."
+  },
+  {
+   "id": "i01-26",
+   "q": "Qual leitura vê no Yi orientação para a conduta do cavalheiro (junzi)?",
+   "o": [
+    "Taoista",
+    "Junguiana",
+    "Binária",
+    "Confucionista",
+    "Jesuíta"
+   ],
+   "a": 3,
+   "e": "A leitura confucionista enfatiza a conduta e a responsabilidade."
+  },
+  {
+   "id": "i01-27",
+   "q": "Qual leitura destaca a naturalidade da mudança e o fluir com as circunstâncias?",
+   "o": [
+    "Confucionista",
+    "Taoista",
+    "Jesuíta",
+    "Junguiana",
+    "Estatística"
+   ],
+   "a": 1,
+   "e": "A leitura taoista valoriza a adaptação e a não imposição."
+  },
+  {
+   "id": "i01-28",
+   "q": "Quem foi Wang Bi (século III)?",
+   "o": [
+    "Jesuíta que escreveu a Leibniz",
+    "Primeiro tradutor para o alemão",
+    "Comentador que leu o Yi com ênfase filosófica, em diálogo com categorias taoistas",
+    "Imperador dos Han",
+    "Autor das Dez Asas"
+   ],
+   "a": 2,
+   "e": "Wang Bi é associado à leitura do significado (Yili)."
+  },
+  {
+   "id": "i01-29",
+   "q": "Qual escola enfatiza o significado, os princípios e a ética do texto?",
+   "o": [
+    "Yili",
+    "Xiangshu",
+    "Xici",
+    "Zagua",
+    "Mawangdui"
+   ],
+   "a": 0,
+   "e": "Yili é a escola do significado e dos princípios."
+  },
+  {
+   "id": "i01-30",
+   "q": "Qual escola enfatiza imagens, números e estruturas cosmológicas?",
+   "o": [
+    "Yili",
+    "Xici",
+    "Shuogua",
+    "Zhouyi",
+    "Xiangshu"
+   ],
+   "a": 4,
+   "e": "Xiangshu significa imagens e números."
+  },
+  {
+   "id": "i01-31",
+   "q": "Quem reconheceu notação binária na disposição dos hexagramas, em 1703?",
+   "o": [
+    "Leibniz",
+    "Legge",
+    "Wilhelm",
+    "Jung",
+    "Confúcio"
+   ],
+   "a": 0,
+   "e": "Leibniz relacionou os hexagramas à sua aritmética binária."
+  },
+  {
+   "id": "i01-32",
+   "q": "Quem informou Leibniz, em 1701, sobre a disposição dos hexagramas?",
+   "o": [
+    "Richard Wilhelm",
+    "Cary Baynes",
+    "John Cage",
+    "Shao Yong",
+    "Joachim Bouvet"
+   ],
+   "a": 4,
+   "e": "Bouvet era jesuíta na China."
+  },
+  {
+   "id": "i01-33",
+   "q": "Qual obra de Legge apresentou uma grande tradução inglesa do I Ching?",
+   "o": [
+    "The I Ching or Book of Changes (1950)",
+    "Das Buch der Wandlungen (1924)",
+    "Synchronicity (1952)",
+    "The Yi King (1882)",
+    "Music of Changes (1951)"
+   ],
+   "a": 3,
+   "e": "A obra saiu em Sacred Books of the East."
+  },
+  {
+   "id": "i01-34",
+   "q": "Quem verteu a tradução alemã de Wilhelm para o inglês, em 1950?",
+   "o": [
+    "James Legge",
+    "Cary F. Baynes",
+    "Carl Jung",
+    "Leibniz",
+    "Joseph Adler"
+   ],
+   "a": 1,
+   "e": "Baynes traduziu da versão alemã de Wilhelm."
+  },
+  {
+   "id": "i01-35",
+   "q": "Com que mestre chinês Richard Wilhelm trabalhou em sua tradução?",
+   "o": [
+    "Wang Bi",
+    "Shao Yong",
+    "Lao Naixuan",
+    "Fu Xi",
+    "Bouvet"
+   ],
+   "a": 2,
+   "e": "Lao Naixuan foi seu mestre e interlocutor."
+  },
+  {
+   "id": "i01-36",
+   "q": "Qual foi o papel de Jung na edição de Baynes?",
+   "o": [
+    "Traduziu o texto do chinês",
+    "Escreveu as Dez Asas",
+    "Descobriu Mawangdui",
+    "Inventou o método das moedas",
+    "Escreveu o prefácio (1949) e discutiu a sincronicidade"
+   ],
+   "a": 4,
+   "e": "Jung prefaciou a edição e usou o livro como exemplo de sincronicidade."
+  },
+  {
+   "id": "i01-37",
+   "q": "Como tratar a sincronicidade de Jung?",
+   "o": [
+    "Como conceito interpretativo, sem comprovação científica de poder preditivo",
+    "Como lei física demonstrada",
+    "Como regra do método de varetas",
+    "Como prova da autoria de Fu Xi",
+    "Como doutrina oficial dos Han"
+   ],
+   "a": 0,
+   "e": "Sincronicidade é uma ideia de interpretação; não é evidência de previsão."
+  },
+  {
+   "id": "i01-38",
+   "q": "Na leitura junguiana, o que o hexagrama pode representar?",
+   "o": [
+    "Uma previsão exata do futuro",
+    "Um espelho de conteúdos do inconsciente do consulente",
+    "Uma ordem de Fu Xi",
+    "Uma sentença jurídica",
+    "Uma notação matemática secreta"
+   ],
+   "a": 1,
+   "e": "É uma leitura psicológica, centrada na reflexão."
+  },
+  {
+   "id": "i01-39",
+   "q": "Qual é um exemplo de uso contemporâneo do I Ching fora da adivinhação tradicional?",
+   "o": [
+    "Eruditos dos Han do século II a.C.",
+    "Ossos oraculares Shang",
+    "Os manuscritos de Mawangdui",
+    "Operações de acaso na música de John Cage",
+    "Os comentários das Dez Asas"
+   ],
+   "a": 3,
+   "e": "Cage usou operações de acaso inspiradas no I Ching em Music of Changes (1951)."
+  },
+  {
+   "id": "i01-40",
+   "q": "Ao comparar edições do I Ching, o que convém verificar?",
+   "o": [
+    "Apenas o tamanho do livro",
+    "Se o livro cita Fu Xi",
+    "Quem traduziu e a partir de qual texto",
+    "Se todas dizem o mesmo",
+    "Apenas a data de impressão"
+   ],
+   "a": 2,
+   "e": "Nomes e termos variam conforme o tradutor e o texto-base."
+  }
+ ]
+}
