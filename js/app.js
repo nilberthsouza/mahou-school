@@ -7,6 +7,7 @@ import { makeRng } from './core/rng.js';
 import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.js';
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
+import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 
 // ---------- dados e estado ----------
 let storageOk = true;
@@ -49,7 +50,13 @@ function courseCardState(meta) {
 // ---------- shell ----------
 const $ = id => document.getElementById(id);
 const main = $('main');
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+// Trigramas do I Ching (indexados por id) para blocos trigramsheet e páginas de trigrama.
+async function trigramData() {
+  const d = await getJSON('content/data/iching-trigrams.json');
+  return { list: d.trigrams.slice().sort((x, y) => x.order - y.order), trigrams: Object.fromEntries(d.trigrams.map(x => [x.id, x])) };
+}
+
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -185,7 +192,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = blocks.some(b => b.type === 'cardsheet') ? await cardData() : {};
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];
@@ -234,6 +241,30 @@ async function viewCard(id) {
   show(`${renderCardSheet(sheets[id], card, { cards, sheets })}
    <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/card/${prev.id}">← ${esc(prev.name)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/card/${next.id}">${esc(next.name)} →</a>` : ''}</div></div>`);
   bindBlocks(main.querySelector('.sheet'), [], () => {});
+}
+
+// ---------- trigramas do I Ching (consulta) ----------
+async function viewTrigrams() {
+  const { list } = await trigramData();
+  crumbs([['Trigramas do I Ching']]);
+  show(`<h1>Trigramas do I Ching</h1><p class="lead">Os oito trigramas (bagua): ${list.length} de 8 disponíveis. Cada um tem uma página com linhas, atribuições do Shuogua e interpretação.</p>
+   <label for="tq" class="meta">Buscar por nome, pinyin, caractere ou número (ex.: Trovão, Kan, 乾, 3)</label><br><input id="tq" type="search" autocomplete="off" style="margin:.4rem 0 1rem;max-width:22rem;width:100%">
+   <div class="tcards" id="tgrid"></div><p class="meta" id="tnone" hidden>Nenhum trigrama encontrado.</p>`);
+  const paint = () => {
+    const f = filterTrigrams(list, $('tq').value);
+    $('tgrid').innerHTML = f.map(t => `<a class="tcard" href="#/trigram/${esc(t.id)}" style="text-decoration:none;color:inherit"><span class="n">${esc(t.symbol)}</span><span class="nm">${esc(t.pt)}</span><small>${esc(t.hanzi)} · ${esc(t.pinyin)}</small></a>`).join('');
+    $('tnone').hidden = f.length > 0;
+  };
+  $('tq').oninput = paint; paint();
+}
+async function viewTrigram(id) {
+  const { list, trigrams } = await trigramData();
+  const t = trigrams[id];
+  if (!t) { crumbs([['Trigramas do I Ching', '#/trigrams'], ['Trigrama']]); return show(`<h1>Ficha indisponível</h1><div class="empty">Este trigrama não existe.<br><br><a class="btn" href="#/trigrams">Ver trigramas</a></div>`); }
+  crumbs([['Trigramas do I Ching', '#/trigrams'], [t.pt]]);
+  const i = list.findIndex(x => x.id === id); const prev = list[i - 1]; const next = list[i + 1];
+  show(`${renderTrigramSheet(t, { trigrams })}
+   <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/trigram/${prev.id}">← ${esc(prev.pt)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/trigram/${next.id}">${esc(next.pt)} →</a>` : ''}</div></div>`);
 }
 
 // ---------- avaliações ----------
@@ -418,7 +449,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

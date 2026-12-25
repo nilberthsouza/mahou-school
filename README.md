@@ -10,7 +10,7 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 | Disciplina | Situação |
 |---|---|
 | **Tarot — Fundamentos e Prática Interpretativa** | Capítulos 1 a 4 completos (aulas, 40 questões e prática em cada um) + 78 cartas + fichas dos 22 Arcanos Maiores. Capítulos 5 a 12 em desenvolvimento. |
-| **I Ching — O Livro das Mutações** | Em construção: motor de trigramas, hexagramas, moedas e varetas testado; esqueleto dos 14 capítulos e catálogo dos 64 nomes. Sem interface ainda. |
+| **I Ching — O Livro das Mutações** | Em construção: Cap. 1–4 de 14 disponíveis (história, filosofia, matemática e os oito trigramas, com uma página para cada); motor de trigramas, hexagramas, moedas e varetas testado. Demais capítulos em planejamento. |
 | Geomancia e demais disciplinas | Planejadas (aparecem como "Em breve"). |
 
 ## Capturas de tela
@@ -27,7 +27,7 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 
 ### I Ching
 
-O I Ching ainda não tem telas próprias: hoje existe apenas o motor (`js/core/iching.js`) e a estrutura do curso. Na biblioteca ele aparece como "Em breve" (cartão "I Ching" na imagem da Biblioteca, acima). Os prints do I Ching entram aqui quando a primeira tela (construtor de hexagramas e simulador de moedas) for publicada.
+O I Ching já tem as páginas dos oito trigramas (menu "Trigramas do I Ching", rota `#/trigrams`), com linhas desenhadas, atribuições do Shuogua e leitura. As telas do construtor de hexagramas e do simulador de moedas ainda não existem; os prints do I Ching entram aqui quando forem publicadas.
 
 ## Como rodar
 

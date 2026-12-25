@@ -39,9 +39,9 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - Tarefas: acessibilidade, performance, testes manuais, publicação no GitHub Pages (Settings → Pages → branch main, raiz).
 - Critério: todos os AT aprovados.
 
-## M7 — I Ching — **Em andamento (Cap. 1–3 prontos)**
+## M7 — I Ching — **Em andamento (Cap. 1–4 prontos)**
 - Objetivo: disciplina I Ching — O Livro das Mutações (14 capítulos, 64 hexagramas, provas teórica e prática).
-- Tarefas: [x] motor `js/core/iching.js` (trigramas, King Wen, moedas, varetas, linhas mutáveis, nuclear/reverso/complementar) com testes; [x] esqueleto dos 14 capítulos (`planned`) e catálogo dos 64 nomes; [x] Cap. 1 (história e origens: 4 aulas, 40 questões, prática de classificação; `ready`); [x] Cap. 2 (fundamentos filosóficos: 4 aulas, 40 questões, prática de conceitos; `ready`); [x] Cap. 3 (matemática e estrutura: 4 aulas, 40 questões, prática de trigramas conferida com o motor; `ready`); [ ] Cap. 4 (8 trigramas, uma página cada); [ ] Cap. 5 (64 páginas de hexagrama, em lotes); [ ] Cap. 6–14; [ ] ferramentas (enciclopédia, construtor, simulador de moedas e de varetas, comparador, diário); [ ] provas.
+- Tarefas: [x] motor `js/core/iching.js` (trigramas, King Wen, moedas, varetas, linhas mutáveis, nuclear/reverso/complementar) com testes; [x] esqueleto dos 14 capítulos (`planned`) e catálogo dos 64 nomes; [x] Cap. 1 (história e origens: 4 aulas, 40 questões, prática de classificação; `ready`); [x] Cap. 2 (fundamentos filosóficos: 4 aulas, 40 questões, prática de conceitos; `ready`); [x] Cap. 3 (matemática e estrutura: 4 aulas, 40 questões, prática de trigramas conferida com o motor; `ready`); [x] Cap. 4 (8 trigramas, uma página cada: `content/data/iching-trigrams.json`, `js/ui/trigramsheet.js`, rotas `#/trigrams` e `#/trigram/:id`, bloco `trigramsheet`; 4 aulas, 40 questões, prática; `ready`); [ ] Cap. 5 (64 páginas de hexagrama, em lotes); [ ] Cap. 6–14; [ ] ferramentas (enciclopédia, construtor, simulador de moedas e de varetas, comparador, diário); [ ] provas.
 - Critério: igual ao Tarot; disciplina só `ready` na trilha quando houver capítulo `ready`.
 
 ## M8 — Geomancia — **Planejada** (especificação guardada na memória; começa após o I Ching)

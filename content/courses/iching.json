@@ -100,9 +100,33 @@
     {
       "id": "ch04",
       "title": "Os oito trigramas (Bagua)",
-      "status": "planned",
+      "status": "ready",
       "summary": "Qian, Kun, Zhen, Xun, Kan, Li, Gen e Dui, com correspondências no Céu Anterior e no Céu Posterior.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O bagua e o Shuogua: Qian e Kun",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Zhen e Xun: os primogênitos",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Kan e Li: água e fogo",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Gen e Dui, a família dos trigramas e os arranjos Xiantian e Houtian",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-04.json",
+      "questionsFile": "content/questions/iching-chapter-04.json",
+      "practicalFile": "content/practical-exams/iching-chapter-04-classify.json"
     },
     {
       "id": "ch05",

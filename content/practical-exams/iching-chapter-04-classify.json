@@ -1,0 +1,456 @@
+{
+ "kind": "classify",
+ "title": "Prática: qual trigrama?",
+ "instructions": "Identifique o trigrama pela atribuição tradicional descrita.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual trigrama é associado ao animal \"cavalo\" no Shuogua?",
+   "o": [
+    "Qian (Céu)",
+    "Li (Fogo)",
+    "Dui (Lago)",
+    "Zhen (Trovão)",
+    "Gen (Montanha)"
+   ],
+   "a": 0,
+   "trigram": "qian",
+   "field": "animal",
+   "value": "Cavalo",
+   "e": "Qian (Céu): cavalo."
+  },
+  {
+   "id": "p02",
+   "q": "Qual trigrama é associado ao animal \"ovelha\" no Shuogua?",
+   "o": [
+    "Zhen (Trovão)",
+    "Dui (Lago)",
+    "Gen (Montanha)",
+    "Qian (Céu)",
+    "Kun (Terra)"
+   ],
+   "a": 1,
+   "trigram": "dui",
+   "field": "animal",
+   "value": "Ovelha",
+   "e": "Dui (Lago): ovelha."
+  },
+  {
+   "id": "p03",
+   "q": "Qual trigrama é associado ao animal \"faisão\" no Shuogua?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Kun (Terra)",
+    "Kan (Água)"
+   ],
+   "a": 2,
+   "trigram": "li",
+   "field": "animal",
+   "value": "Faisão",
+   "e": "Li (Fogo): faisão."
+  },
+  {
+   "id": "p04",
+   "q": "Qual trigrama é associado ao animal \"dragão\" no Shuogua?",
+   "o": [
+    "Kun (Terra)",
+    "Qian (Céu)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Dui (Lago)"
+   ],
+   "a": 3,
+   "trigram": "zhen",
+   "field": "animal",
+   "value": "Dragão",
+   "e": "Zhen (Trovão): dragão."
+  },
+  {
+   "id": "p05",
+   "q": "Qual trigrama é associado ao animal \"galo\" no Shuogua?",
+   "o": [
+    "Dui (Lago)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Gen (Montanha)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 4,
+   "trigram": "xun",
+   "field": "animal",
+   "value": "Galo",
+   "e": "Xun (Vento / Madeira): galo."
+  },
+  {
+   "id": "p06",
+   "q": "Qual trigrama é associado ao animal \"porco\" no Shuogua?",
+   "o": [
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Kun (Terra)",
+    "Zhen (Trovão)"
+   ],
+   "a": 0,
+   "trigram": "kan",
+   "field": "animal",
+   "value": "Porco",
+   "e": "Kan (Água): porco."
+  },
+  {
+   "id": "p07",
+   "q": "Qual trigrama é associado ao animal \"cão\" no Shuogua?",
+   "o": [
+    "Qian (Céu)",
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Kan (Água)"
+   ],
+   "a": 1,
+   "trigram": "gen",
+   "field": "animal",
+   "value": "Cão",
+   "e": "Gen (Montanha): cão."
+  },
+  {
+   "id": "p08",
+   "q": "Qual trigrama é associado ao animal \"boi\" no Shuogua?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Dui (Lago)",
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Gen (Montanha)"
+   ],
+   "a": 2,
+   "trigram": "kun",
+   "field": "animal",
+   "value": "Boi",
+   "e": "Kun (Terra): boi."
+  },
+  {
+   "id": "p09",
+   "q": "Qual trigrama é associado à parte do corpo \"cabeça\" no Shuogua?",
+   "o": [
+    "Kun (Terra)",
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Qian (Céu)",
+    "Zhen (Trovão)"
+   ],
+   "a": 3,
+   "trigram": "qian",
+   "field": "body",
+   "value": "Cabeça",
+   "e": "Qian (Céu): cabeça."
+  },
+  {
+   "id": "p10",
+   "q": "Qual trigrama é associado à parte do corpo \"boca\" no Shuogua?",
+   "o": [
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)",
+    "Gen (Montanha)",
+    "Kun (Terra)",
+    "Dui (Lago)"
+   ],
+   "a": 4,
+   "trigram": "dui",
+   "field": "body",
+   "value": "Boca",
+   "e": "Dui (Lago): boca."
+  },
+  {
+   "id": "p11",
+   "q": "Qual trigrama é associado à parte do corpo \"olho\" no Shuogua?",
+   "o": [
+    "Li (Fogo)",
+    "Dui (Lago)",
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Kun (Terra)"
+   ],
+   "a": 0,
+   "trigram": "li",
+   "field": "body",
+   "value": "Olho",
+   "e": "Li (Fogo): olho."
+  },
+  {
+   "id": "p12",
+   "q": "Qual trigrama é associado à parte do corpo \"pé\" no Shuogua?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Kan (Água)",
+    "Dui (Lago)"
+   ],
+   "a": 1,
+   "trigram": "zhen",
+   "field": "body",
+   "value": "Pé",
+   "e": "Zhen (Trovão): pé."
+  },
+  {
+   "id": "p13",
+   "q": "Qual trigrama é associado à parte do corpo \"coxa\" no Shuogua?",
+   "o": [
+    "Dui (Lago)",
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)",
+    "Qian (Céu)",
+    "Kan (Água)"
+   ],
+   "a": 2,
+   "trigram": "xun",
+   "field": "body",
+   "value": "Coxa",
+   "e": "Xun (Vento / Madeira): coxa."
+  },
+  {
+   "id": "p14",
+   "q": "Qual trigrama é associado à parte do corpo \"orelha\" no Shuogua?",
+   "o": [
+    "Zhen (Trovão)",
+    "Dui (Lago)",
+    "Qian (Céu)",
+    "Kan (Água)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 3,
+   "trigram": "kan",
+   "field": "body",
+   "value": "Orelha",
+   "e": "Kan (Água): orelha."
+  },
+  {
+   "id": "p15",
+   "q": "Qual trigrama é associado à parte do corpo \"mão\" no Shuogua?",
+   "o": [
+    "Dui (Lago)",
+    "Kun (Terra)",
+    "Xun (Vento / Madeira)",
+    "Kan (Água)",
+    "Gen (Montanha)"
+   ],
+   "a": 4,
+   "trigram": "gen",
+   "field": "body",
+   "value": "Mão",
+   "e": "Gen (Montanha): mão."
+  },
+  {
+   "id": "p16",
+   "q": "Qual trigrama é associado à parte do corpo \"ventre\" no Shuogua?",
+   "o": [
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Li (Fogo)",
+    "Dui (Lago)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 0,
+   "trigram": "kun",
+   "field": "body",
+   "value": "Ventre",
+   "e": "Kun (Terra): ventre."
+  },
+  {
+   "id": "p17",
+   "q": "Qual trigrama é \"pai\" na família simbólica?",
+   "o": [
+    "Zhen (Trovão)",
+    "Qian (Céu)",
+    "Dui (Lago)",
+    "Xun (Vento / Madeira)",
+    "Kun (Terra)"
+   ],
+   "a": 1,
+   "trigram": "qian",
+   "field": "family",
+   "value": "Pai",
+   "e": "Qian (Céu): pai."
+  },
+  {
+   "id": "p18",
+   "q": "Qual trigrama é \"filha mais nova\" na família simbólica?",
+   "o": [
+    "Zhen (Trovão)",
+    "Kun (Terra)",
+    "Dui (Lago)",
+    "Qian (Céu)",
+    "Kan (Água)"
+   ],
+   "a": 2,
+   "trigram": "dui",
+   "field": "family",
+   "value": "Filha mais nova",
+   "e": "Dui (Lago): filha mais nova."
+  },
+  {
+   "id": "p19",
+   "q": "Qual trigrama é \"filha do meio\" na família simbólica?",
+   "o": [
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Zhen (Trovão)"
+   ],
+   "a": 3,
+   "trigram": "li",
+   "field": "family",
+   "value": "Filha do meio",
+   "e": "Li (Fogo): filha do meio."
+  },
+  {
+   "id": "p20",
+   "q": "Qual trigrama é \"filho mais velho\" na família simbólica?",
+   "o": [
+    "Kan (Água)",
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)",
+    "Zhen (Trovão)"
+   ],
+   "a": 4,
+   "trigram": "zhen",
+   "field": "family",
+   "value": "Filho mais velho",
+   "e": "Zhen (Trovão): filho mais velho."
+  },
+  {
+   "id": "p21",
+   "q": "Qual trigrama é \"filha mais velha\" na família simbólica?",
+   "o": [
+    "Xun (Vento / Madeira)",
+    "Li (Fogo)",
+    "Kun (Terra)",
+    "Kan (Água)",
+    "Zhen (Trovão)"
+   ],
+   "a": 0,
+   "trigram": "xun",
+   "field": "family",
+   "value": "Filha mais velha",
+   "e": "Xun (Vento / Madeira): filha mais velha."
+  },
+  {
+   "id": "p22",
+   "q": "Qual trigrama é \"filho do meio\" na família simbólica?",
+   "o": [
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Qian (Céu)",
+    "Dui (Lago)",
+    "Gen (Montanha)"
+   ],
+   "a": 1,
+   "trigram": "kan",
+   "field": "family",
+   "value": "Filho do meio",
+   "e": "Kan (Água): filho do meio."
+  },
+  {
+   "id": "p23",
+   "q": "Qual trigrama é \"filho mais novo\" na família simbólica?",
+   "o": [
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Gen (Montanha)",
+    "Kan (Água)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 2,
+   "trigram": "gen",
+   "field": "family",
+   "value": "Filho mais novo",
+   "e": "Gen (Montanha): filho mais novo."
+  },
+  {
+   "id": "p24",
+   "q": "Qual trigrama é \"mãe\" na família simbólica?",
+   "o": [
+    "Qian (Céu)",
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Kun (Terra)",
+    "Dui (Lago)"
+   ],
+   "a": 3,
+   "trigram": "kun",
+   "field": "family",
+   "value": "Mãe",
+   "e": "Kun (Terra): mãe."
+  },
+  {
+   "id": "p25",
+   "q": "Qual trigrama ocupa o noroeste no arranjo Houtian (Céu Posterior)?",
+   "o": [
+    "Gen (Montanha)",
+    "Zhen (Trovão)",
+    "Dui (Lago)",
+    "Xun (Vento / Madeira)",
+    "Qian (Céu)"
+   ],
+   "a": 4,
+   "trigram": "qian",
+   "field": "direction",
+   "value": "Noroeste",
+   "e": "Qian (Céu): noroeste."
+  },
+  {
+   "id": "p26",
+   "q": "Qual trigrama ocupa o oeste no arranjo Houtian (Céu Posterior)?",
+   "o": [
+    "Dui (Lago)",
+    "Xun (Vento / Madeira)",
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Gen (Montanha)"
+   ],
+   "a": 0,
+   "trigram": "dui",
+   "field": "direction",
+   "value": "Oeste",
+   "e": "Dui (Lago): oeste."
+  },
+  {
+   "id": "p27",
+   "q": "Qual trigrama ocupa o sul no arranjo Houtian (Céu Posterior)?",
+   "o": [
+    "Qian (Céu)",
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)",
+    "Zhen (Trovão)",
+    "Kun (Terra)"
+   ],
+   "a": 1,
+   "trigram": "li",
+   "field": "direction",
+   "value": "Sul",
+   "e": "Li (Fogo): sul."
+  },
+  {
+   "id": "p28",
+   "q": "Qual trigrama ocupa o leste no arranjo Houtian (Céu Posterior)?",
+   "o": [
+    "Dui (Lago)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Gen (Montanha)",
+    "Kun (Terra)"
+   ],
+   "a": 2,
+   "trigram": "zhen",
+   "field": "direction",
+   "value": "Leste",
+   "e": "Zhen (Trovão): leste."
+  }
+ ]
+}

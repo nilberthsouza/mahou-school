@@ -115,6 +115,7 @@ details.review summary{cursor:pointer}
 .tcard.rev .nm{transform:rotate(180deg)}
 .sheet{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;align-items:start}
 .sheet-side{position:sticky;top:1rem}.sheet-side .tcard{aspect-ratio:2/3.2}
+.tlines{display:flex;flex-direction:column;gap:.35rem;width:70%;margin-top:.5rem}.tlines .ln{height:.55rem;background:var(--primary);border-radius:2px;position:relative}.tlines .ln.yin{background:linear-gradient(90deg,var(--primary) 42%,transparent 42%,transparent 58%,var(--primary) 58%)}
 .sheet-sec{margin:1.2rem 0}.sheet-sec h3{font-size:1.1rem;margin:0 0 .4rem}
 .sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .ctx dt{font-weight:600;margin-top:.5rem}.ctx dd{margin:0 0 .3rem}

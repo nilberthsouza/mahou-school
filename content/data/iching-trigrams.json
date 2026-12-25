@@ -1,0 +1,314 @@
+{
+ "note": "Atribuições de natureza, família, animal e parte do corpo seguem o Shuogua (uma das Dez Asas). Direções e estações do Céu Posterior (King Wen) e do Céu Anterior (Fu Xi) e as fases (Wuxing) vêm de tradições posteriores, e variam entre autores. Os textos de interpretação são paráfrases do curso, não citações.",
+ "trigrams": [
+  {
+   "id": "qian",
+   "order": 1,
+   "hanzi": "乾",
+   "pinyin": "Qián",
+   "pronunciation": "tchien (aproximação)",
+   "pt": "Céu",
+   "symbol": "☰",
+   "lines": [
+    1,
+    1,
+    1
+   ],
+   "complement": "kun",
+   "image": "Céu",
+   "quality": {
+    "pinyin": "jian",
+    "pt": "forte, criativo"
+   },
+   "family": "Pai",
+   "animal": "Cavalo",
+   "body": "Cabeça",
+   "direction": "Noroeste",
+   "earlyDirection": "Sul",
+   "season": "Fim do outono e início do inverno",
+   "element": "Metal",
+   "keywords": [
+    "Criatividade",
+    "Força",
+    "Céu",
+    "Movimento",
+    "Liderança"
+   ],
+   "description": "Três linhas yang: o único trigrama inteiramente yang, o mais pleno de força ativa.",
+   "symbolism": "No Shuogua, Qian é o céu, o princípio criativo e o pai. Sua qualidade é a firmeza que se renova sem cessar, e sua imagem é o movimento regular do céu.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 1): o céu se move com vigor; o junzi se fortalece sem descanso.",
+   "psychological": "Na leitura psicológica, representa iniciativa, vontade e capacidade de dar início a projetos. Em excesso, pode aparecer como rigidez ou autoritarismo.",
+   "practice": "Reflexão: onde preciso de constância e iniciativa agora, e onde estou forçando além da medida?"
+  },
+  {
+   "id": "dui",
+   "order": 2,
+   "hanzi": "兌",
+   "pinyin": "Duì",
+   "pronunciation": "tuei (aproximação)",
+   "pt": "Lago",
+   "symbol": "☱",
+   "lines": [
+    1,
+    1,
+    0
+   ],
+   "complement": "gen",
+   "image": "Lago",
+   "quality": {
+    "pinyin": "yue",
+    "pt": "alegre, satisfeito"
+   },
+   "family": "Filha mais nova",
+   "animal": "Ovelha",
+   "body": "Boca",
+   "direction": "Oeste",
+   "earlyDirection": "Sudeste",
+   "season": "Outono",
+   "element": "Metal",
+   "keywords": [
+    "Alegria",
+    "Comunicação",
+    "Troca",
+    "Expressão"
+   ],
+   "description": "Uma linha yin no topo de duas yang: a abertura que deixa a energia se expressar.",
+   "symbolism": "No Shuogua, Dui é o lago e a filha mais nova. Sua qualidade é a alegria, associada à boca, à fala e à troca.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 58): lagos unidos; o junzi conversa e pratica com os amigos.",
+   "psychological": "Na leitura psicológica, representa o prazer, a conversa e a troca. Em excesso, pode aparecer como superficialidade.",
+   "practice": "Reflexão: que conversa ou troca me daria alegria, e como posso me expressar com mais abertura?"
+  },
+  {
+   "id": "li",
+   "order": 3,
+   "hanzi": "離",
+   "pinyin": "Lí",
+   "pronunciation": "li (aproximação)",
+   "pt": "Fogo",
+   "symbol": "☲",
+   "lines": [
+    1,
+    0,
+    1
+   ],
+   "complement": "kan",
+   "image": "Fogo e luz",
+   "quality": {
+    "pinyin": "li",
+    "pt": "luminoso, dependente"
+   },
+   "family": "Filha do meio",
+   "animal": "Faisão",
+   "body": "Olho",
+   "direction": "Sul",
+   "earlyDirection": "Leste",
+   "season": "Verão",
+   "element": "Fogo",
+   "keywords": [
+    "Clareza",
+    "Iluminação",
+    "Dependência",
+    "Visibilidade",
+    "Consciência"
+   ],
+   "description": "Uma linha yin entre duas yang: a chama que depende do combustível.",
+   "symbolism": "No Shuogua, Li é o fogo, a luz e a filha do meio. O fogo precisa do que queima, e daí vem a ideia de aderir ou depender.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 30): a luz se duplica; o grande homem prolonga a claridade pelas quatro direções.",
+   "psychological": "Na leitura psicológica, representa a lucidez, a visibilidade e a consciência. Em excesso, pode aparecer como superexposição.",
+   "practice": "Reflexão: o que preciso enxergar com mais clareza, e de que dependo para manter essa luz?"
+  },
+  {
+   "id": "zhen",
+   "order": 4,
+   "hanzi": "震",
+   "pinyin": "Zhèn",
+   "pronunciation": "djen (aproximação)",
+   "pt": "Trovão",
+   "symbol": "☳",
+   "lines": [
+    1,
+    0,
+    0
+   ],
+   "complement": "xun",
+   "image": "Trovão",
+   "quality": {
+    "pinyin": "dong",
+    "pt": "movimento, despertar"
+   },
+   "family": "Filho mais velho",
+   "animal": "Dragão",
+   "body": "Pé",
+   "direction": "Leste",
+   "earlyDirection": "Nordeste",
+   "season": "Primavera",
+   "element": "Madeira",
+   "keywords": [
+    "Início do movimento",
+    "Despertar",
+    "Impulso",
+    "Ação"
+   ],
+   "description": "Uma linha yang embaixo de duas yin: o impulso que surge na base e se move para cima.",
+   "symbolism": "No Shuogua, Zhen é o trovão e o filho mais velho: a linha yang que nasce na base põe o movimento em marcha. Sua qualidade é o despertar.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 51): trovões repetidos; o junzi, com respeito, examina a si mesmo.",
+   "psychological": "Na leitura psicológica, representa o choque que desperta, o impulso e o começo da ação. Em excesso, pode aparecer como precipitação.",
+   "practice": "Reflexão: que impulso está pedindo para começar, e que choque recente me despertou?"
+  },
+  {
+   "id": "xun",
+   "order": 5,
+   "hanzi": "巽",
+   "pinyin": "Xùn",
+   "pronunciation": "siun (aproximação)",
+   "pt": "Vento / Madeira",
+   "symbol": "☴",
+   "lines": [
+    0,
+    1,
+    1
+   ],
+   "complement": "zhen",
+   "image": "Vento e madeira",
+   "quality": {
+    "pinyin": "ru",
+    "pt": "penetrante, suave"
+   },
+   "family": "Filha mais velha",
+   "animal": "Galo",
+   "body": "Coxa",
+   "direction": "Sudeste",
+   "earlyDirection": "Sudoeste",
+   "season": "Fim da primavera e início do verão",
+   "element": "Madeira",
+   "keywords": [
+    "Penetração",
+    "Influência gradual",
+    "Flexibilidade",
+    "Adaptação"
+   ],
+   "description": "Uma linha yin embaixo de duas yang: o suave que se insinua sob a firmeza.",
+   "symbolism": "No Shuogua, Xun é o vento e a madeira, a filha mais velha. Sua qualidade é penetrar pouco a pouco, como o vento e as raízes.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 57): ventos que se sucedem; o junzi emite ordens e põe os assuntos em prática.",
+   "psychological": "Na leitura psicológica, representa a influência gradual e a flexibilidade. Em excesso, pode aparecer como indecisão.",
+   "practice": "Reflexão: onde uma influência persistente e suave funcionaria melhor do que força?"
+  },
+  {
+   "id": "kan",
+   "order": 6,
+   "hanzi": "坎",
+   "pinyin": "Kǎn",
+   "pronunciation": "kan (aproximação)",
+   "pt": "Água",
+   "symbol": "☵",
+   "lines": [
+    0,
+    1,
+    0
+   ],
+   "complement": "li",
+   "image": "Água",
+   "quality": {
+    "pinyin": "xian",
+    "pt": "perigoso, abismal"
+   },
+   "family": "Filho do meio",
+   "animal": "Porco",
+   "body": "Orelha",
+   "direction": "Norte",
+   "earlyDirection": "Oeste",
+   "season": "Inverno",
+   "element": "Água",
+   "keywords": [
+    "Profundidade",
+    "Perigo",
+    "Movimento",
+    "Abismos",
+    "Persistência"
+   ],
+   "description": "Uma linha yang entre duas yin: o núcleo firme cercado de vazio, como a água entre margens.",
+   "symbolism": "No Shuogua, Kan é a água, o perigo e o filho do meio. A água segue seu curso através de abismos sem perder a natureza.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 29): a água corre sem cessar; o junzi mantém constante a virtude e pratica o ensino.",
+   "psychological": "Na leitura psicológica, representa o confronto com o fundo, o medo e a persistência. Em excesso, pode aparecer como ruminação.",
+   "practice": "Reflexão: que dificuldade posso atravessar com constância, como a água que segue seu curso?"
+  },
+  {
+   "id": "gen",
+   "order": 7,
+   "hanzi": "艮",
+   "pinyin": "Gèn",
+   "pronunciation": "guen (aproximação)",
+   "pt": "Montanha",
+   "symbol": "☶",
+   "lines": [
+    0,
+    0,
+    1
+   ],
+   "complement": "dui",
+   "image": "Montanha",
+   "quality": {
+    "pinyin": "zhi",
+    "pt": "parar, quieto"
+   },
+   "family": "Filho mais novo",
+   "animal": "Cão",
+   "body": "Mão",
+   "direction": "Nordeste",
+   "earlyDirection": "Noroeste",
+   "season": "Fim do inverno e início da primavera",
+   "element": "Terra",
+   "keywords": [
+    "Imobilidade",
+    "Limitação",
+    "Contenção",
+    "Meditação",
+    "Encerramento"
+   ],
+   "description": "Uma linha yang no topo de duas yin: a firmeza que fecha e detém o movimento.",
+   "symbolism": "No Shuogua, Gen é a montanha e o filho mais novo. Sua qualidade é parar, a quietude que encerra um movimento antes de outro começar.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 52): montanhas unidas; o junzi não deixa o pensamento ir além de sua posição.",
+   "psychological": "Na leitura psicológica, representa o limite, a pausa e a meditação. Em excesso, pode aparecer como bloqueio.",
+   "practice": "Reflexão: onde preciso parar, dizer não ou concluir algo antes de recomeçar?"
+  },
+  {
+   "id": "kun",
+   "order": 8,
+   "hanzi": "坤",
+   "pinyin": "Kūn",
+   "pronunciation": "kuen (aproximação)",
+   "pt": "Terra",
+   "symbol": "☷",
+   "lines": [
+    0,
+    0,
+    0
+   ],
+   "complement": "qian",
+   "image": "Terra",
+   "quality": {
+    "pinyin": "shun",
+    "pt": "dócil, receptivo"
+   },
+   "family": "Mãe",
+   "animal": "Boi",
+   "body": "Ventre",
+   "direction": "Sudoeste",
+   "earlyDirection": "Norte",
+   "season": "Fim do verão",
+   "element": "Terra",
+   "keywords": [
+    "Receptividade",
+    "Nutrição",
+    "Terra",
+    "Sustentação",
+    "Acolhimento"
+   ],
+   "description": "Três linhas yin: o único trigrama inteiramente yin, complemento de Qian.",
+   "symbolism": "No Shuogua, Kun é a terra, o princípio receptivo e a mãe. Sua qualidade é a docilidade que sustenta e nutre; sua imagem é a terra que carrega os seres.",
+   "daxiang": "Paráfrase do comentário Daxiang (hexagrama 2): a condição da terra é a receptividade; o junzi sustenta as coisas com virtude generosa.",
+   "psychological": "Na leitura psicológica, representa acolhimento, paciência e capacidade de sustentar. Em excesso, pode aparecer como passividade.",
+   "practice": "Reflexão: o que preciso acolher ou sustentar agora, sem tentar controlar?"
+  }
+ ]
+}

@@ -130,3 +130,13 @@
 - Verificado no navegador: 15 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, sem erros no console.
 - Pendências de conteúdo: conferir a atribuição da ordem binária a Shao Yong e a convenção de leitura do binário nas fontes impressas.
 - Próximo: Cap. 4 (oito trigramas, uma página cada), que pede a primeira tela do I Ching (como as fichas do Tarot) e os dados em JSON.
+
+## 2026-12-25 (16) — I Ching Cap. 4: Os oito trigramas (Bagua)
+- TDD: `tests/iching-trigrams.test.mjs` (8 testes: dados, renderização, busca, bloco e validador) e `tests/iching-ch04.test.mjs` (8) antes do conteúdo; 128 testes passando.
+- Dados: `content/data/iching-trigrams.json` com 8 fichas (hanzi, pinyin com tons, pronúncia aproximada, linhas, imagem, qualidade, família, animal, parte do corpo, direções Houtian e Xiantian, estação, fase, palavras-chave, simbologia, paráfrase do Daxiang, leitura psicológica, prática). Os testes conferem as linhas e os símbolos com o motor, a regra do Shuogua da família (linha solitária define filho/filha e a ordem de nascimento) e os pares complementares.
+- UI: `js/ui/trigramsheet.js` (função pura, no molde de `cardsheet.js`), bloco `trigramsheet` nas aulas (validado por `trigramIds`), rotas `#/trigrams` (busca por nome, pinyin, hanzi ou número) e `#/trigram/:id`, item "Trigramas do I Ching" no menu, linhas desenhadas em CSS (yang na base).
+- Conteúdo: 4 aulas com duas fichas cada (Qian e Kun; Zhen e Xun; Kan e Li; Gen e Dui, família e arranjos Xiantian/Houtian), 40 questões (8 por posição) e prática de 28 itens (10 por tentativa) com opções variáveis, conferida contra os dados (valor do campo e distratores).
+- Rigor: atribuições do Shuogua separadas das direções e fases (tradições posteriores, variam); ficha traz aviso de que correspondências são classificações simbólicas; arranjo Xiantian atribuído a Fu Xi e Houtian ao Rei Wen como tradição, sem prova; textos do Daxiang são paráfrases.
+- Verificado no navegador: lista de 8 com busca (nome sem acento, hanzi, sem resultado), ficha, página inexistente, 375 px sem rolagem horizontal, 14 exercícios de aula (cada aula com 2 fichas), teórica 100%, prática 100%, capítulo concluído, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa os tons de pinyin, os animais e partes do corpo do Shuogua, as direções e estações e as fases de cada trigrama; a pronúncia em português é aproximação.
+- Próximo: Cap. 5 (64 hexagramas), em lotes e com ficha própria, reaproveitando `iching-hexagrams.json` e o motor.

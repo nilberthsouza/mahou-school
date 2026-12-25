@@ -1,0 +1,502 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conhecer a ideia de bagua (os oito trigramas) e a fonte das atribuições, o Shuogua.",
+      "Estudar Qian (Céu) e Kun (Terra) como par de complementares.",
+      "Distinguir fato, doutrina e interpretação nas fichas dos trigramas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os oito trigramas e o Shuogua"
+    },
+    {
+     "type": "p",
+     "text": "O bagua (\"oito símbolos\") é o conjunto dos oito trigramas formados por três linhas, estudados no capítulo anterior. A principal fonte das atribuições tradicionais de cada trigrama é o Shuogua (\"Explicação dos trigramas\"), uma das Dez Asas: ali cada trigrama recebe uma imagem natural, uma qualidade, um animal, uma parte do corpo e um lugar na família."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Shuogua é um dos comentários do Yizhuan, composto depois do núcleo do Zhouyi. As atribuições de animais e partes do corpo vêm dele; as direções e as fases (Wuxing) vêm de tradições posteriores, com variações entre autores."
+    },
+    {
+     "type": "h",
+     "text": "Qian e Kun: os pais"
+    },
+    {
+     "type": "p",
+     "text": "Qian, todo yang, é o Céu e o pai; Kun, todo yin, é a Terra e a mãe. Cada um tem todas as linhas do outro trocadas, ou seja, são complementares."
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "qian"
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "kun"
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na doutrina dos comentários, Qian e Kun são a origem dos demais trigramas: os seis restantes são seus \"filhos\", como se verá na Aula 4."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura psicológica dos trigramas (iniciativa em Qian, acolhimento em Kun) é uma construção moderna, útil como espelho de reflexão, mas não uma explicação do texto antigo."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual trigrama é todo yang e representa o Céu e o pai?",
+     "o": [
+      "Kun",
+      "Qian",
+      "Zhen",
+      "Dui",
+      "Gen"
+     ],
+     "a": 1,
+     "e": "Qian (☰) tem as três linhas yang."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama à sua imagem no Shuogua:",
+     "pairs": [
+      [
+       "Qian",
+       "Céu"
+      ],
+      [
+       "Kun",
+       "Terra"
+      ]
+     ],
+     "e": "Qian e Kun são complementares."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "De qual dos comentários vêm as atribuições de animais e partes do corpo?",
+     "o": [
+      "Zhouyi",
+      "Shuogua",
+      "Analectas",
+      "Xugua",
+      "Laozi"
+     ],
+     "a": 1,
+     "e": "O Shuogua é um comentário das Dez Asas."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudar Zhen (Trovão) e Xun (Vento/Madeira).",
+      "Entender a regra da linha solitária: ela define o gênero e a ordem de nascimento.",
+      "Relacionar o impulso (Zhen) com a influência gradual (Xun)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Zhen e Xun: os primogênitos"
+    },
+    {
+     "type": "p",
+     "text": "Zhen tem uma linha yang na base e é o filho mais velho; Xun tem uma linha yin na base e é a filha mais velha. Em ambos, a linha diferente está na primeira posição, e por isso são os primogênitos."
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "zhen"
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "xun"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A regra do Shuogua pode ser conferida nas linhas: trigramas com uma só linha yang são \"filhos\", e com uma só linha yin, \"filhas\". A posição dessa linha (base, meio ou topo) indica o mais velho, o do meio ou o mais novo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Zhen é o trovão que desperta, no Leste e na primavera do Céu Posterior; Xun é o vento e a madeira que penetram, no Sudeste. A direção de cada trigrama é da tradição do Houtian (Céu Posterior)."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes costumam contrastar Zhen e Xun: Zhen é impulso súbito e Xun é persistência suave. Observar qual dos dois falta em uma situação é um exercício de reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual trigrama é o filho mais velho?",
+     "o": [
+      "Kan",
+      "Zhen",
+      "Gen",
+      "Xun",
+      "Li"
+     ],
+     "a": 1,
+     "e": "Zhen tem a linha yang na base."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama ao animal do Shuogua:",
+     "pairs": [
+      [
+       "Zhen",
+       "Dragão"
+      ],
+      [
+       "Xun",
+       "Galo"
+      ]
+     ],
+     "e": "Atribuições do Shuogua."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que Xun é a filha mais velha?",
+     "o": [
+      "Por ter uma linha yin na base",
+      "Por ser todo yang",
+      "Por estar no Norte",
+      "Por ser o Céu",
+      "Por ter três linhas yin"
+     ],
+     "a": 0,
+     "e": "Uma só linha yin, na primeira posição."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudar Kan (Água) e Li (Fogo).",
+      "Reconhecer a imagem do Daxiang como comentário sobre a conduta.",
+      "Relacionar perigo e clareza como pares complementares."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Kan e Li: os do meio"
+    },
+    {
+     "type": "p",
+     "text": "Kan tem a linha yang no meio e é o filho do meio; Li tem a linha yin no meio e é a filha do meio. São complementares: Kan é a água e o perigo; Li é o fogo e a luz."
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "kan"
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "li"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O comentário Daxiang, outra das Dez Asas, oferece uma \"imagem\" para cada hexagrama formado por dois trigramas iguais e uma lição de conduta para o junzi. As fichas trazem paráfrases dessas imagens."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Kan, no Norte e no inverno, e Li, no Sul e no verão, formam o eixo norte-sul do Houtian. Para a tradição, a água e o fogo representam polos da experiência."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o trigrama obtido em um sorteio \"revela\" uma qualidade da pessoa ou prevê um evento é alegação sem comprovação. As fichas descrevem símbolos, e não diagnósticos."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual trigrama é associado à Água, ao perigo e ao filho do meio?",
+     "o": [
+      "Li",
+      "Kan",
+      "Gen",
+      "Xun",
+      "Dui"
+     ],
+     "a": 1,
+     "e": "Kan tem a linha yang no meio."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama à parte do corpo no Shuogua:",
+     "pairs": [
+      [
+       "Kan",
+       "Orelha"
+      ],
+      [
+       "Li",
+       "Olho"
+      ]
+     ],
+     "e": "Atribuições do Shuogua."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que representa o Daxiang?",
+     "o": [
+      "Um comentário com imagens e lições de conduta por hexagrama",
+      "Uma tabela de planetas",
+      "Uma técnica de moedas",
+      "A tradução de Legge",
+      "Um oráculo Shang"
+     ],
+     "a": 0,
+     "e": "O Daxiang é um dos comentários das Dez Asas."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Estudar Gen (Montanha) e Dui (Lago).",
+      "Montar a família dos oito trigramas e conferir a regra pelas linhas.",
+      "Distinguir os arranjos Xiantian (Céu Anterior) e Houtian (Céu Posterior)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Gen e Dui: os mais novos"
+    },
+    {
+     "type": "p",
+     "text": "Gen tem a linha yang no topo e é o filho mais novo; Dui tem a linha yin no topo e é a filha mais nova. Gen é a montanha, que detém; Dui é o lago, que expressa."
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "gen"
+    },
+    {
+     "type": "trigramsheet",
+     "trigram": "dui"
+    },
+    {
+     "type": "h",
+     "text": "A família dos trigramas"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trigrama",
+      "Linhas (base ao topo)",
+      "Família"
+     ],
+     "rows": [
+      [
+       "Qian",
+       "111",
+       "Pai"
+      ],
+      [
+       "Kun",
+       "000",
+       "Mãe"
+      ],
+      [
+       "Zhen",
+       "100",
+       "Filho mais velho"
+      ],
+      [
+       "Kan",
+       "010",
+       "Filho do meio"
+      ],
+      [
+       "Gen",
+       "001",
+       "Filho mais novo"
+      ],
+      [
+       "Xun",
+       "011",
+       "Filha mais velha"
+      ],
+      [
+       "Li",
+       "101",
+       "Filha do meio"
+      ],
+      [
+       "Dui",
+       "110",
+       "Filha mais nova"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Dois arranjos do bagua"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arranjo",
+      "Também chamado",
+      "Atribuição tradicional",
+      "Sul / Norte"
+     ],
+     "rows": [
+      [
+       "Xiantian",
+       "Céu Anterior",
+       "Fu Xi (lendário), difundido por Shao Yong",
+       "Qian ao Sul, Kun ao Norte"
+      ],
+      [
+       "Houtian",
+       "Céu Posterior",
+       "Rei Wen, segundo a tradição",
+       "Li ao Sul, Kan ao Norte"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O arranjo Xiantian, na forma conhecida, vem de Shao Yong (século XI). A atribuição a Fu Xi e ao Rei Wen é tradição, sem prova documental, como visto no Capítulo 1."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Xiantian é lido como a ordem dos opostos em equilíbrio (cada trigrama em frente ao seu complementar); o Houtian é lido como a ordem do ciclo e das estações."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Combinações de arranjo, família e fase (Wuxing) variam entre escolas. Ao citar uma correspondência, indique a fonte."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama ao seu lugar na família:",
+     "pairs": [
+      [
+       "Gen",
+       "Filho mais novo"
+      ],
+      [
+       "Dui",
+       "Filha mais nova"
+      ],
+      [
+       "Kan",
+       "Filho do meio"
+      ],
+      [
+       "Li",
+       "Filha do meio"
+      ]
+     ],
+     "e": "A posição da linha solitária define a ordem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os filhos, do mais velho ao mais novo:",
+     "items": [
+      "Zhen (filho mais velho)",
+      "Kan (filho do meio)",
+      "Gen (filho mais novo)"
+     ],
+     "e": "A linha yang solitária sobe: base, meio, topo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em qual arranjo Qian fica ao Sul e Kun ao Norte?",
+     "o": [
+      "Xiantian (Céu Anterior)",
+      "Houtian (Céu Posterior)",
+      "Mawangdui",
+      "Nenhum",
+      "Xugua"
+     ],
+     "a": 0,
+     "e": "No Xiantian, os complementares ficam frente a frente."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a atribuição de Dui no Shuogua?",
+     "o": [
+      "Lago e boca",
+      "Fogo e olho",
+      "Montanha e mão",
+      "Água e orelha",
+      "Trovão e pé"
+     ],
+     "a": 0,
+     "e": "Dui é o lago, a alegria e a boca."
+    }
+   ]
+  }
+ }
+}

@@ -53,7 +53,7 @@ export function validateCourse(course) {
   return e;
 }
 
-export function validateLessons(courseChapter, lessonsFile, { sheetIds = null } = {}) {
+export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, trigramIds = null } = {}) {
   const e = [];
   for (const l of courseChapter.lessons) {
     const blocks = lessonsFile.lessons[l.id] && lessonsFile.lessons[l.id].blocks;
@@ -62,6 +62,7 @@ export function validateLessons(courseChapter, lessonsFile, { sheetIds = null } 
     for (const b of blocks) {
       if (b.type === 'note' && !['fact', 'doctrine', 'interpretation', 'practice', 'claim'].includes(b.kind)) e.push(`aula ${l.id}: nota sem kind válido`);
       if (b.type === 'cardsheet' && sheetIds && !sheetIds.has(b.card)) e.push(`aula ${l.id}: cardsheet sem ficha para ${b.card}`);
+      if (b.type === 'trigramsheet' && trigramIds && !trigramIds.has(b.trigram)) e.push(`aula ${l.id}: trigramsheet sem ficha para ${b.trigram}`);
       if (b.type === 'exercise') {
         if (exIds.has(b.id)) e.push(`aula ${l.id}: exercício duplicado ${b.id}`);
         exIds.add(b.id);

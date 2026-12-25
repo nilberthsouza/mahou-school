@@ -1,0 +1,526 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "i04-01",
+   "q": "O que significa bagua?",
+   "o": [
+    "Os sessenta e quatro hexagramas",
+    "As dez asas",
+    "Os oito trigramas (oito símbolos)",
+    "Os quatro símbolos",
+    "As cinco fases"
+   ],
+   "a": 2,
+   "e": "Bagua designa o conjunto dos oito trigramas."
+  },
+  {
+   "id": "i04-02",
+   "q": "Qual comentário é a principal fonte das atribuições de cada trigrama?",
+   "o": [
+    "Shuogua",
+    "Xugua",
+    "Zagua",
+    "Wenyan",
+    "Tuanzhuan"
+   ],
+   "a": 0,
+   "e": "O Shuogua explica os trigramas."
+  },
+  {
+   "id": "i04-03",
+   "q": "Qual trigrama é todo yang?",
+   "o": [
+    "Kun",
+    "Zhen",
+    "Kan",
+    "Dui",
+    "Qian"
+   ],
+   "a": 4,
+   "e": "Qian tem três linhas yang."
+  },
+  {
+   "id": "i04-04",
+   "q": "Qual trigrama é todo yin?",
+   "o": [
+    "Qian",
+    "Kun",
+    "Li",
+    "Xun",
+    "Gen"
+   ],
+   "a": 1,
+   "e": "Kun tem três linhas yin."
+  },
+  {
+   "id": "i04-05",
+   "q": "Qual é a imagem natural de Qian no Shuogua?",
+   "o": [
+    "Terra",
+    "Água",
+    "Montanha",
+    "Céu",
+    "Lago"
+   ],
+   "a": 3,
+   "e": "Qian é o Céu."
+  },
+  {
+   "id": "i04-06",
+   "q": "Qual é a imagem natural de Kun?",
+   "o": [
+    "Terra",
+    "Céu",
+    "Fogo",
+    "Vento",
+    "Trovão"
+   ],
+   "a": 0,
+   "e": "Kun é a Terra."
+  },
+  {
+   "id": "i04-07",
+   "q": "Que animal o Shuogua associa a Qian?",
+   "o": [
+    "Boi",
+    "Dragão",
+    "Cavalo",
+    "Porco",
+    "Cão"
+   ],
+   "a": 2,
+   "e": "Qian = cavalo."
+  },
+  {
+   "id": "i04-08",
+   "q": "Que animal o Shuogua associa a Kun?",
+   "o": [
+    "Cavalo",
+    "Ovelha",
+    "Galo",
+    "Faisão",
+    "Boi"
+   ],
+   "a": 4,
+   "e": "Kun = boi."
+  },
+  {
+   "id": "i04-09",
+   "q": "Qual parte do corpo é associada a Qian?",
+   "o": [
+    "Ventre",
+    "Cabeça",
+    "Pé",
+    "Coxa",
+    "Mão"
+   ],
+   "a": 1,
+   "e": "Qian = cabeça."
+  },
+  {
+   "id": "i04-10",
+   "q": "Qual parte do corpo é associada a Kun?",
+   "o": [
+    "Cabeça",
+    "Orelha",
+    "Olho",
+    "Ventre",
+    "Boca"
+   ],
+   "a": 3,
+   "e": "Kun = ventre."
+  },
+  {
+   "id": "i04-11",
+   "q": "Qual trigrama é o filho mais velho?",
+   "o": [
+    "Kan",
+    "Gen",
+    "Xun",
+    "Qian",
+    "Zhen"
+   ],
+   "a": 4,
+   "e": "Zhen tem a linha yang na base."
+  },
+  {
+   "id": "i04-12",
+   "q": "Qual trigrama é a filha mais velha?",
+   "o": [
+    "Li",
+    "Dui",
+    "Xun",
+    "Zhen",
+    "Kun"
+   ],
+   "a": 2,
+   "e": "Xun tem a linha yin na base."
+  },
+  {
+   "id": "i04-13",
+   "q": "Qual é a imagem natural de Zhen?",
+   "o": [
+    "Trovão",
+    "Vento",
+    "Água",
+    "Fogo",
+    "Lago"
+   ],
+   "a": 0,
+   "e": "Zhen é o trovão."
+  },
+  {
+   "id": "i04-14",
+   "q": "Qual é a imagem natural de Xun?",
+   "o": [
+    "Trovão",
+    "Montanha",
+    "Água",
+    "Vento e madeira",
+    "Lago"
+   ],
+   "a": 3,
+   "e": "Xun é vento e madeira."
+  },
+  {
+   "id": "i04-15",
+   "q": "Que animal é associado a Zhen no Shuogua?",
+   "o": [
+    "Galo",
+    "Dragão",
+    "Porco",
+    "Cão",
+    "Cavalo"
+   ],
+   "a": 1,
+   "e": "Zhen = dragão."
+  },
+  {
+   "id": "i04-16",
+   "q": "Que parte do corpo é associada a Zhen?",
+   "o": [
+    "Coxa",
+    "Mão",
+    "Pé",
+    "Orelha",
+    "Boca"
+   ],
+   "a": 2,
+   "e": "Zhen = pé."
+  },
+  {
+   "id": "i04-17",
+   "q": "Qual é a qualidade de Kan (xian)?",
+   "o": [
+    "Alegre",
+    "Parado",
+    "Luminoso",
+    "Dócil",
+    "Perigoso, abismal"
+   ],
+   "a": 4,
+   "e": "Kan é a água e o perigo."
+  },
+  {
+   "id": "i04-18",
+   "q": "Qual é a imagem natural de Li?",
+   "o": [
+    "Fogo e luz",
+    "Água",
+    "Lago",
+    "Vento",
+    "Terra"
+   ],
+   "a": 0,
+   "e": "Li é o fogo."
+  },
+  {
+   "id": "i04-19",
+   "q": "Qual trigrama é o filho do meio?",
+   "o": [
+    "Li",
+    "Zhen",
+    "Gen",
+    "Kan",
+    "Dui"
+   ],
+   "a": 3,
+   "e": "Kan tem a linha yang no meio."
+  },
+  {
+   "id": "i04-20",
+   "q": "Qual trigrama é a filha do meio?",
+   "o": [
+    "Kan",
+    "Li",
+    "Xun",
+    "Dui",
+    "Kun"
+   ],
+   "a": 1,
+   "e": "Li tem a linha yin no meio."
+  },
+  {
+   "id": "i04-21",
+   "q": "Qual parte do corpo é associada a Kan?",
+   "o": [
+    "Olho",
+    "Orelha",
+    "Mão",
+    "Boca",
+    "Pé"
+   ],
+   "a": 1,
+   "e": "Kan = orelha."
+  },
+  {
+   "id": "i04-22",
+   "q": "Qual parte do corpo é associada a Li?",
+   "o": [
+    "Orelha",
+    "Cabeça",
+    "Ventre",
+    "Olho",
+    "Coxa"
+   ],
+   "a": 3,
+   "e": "Li = olho."
+  },
+  {
+   "id": "i04-23",
+   "q": "Que animal é associado a Li?",
+   "o": [
+    "Porco",
+    "Cão",
+    "Faisão",
+    "Ovelha",
+    "Boi"
+   ],
+   "a": 2,
+   "e": "Li = faisão."
+  },
+  {
+   "id": "i04-24",
+   "q": "Que animal é associado a Kan?",
+   "o": [
+    "Faisão",
+    "Cavalo",
+    "Galo",
+    "Dragão",
+    "Porco"
+   ],
+   "a": 4,
+   "e": "Kan = porco."
+  },
+  {
+   "id": "i04-25",
+   "q": "Qual é a imagem natural de Gen?",
+   "o": [
+    "Montanha",
+    "Lago",
+    "Trovão",
+    "Fogo",
+    "Vento"
+   ],
+   "a": 0,
+   "e": "Gen é a montanha."
+  },
+  {
+   "id": "i04-26",
+   "q": "Qual é a imagem natural de Dui?",
+   "o": [
+    "Montanha",
+    "Água",
+    "Terra",
+    "Lago",
+    "Céu"
+   ],
+   "a": 3,
+   "e": "Dui é o lago."
+  },
+  {
+   "id": "i04-27",
+   "q": "Qual trigrama é o filho mais novo?",
+   "o": [
+    "Zhen",
+    "Gen",
+    "Kan",
+    "Dui",
+    "Qian"
+   ],
+   "a": 1,
+   "e": "Gen tem a linha yang no topo."
+  },
+  {
+   "id": "i04-28",
+   "q": "Qual trigrama é a filha mais nova?",
+   "o": [
+    "Gen",
+    "Xun",
+    "Dui",
+    "Li",
+    "Kun"
+   ],
+   "a": 2,
+   "e": "Dui tem a linha yin no topo."
+  },
+  {
+   "id": "i04-29",
+   "q": "Qual parte do corpo é associada a Dui?",
+   "o": [
+    "Boca",
+    "Mão",
+    "Olho",
+    "Orelha",
+    "Pé"
+   ],
+   "a": 0,
+   "e": "Dui = boca."
+  },
+  {
+   "id": "i04-30",
+   "q": "Qual parte do corpo é associada a Gen?",
+   "o": [
+    "Boca",
+    "Coxa",
+    "Ventre",
+    "Cabeça",
+    "Mão"
+   ],
+   "a": 4,
+   "e": "Gen = mão."
+  },
+  {
+   "id": "i04-31",
+   "q": "Qual é o trigrama complementar de Zhen (todas as linhas trocadas)?",
+   "o": [
+    "Xun",
+    "Kan",
+    "Gen",
+    "Dui",
+    "Qian"
+   ],
+   "a": 0,
+   "e": "100 vira 011."
+  },
+  {
+   "id": "i04-32",
+   "q": "Qual é o trigrama complementar de Kan?",
+   "o": [
+    "Zhen",
+    "Dui",
+    "Gen",
+    "Kun",
+    "Li"
+   ],
+   "a": 4,
+   "e": "010 vira 101."
+  },
+  {
+   "id": "i04-33",
+   "q": "Qual é o trigrama complementar de Gen?",
+   "o": [
+    "Xun",
+    "Li",
+    "Kan",
+    "Dui",
+    "Qian"
+   ],
+   "a": 3,
+   "e": "001 vira 110."
+  },
+  {
+   "id": "i04-34",
+   "q": "Qual é a regra do Shuogua sobre filhos e filhas?",
+   "o": [
+    "O número de letras do nome",
+    "A linha solitária, diferente das outras duas, define o gênero e, pela posição, a ordem de nascimento",
+    "A cor do trigrama",
+    "A direção cardeal apenas",
+    "A ordem alfabética"
+   ],
+   "a": 1,
+   "e": "Uma linha yang solitária é filho; uma yin solitária é filha."
+  },
+  {
+   "id": "i04-35",
+   "q": "Qual arranjo coloca Qian ao Sul e Kun ao Norte?",
+   "o": [
+    "Houtian (Céu Posterior)",
+    "Mawangdui",
+    "Xiantian (Céu Anterior)",
+    "Xugua",
+    "Daxiang"
+   ],
+   "a": 2,
+   "e": "No Xiantian, os complementares ficam frente a frente."
+  },
+  {
+   "id": "i04-36",
+   "q": "Qual arranjo coloca Li ao Sul e Kan ao Norte?",
+   "o": [
+    "Xiantian (Céu Anterior)",
+    "Shuogua",
+    "Zagua",
+    "Xici",
+    "Houtian (Céu Posterior)"
+   ],
+   "a": 4,
+   "e": "Houtian é o arranjo do ciclo e das estações."
+  },
+  {
+   "id": "i04-37",
+   "q": "No Houtian, qual direção ocupa Zhen?",
+   "o": [
+    "Leste",
+    "Oeste",
+    "Norte",
+    "Sul",
+    "Nordeste"
+   ],
+   "a": 0,
+   "e": "Zhen fica no Leste e na primavera."
+  },
+  {
+   "id": "i04-38",
+   "q": "A que se refere o comentário Daxiang?",
+   "o": [
+    "À ordem dos hexagramas",
+    "Imagens e lições de conduta para o junzi em cada hexagrama",
+    "À história do texto",
+    "À aritmética binária",
+    "Aos ossos oraculares"
+   ],
+   "a": 1,
+   "e": "Daxiang significa Grande Imagem."
+  },
+  {
+   "id": "i04-39",
+   "q": "Qual afirmação sobre as atribuições de família, animal e parte do corpo é a mais cuidadosa?",
+   "o": [
+    "São fatos anatômicos",
+    "Foram comprovadas pela medicina",
+    "Valem para todas as culturas",
+    "São classificações simbólicas da tradição, e atribuir-lhes poder de diagnóstico é alegação sem comprovação",
+    "Foram provadas por experimentos"
+   ],
+   "a": 3,
+   "e": "São convenções simbólicas, não propriedades medidas."
+  },
+  {
+   "id": "i04-40",
+   "q": "Qual trigrama ocupa o Norte no Houtian?",
+   "o": [
+    "Li",
+    "Zhen",
+    "Kan",
+    "Dui",
+    "Qian"
+   ],
+   "a": 2,
+   "e": "Kan fica no Norte e no inverno."
+  }
+ ]
+}
