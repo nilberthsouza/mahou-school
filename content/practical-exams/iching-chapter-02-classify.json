@@ -1,0 +1,242 @@
+{
+ "kind": "classify",
+ "title": "Prática: identificando conceitos filosóficos",
+ "instructions": "Classifique cada situação ou descrição no conceito que ela ilustra.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Dia e noite são duas qualidades contrastantes que organizam a experiência do tempo.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 0,
+   "e": "Polaridade: duas qualidades contrastantes."
+  },
+  {
+   "id": "p02",
+   "q": "Luz e sombra são polos opostos de uma mesma colina.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 0,
+   "e": "Polaridade: duas qualidades contrastantes."
+  },
+  {
+   "id": "p03",
+   "q": "Calor e frio aparecem como um par de qualidades opostas.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 0,
+   "e": "Polaridade: duas qualidades contrastantes."
+  },
+  {
+   "id": "p04",
+   "q": "Não se pode compreender \"alto\" sem referência a \"baixo\": um define o outro.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 1,
+   "e": "Interdependência: um polo define o outro."
+  },
+  {
+   "id": "p05",
+   "q": "Inspirar só tem sentido em relação a expirar; cada um completa o outro.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 1,
+   "e": "Interdependência: um polo define o outro."
+  },
+  {
+   "id": "p06",
+   "q": "Uma pessoa só é \"líder\" em relação a quem a segue.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 1,
+   "e": "Interdependência: um polo define o outro."
+  },
+  {
+   "id": "p07",
+   "q": "O verão, ao chegar ao extremo, inclina-se para o outono.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 2,
+   "e": "Transformação e ciclo: o extremo tende ao oposto."
+  },
+  {
+   "id": "p08",
+   "q": "A lua cheia começa a minguar assim que atinge o auge.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 2,
+   "e": "Transformação e ciclo: o extremo tende ao oposto."
+  },
+  {
+   "id": "p09",
+   "q": "Uma situação de excesso tende a se converter em seu contrário.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 2,
+   "e": "Transformação e ciclo: o extremo tende ao oposto."
+  },
+  {
+   "id": "p10",
+   "q": "A primavera, o verão, o outono e o inverno se sucedem em ciclo.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 2,
+   "e": "Transformação e ciclo: o extremo tende ao oposto."
+  },
+  {
+   "id": "p11",
+   "q": "Segundo o Xici, é dele que procedem os dois modos, yin e yang.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 3,
+   "e": "Taiji: o Limite Supremo do Xici."
+  },
+  {
+   "id": "p12",
+   "q": "Na leitura neoconfucionista, é o princípio supremo, associado ao Wuji por Zhou Dunyi.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 3,
+   "e": "Taiji: o Limite Supremo do Xici."
+  },
+  {
+   "id": "p13",
+   "q": "É o ponto de partida da sequência: dele vêm os dois modos, as quatro imagens e os oito trigramas.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 3,
+   "e": "Taiji: o Limite Supremo do Xici."
+  },
+  {
+   "id": "p14",
+   "q": "É o sopro que anima os seres, na filosofia e na medicina tradicionais chinesas.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 4,
+   "e": "Qi: sopro e energia vital."
+  },
+  {
+   "id": "p15",
+   "q": "Matéria em movimento, ligada à respiração e à vitalidade, segundo a tradição.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 4,
+   "e": "Qi: sopro e energia vital."
+  },
+  {
+   "id": "p16",
+   "q": "A tradição fala em \"nutrir\" esse sopro por meio de alimentação e respiração.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 4,
+   "e": "Qi: sopro e energia vital."
+  },
+  {
+   "id": "p17",
+   "q": "Uma maré que sobe até o máximo e então baixa ilustra o movimento do extremo ao oposto.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 2,
+   "e": "Transformação e ciclo: o extremo tende ao oposto."
+  },
+  {
+   "id": "p18",
+   "q": "Toda polaridade só existe porque os dois polos se definem um pelo outro.",
+   "o": [
+    "Polaridade (yin e yang)",
+    "Interdependência",
+    "Transformação e ciclo",
+    "Taiji (o Limite Supremo)",
+    "Qi (sopro, energia vital)"
+   ],
+   "a": 1,
+   "e": "Interdependência: um polo define o outro."
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch02",
+ "questions": [
+  {
+   "id": "i02-01",
+   "q": "Qual era o sentido original dos caracteres yin e yang?",
+   "o": [
+    "Bem e mal",
+    "Vida e morte",
+    "Lado sombreado e lado ensolarado de uma colina",
+    "Feminino e masculino apenas",
+    "Terra e mar"
+   ],
+   "a": 2,
+   "e": "Nomeavam sombra e luz antes de virar categorias filosóficas."
+  },
+  {
+   "id": "i02-02",
+   "q": "Yin e yang são, na doutrina clássica, melhor entendidos como:",
+   "o": [
+    "Aspectos relativos que se opõem e se completam",
+    "Bem e mal absolutos",
+    "Duas substâncias separadas",
+    "Dois deuses rivais",
+    "Duas dinastias"
+   ],
+   "a": 0,
+   "e": "São relativos: algo é yin diante de uma coisa e yang diante de outra."
+  },
+  {
+   "id": "i02-03",
+   "q": "Os termos yin e yang aparecem nos julgamentos e textos de linha do núcleo antigo do Zhouyi?",
+   "o": [
+    "Sim, em todas as linhas",
+    "Sim, apenas no hexagrama 1",
+    "Sim, apenas no hexagrama 2",
+    "Só nas traduções ocidentais",
+    "Não; entram no livro pelos comentários"
+   ],
+   "a": 4,
+   "e": "O núcleo usa outras categorias; yin-yang vem dos comentários."
+  },
+  {
+   "id": "i02-04",
+   "q": "Qual linha representa yang nos hexagramas?",
+   "o": [
+    "A linha partida",
+    "A linha inteira",
+    "A linha dupla",
+    "A linha pontilhada",
+    "A linha curva"
+   ],
+   "a": 1,
+   "e": "Linha inteira (yang), linha partida (yin)."
+  },
+  {
+   "id": "i02-05",
+   "q": "O que significa dizer que yin e yang são interdependentes?",
+   "o": [
+    "Um é mais forte que o outro",
+    "Nunca se encontram",
+    "São idênticos",
+    "Um só se define em relação ao outro",
+    "Pertencem a escolas diferentes"
+   ],
+   "a": 3,
+   "e": "Não há alto sem baixo."
+  },
+  {
+   "id": "i02-06",
+   "q": "O que expressa a ideia de transformação no par yin-yang?",
+   "o": [
+    "Levado ao extremo, um polo tende a virar o outro",
+    "Um polo vence e permanece",
+    "Os polos se anulam",
+    "Nada muda",
+    "Só o yang se transforma"
+   ],
+   "a": 0,
+   "e": "A transformação é a dinâmica do par."
+  },
+  {
+   "id": "i02-07",
+   "q": "Qual passagem do Xici associa yin, yang e Dao?",
+   "o": [
+    "Yin vence yang",
+    "Yang gera Dao",
+    "Um yin, um yang, isso se chama Dao",
+    "O Dao é uma pessoa",
+    "O Dao vem do yin"
+   ],
+   "a": 2,
+   "e": "É a formulação clássica do Xici."
+  },
+  {
+   "id": "i02-08",
+   "q": "Qual afirmação sobre yin e yang e a saúde é a mais cuidadosa?",
+   "o": [
+    "É um teste médico validado",
+    "Substitui o diagnóstico",
+    "Foi provado por laboratório",
+    "É regra de matemática",
+    "É uma estrutura simbólica; o equilíbrio como medida de saúde é alegação sem comprovação científica"
+   ],
+   "a": 4,
+   "e": "É linguagem simbólica, não medida clínica."
+  },
+  {
+   "id": "i02-09",
+   "q": "O que o título Yijing quer dizer?",
+   "o": [
+    "Livro dos Mortos",
+    "Clássico das Mutações",
+    "Clássico dos Ritos",
+    "Livro das Odes",
+    "Anais da Primavera"
+   ],
+   "a": 1,
+   "e": "Yi significa mutação."
+  },
+  {
+   "id": "i02-10",
+   "q": "Qual é o princípio organizador do I Ching na leitura filosófica?",
+   "o": [
+    "A permanência absoluta",
+    "O acaso sem padrão",
+    "A supremacia do yang",
+    "A mudança com regularidade",
+    "A repetição de eventos idênticos"
+   ],
+   "a": 3,
+   "e": "O livro fala de mutações que seguem padrões."
+  },
+  {
+   "id": "i02-11",
+   "q": "Quais são os três sentidos tradicionais de yi?",
+   "o": [
+    "Céu, terra e homem",
+    "Taiji, Wuji e Dao",
+    "Yin, yang e qi",
+    "Ritual, música e poesia",
+    "Facilidade, mudança e constância"
+   ],
+   "a": 4,
+   "e": "Yijian, bianyi e buyi."
+  },
+  {
+   "id": "i02-12",
+   "q": "A que tradição se associa a teoria dos três sentidos de yi?",
+   "o": [
+    "Os ossos oraculares Shang",
+    "Jung",
+    "Comentadores da dinastia Han, como Zheng Xuan",
+    "Leibniz",
+    "Cage"
+   ],
+   "a": 2,
+   "e": "É uma leitura Han."
+  },
+  {
+   "id": "i02-13",
+   "q": "O que significa bianyi?",
+   "o": [
+    "Mudança",
+    "Facilidade",
+    "Constância",
+    "Céu",
+    "Equilíbrio"
+   ],
+   "a": 0,
+   "e": "Bian é mudar."
+  },
+  {
+   "id": "i02-14",
+   "q": "O que significa buyi?",
+   "o": [
+    "Mudança",
+    "Facilidade",
+    "Sopro",
+    "Constância",
+    "Sem polo"
+   ],
+   "a": 3,
+   "e": "Bu é não: o que não muda."
+  },
+  {
+   "id": "i02-15",
+   "q": "O que significa yijian?",
+   "o": [
+    "Constância",
+    "Facilidade",
+    "Mudança",
+    "Limite Supremo",
+    "Caminho"
+   ],
+   "a": 1,
+   "e": "Yijian é fácil e simples."
+  },
+  {
+   "id": "i02-16",
+   "q": "O que os textos das linhas costumam descrever?",
+   "o": [
+    "Datas históricas",
+    "Receitas",
+    "Posições em um processo, como começar, subir e chegar ao limite",
+    "Ordens militares",
+    "Leis civis"
+   ],
+   "a": 2,
+   "e": "As linhas descrevem fases de um processo."
+  },
+  {
+   "id": "i02-17",
+   "q": "Como a tradição entende a relação entre ação e circunstância?",
+   "o": [
+    "A ação é irrelevante",
+    "O destino é fixo",
+    "Basta consultar",
+    "A mudança é ilusória",
+    "O junzi ajusta a conduta ao momento"
+   ],
+   "a": 4,
+   "e": "A ênfase é na adequação."
+  },
+  {
+   "id": "i02-18",
+   "q": "Quem é o junzi?",
+   "o": [
+    "O cavalheiro, modelo de conduta nos comentários",
+    "Um imperador Han",
+    "Um jesuíta",
+    "Um tradutor",
+    "Um deus"
+   ],
+   "a": 0,
+   "e": "É o ideal de pessoa exemplar."
+  },
+  {
+   "id": "i02-19",
+   "q": "Que alegação sobre o hexagrama é um exemplo de afirmação sem comprovação?",
+   "o": [
+    "Que ele é composto de seis linhas",
+    "Que tem 64 combinações",
+    "Que usa linhas inteiras e partidas",
+    "Que ele determina o futuro",
+    "Que tem textos de comentário"
+   ],
+   "a": 3,
+   "e": "Determinar o futuro não é demonstrado."
+  },
+  {
+   "id": "i02-20",
+   "q": "Qual é o valor da consulta segundo a prática contemporânea de reflexão?",
+   "o": [
+    "Prever o resultado exato",
+    "O de provocar atenção e reflexão sobre a situação",
+    "Substituir decisões médicas",
+    "Provar a existência do Dao",
+    "Medir o qi"
+   ],
+   "a": 1,
+   "e": "A prática de reflexão não depende de previsão."
+  },
+  {
+   "id": "i02-21",
+   "q": "O que é o Dao?",
+   "o": [
+    "Um imperador",
+    "Caminho; a ordem que sustenta o processo",
+    "Um livro",
+    "Um número",
+    "Uma carta"
+   ],
+   "a": 1,
+   "e": "Dao é o caminho."
+  },
+  {
+   "id": "i02-22",
+   "q": "O que é o qi?",
+   "o": [
+    "Um personagem",
+    "Uma dinastia",
+    "Um trigrama",
+    "Sopro ou energia vital; matéria em movimento",
+    "Uma linha"
+   ],
+   "a": 3,
+   "e": "É conceito da filosofia e da medicina chinesas."
+  },
+  {
+   "id": "i02-23",
+   "q": "O que é o Taiji?",
+   "o": [
+    "O sopro",
+    "Um trigrama",
+    "O Limite Supremo, de onde procedem yin e yang",
+    "O ser humano",
+    "O vazio"
+   ],
+   "a": 2,
+   "e": "Taiji aparece no Xici."
+  },
+  {
+   "id": "i02-24",
+   "q": "O que é o Wuji?",
+   "o": [
+    "O limite supremo",
+    "Um hexagrama",
+    "A terra",
+    "O calor",
+    "Sem polo: o indiferenciado"
+   ],
+   "a": 4,
+   "e": "Wuji vem do Laozi."
+  },
+  {
+   "id": "i02-25",
+   "q": "Em que obra aparece o termo Wuji antes do neoconfucionismo?",
+   "o": [
+    "Laozi",
+    "Analectas",
+    "Zuozhuan",
+    "Shijing",
+    "Hongfan"
+   ],
+   "a": 0,
+   "e": "Laozi 28."
+  },
+  {
+   "id": "i02-26",
+   "q": "Quem associou Wuji e Taiji na fórmula \"Wuji e, contudo, Taiji\"?",
+   "o": [
+    "Wang Bi",
+    "Leibniz",
+    "Fu Xi",
+    "Zhou Dunyi",
+    "Confúcio"
+   ],
+   "a": 3,
+   "e": "Zhou Dunyi (1017–1073), no Taijitu shuo."
+  },
+  {
+   "id": "i02-27",
+   "q": "Qual é a sequência do Xici sobre a geração dos símbolos?",
+   "o": [
+    "Oito trigramas, quatro imagens, dois, Taiji",
+    "Taiji, dois modos, quatro imagens, oito trigramas",
+    "Dois, Taiji, oito, quatro",
+    "Quatro, oito, Taiji, dois",
+    "Taiji, oito, quatro, dois"
+   ],
+   "a": 1,
+   "e": "É a ordem cosmogônica do Xici."
+  },
+  {
+   "id": "i02-28",
+   "q": "Quantas imagens (sixiang) vêm após os dois modos?",
+   "o": [
+    "Duas",
+    "Oito",
+    "Quatro",
+    "Seis",
+    "Dez"
+   ],
+   "a": 2,
+   "e": "Dois modos geram quatro imagens."
+  },
+  {
+   "id": "i02-29",
+   "q": "O que são os Três Poderes (sancai)?",
+   "o": [
+    "Céu, terra e ser humano",
+    "Yin, yang e qi",
+    "Taiji, Wuji e Dao",
+    "Rei, duque e filósofo",
+    "Madeira, fogo e água"
+   ],
+   "a": 0,
+   "e": "Cada um ocupa duas linhas do hexagrama."
+  },
+  {
+   "id": "i02-30",
+   "q": "Quais linhas do hexagrama correspondem ao ser humano, no esquema dos sancai?",
+   "o": [
+    "As duas de baixo",
+    "As duas de cima",
+    "Somente a 1ª",
+    "Somente a 6ª",
+    "As do meio (3ª e 4ª)"
+   ],
+   "a": 4,
+   "e": "Terra embaixo, ser humano no meio, céu em cima."
+  },
+  {
+   "id": "i02-31",
+   "q": "Qual é a posição do céu no esquema dos Três Poderes?",
+   "o": [
+    "As duas linhas superiores",
+    "As duas inferiores",
+    "As do meio",
+    "Nenhuma",
+    "Todas"
+   ],
+   "a": 0,
+   "e": "Céu em cima."
+  },
+  {
+   "id": "i02-32",
+   "q": "Qual é o papel do ser humano na cosmologia dos comentários?",
+   "o": [
+    "Espectador passivo",
+    "Inimigo da natureza",
+    "Criador do Dao",
+    "Árbitro do yin",
+    "Terceiro poder, que participa da ordem por sua conduta"
+   ],
+   "a": 4,
+   "e": "O ser humano é participante."
+  },
+  {
+   "id": "i02-33",
+   "q": "Qual afirmação sobre o qi é a mais cuidadosa?",
+   "o": [
+    "É medido por instrumentos",
+    "É provado pela física",
+    "É vendido em laboratório",
+    "Pertence à filosofia e à medicina chinesas; medi-lo como energia física é alegação sem comprovação",
+    "É uma lei universal"
+   ],
+   "a": 3,
+   "e": "É conceito tradicional, não mensurável pela física."
+  },
+  {
+   "id": "i02-34",
+   "q": "Qual ciclo é central na leitura sazonal da conduta?",
+   "o": [
+    "O ciclo lunar apenas",
+    "As estações do ano",
+    "Os impostos",
+    "As guerras",
+    "Os sonhos"
+   ],
+   "a": 1,
+   "e": "Primavera, verão, outono e inverno são modelo."
+  },
+  {
+   "id": "i02-35",
+   "q": "As Cinco Fases (Wuxing) estão no núcleo antigo do Zhouyi?",
+   "o": [
+    "Sim, em todas as linhas",
+    "Sim, nos julgamentos",
+    "Não; foram combinadas ao Yi na dinastia Han",
+    "Foram escritas por Fu Xi",
+    "São do século XX"
+   ],
+   "a": 2,
+   "e": "Vêm de outras tradições, como o Hongfan."
+  },
+  {
+   "id": "i02-36",
+   "q": "Quais são as Cinco Fases?",
+   "o": [
+    "Céu, terra, sol, lua e vento",
+    "Yin, yang, qi, dao e li",
+    "Primavera, verão, outono, inverno e chuva",
+    "Trovão, lago, vento, monte e fogo",
+    "Madeira, fogo, terra, metal e água"
+   ],
+   "a": 4,
+   "e": "São o conjunto do Wuxing."
+  },
+  {
+   "id": "i02-37",
+   "q": "Qual escola desenvolveu a cosmologia correlativa que liga trigramas às Cinco Fases?",
+   "o": [
+    "Xiangshu, na dinastia Han",
+    "Yili, no século III",
+    "Os ossos oraculares",
+    "O neoconfucionismo moderno",
+    "Os jesuítas"
+   ],
+   "a": 0,
+   "e": "As correspondências vêm do Xiangshu Han."
+  },
+  {
+   "id": "i02-38",
+   "q": "Qual escola enfatiza imagens, números e correspondências?",
+   "o": [
+    "Yili",
+    "Xiangshu",
+    "Laozi",
+    "Xici",
+    "Wuji"
+   ],
+   "a": 1,
+   "e": "Xiangshu é a escola de imagens e números."
+  },
+  {
+   "id": "i02-39",
+   "q": "Qual escola enfatiza significado, princípios e ética?",
+   "o": [
+    "Xiangshu",
+    "Wuxing",
+    "Sancai",
+    "Yili",
+    "Taiji"
+   ],
+   "a": 3,
+   "e": "Yili é a escola do significado."
+  },
+  {
+   "id": "i02-40",
+   "q": "Por que tabelas de correspondências devem citar a fonte?",
+   "o": [
+    "Porque são idênticas",
+    "Porque foram provadas",
+    "Porque variam entre escolas e épocas",
+    "Porque são do Zhouyi",
+    "Porque são de Jung"
+   ],
+   "a": 2,
+   "e": "São construções de escolas específicas."
+  }
+ ]
+}

@@ -38,9 +38,33 @@
     {
       "id": "ch02",
       "title": "Fundamentos filosóficos",
-      "status": "planned",
+      "status": "ready",
       "summary": "Yin e Yang, a ideia de mudança, Dao, Qi, Taiji e Wuji; escolas Yili e Xiangshu.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Yin e yang: origem e ideias centrais",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "A ideia de mudança: ciclos, transições e conduta",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Dao, Qi, Taiji, Wuji e os Três Poderes",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Ser humano e natureza: cosmologia, correspondências e escolas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-02.json",
+      "questionsFile": "content/questions/iching-chapter-02.json",
+      "practicalFile": "content/practical-exams/iching-chapter-02-classify.json"
     },
     {
       "id": "ch03",

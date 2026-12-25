@@ -1,0 +1,618 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a origem e o significado de yin e yang.",
+      "Distinguir polaridade, complementaridade, interdependência e transformação.",
+      "Reconhecer que yin e yang são conceitos dos comentários e de uma tradição filosófica posterior, e não vocabulário do núcleo antigo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "De onde vêm os termos"
+    },
+    {
+     "type": "p",
+     "text": "Os caracteres yin e yang designavam, originalmente, o lado sombreado e o lado ensolarado de uma colina ou de um rio. Com o tempo passaram a nomear pares de qualidades que se opõem e se completam: sombra e luz, frio e calor, recolhimento e expansão, receptivo e criativo."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Em textos antigos fora do I Ching, como o Guoyu, yin e yang já aparecem como forças ou sopros do céu e da terra usados para explicar fenômenos naturais. A formulação filosófica desenvolvida do par, porém, é dos séculos finais da era pré-imperial e da dinastia Han."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os termos yin e yang não aparecem nos julgamentos nem nos textos das linhas do Zhouyi. O núcleo antigo usa outras categorias, como linhas inteiras e partidas, \"auspicioso\" e \"arrependimento\". O par yin-yang entra no livro por meio dos comentários, em especial os que a tradição reuniu nas Dez Asas."
+    },
+    {
+     "type": "h",
+     "text": "Quatro ideias que o par expressa"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ideia",
+      "Significado",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Polaridade",
+       "Duas qualidades contrastantes organizam a experiência",
+       "Dia e noite"
+      ],
+      [
+       "Complementaridade",
+       "Cada polo completa o outro",
+       "Inspirar e expirar"
+      ],
+      [
+       "Interdependência",
+       "Um polo só se define pelo outro",
+       "Não há \"alto\" sem \"baixo\""
+      ],
+      [
+       "Transformação",
+       "Levado ao extremo, um polo tende a virar o outro",
+       "O verão extremo inclina-se para o outono"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na doutrina clássica, yin e yang não são \"bem\" e \"mal\" nem substâncias separadas. São fases ou aspectos relativos: uma mesma coisa pode ser yin diante de uma e yang diante de outra."
+    },
+    {
+     "type": "h",
+     "text": "Yin e yang e as linhas"
+    },
+    {
+     "type": "p",
+     "text": "No I Ching, a linha inteira (——) representa yang e a linha partida (— —) representa yin. É nos comentários que essa leitura é explicitada, e o Xici afirma que \"um yin, um yang, isso se chama Dao\"."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Ler os hexagramas como combinações de yin e yang é uma interpretação filosófica dos comentadores, que deu ao livro uma linguagem sistemática. A estrutura de linhas existe, no entanto, independentemente dessa leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A ideia popular de que yin e yang \"equilibram\" a saúde, a personalidade ou o destino de modo comprovado é uma alegação sem comprovação científica. Trata-se de uma estrutura simbólica, não de uma medida."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Yin",
+       "Lado sombreado; polo receptivo, recolhido."
+      ],
+      [
+       "Yang",
+       "Lado ensolarado; polo ativo, expansivo."
+      ],
+      [
+       "Interdependência",
+       "Um polo só se define em relação ao outro."
+      ],
+      [
+       "Linha partida / inteira",
+       "Yin / yang nos hexagramas."
+      ]
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual era o sentido original de yin e yang?",
+     "o": [
+      "Bem e mal",
+      "Lado sombreado e lado ensolarado de uma colina",
+      "Masculino e feminino apenas",
+      "Vida e morte",
+      "Céu e inferno"
+     ],
+     "a": 1,
+     "e": "Os termos nomeavam sombra e luz antes de se tornarem categorias filosóficas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a ideia à descrição:",
+     "pairs": [
+      [
+       "Polaridade",
+       "Duas qualidades contrastantes"
+      ],
+      [
+       "Complementaridade",
+       "Um polo completa o outro"
+      ],
+      [
+       "Interdependência",
+       "Um só se define pelo outro"
+      ],
+      [
+       "Transformação",
+       "O extremo tende ao oposto"
+      ]
+     ],
+     "e": "São as quatro ideias do quadro da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde o par yin-yang é explicitado em relação ao I Ching?",
+     "o": [
+      "Nos julgamentos do Zhouyi, em todas as linhas",
+      "Nos comentários, sobretudo nas Dez Asas",
+      "Somente em traduções do século XX",
+      "Nos ossos oraculares Shang",
+      "Nas Analectas"
+     ],
+     "a": 1,
+     "e": "O núcleo antigo não usa os termos; os comentários sim."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a mudança como princípio organizador do livro.",
+      "Conhecer os três sentidos tradicionais de yi: facilidade, mudança e constância.",
+      "Relacionar circunstâncias, ciclo e ação, sem confundir isso com determinismo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que significa \"mutações\""
+    },
+    {
+     "type": "p",
+     "text": "O título I Ching (Yijing) é traduzido como \"Clássico das Mutações\". A ideia central é que o mundo está em transformação contínua e que a conduta sábia consiste em perceber a situação em que se está e agir de acordo com ela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Uma tradição de comentário da dinastia Han, associada a Zheng Xuan, atribui a yi três sentidos: facilidade (yijian), mudança (bianyi) e constância (buyi). A mudança acontece, mas segundo uma regularidade que permanece."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A leitura dos três sentidos vem de comentadores Han e de textos apócrifos da época. Não há consenso de que o título original do Zhouyi tenha tido esse sentido; o caractere yi também foi interpretado por outras vias."
+    },
+    {
+     "type": "h",
+     "text": "Ciclos, transições e potencial"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ciclo: dia e noite, estações, crescimento e declínio.",
+      "Transição: o momento em que uma configuração começa a virar outra.",
+      "Potencial: cada situação contém tendências que ainda não se realizaram."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os textos das linhas descrevem posições em um processo: começar, subir, chegar ao limite, recuar. A sexta linha, por exemplo, costuma indicar o excesso de um movimento que já passou do ponto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Na leitura ética, o ensinamento é prático: ajustar a ação ao momento. Na linguagem dos comentários, o junzi (o cavalheiro) observa a situação e se comporta de modo adequado a ela, sem se precipitar nem se atrasar."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes contemporâneos usam a consulta como exercício de atenção: formular uma pergunta aberta, ler o texto e refletir sobre o que ele sugere para a situação. O valor está na reflexão, não em uma previsão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Que o hexagrama obtido \"determine\" o futuro é uma alegação sem comprovação. A própria tradição filosófica enfatiza a ação responsável, e não a fatalidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o princípio organizador do I Ching, segundo a leitura filosófica?",
+     "o": [
+      "A imutabilidade das coisas",
+      "A mudança contínua, com regularidade",
+      "A ausência de ordem",
+      "A vitória do yang sobre o yin",
+      "A repetição exata dos eventos"
+     ],
+     "a": 1,
+     "e": "O livro fala de mutações que seguem padrões."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os três sentidos tradicionais de yi:",
+     "pairs": [
+      [
+       "Yijian",
+       "Facilidade"
+      ],
+      [
+       "Bianyi",
+       "Mudança"
+      ],
+      [
+       "Buyi",
+       "Constância"
+      ]
+     ],
+     "e": "Os três sentidos vêm da tradição Han."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as fases de um processo, da mais inicial para a mais avançada:",
+     "items": [
+      "Começar",
+      "Crescer",
+      "Chegar ao limite",
+      "Recuar"
+     ],
+     "e": "Os textos das linhas descrevem posições sucessivas de um processo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a tradição filosófica entende a relação entre circunstância e ação?",
+     "o": [
+      "A ação é inútil",
+      "O sábio ajusta a conduta ao momento",
+      "Cada hexagrama garante um resultado",
+      "A mudança é ilusória",
+      "Só o yang importa"
+     ],
+     "a": 1,
+     "e": "A ênfase é na adequação da conduta ao momento."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Definir Dao, Qi, Taiji e Wuji e situar cada termo em sua fonte.",
+      "Descrever a sequência cosmogônica do Xici (Taiji, dois, quatro, oito).",
+      "Entender os Três Poderes (sancai): céu, terra e ser humano."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Quatro conceitos"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Sentido geral",
+      "Onde aparece"
+     ],
+     "rows": [
+      [
+       "Dao",
+       "Caminho; ordem que sustenta o processo",
+       "Xici: \"um yin, um yang, isso se chama Dao\"; Laozi"
+      ],
+      [
+       "Qi",
+       "Sopro, energia vital; matéria em movimento",
+       "Guoyu, textos médicos e neoconfucionistas"
+      ],
+      [
+       "Taiji",
+       "\"O Limite Supremo\": o princípio de que yin e yang procedem",
+       "Xici, no comentário sobre a geração dos símbolos"
+      ],
+      [
+       "Wuji",
+       "\"Sem polo\": o indiferenciado",
+       "Laozi 28; Zhou Dunyi (séc. XI)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Xici afirma que o Yi tem o Taiji, que gera os dois modos (liangyi), estes geram as quatro imagens (sixiang) e estas, os oito trigramas. É a passagem mais citada para explicar a origem dos trigramas na filosofia."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Wuji é um termo do Laozi. Foi Zhou Dunyi (1017–1073), em seu Taijitu shuo, que o associou ao Taiji na fórmula \"Wuji e, contudo, Taiji\", base do neoconfucionismo."
+    },
+    {
+     "type": "exercise",
+     "id": "e0",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a sequência do Xici, do princípio ao resultado:",
+     "items": [
+      "Taiji",
+      "Os dois modos (yin e yang)",
+      "As quatro imagens",
+      "Os oito trigramas"
+     ],
+     "e": "Taiji gera os dois, que geram as quatro imagens e os oito trigramas."
+    },
+    {
+     "type": "h",
+     "text": "Os Três Poderes"
+    },
+    {
+     "type": "p",
+     "text": "Os comentários explicam que cada hexagrama tem seis linhas porque inclui os três poderes (sancai): o céu, a terra e o ser humano, cada um representado por duas linhas. As duas de baixo correspondem à terra, as do meio ao ser humano e as de cima ao céu."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na cosmologia dos comentários, o ser humano é o terceiro poder: não é espectador, participa da ordem do mundo por sua conduta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Qi, Taiji e Wuji receberam leituras diferentes em cada escola. Para os neoconfucionistas, o Taiji é princípio e ordem (li); para outras linhas, é o sopro primordial. Não há uma definição única."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o qi seja uma energia mensurável pela física, ou que o I Ching a manipule, é uma alegação sem comprovação científica. O termo pertence à filosofia e à medicina tradicional chinesas."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao sentido:",
+     "pairs": [
+      [
+       "Dao",
+       "Caminho, ordem"
+      ],
+      [
+       "Qi",
+       "Sopro, energia vital"
+      ],
+      [
+       "Taiji",
+       "O Limite Supremo"
+      ],
+      [
+       "Wuji",
+       "Sem polo"
+      ]
+     ],
+     "e": "Termos centrais do capítulo."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que obra o termo Wuji aparece antes de Zhou Dunyi?",
+     "o": [
+      "Zuozhuan",
+      "Laozi",
+      "Analectas",
+      "Shiji",
+      "Hongfan"
+     ],
+     "a": 1,
+     "e": "Wuji aparece no Laozi 28; Zhou Dunyi o reelaborou."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que são os Três Poderes (sancai)?",
+     "o": [
+      "Yin, yang e Dao",
+      "Céu, terra e ser humano",
+      "Fu Xi, Wen e Confúcio",
+      "Taiji, Wuji e Qi",
+      "Água, fogo e madeira"
+     ],
+     "a": 1,
+     "e": "Cada poder ocupa duas linhas do hexagrama."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Relacionar cosmologia, estações e correspondências ao I Ching.",
+      "Distinguir o núcleo antigo das camadas de correspondências posteriores.",
+      "Revisar as escolas Yili e Xiangshu e as leituras confucionista e taoista."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ser humano e natureza"
+    },
+    {
+     "type": "p",
+     "text": "Para a tradição chinesa, o ser humano vive dentro de uma ordem natural: as estações, os ciclos agrários e os movimentos do céu fornecem o ritmo. O I Ching se insere nessa visão ao propor que situações humanas e processos naturais seguem padrões comparáveis."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A sazonalidade é central: o crescimento da primavera, o auge do verão, a colheita do outono e o recolhimento do inverno servem de modelo de conduta para o junzi, que age conforme o tempo."
+    },
+    {
+     "type": "h",
+     "text": "Correspondências"
+    },
+    {
+     "type": "p",
+     "text": "Na dinastia Han, desenvolveu-se uma cosmologia correlativa que associa trigramas e hexagramas a direções, estações, cores, órgãos e as Cinco Fases (Wuxing: madeira, fogo, terra, metal e água)."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As Cinco Fases (Wuxing) não aparecem no núcleo antigo do Zhouyi. Elas vêm de outras tradições, como o Hongfan, e foram combinadas ao Yi na dinastia Han, sobretudo pelos comentadores do Xiangshu."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Tabelas que ligam cada trigrama a uma fase, direção ou órgão são construções de escolas específicas, e variam. Convém citar a fonte da correspondência que se usa."
+    },
+    {
+     "type": "h",
+     "text": "Escolas e leituras"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Escola ou leitura",
+      "Ênfase"
+     ],
+     "rows": [
+      [
+       "Yili",
+       "Significado, princípios e ética (Wang Bi, Cheng Yi)"
+      ],
+      [
+       "Xiangshu",
+       "Imagens e números; correspondências (Han)"
+      ],
+      [
+       "Confucionista",
+       "Conduta do junzi e virtude"
+      ],
+      [
+       "Taoista",
+       "Naturalidade e adaptação ao fluxo"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos estudantes combinam as duas escolas: usam o significado dos textos (Yili) e consultam as imagens dos trigramas (Xiangshu) para enriquecer a reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a escola à ênfase:",
+     "pairs": [
+      [
+       "Yili",
+       "Significado e princípios"
+      ],
+      [
+       "Xiangshu",
+       "Imagens e números"
+      ],
+      [
+       "Leitura confucionista",
+       "Conduta do junzi"
+      ],
+      [
+       "Leitura taoista",
+       "Naturalidade"
+      ]
+     ],
+     "e": "As escolas serão aprofundadas no Capítulo 12."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual afirmação sobre as Cinco Fases (Wuxing) é a mais precisa?",
+     "o": [
+      "Estão no texto do Zhouyi, em todas as linhas",
+      "Vêm de outras tradições e foram combinadas ao Yi na dinastia Han",
+      "Foram criadas por Leibniz",
+      "São uma invenção do século XX",
+      "Foram escritas por Fu Xi"
+     ],
+     "a": 1,
+     "e": "Wuxing não é parte do núcleo antigo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que citar a fonte de uma tabela de correspondências?",
+     "o": [
+      "Porque todas são idênticas",
+      "Porque variam entre escolas e épocas",
+      "Porque são de Confúcio",
+      "Porque foram provadas por experimento",
+      "Porque substituem o texto"
+     ],
+     "a": 1,
+     "e": "As correspondências são construções de escolas e mudam."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a sazonalidade representa para o junzi?",
+     "o": [
+      "Um calendário religioso obrigatório",
+      "Um modelo de conduta conforme o momento",
+      "Uma previsão exata do clima",
+      "Um erro de cálculo",
+      "Um ritual sem sentido"
+     ],
+     "a": 1,
+     "e": "As estações ensinam o ritmo da ação."
+    }
+   ]
+  }
+ }
+}

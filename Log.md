@@ -113,3 +113,11 @@
 - Verificado no navegador: aulas com exercícios obrigatórios, prova teórica reprovada com 50% e aprovada com 100%, prática 100%, capítulo concluído, Cap. 2 bloqueado, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa as datas e grafias (Analectas 13.22, Lao Naixuan, Shao Yong, Music of Changes, pinyin sem tons) antes de divulgar.
 - Próximo: Cap. 2 (fundamentos filosóficos: yin e yang, Dao, Wuxing, Taiji).
+
+## 2026-12-25 (14) — I Ching Cap. 2: Fundamentos filosóficos
+- TDD: `tests/iching-ch02.test.mjs` (8 testes) antes do conteúdo; 103 testes passando.
+- Conteúdo: 4 aulas (yin e yang; ideia de mudança e os três sentidos de yi; Dao, Qi, Taiji, Wuji e Três Poderes; ser humano, natureza, correspondências e escolas), 40 questões (8 por posição) e prática de classificação de situações em 5 conceitos (polaridade, interdependência, transformação, Taiji, Qi; 18 itens, 10 por tentativa).
+- Rigor: yin e yang e as Cinco Fases (Wuxing) são rotulados como camadas posteriores, ausentes do núcleo do Zhouyi (teste exige o aviso); Qi tratado como conceito filosófico, sem medida física; Wuji ligado ao Laozi e a Zhou Dunyi.
+- Verificado no navegador: 15 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, Cap. 3 liberado, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa o Guoyu como atestado antigo de yin-yang, a atribuição dos três sentidos de yi a Zheng Xuan, e as datas de Zhou Dunyi.
+- Próximo: Cap. 3 (matemática: 2³=8, 2⁶=64, binário, usando o motor já testado).
