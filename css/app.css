@@ -154,3 +154,5 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
 .transform{margin:1.25rem 0}.transform-body{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.transform-arrow{font-size:1.5rem}
 .transform .ln.changing{outline:2px dashed var(--primary);outline-offset:2px}
+.relations{margin:1rem 0}.relations dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}.relations dd{margin:0}
+.table-wrap{overflow-x:auto}.sequence code{letter-spacing:.15em}

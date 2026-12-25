@@ -209,7 +209,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation') ? await hexagramData() : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];

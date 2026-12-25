@@ -193,3 +193,14 @@
 - Verificado no navegador: 6 aulas com 24 exercícios e as figuras de transformação, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa as regras atribuídas a Zhu Xi (inclusive qual linha é a principal) e os textos especiais de Qian e Kun para seis linhas mutáveis.
 - Próximo: Cap. 10 (relações e estruturas avançadas). A questão do 'hexagrama oposto' (invertido ou complementar) continua em aberto e precisa ser decidida lá.
+
+## 2026-12-25 (22) — I Ching Cap. 10: Relações e estruturas avançadas
+- TDD: `tests/iching-structures.test.mjs` (6), `tests/iching-relationview.test.mjs` (3) e `tests/iching-ch10.test.mjs` (6) antes do conteúdo; 215 testes passando.
+- Decisão (do usuário): 'hexagrama oposto' é ambíguo nas fontes (às vezes invertido, às vezes complementar). O capítulo usa os dois termos precisos, 'invertido' e 'complementar', e evita 'oposto' sozinho, com uma nota explicando a ambiguidade.
+- Motor: `fuxiOrder`/`fuxiPosition` (ordem binária do Céu Anterior, com a linha 1 como bit mais significativo; posições p e 65 − p são complementares), `orbitOf`/`symmetryOrbits` (20 classes por inversão e complemento: 8 de 2 e 12 de 4), `nuclearChain` (todo hexagrama chega a um dos ciclos 1, 2 ou 63-64; 16 nucleares possíveis) e Wu Xing (`TRIGRAM_ELEMENT` conferido com as fichas, ciclos de geração e controle, `wuxingRelation`, `hexagramElements`).
+- UI: blocos `relations` e `sequence` (`js/ui/relationview.js`), validados por `content-validate`.
+- Conteúdo: 6 aulas (estruturas derivadas; trigramas e posições; sequências; correspondências; combinatória; comparação), 40 questões e prática de 32 itens, todos com campo `check` conferido com o motor. As tabelas de correspondência são geradas das fichas de trigramas.
+- Rigor: Céu Anterior atribuído a Shao Yong (ligado a Fu Xi), correspondências de elementos, direções, estações e calendário apresentadas como atribuições que variam entre escolas; Luoshu citado só pela propriedade aritmética (quadrado mágico). Alegações de destino por nuclear ou elementos rotuladas como sem comprovação.
+- Verificado no navegador: 6 aulas com 24 exercícios, tabelas de sequência e figuras de relações, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa a atribuição do Céu Anterior a Shao Yong, as atribuições de direção e estação das fichas e o esquema de calendário (apenas citado de modo geral).
+- Próximo: Cap. 11 (métodos de interpretação).

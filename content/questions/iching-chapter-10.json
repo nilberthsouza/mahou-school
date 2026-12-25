@@ -1,0 +1,616 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch10",
+ "questions": [
+  {
+   "id": "i10-01",
+   "q": "Qual é o hexagrama nuclear do hexagrama 39 (Obstáculo)?",
+   "o": [
+    "Grandes Posses",
+    "O Aderir",
+    "Antes da Conclusão",
+    "Desenvolvimento Gradual",
+    "Duração"
+   ],
+   "a": 2,
+   "e": "O nuclear é o 64.",
+   "check": {
+    "nuclear": 39
+   }
+  },
+  {
+   "id": "i10-02",
+   "q": "Qual é o hexagrama nuclear do hexagrama 5 (A Espera)?",
+   "o": [
+    "Oposição",
+    "A Jovem que se Casa",
+    "Trabalho sobre o Corrompido",
+    "Irromper",
+    "Desenvolvimento Gradual"
+   ],
+   "a": 0,
+   "e": "O nuclear é o 38.",
+   "check": {
+    "nuclear": 5
+   }
+  },
+  {
+   "id": "i10-03",
+   "q": "Qual é o hexagrama nuclear do hexagrama 30 (O Aderir)?",
+   "o": [
+    "A Paz",
+    "Dificuldade Inicial",
+    "Progresso",
+    "Retirada",
+    "Preponderância do Grande"
+   ],
+   "a": 4,
+   "e": "O nuclear é o 28.",
+   "check": {
+    "nuclear": 30
+   }
+  },
+  {
+   "id": "i10-04",
+   "q": "Qual é o hexagrama nuclear do hexagrama 33 (Retirada)?",
+   "o": [
+    "Morder e Unir",
+    "Encontro",
+    "A Espera",
+    "Entusiasmo",
+    "Preponderância do Pequeno"
+   ],
+   "a": 1,
+   "e": "O nuclear é o 44.",
+   "check": {
+    "nuclear": 33
+   }
+  },
+  {
+   "id": "i10-05",
+   "q": "Qual é o hexagrama nuclear do hexagrama 64 (Antes da Conclusão)?",
+   "o": [
+    "Verdade Interior",
+    "O Poço",
+    "Retorno",
+    "Depois da Conclusão",
+    "Dificuldade Inicial"
+   ],
+   "a": 3,
+   "e": "O nuclear é o 63.",
+   "check": {
+    "nuclear": 64
+   }
+  },
+  {
+   "id": "i10-06",
+   "q": "Qual é o hexagrama nuclear do hexagrama 3 (Dificuldade Inicial)?",
+   "o": [
+    "Desintegração",
+    "Preponderância do Grande",
+    "O Suave",
+    "O Poder de Domar do Pequeno",
+    "Libertação"
+   ],
+   "a": 0,
+   "e": "O nuclear é o 23.",
+   "check": {
+    "nuclear": 3
+   }
+  },
+  {
+   "id": "i10-07",
+   "q": "Qual é o invertido do hexagrama 25 (Inocência)?",
+   "o": [
+    "Reunião",
+    "Seguir",
+    "O Poder de Domar do Grande",
+    "Influência",
+    "A Estagnação"
+   ],
+   "a": 2,
+   "e": "O invertido é o 26.",
+   "check": {
+    "reverse": 25
+   }
+  },
+  {
+   "id": "i10-08",
+   "q": "Qual é o invertido do hexagrama 31 (Influência)?",
+   "o": [
+    "Reunião",
+    "Contemplação",
+    "Encontro",
+    "Retorno",
+    "Duração"
+   ],
+   "a": 4,
+   "e": "O invertido é o 32.",
+   "check": {
+    "reverse": 31
+   }
+  },
+  {
+   "id": "i10-09",
+   "q": "Qual é o invertido do hexagrama 33 (Retirada)?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "O Poder do Grande",
+    "O Aderir",
+    "O Incitar",
+    "O Suave"
+   ],
+   "a": 1,
+   "e": "O invertido é o 34.",
+   "check": {
+    "reverse": 33
+   }
+  },
+  {
+   "id": "i10-10",
+   "q": "Qual é o invertido do hexagrama 21 (Morder e Unir)?",
+   "o": [
+    "Antes da Conclusão",
+    "Entusiasmo",
+    "O Aderir",
+    "Graça",
+    "Diminuição"
+   ],
+   "a": 3,
+   "e": "O invertido é o 22.",
+   "check": {
+    "reverse": 21
+   }
+  },
+  {
+   "id": "i10-11",
+   "q": "Qual é o invertido do hexagrama 59 (Dispersão)?",
+   "o": [
+    "Inocência",
+    "Dificuldade Inicial",
+    "Oposição",
+    "O Criativo",
+    "Limitação"
+   ],
+   "a": 4,
+   "e": "O invertido é o 60.",
+   "check": {
+    "reverse": 59
+   }
+  },
+  {
+   "id": "i10-12",
+   "q": "Qual é o complementar do hexagrama 31 (Influência)?",
+   "o": [
+    "O Incitar",
+    "Dispersão",
+    "Diminuição",
+    "Entusiasmo",
+    "Morder e Unir"
+   ],
+   "a": 2,
+   "e": "O complementar é o 41.",
+   "check": {
+    "complement": 31
+   }
+  },
+  {
+   "id": "i10-13",
+   "q": "Qual é o complementar do hexagrama 18 (Trabalho sobre o Corrompido)?",
+   "o": [
+    "Seguir",
+    "Encontro",
+    "A Família",
+    "O Aderir",
+    "O Abismal"
+   ],
+   "a": 0,
+   "e": "O complementar é o 17.",
+   "check": {
+    "complement": 18
+   }
+  },
+  {
+   "id": "i10-14",
+   "q": "Qual é o complementar do hexagrama 25 (Inocência)?",
+   "o": [
+    "Influência",
+    "A Espera",
+    "Aumento",
+    "Ascensão",
+    "Oposição"
+   ],
+   "a": 3,
+   "e": "O complementar é o 46.",
+   "check": {
+    "complement": 25
+   }
+  },
+  {
+   "id": "i10-15",
+   "q": "Qual é o complementar do hexagrama 39 (Obstáculo)?",
+   "o": [
+    "Morder e Unir",
+    "Oposição",
+    "O Viajante",
+    "Retirada",
+    "A Paz"
+   ],
+   "a": 1,
+   "e": "O complementar é o 38.",
+   "check": {
+    "complement": 39
+   }
+  },
+  {
+   "id": "i10-16",
+   "q": "Qual é o complementar do hexagrama 47 (Opressão)?",
+   "o": [
+    "Abundância",
+    "Modéstia",
+    "Graça",
+    "Antes da Conclusão",
+    "Preponderância do Grande"
+   ],
+   "a": 2,
+   "e": "O complementar é o 22.",
+   "check": {
+    "complement": 47
+   }
+  },
+  {
+   "id": "i10-17",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 31?",
+   "o": [
+    "A Jovem que se Casa",
+    "Libertação",
+    "Encontro",
+    "A Espera",
+    "Nutrição"
+   ],
+   "a": 4,
+   "e": "Ocupa a posição 31 o hexagrama 27.",
+   "check": {
+    "fuxi": 31
+   }
+  },
+  {
+   "id": "i10-18",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 5?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "Obscurecimento da Luz",
+    "Verdade Interior",
+    "O Viajante",
+    "O Conflito"
+   ],
+   "a": 0,
+   "e": "Ocupa a posição 5 o hexagrama 9.",
+   "check": {
+    "fuxi": 5
+   }
+  },
+  {
+   "id": "i10-19",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 64?",
+   "o": [
+    "A Paz",
+    "O Poder de Domar do Grande",
+    "Oposição",
+    "O Receptivo",
+    "Preponderância do Pequeno"
+   ],
+   "a": 3,
+   "e": "Ocupa a posição 64 o hexagrama 2.",
+   "check": {
+    "fuxi": 64
+   }
+  },
+  {
+   "id": "i10-20",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 39?",
+   "o": [
+    "Inocência",
+    "Trabalho sobre o Corrompido",
+    "Limitação",
+    "Libertação",
+    "A Conduta"
+   ],
+   "a": 1,
+   "e": "Ocupa a posição 39 o hexagrama 18.",
+   "check": {
+    "fuxi": 39
+   }
+  },
+  {
+   "id": "i10-21",
+   "q": "Qual é a posição do hexagrama 15 (Modéstia) na sequência do Céu Anterior?",
+   "o": [
+    "11",
+    "56",
+    "64",
+    "52",
+    "13"
+   ],
+   "a": 1,
+   "e": "A posição é 56.",
+   "check": {
+    "fuxiPos": 15
+   }
+  },
+  {
+   "id": "i10-22",
+   "q": "Qual é a posição do hexagrama 13 (Comunidade com os Homens) na sequência do Céu Anterior?",
+   "o": [
+    "62",
+    "24",
+    "29",
+    "17",
+    "64"
+   ],
+   "a": 3,
+   "e": "A posição é 17.",
+   "check": {
+    "fuxiPos": 13
+   }
+  },
+  {
+   "id": "i10-23",
+   "q": "Qual é a posição do hexagrama 57 (O Suave) na sequência do Céu Anterior?",
+   "o": [
+    "27",
+    "29",
+    "37",
+    "16",
+    "45"
+   ],
+   "a": 2,
+   "e": "A posição é 37.",
+   "check": {
+    "fuxiPos": 57
+   }
+  },
+  {
+   "id": "i10-24",
+   "q": "Quantos hexagramas formam a classe de simetria, por inversão e complemento, do hexagrama 1 (O Criativo)?",
+   "o": [
+    "1 hexagrama",
+    "3 hexagramas",
+    "4 hexagramas",
+    "6 hexagramas",
+    "2 hexagramas"
+   ],
+   "a": 4,
+   "e": "A classe tem 2 hexagramas.",
+   "check": {
+    "orbit": 1
+   }
+  },
+  {
+   "id": "i10-25",
+   "q": "Quantos hexagramas formam a classe de simetria, por inversão e complemento, do hexagrama 11 (A Paz)?",
+   "o": [
+    "2 hexagramas",
+    "1 hexagrama",
+    "3 hexagramas",
+    "4 hexagramas",
+    "6 hexagramas"
+   ],
+   "a": 0,
+   "e": "A classe tem 2 hexagramas.",
+   "check": {
+    "orbit": 11
+   }
+  },
+  {
+   "id": "i10-26",
+   "q": "Quantos hexagramas formam a classe de simetria, por inversão e complemento, do hexagrama 3 (Dificuldade Inicial)?",
+   "o": [
+    "1 hexagrama",
+    "2 hexagramas",
+    "3 hexagramas",
+    "4 hexagramas",
+    "6 hexagramas"
+   ],
+   "a": 3,
+   "e": "A classe tem 4 hexagramas.",
+   "check": {
+    "orbit": 3
+   }
+  },
+  {
+   "id": "i10-27",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 36 (Obscurecimento da Luz)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 1,
+   "e": "Compara-se o elemento do superior com o do inferior.",
+   "check": {
+    "wuxing": 36
+   }
+  },
+  {
+   "id": "i10-28",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 19 (Aproximação)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 2,
+   "e": "Compara-se o elemento do superior com o do inferior.",
+   "check": {
+    "wuxing": 19
+   }
+  },
+  {
+   "id": "i10-29",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 23 (Desintegração)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 0,
+   "e": "Compara-se o elemento do superior com o do inferior.",
+   "check": {
+    "wuxing": 23
+   }
+  },
+  {
+   "id": "i10-30",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 16 (Entusiasmo)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior controla o do inferior"
+   ],
+   "a": 4,
+   "e": "Compara-se o elemento do superior com o do inferior.",
+   "check": {
+    "wuxing": 16
+   }
+  },
+  {
+   "id": "i10-31",
+   "q": "Em que consiste o hexagrama complementar?",
+   "o": [
+    "Em todas as linhas trocadas, yang por yin",
+    "No hexagrama virado de cabeça para baixo",
+    "Nas linhas 2 a 5",
+    "No vizinho da sequência King Wen",
+    "No hexagrama com as linhas 1 e 6 trocadas"
+   ],
+   "a": 0,
+   "e": "Troca-se todas as linhas."
+  },
+  {
+   "id": "i10-32",
+   "q": "Em que consiste o hexagrama invertido?",
+   "o": [
+    "Em todas as linhas trocadas",
+    "Nas linhas 2 a 5",
+    "No vizinho do Céu Anterior",
+    "No hexagrama sem linhas mutáveis",
+    "No hexagrama virado de cabeça para baixo"
+   ],
+   "a": 4,
+   "e": "A linha 1 passa a ser a 6."
+  },
+  {
+   "id": "i10-33",
+   "q": "Por que o curso evita a palavra 'oposto' sozinha?",
+   "o": [
+    "Porque ela não existe no texto",
+    "Porque é um erro de tradução",
+    "Porque designa o nuclear",
+    "Porque as fontes a usam com sentidos diferentes",
+    "Porque é exclusiva do Céu Posterior"
+   ],
+   "a": 3,
+   "e": "Os termos precisos são invertido e complementar."
+  },
+  {
+   "id": "i10-34",
+   "q": "Quais linhas formam o trigrama nuclear inferior?",
+   "o": [
+    "As linhas 1, 2 e 3",
+    "As linhas 2, 3 e 4",
+    "As linhas 3, 4 e 5",
+    "As linhas 4, 5 e 6",
+    "As linhas 1, 3 e 5"
+   ],
+   "a": 1,
+   "e": "O superior usa 3, 4 e 5."
+  },
+  {
+   "id": "i10-35",
+   "q": "A quem a tradição atribui a ordem binária do Céu Anterior?",
+   "o": [
+    "Aos Dez Asas",
+    "Ao rei Wen",
+    "A Shao Yong, ligado ao nome lendário de Fu Xi",
+    "A Zhu Xi",
+    "Aos autores do Xici"
+   ],
+   "a": 2,
+   "e": "A atribuição é tradicional e deve ser conferida em fonte impressa."
+  },
+  {
+   "id": "i10-36",
+   "q": "O que é a sequência King Wen?",
+   "o": [
+    "A ordem binária de Qian a Kun",
+    "Uma ordem moderna por elementos",
+    "A ordem dos trigramas pelas direções",
+    "Uma ordem por número de linhas yang",
+    "A ordem em que os hexagramas aparecem no texto transmitido"
+   ],
+   "a": 4,
+   "e": "Começa por Qian e Kun."
+  },
+  {
+   "id": "i10-37",
+   "q": "O que são as cinco fases (Wu Xing)?",
+   "o": [
+    "Um sistema de correspondências com Madeira, Fogo, Terra, Metal e Água",
+    "Os cinco primeiros hexagramas",
+    "As cinco linhas centrais",
+    "Os cinco ciclos do calendário",
+    "As cinco Asas"
+   ],
+   "a": 0,
+   "e": "São dois ciclos: geração e controle."
+  },
+  {
+   "id": "i10-38",
+   "q": "Como o curso apresenta as correspondências entre trigramas, elementos e direções?",
+   "o": [
+    "Como leis demonstradas",
+    "Como atribuições tradicionais que variam entre escolas",
+    "Como resultado do motor",
+    "Como fato histórico indiscutível",
+    "Como invenção moderna"
+   ],
+   "a": 1,
+   "e": "As escolas divergem."
+  },
+  {
+   "id": "i10-39",
+   "q": "Quantos hexagramas existem com 2 linhas yang e 4 yin?",
+   "o": [
+    "6",
+    "20",
+    "1",
+    "15",
+    "64"
+   ],
+   "a": 3,
+   "e": "C(6,2) = 15."
+  },
+  {
+   "id": "i10-40",
+   "q": "Como o curso trata a alegação de que o nuclear revela o destino oculto?",
+   "o": [
+    "Como fato histórico",
+    "Como regra do texto",
+    "Como alegação sem comprovação",
+    "Como resultado do motor",
+    "Como doutrina universal"
+   ],
+   "a": 2,
+   "e": "É interpretação, e sem prova."
+  }
+ ]
+}

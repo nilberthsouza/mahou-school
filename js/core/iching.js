@@ -187,3 +187,48 @@ export function zhuXiRule(positions) {
     default: return { code: 'resulting-judgment', texts: [{ from: 'resulting', kind: 'judgment' }], main: null };
   }
 }
+
+// ---- Estruturas avançadas (Cap. 10) ----
+// Céu Anterior (Fu Xi, ordem atribuída a Shao Yong): leitura binária de baixo para cima, com a linha de baixo como bit mais significativo,
+// de Qian (111111) a Kun (000000). A posição p corresponde ao valor 64 − p.
+export function fuxiOrder() {
+  return Array.from({ length: 64 }, (_, i) => {
+    const v = 63 - i;
+    return hexagramFromLines(Array.from({ length: 6 }, (_, k) => (v >> (5 - k)) & 1)).number; // linha 1 (de baixo) = bit mais significativo
+  });
+}
+export const fuxiPosition = n => { hexagram(n); return fuxiOrder().indexOf(n) + 1; };
+
+const numOf = lines => hexagramFromLines(lines).number;
+// Classe de simetria sob inversão (de cabeça para baixo) e complemento (todas as linhas trocadas).
+export function orbitOf(n) {
+  const l = hexagram(n).lines;
+  return [...new Set([n, numOf(reverse(l)), numOf(complement(l)), numOf(reverse(complement(l)))])].sort((a, b) => a - b);
+}
+export function symmetryOrbits() {
+  const seen = new Set(); const out = [];
+  for (let n = 1; n <= 64; n++) if (!seen.has(n)) { const o = orbitOf(n); o.forEach(x => seen.add(x)); out.push(o); }
+  return out;
+}
+// Aplicando o nuclear repetidamente: um trecho de entrada e um ciclo final.
+export function nuclearChain(n) {
+  const seq = [n];
+  for (;;) { const nx = relations(seq[seq.length - 1]).nuclear; const i = seq.indexOf(nx); if (i >= 0) return { path: seq.slice(0, i), cycle: seq.slice(i) }; seq.push(nx); }
+}
+
+// Cinco fases (Wu Xing). Atribuição dos trigramas segundo as fichas do curso (Cap. 4); outras escolas atribuem de modos diferentes.
+export const TRIGRAM_ELEMENT = { qian: 'Metal', dui: 'Metal', li: 'Fogo', zhen: 'Madeira', xun: 'Madeira', kan: 'Água', gen: 'Terra', kun: 'Terra' };
+export const WUXING_GENERATES = { Madeira: 'Fogo', Fogo: 'Terra', Terra: 'Metal', Metal: 'Água', 'Água': 'Madeira' };
+export const WUXING_CONTROLS = { Madeira: 'Terra', Terra: 'Água', 'Água': 'Fogo', Fogo: 'Metal', Metal: 'Madeira' };
+export function wuxingRelation(a, b) {
+  if (a === b) return 'same';
+  if (WUXING_GENERATES[a] === b) return 'generates';
+  if (WUXING_GENERATES[b] === a) return 'generated-by';
+  if (WUXING_CONTROLS[a] === b) return 'controls';
+  if (WUXING_CONTROLS[b] === a) return 'controlled-by';
+  throw new Error('elementos desconhecidos');
+}
+export function hexagramElements(n) {
+  const h = hexagram(n); const upper = TRIGRAM_ELEMENT[h.upper], lower = TRIGRAM_ELEMENT[h.lower];
+  return { upper, lower, relation: wuxingRelation(upper, lower) };
+}

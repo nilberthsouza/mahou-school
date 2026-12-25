@@ -341,9 +341,43 @@
     {
       "id": "ch10",
       "title": "Relações e estruturas avançadas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Nuclear, oposto, complementar, invertido, sequências e correspondências dos Cinco Movimentos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Estruturas derivadas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Trigramas e posições",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Sequências",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Sistemas de correspondências",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Combinatória dos hexagramas",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Estudos comparativos",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-10.json",
+      "questionsFile": "content/questions/iching-chapter-10.json",
+      "practicalFile": "content/practical-exams/iching-chapter-10-classify.json"
     },
     {
       "id": "ch11",

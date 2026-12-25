@@ -1,0 +1,520 @@
+{
+ "kind": "classify",
+ "title": "Prática: relações entre hexagramas",
+ "instructions": "Calcule o nuclear, o invertido e o complementar, localize hexagramas na sequência do Céu Anterior e compare os elementos dos trigramas.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 24?",
+   "o": [
+    "Abundância",
+    "O Viajante",
+    "Libertação",
+    "O Poço",
+    "Obscurecimento da Luz"
+   ],
+   "a": 4,
+   "check": {
+    "fuxi": 24
+   },
+   "e": "É o 36."
+  },
+  {
+   "id": "p02",
+   "q": "Qual é o hexagrama nuclear do hexagrama 55 (Abundância)?",
+   "o": [
+    "A Paz",
+    "Preponderância do Grande",
+    "Ascensão",
+    "Retirada",
+    "A Família"
+   ],
+   "a": 1,
+   "check": {
+    "nuclear": 55
+   },
+   "e": "É o 28."
+  },
+  {
+   "id": "p03",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 48 (O Poço)?",
+   "o": [
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior gera o do superior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior controla o do superior"
+   ],
+   "a": 3,
+   "check": {
+    "wuxing": 48
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p04",
+   "q": "Qual é a posição do hexagrama 44 (Encontro) na sequência do Céu Anterior?",
+   "o": [
+    "33",
+    "61",
+    "38",
+    "35",
+    "53"
+   ],
+   "a": 0,
+   "check": {
+    "fuxiPos": 44
+   },
+   "e": "É 33."
+  },
+  {
+   "id": "p05",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 23?",
+   "o": [
+    "O Conflito",
+    "Ascensão",
+    "Graça",
+    "O Poço",
+    "Obscurecimento da Luz"
+   ],
+   "a": 2,
+   "check": {
+    "fuxi": 23
+   },
+   "e": "É o 22."
+  },
+  {
+   "id": "p06",
+   "q": "Qual é o complementar do hexagrama 39 (Obstáculo)?",
+   "o": [
+    "Oposição",
+    "Comunidade com os Homens",
+    "Preponderância do Grande",
+    "O Conflito",
+    "Obstáculo"
+   ],
+   "a": 0,
+   "check": {
+    "complement": 39
+   },
+   "e": "É o 38."
+  },
+  {
+   "id": "p07",
+   "q": "Qual é o hexagrama nuclear do hexagrama 45 (Reunião)?",
+   "o": [
+    "Obstáculo",
+    "Duração",
+    "A Espera",
+    "A Paz",
+    "Desenvolvimento Gradual"
+   ],
+   "a": 4,
+   "check": {
+    "nuclear": 45
+   },
+   "e": "É o 53."
+  },
+  {
+   "id": "p08",
+   "q": "Qual é o invertido do hexagrama 5 (A Espera)?",
+   "o": [
+    "Abundância",
+    "Retirada",
+    "Desenvolvimento Gradual",
+    "O Conflito",
+    "A Conduta"
+   ],
+   "a": 3,
+   "check": {
+    "reverse": 5
+   },
+   "e": "É o 6."
+  },
+  {
+   "id": "p09",
+   "q": "Qual é a posição do hexagrama 25 (Inocência) na sequência do Céu Anterior?",
+   "o": [
+    "24",
+    "25",
+    "3",
+    "38",
+    "57"
+   ],
+   "a": 1,
+   "check": {
+    "fuxiPos": 25
+   },
+   "e": "É 25."
+  },
+  {
+   "id": "p10",
+   "q": "Qual é o invertido do hexagrama 3 (Dificuldade Inicial)?",
+   "o": [
+    "Desintegração",
+    "Trabalho sobre o Corrompido",
+    "O Poço",
+    "Dispersão",
+    "A Insensatez Juvenil"
+   ],
+   "a": 4,
+   "check": {
+    "reverse": 3
+   },
+   "e": "É o 4."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é o complementar do hexagrama 50 (O Caldeirão)?",
+   "o": [
+    "O Suave",
+    "O Poder de Domar do Grande",
+    "Diminuição",
+    "Dificuldade Inicial",
+    "Preponderância do Grande"
+   ],
+   "a": 3,
+   "check": {
+    "complement": 50
+   },
+   "e": "É o 3."
+  },
+  {
+   "id": "p12",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 4?",
+   "o": [
+    "Desintegração",
+    "O Poder do Grande",
+    "Trabalho sobre o Corrompido",
+    "O Poço",
+    "Influência"
+   ],
+   "a": 1,
+   "check": {
+    "fuxi": 4
+   },
+   "e": "É o 34."
+  },
+  {
+   "id": "p13",
+   "q": "Qual é o invertido do hexagrama 60 (Limitação)?",
+   "o": [
+    "A Conduta",
+    "Desintegração",
+    "Dispersão",
+    "O Conflito",
+    "A Insensatez Juvenil"
+   ],
+   "a": 2,
+   "check": {
+    "reverse": 60
+   },
+   "e": "É o 59."
+  },
+  {
+   "id": "p14",
+   "q": "Qual é o complementar do hexagrama 12 (A Estagnação)?",
+   "o": [
+    "A Jovem que se Casa",
+    "Depois da Conclusão",
+    "Antes da Conclusão",
+    "A Paz",
+    "O Exército"
+   ],
+   "a": 3,
+   "check": {
+    "complement": 12
+   },
+   "e": "É o 11."
+  },
+  {
+   "id": "p15",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 37 (A Família)?",
+   "o": [
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama inferior gera o do superior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior"
+   ],
+   "a": 4,
+   "check": {
+    "wuxing": 37
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p16",
+   "q": "Qual é o hexagrama nuclear do hexagrama 32 (Duração)?",
+   "o": [
+    "Dificuldade Inicial",
+    "Irromper",
+    "O Criativo",
+    "Progresso",
+    "Opressão"
+   ],
+   "a": 1,
+   "check": {
+    "nuclear": 32
+   },
+   "e": "É o 43."
+  },
+  {
+   "id": "p17",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 53?",
+   "o": [
+    "Desenvolvimento Gradual",
+    "Retirada",
+    "Limitação",
+    "Duração",
+    "Seguir"
+   ],
+   "a": 0,
+   "check": {
+    "fuxi": 53
+   },
+   "e": "É o 53."
+  },
+  {
+   "id": "p18",
+   "q": "Qual é o complementar do hexagrama 3 (Dificuldade Inicial)?",
+   "o": [
+    "Obstáculo",
+    "A Conduta",
+    "O Poder de Domar do Grande",
+    "Retorno",
+    "O Caldeirão"
+   ],
+   "a": 4,
+   "check": {
+    "complement": 3
+   },
+   "e": "É o 50."
+  },
+  {
+   "id": "p19",
+   "q": "Qual é o invertido do hexagrama 7 (O Exército)?",
+   "o": [
+    "Depois da Conclusão",
+    "O Viajante",
+    "A União",
+    "O Abismal",
+    "Contemplação"
+   ],
+   "a": 2,
+   "check": {
+    "reverse": 7
+   },
+   "e": "É o 8."
+  },
+  {
+   "id": "p20",
+   "q": "Qual é o hexagrama nuclear do hexagrama 22 (Graça)?",
+   "o": [
+    "O Conflito",
+    "O Abismal",
+    "Libertação",
+    "O Poder de Domar do Grande",
+    "Seguir"
+   ],
+   "a": 2,
+   "check": {
+    "nuclear": 22
+   },
+   "e": "É o 40."
+  },
+  {
+   "id": "p21",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 10 (A Conduta)?",
+   "o": [
+    "O elemento do trigrama inferior gera o do superior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama superior controla o do inferior"
+   ],
+   "a": 1,
+   "check": {
+    "wuxing": 10
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p22",
+   "q": "Qual é o complementar do hexagrama 59 (Dispersão)?",
+   "o": [
+    "O Aderir",
+    "Abundância",
+    "O Sereno (Lago)",
+    "Depois da Conclusão",
+    "O Suave"
+   ],
+   "a": 1,
+   "check": {
+    "complement": 59
+   },
+   "e": "É o 55."
+  },
+  {
+   "id": "p23",
+   "q": "Qual é o complementar do hexagrama 36 (Obscurecimento da Luz)?",
+   "o": [
+    "Inocência",
+    "Libertação",
+    "O Conflito",
+    "O Poder de Domar do Pequeno",
+    "Aproximação"
+   ],
+   "a": 2,
+   "check": {
+    "complement": 36
+   },
+   "e": "É o 6."
+  },
+  {
+   "id": "p24",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 17?",
+   "o": [
+    "Quietude",
+    "Limitação",
+    "A Paz",
+    "Comunidade com os Homens",
+    "Depois da Conclusão"
+   ],
+   "a": 3,
+   "check": {
+    "fuxi": 17
+   },
+   "e": "É o 13."
+  },
+  {
+   "id": "p25",
+   "q": "Qual é o hexagrama nuclear do hexagrama 20 (Contemplação)?",
+   "o": [
+    "Desintegração",
+    "Retorno",
+    "A Estagnação",
+    "O Incitar",
+    "Duração"
+   ],
+   "a": 0,
+   "check": {
+    "nuclear": 20
+   },
+   "e": "É o 23."
+  },
+  {
+   "id": "p26",
+   "q": "Qual é o hexagrama nuclear do hexagrama 44 (Encontro)?",
+   "o": [
+    "O Criativo",
+    "Dispersão",
+    "Nutrição",
+    "Preponderância do Grande",
+    "A Conduta"
+   ],
+   "a": 0,
+   "check": {
+    "nuclear": 44
+   },
+   "e": "É o 1."
+  },
+  {
+   "id": "p27",
+   "q": "Qual é o invertido do hexagrama 41 (Diminuição)?",
+   "o": [
+    "Comunidade com os Homens",
+    "Aumento",
+    "Irromper",
+    "Reunião",
+    "Dispersão"
+   ],
+   "a": 1,
+   "check": {
+    "reverse": 41
+   },
+   "e": "É o 42."
+  },
+  {
+   "id": "p28",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 51 (O Incitar)?",
+   "o": [
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior gera o do inferior",
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama inferior gera o do superior"
+   ],
+   "a": 2,
+   "check": {
+    "wuxing": 51
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p29",
+   "q": "Segundo as fichas do curso, qual é a relação Wu Xing entre os trigramas do hexagrama 42 (Aumento)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior controla o do inferior",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior gera o do superior"
+   ],
+   "a": 0,
+   "check": {
+    "wuxing": 42
+   },
+   "e": "Compara-se o elemento do superior com o do inferior."
+  },
+  {
+   "id": "p30",
+   "q": "Na sequência do Céu Anterior, qual hexagrama ocupa a posição 12?",
+   "o": [
+    "O Aderir",
+    "Comunidade com os Homens",
+    "Preponderância do Grande",
+    "Revolução",
+    "A Jovem que se Casa"
+   ],
+   "a": 4,
+   "check": {
+    "fuxi": 12
+   },
+   "e": "É o 54."
+  },
+  {
+   "id": "p31",
+   "q": "Qual é o hexagrama nuclear do hexagrama 13 (Comunidade com os Homens)?",
+   "o": [
+    "Reunião",
+    "Dispersão",
+    "Revolução",
+    "Encontro",
+    "Entusiasmo"
+   ],
+   "a": 3,
+   "check": {
+    "nuclear": 13
+   },
+   "e": "É o 44."
+  },
+  {
+   "id": "p32",
+   "q": "Qual é o invertido do hexagrama 35 (Progresso)?",
+   "o": [
+    "Obscurecimento da Luz",
+    "Limitação",
+    "Irromper",
+    "A Conduta",
+    "O Poder do Grande"
+   ],
+   "a": 0,
+   "check": {
+    "reverse": 35
+   },
+   "e": "É o 36."
+  }
+ ]
+}

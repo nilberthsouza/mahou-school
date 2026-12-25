@@ -1,0 +1,927 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Calcular o hexagrama nuclear, o invertido e o complementar.",
+      "Distinguir invertido de complementar e explicar por que 'oposto' é ambíguo.",
+      "Reconhecer o par da sequência King Wen."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estruturas derivadas"
+    },
+    {
+     "type": "p",
+     "text": "A partir de qualquer hexagrama obtêm-se outros por operações sobre as linhas. O nuclear forma-se com as linhas 2, 3 e 4 (trigrama inferior) e 3, 4 e 5 (trigrama superior). O invertido é o hexagrama virado de cabeça para baixo (a linha 1 passa a ser a 6, e assim por diante). O complementar troca todas as linhas, yang por yin e yin por yang."
+    },
+    {
+     "type": "relations",
+     "hexagrams": [
+      11,
+      12,
+      63
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As três operações são cálculos sobre seis linhas. Há 16 hexagramas nucleares possíveis, 8 hexagramas que são iguais ao próprio invertido (os simétricos) e nenhum que seja igual ao próprio complementar."
+    },
+    {
+     "type": "p",
+     "text": "A palavra 'oposto' aparece nas fontes com mais de um sentido: alguns autores a usam para o invertido, e outros para o complementar. Neste curso, os dois termos são usados com precisão: 'invertido' e 'complementar'. A palavra 'oposto' sozinha é evitada."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na sequência King Wen, os 64 hexagramas formam 32 pares: o segundo de cada par é o invertido do primeiro ou, nos oito pares em que isso não muda a figura, o complementar. A tradição vê esses pares como imagens que se completam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem o nuclear como a 'estrutura interna' ou o 'núcleo oculto' da situação, e o invertido como a 'mesma situação vista do outro lado'. São leituras simbólicas, e o termo 'oculto' varia entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada hexagrama estudado, anote o nuclear, o invertido, o complementar e o par. Confira com a página do hexagrama."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que o hexagrama nuclear revela o 'destino escondido' de uma pessoa é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a operação ao resultado:",
+     "pairs": [
+      [
+       "Nuclear",
+       "linhas 2-3-4 e 3-4-5"
+      ],
+      [
+       "Invertido",
+       "hexagrama virado de cabeça para baixo"
+      ],
+      [
+       "Complementar",
+       "todas as linhas trocadas"
+      ],
+      [
+       "Par King Wen",
+       "hexagrama vizinho no par"
+      ]
+     ],
+     "e": "Cada operação tem uma definição própria."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o invertido do hexagrama 11 (A Paz)?",
+     "o": [
+      "Depois da Conclusão",
+      "A Estagnação",
+      "A Jovem que se Casa",
+      "O Criativo",
+      "O Receptivo"
+     ],
+     "a": 1,
+     "e": "É o hexagrama 12."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como este curso usa a palavra 'oposto'?",
+     "o": [
+      "Como sinônimo exato de complementar",
+      "Como sinônimo exato de invertido",
+      "Evita-a sozinha, porque as fontes a usam para o invertido ou para o complementar",
+      "Como nome do par King Wen",
+      "Como nome do nuclear"
+     ],
+     "a": 2,
+     "e": "Os termos precisos são invertido e complementar."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo do nuclear:",
+     "items": [
+      "Escrever as seis linhas",
+      "Pegar as linhas 2, 3 e 4 para o trigrama inferior",
+      "Pegar as linhas 3, 4 e 5 para o trigrama superior",
+      "Ler o hexagrama formado"
+     ],
+     "e": "Do hexagrama ao nuclear."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Relacionar as linhas de um hexagrama às posições e aos trigramas.",
+      "Descrever as correspondências entre as posições 1-4, 2-5 e 3-6.",
+      "Explicar como o nuclear reaproveita as linhas do meio."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Trigramas e posições"
+    },
+    {
+     "type": "p",
+     "text": "Cada hexagrama é um trigrama inferior (linhas 1 a 3) sob um trigrama superior (linhas 4 a 6). Entre as posições há relações classicamente estudadas: as posições correspondentes são 1 e 4, 2 e 5, 3 e 6; as posições 2 e 5 são as centrais de cada trigrama; e as linhas 1 e 6 ficam de fora do nuclear."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Relação",
+      "Posições",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Correspondência",
+       "1–4, 2–5, 3–6",
+       "a linha de baixo do trigrama inferior e a de baixo do superior, e assim por diante"
+      ],
+      [
+       "Posições centrais",
+       "2 e 5",
+       "centro de cada trigrama"
+      ],
+      [
+       "Linhas do nuclear",
+       "2, 3, 4 e 5",
+       "as linhas 1 e 6 não entram"
+      ],
+      [
+       "Posições de borda",
+       "1 e 6",
+       "início e fim do hexagrama"
+      ]
+     ]
+    },
+    {
+     "type": "relations",
+     "hexagrams": [
+      1,
+      2,
+      29
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Como as linhas 1 e 6 não participam do nuclear, quatro hexagramas diferentes (as quatro combinações dessas duas linhas) têm o mesmo nuclear. Por isso, só existem 16 nucleares entre 64 hexagramas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição do comentário, as posições centrais 2 e 5 e as correspondências entre posições aparecem na análise das linhas (veja o Cap. 6). A ênfase em cada relação varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os leitores costumam ver o nuclear como a 'parte de dentro' do hexagrama, enquanto as linhas 1 e 6 fariam o 'invólucro'. É uma imagem de leitura, e não uma regra do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva o hexagrama em duas colunas de três linhas e circule as linhas 2-3-4 e 3-4-5. Cada trigrama nuclear compartilha duas linhas com o outro."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Atribuir força 'causal' às posições, por exemplo, prever eventos a partir da linha 5, é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a relação às posições:",
+     "pairs": [
+      [
+       "Correspondência",
+       "1 e 4"
+      ],
+      [
+       "Posições centrais",
+       "2 e 5"
+      ],
+      [
+       "Fora do nuclear",
+       "1 e 6"
+      ],
+      [
+       "Trigrama superior",
+       "4, 5 e 6"
+      ]
+     ],
+     "e": "As posições têm funções distintas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que existem apenas 16 hexagramas nucleares?",
+     "o": [
+      "Porque o nuclear usa só yang",
+      "Porque há 16 trigramas",
+      "Porque o nuclear é o par King Wen",
+      "Porque as linhas 1 e 6 não influenciam o nuclear",
+      "Porque as linhas 2 e 5 são fixas"
+     ],
+     "a": 3,
+     "e": "Quatro combinações de linhas 1 e 6 dão o mesmo nuclear."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o nuclear do hexagrama 11 (A Paz)?",
+     "o": [
+      "A Jovem que se Casa",
+      "A Paz",
+      "A Estagnação",
+      "Depois da Conclusão",
+      "O Criativo"
+     ],
+     "a": 0,
+     "e": "É o hexagrama 54."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as linhas do trigrama inferior ao superior:",
+     "items": [
+      "Linha 1",
+      "Linha 2",
+      "Linha 3",
+      "Linha 4",
+      "Linha 5",
+      "Linha 6"
+     ],
+     "e": "De baixo para cima."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as sequências King Wen e Céu Anterior (binária).",
+      "Explicar a organização binária dos hexagramas.",
+      "Reconhecer o Céu Posterior como disposição de trigramas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sequências"
+    },
+    {
+     "type": "p",
+     "text": "A sequência King Wen é a ordem em que os hexagramas aparecem no texto transmitido (1 Qian, 2 Kun, 3 Zhun ...). A sequência do Céu Anterior, atribuída a Shao Yong (século XI) e ligada ao nome lendário de Fu Xi, ordena os hexagramas como números binários: de baixo para cima, com a linha 1 como o dígito mais significativo, de Qian (111111) a Kun (000000)."
+    },
+    {
+     "type": "sequence",
+     "kind": "kingwen",
+     "from": 1,
+     "to": 8
+    },
+    {
+     "type": "sequence",
+     "kind": "fuxi",
+     "from": 1,
+     "to": 8
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Na ordem binária, cada passo muda os dígitos como uma contagem regressiva de 63 a 0; as posições p e 65 − p são sempre complementares (a primeira é Qian e a última, Kun). Na sequência King Wen, não há essa regularidade numérica simples."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Céu Anterior é uma tradição posterior ao texto original, associada a Shao Yong. Já o Céu Posterior (ou King Wen) designa a disposição dos oito trigramas ligada à tradição de Wen. Ambas são atribuições tradicionais, e as datas e autorias variam entre estudiosos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem o Céu Anterior como 'ordem da potência' (estrutura) e o Céu Posterior como 'ordem da manifestação' (processo). São leituras simbólicas, e as escolas variam."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva os números de 0 a 7 em binário, troque 1 por yang e 0 por yin, e monte os oito trigramas. Depois estenda para seis dígitos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a ordem binária 'prova' que o texto antigo conhecia o sistema binário moderno é uma alegação sem comprovação. A correspondência é uma leitura posterior."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a sequência à descrição:",
+     "pairs": [
+      [
+       "King Wen",
+       "ordem do texto transmitido"
+      ],
+      [
+       "Céu Anterior",
+       "ordem binária atribuída a Shao Yong"
+      ],
+      [
+       "Céu Posterior",
+       "disposição dos trigramas ligada a King Wen"
+      ]
+     ],
+     "e": "São sistemas diferentes."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual hexagrama ocupa a posição 2 na sequência do Céu Anterior?",
+     "o": [
+      "O Receptivo",
+      "Dificuldade Inicial",
+      "Grandes Posses",
+      "O Poder do Grande",
+      "Irromper"
+     ],
+     "a": 4,
+     "e": "É o hexagrama 43."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Na ordem binária do Céu Anterior, as posições p e 65 − p são:",
+     "o": [
+      "Invertidas",
+      "Complementares",
+      "Nucleares",
+      "Iguais",
+      "Pares King Wen"
+     ],
+     "a": 1,
+     "e": "A primeira é Qian e a última, Kun."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as primeiras posições do Céu Anterior:",
+     "items": [
+      "O Criativo",
+      "Irromper",
+      "Grandes Posses",
+      "O Poder do Grande"
+     ],
+     "e": "São os hexagramas 1, 43, 14 e 34."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as cinco fases (Wu Xing) e os ciclos de geração e controle.",
+      "Relacionar trigramas a elementos, direções e estações.",
+      "Reconhecer que os sistemas de correspondência variam entre escolas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sistemas de correspondências"
+    },
+    {
+     "type": "p",
+     "text": "A tradição associa os trigramas a elementos (as cinco fases, Wu Xing), a direções, a estações e a números. O quadro abaixo segue as fichas do curso. Outras escolas atribuem de modo diferente, e o curso indica sempre que a atribuição varia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trigrama",
+      "Elemento",
+      "Direção (Céu Posterior)",
+      "Direção (Céu Anterior)",
+      "Estação"
+     ],
+     "rows": [
+      [
+       "Qian (Céu)",
+       "Metal",
+       "Noroeste",
+       "Sul",
+       "Fim do outono e início do inverno"
+      ],
+      [
+       "Dui (Lago)",
+       "Metal",
+       "Oeste",
+       "Sudeste",
+       "Outono"
+      ],
+      [
+       "Li (Fogo)",
+       "Fogo",
+       "Sul",
+       "Leste",
+       "Verão"
+      ],
+      [
+       "Zhen (Trovão)",
+       "Madeira",
+       "Leste",
+       "Nordeste",
+       "Primavera"
+      ],
+      [
+       "Xun (Vento / Madeira)",
+       "Madeira",
+       "Sudeste",
+       "Sudoeste",
+       "Fim da primavera e início do verão"
+      ],
+      [
+       "Kan (Água)",
+       "Água",
+       "Norte",
+       "Oeste",
+       "Inverno"
+      ],
+      [
+       "Gen (Montanha)",
+       "Terra",
+       "Nordeste",
+       "Noroeste",
+       "Fim do inverno e início da primavera"
+      ],
+      [
+       "Kun (Terra)",
+       "Terra",
+       "Sudoeste",
+       "Norte",
+       "Fim do verão"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No ciclo de geração, Madeira gera Fogo, Fogo gera Terra, Terra gera Metal, Metal gera Água e Água gera Madeira. No ciclo de controle, Madeira controla Terra, Terra controla Água, Água controla Fogo, Fogo controla Metal e Metal controla Madeira."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada elemento gera um e controla outro, o que dá dois ciclos de cinco termos. Entre os 64 hexagramas, comparando o elemento do trigrama superior ao do inferior, aparecem as cinco relações possíveis: same em 14, generates em 12, generated-by em 12, controls em 13, controlled-by em 13."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O quadrado de Luoshu é um quadrado mágico 3×3 (cada linha, coluna e diagonal soma 15). A tradição o associa às correspondências numéricas dos trigramas. A associação é tradicional, e a propriedade aritmética é o fato verificável."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As correspondências com o calendário (estações, meses, ciclos naturais) também variam: algumas escolas ligam grupos de hexagramas aos meses do ano, outras usam outros esquemas. Confira sempre a fonte antes de adotar uma lista."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores usam o elemento para dizer se a relação entre os dois trigramas é de apoio ou de tensão. É um método de leitura, e as escolas divergem sobre os elementos de alguns trigramas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para cada hexagrama estudado, anote o elemento de cada trigrama e a relação (gera, é gerado, controla, é controlado, igual). Registre a fonte da atribuição usada."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que as correspondências elementais determinam a saúde, a sorte ou o futuro de alguém é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama ao elemento (fichas do curso):",
+     "pairs": [
+      [
+       "Qian",
+       "Metal"
+      ],
+      [
+       "Li",
+       "Fogo"
+      ],
+      [
+       "Kan",
+       "Água"
+      ],
+      [
+       "Zhen",
+       "Madeira"
+      ]
+     ],
+     "e": "Segundo as fichas; outras escolas variam."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "No ciclo de geração, o que Madeira gera?",
+     "o": [
+      "Fogo",
+      "Terra",
+      "Metal",
+      "Água",
+      "Madeira"
+     ],
+     "a": 0,
+     "e": "Madeira gera Fogo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "No ciclo de controle, o que Metal controla?",
+     "o": [
+      "Fogo",
+      "Terra",
+      "Madeira",
+      "Água",
+      "Metal"
+     ],
+     "a": 2,
+     "e": "Metal controla Madeira."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o ciclo de geração a partir de Madeira:",
+     "items": [
+      "Madeira",
+      "Fogo",
+      "Terra",
+      "Metal",
+      "Água"
+     ],
+     "e": "Madeira → Fogo → Terra → Metal → Água."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Resolver problemas combinatórios simples sobre os hexagramas.",
+      "Contar classes de simetria por inversão e complemento.",
+      "Explicar o comportamento do nuclear aplicado repetidas vezes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Combinatória dos hexagramas"
+    },
+    {
+     "type": "p",
+     "text": "Com seis linhas de dois tipos há 2^6 = 64 hexagramas. O número de hexagramas com k linhas yang é o coeficiente binomial C(6,k). Entre as operações de inversão e complemento, os hexagramas formam classes de simetria (órbitas): cada hexagrama pertence a uma classe com os seus transformados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linhas yang",
+      "Hexagramas"
+     ],
+     "rows": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "15"
+      ],
+      [
+       "3",
+       "20"
+      ],
+      [
+       "4",
+       "15"
+      ],
+      [
+       "5",
+       "6"
+      ],
+      [
+       "6",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há 20 órbitas sob inversão e complemento: 8 com 2 hexagramas e 12 com 4 hexagramas (8 × 2 + 12 × 4 = 64). Existem 8 hexagramas simétricos, iguais ao próprio invertido, e 28 pares distintos de invertidos entre os 56 restantes."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Aplicando o nuclear repetidamente, todo hexagrama chega a um ciclo: os hexagramas 1 e 2 são fixos (nuclear de si mesmos) e os hexagramas 63 e 64 se alternam. Por exemplo, o 11 passa ao 54, depois ao 63, e então alterna 63 e 64."
+    },
+    {
+     "type": "relations",
+     "hexagrams": [
+      63,
+      64,
+      1
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição não formulou esses resultados como combinatória; eles são propriedades matemáticas da estrutura binária dos hexagramas. A leitura simbólica pode usá-los, mas não os deriva."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns autores veem nos ciclos nucleares (1, 2 e o par 63-64) uma imagem da estabilidade e da alternância. É uma leitura simbólica, e as escolas variam."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha cinco hexagramas e calcule, em ordem: invertido, complementar, nuclear e a classe de simetria. Verifique cada resultado na página do hexagrama."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Atribuir poder mágico a números como 64 ou 20, sem demonstração, é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o conceito ao número:",
+     "pairs": [
+      [
+       "Hexagramas no total",
+       "64"
+      ],
+      [
+       "Órbitas sob inversão e complemento",
+       "20"
+      ],
+      [
+       "Hexagramas nucleares possíveis",
+       "16"
+      ],
+      [
+       "Hexagramas simétricos",
+       "8"
+      ]
+     ],
+     "e": "São resultados calculados pelo motor."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos hexagramas têm exatamente 3 linhas yang?",
+     "o": [
+      "15",
+      "6",
+      "1",
+      "20",
+      "64"
+     ],
+     "a": 3,
+     "e": "C(6,3) = 20."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Aplicando o nuclear repetidamente ao hexagrama 1, o que ocorre?",
+     "o": [
+      "Permanece no 1",
+      "Passa ao 2",
+      "Passa ao 63",
+      "Alterna 63 e 64",
+      "Passa ao 11"
+     ],
+     "a": 0,
+     "e": "O nuclear do 1 é o próprio 1."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da menor para a maior quantidade de hexagramas com k linhas yang (k = 0, 1, 2, 3):",
+     "items": [
+      "k = 0 (1 hexagrama)",
+      "k = 1 (6 hexagramas)",
+      "k = 2 (15 hexagramas)",
+      "k = 3 (20 hexagramas)"
+     ],
+     "e": "1, 6, 15 e 20."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar estruturas de hexagramas pelos quatro cálculos.",
+      "Registrar a fonte de cada atribuição de correspondência.",
+      "Descrever a comparação sem prever eventos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos comparativos"
+    },
+    {
+     "type": "p",
+     "text": "Em cada comparação, calcule o nuclear, o invertido, o complementar, a posição nas sequências e a relação entre os elementos dos dois trigramas. A descrição deve falar da estrutura e das imagens, e não de acontecimentos futuros."
+    },
+    {
+     "type": "relations",
+     "hexagrams": [
+      3,
+      4,
+      23,
+      24
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os cálculos desta aula são verificados pelo motor do curso, e as páginas de hexagramas mostram os mesmos resultados."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada escola escolhe quais relações destacar: algumas dão peso ao nuclear, outras ao invertido, outras aos elementos. Não há uma escolha única."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma boa comparação cita os cálculos, a imagem de cada hexagrama e a fonte da correspondência usada, e diz que a leitura é simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Compare dois hexagramas de sua escolha em uma tabela: nuclear, invertido, complementar, posição Fu Xi, elementos e fonte. Guarde a tabela no diário (quando houver)."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que a comparação 'prova' a compatibilidade entre pessoas ou eventos é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o cálculo à pergunta:",
+     "pairs": [
+      [
+       "Nuclear",
+       "qual é a estrutura interna?"
+      ],
+      [
+       "Invertido",
+       "como é visto de cabeça para baixo?"
+      ],
+      [
+       "Complementar",
+       "o que acontece se todas as linhas trocarem?"
+      ],
+      [
+       "Elementos",
+       "como se relacionam os dois trigramas?"
+      ]
+     ],
+     "e": "Cada cálculo responde a uma pergunta."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que uma boa comparação deve registrar?",
+     "o": [
+      "Apenas o resultado esperado",
+      "Os cálculos, a imagem e a fonte da correspondência",
+      "Uma previsão de eventos",
+      "Somente o nome do hexagrama",
+      "A opinião da maioria"
+     ],
+     "a": 1,
+     "e": "A fonte da atribuição deve constar."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a correspondência entre trigramas e elementos?",
+     "o": [
+      "Como uma lei natural",
+      "Como um resultado do motor",
+      "Como uma atribuição tradicional que varia entre escolas",
+      "Como um fato histórico único",
+      "Como invenção do curso"
+     ],
+     "a": 2,
+     "e": "As escolas divergem."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de uma comparação:",
+     "items": [
+      "Escolher os dois hexagramas",
+      "Calcular nuclear, invertido e complementar",
+      "Anotar posições e elementos",
+      "Registrar a fonte e descrever a leitura simbólica"
+     ],
+     "e": "Do cálculo à leitura."
+    }
+   ]
+  }
+ }
+}
