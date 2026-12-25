@@ -5,6 +5,7 @@ import { renderCardSheet } from './cardsheet.js';
 import { renderTrigramSheet } from './trigramsheet.js';
 import { renderHexagramList } from './hexagramsheet.js';
 import { renderLinesAnalysis } from './linesview.js';
+import { renderWingSheet } from './wingsheet.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
 
@@ -47,6 +48,7 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'flashcards': return `<div class="flash" aria-label="Cartões de memorização">${b.cards.map(c => `<button type="button" aria-pressed="false" data-front="${esc(c[0])}" data-back="${esc(c[1])}"><span class="front">${esc(c[0])}</span><span class="back"></span></button>`).join('')}</div>`;
       case 'cardsheet': return renderCardSheet((data.sheets || {})[b.card], (data.cards || {})[b.card], data);
       case 'trigramsheet': return renderTrigramSheet((data.trigrams || {})[b.trigram], data);
+      case 'wingsheet': return renderWingSheet((data.wings || {})[b.wing]);
       case 'linesanalysis': return renderLinesAnalysis(b.hexagrams, data);
       case 'hexagramlist': return renderHexagramList(b.hexagrams, data);
       case 'exercise': { const s = isSolved(b.id); return `<div class="exercise ${s ? 'solved' : ''}" data-ex="${esc(b.id)}">${exerciseHtml(b, s)}</div>`; }

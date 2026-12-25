@@ -1,0 +1,871 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o que são as Dez Asas (Shiyi) e como se relacionam com o Zhouyi.",
+      "Nomear os dez segmentos, na ordem tradicional.",
+      "Distinguir a atribuição tradicional a Confúcio das questões de autoria e datação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Zhouyi e os comentários"
+    },
+    {
+     "type": "p",
+     "text": "O núcleo antigo do livro, o Zhouyi, contém os hexagramas, o julgamento de cada um e os textos das linhas. Com o tempo, um conjunto de comentários passou a acompanhá-lo: as Dez Asas (Shiyi). O nome 'asas' é entendido pela tradição como a ideia de que os comentários ajudam o texto a 'voar', isto é, a ser compreendido."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Segmento",
+      "Tema"
+     ],
+     "rows": [
+      [
+       "1",
+       "Tuanzhuan I",
+       "Explica o julgamento de cada um dos primeiros 30 hexagramas."
+      ],
+      [
+       "2",
+       "Tuanzhuan II",
+       "Explica o julgamento de cada um dos hexagramas 31 a 64."
+      ],
+      [
+       "3",
+       "Xiangzhuan I",
+       "Imagens dos hexagramas e das linhas, nos hexagramas 1 a 30."
+      ],
+      [
+       "4",
+       "Xiangzhuan II",
+       "Imagens dos hexagramas e das linhas, nos hexagramas 31 a 64."
+      ],
+      [
+       "5",
+       "Xici I",
+       "Tratado geral sobre o Yi, sua natureza, seu uso e seus conceitos."
+      ],
+      [
+       "6",
+       "Xici II",
+       "Origem dos hexagramas, conduta, linhas e exemplos de leitura."
+      ],
+      [
+       "7",
+       "Wenyan",
+       "Comentário aprofundado dos hexagramas 1 (Qian) e 2 (Kun)."
+      ],
+      [
+       "8",
+       "Shuogua",
+       "Atributos dos oito trigramas: imagens, qualidades, família, animais, partes do corpo."
+      ],
+      [
+       "9",
+       "Xugua",
+       "Explica por que cada hexagrama segue o anterior na sequência King Wen."
+      ],
+      [
+       "10",
+       "Zagua",
+       "Frases curtas que contrastam hexagramas em pares, fora da ordem King Wen."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As Dez Asas contam seis segmentos de duas partes cada e quatro de uma parte só. Tuanzhuan, Xiangzhuan e Xici têm duas partes (I e II), e Wenyan, Shuogua, Xugua e Zagua têm uma, o que soma dez."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuscritos achados em Mawangdui (Changsha), em um túmulo fechado em 168 a.C., trazem uma versão do Yi e textos de comentário, entre eles uma versão do Xici. Isso indica que parte desse material já circulava no início da dinastia Han."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição atribui as Dez Asas a Confúcio, com base em uma passagem do historiador Sima Qian. A mesma tradição conta que Confúcio, já idoso, gostava tanto do Yi que gastou a amarra de couro dos rolos três vezes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos estudiosos leem as Dez Asas como a passagem do I Ching de manual de consulta a obra filosófica, em que cada hexagrama passa a ser lido como imagem de processos naturais e de conduta."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao estudar uma passagem das Dez Asas, anote três coisas: a que segmento pertence, a que hexagramas se refere e se o texto descreve, explica ou aconselha."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A afirmação de que Confúcio escreveu pessoalmente todas as Dez Asas é uma alegação sem comprovação histórica. A pesquisa moderna discute autoria e datação, e as datações propostas variam."
+    },
+    {
+     "type": "h",
+     "text": "Autoria e datação"
+    },
+    {
+     "type": "p",
+     "text": "O consenso, em linhas gerais, é que os segmentos são de épocas e autores diferentes, entre o período dos Reinos Combatentes e o início da dinastia Han. Os detalhes são debatidos, e este curso apresenta esses pontos como questões em aberto."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao seu significado:",
+     "pairs": [
+      [
+       "Zhouyi",
+       "núcleo antigo: hexagramas, julgamentos e textos das linhas"
+      ],
+      [
+       "Shiyi",
+       "as Dez Asas, conjunto de comentários"
+      ],
+      [
+       "Sima Qian",
+       "historiador que registra a tradição ligada a Confúcio"
+      ],
+      [
+       "Mawangdui",
+       "manuscritos de um túmulo fechado em 168 a.C."
+      ]
+     ],
+     "e": "Cada termo corresponde a um elemento do corpus."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos segmentos formam as Dez Asas?",
+     "o": [
+      "Dez, contando as partes I e II como segmentos separados",
+      "Sete, contando as partes como um só",
+      "Doze",
+      "Oito",
+      "Seis"
+     ],
+     "a": 0,
+     "e": "Seis segmentos de duas partes, mais quatro de uma só, dão dez."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como o curso trata a atribuição das Dez Asas a Confúcio?",
+     "o": [
+      "Como fato histórico demonstrado",
+      "Como invenção moderna",
+      "Como erro de tradução",
+      "Como tradição, com autoria e datação debatidas",
+      "Como regra de interpretação"
+     ],
+     "a": 3,
+     "e": "A autoria é uma tradição, e a pesquisa moderna a discute."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do núcleo antigo aos comentários posteriores:",
+     "items": [
+      "Hexagramas e julgamentos (Zhouyi)",
+      "Textos das linhas (Zhouyi)",
+      "Comentários (Dez Asas)",
+      "Interpretações de escolas posteriores"
+     ],
+     "e": "O Zhouyi vem antes, depois as Dez Asas e depois as escolas."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o método do Tuanzhuan e do Xiangzhuan.",
+      "Distinguir Grande Imagem e Pequena Imagem.",
+      "Relacionar os dois comentários ao cânone superior (hexagramas 1 a 30) e ao inferior (31 a 64)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comentários sobre os julgamentos e as imagens"
+    },
+    {
+     "type": "p",
+     "text": "O Tuanzhuan explica o julgamento de cada hexagrama. O Xiangzhuan trata das imagens: a Grande Imagem, do hexagrama inteiro, e a Pequena Imagem, de cada linha. Ambos se dividem em duas partes, acompanhando as duas metades da sequência."
+    },
+    {
+     "type": "wingsheet",
+     "wing": "tuan1"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "tuan2"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "xiang1"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "xiang2"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Zhouyi se divide em cânone superior, com os hexagramas 1 a 30, e cânone inferior, com os hexagramas 31 a 64. Tuanzhuan e Xiangzhuan seguem essa divisão e, por isso, têm uma parte I e uma parte II."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A Grande Imagem une as imagens dos dois trigramas e conclui com uma conduta para o junzi, o homem exemplar. É uma doutrina da tradição de comentário, e as fichas dos hexagramas do Cap. 5 trazem a imagem em paráfrase."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores usam a Grande Imagem como a forma mais direta de passar do símbolo à prática, porque ela traduz a estrutura do hexagrama em uma atitude."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha um hexagrama e escreva, com suas palavras, a imagem dos dois trigramas e a conduta correspondente. Depois compare com a ficha do hexagrama."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a Grande Imagem de um hexagrama 'determina' o que o consulente deve fazer é uma alegação sem comprovação. Ela é uma sugestão de reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o segmento ao que ele comenta:",
+     "pairs": [
+      [
+       "Tuanzhuan",
+       "o julgamento de cada hexagrama"
+      ],
+      [
+       "Grande Imagem",
+       "as imagens dos dois trigramas do hexagrama"
+      ],
+      [
+       "Pequena Imagem",
+       "cada linha"
+      ]
+     ],
+     "e": "Os dois comentários dividem o trabalho entre julgamento e imagem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que hexagramas cobrem o Tuanzhuan I e o Xiangzhuan I?",
+     "o": [
+      "Os hexagramas 1 a 64",
+      "Os hexagramas 1 a 30",
+      "Os hexagramas 31 a 64",
+      "Apenas Qian e Kun",
+      "Os oito trigramas"
+     ],
+     "a": 1,
+     "e": "A parte I segue o cânone superior."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Para quem a Grande Imagem costuma dirigir sua lição?",
+     "o": [
+      "Para o rei apenas",
+      "Para o adivinho",
+      "Para o junzi, o homem exemplar",
+      "Para o historiador",
+      "Para o artesão"
+     ],
+     "a": 2,
+     "e": "Em geral aparece a fórmula do junzi."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as camadas do comentário de um hexagrama, do geral ao particular:",
+     "items": [
+      "Hexagrama",
+      "Julgamento",
+      "Grande Imagem",
+      "Pequena Imagem de cada linha"
+     ],
+     "e": "Do conjunto às linhas individuais."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a natureza do Xici como tratado geral sobre o Yi.",
+      "Reconhecer seus conceitos centrais: alternância de yin e yang, taiji e método das varetas.",
+      "Distinguir lenda e história no relato da criação dos hexagramas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Grande Tratado"
+    },
+    {
+     "type": "p",
+     "text": "O Xici, também chamado de Textos Anexos ou Grande Tratado, é o segmento mais citado das Dez Asas. Não segue a ordem dos hexagramas: reflete sobre o que é o Yi, de onde vêm os hexagramas e como usá-los."
+    },
+    {
+     "type": "wingsheet",
+     "wing": "xici1"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "xici2"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Xici descreve, em sua primeira parte, o procedimento antigo de divisão das cinquenta varetas de milefólio, com uma vareta posta de lado. É a fonte antiga do método que o Cap. 8 detalha."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A frase tradicional de que uma de yin e uma de yang é o dao resume a ideia de que o dao se manifesta na alternância, e não em um dos polos isolados."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A sequência do taiji aos dois modos, quatro emblemas e oito trigramas é lida por muitos autores como um modelo de crescimento por divisão binária, que se relaciona com a estrutura matemática estudada no Cap. 3."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Desenhe a sequência do taiji aos oito trigramas e marque, em cada nível, quantas configurações existem (2, 4 e 8). Depois estenda até 64."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A lenda de Fu Xi observando o céu, a terra, as aves e os animais é uma narrativa tradicional, sem comprovação histórica como fato. Deve ser apresentada como tradição."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o conceito ao seu papel no Xici:",
+     "pairs": [
+      [
+       "Taiji",
+       "origem da qual surgem os dois modos"
+      ],
+      [
+       "Yin e yang",
+       "alternância que constitui o dao"
+      ],
+      [
+       "Dayan",
+       "método das cinquenta varetas"
+      ],
+      [
+       "Fu Xi",
+       "figura lendária da criação dos hexagramas"
+      ]
+     ],
+     "e": "O Xici reúne a cosmologia e o procedimento."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Xici segue a ordem King Wen dos hexagramas?",
+     "o": [
+      "Sim, hexagrama por hexagrama",
+      "Apenas nos hexagramas 1 e 2",
+      "Apenas nos 30 primeiros",
+      "Apenas nos 34 últimos",
+      "Não, é um tratado geral"
+     ],
+     "a": 4,
+     "e": "O Xici é uma reflexão geral."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a lenda de Fu Xi criando os hexagramas?",
+     "o": [
+      "Como narrativa tradicional, e não como fato comprovado",
+      "Como história documentada",
+      "Como regra de consulta",
+      "Como invenção do curso",
+      "Como dado arqueológico"
+     ],
+     "a": 0,
+     "e": "A narrativa é doutrina da tradição."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a sequência do Xici, do mais geral ao mais específico:",
+     "items": [
+      "Taiji",
+      "Dois modos (yin e yang)",
+      "Quatro emblemas",
+      "Oito trigramas"
+     ],
+     "e": "2, 4, 8: cada nível divide o anterior."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a função do Wenyan nos hexagramas 1 e 2.",
+      "Reconhecer o papel do Shuogua na teoria dos trigramas.",
+      "Relacionar o Shuogua às fichas de trigramas do Cap. 4."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Dois comentários especializados"
+    },
+    {
+     "type": "p",
+     "text": "O Wenyan trata só de Qian e Kun, enquanto o Shuogua reúne as correspondências dos oito trigramas. Os dois são úteis para ler a estrutura dos hexagramas."
+    },
+    {
+     "type": "wingsheet",
+     "wing": "wenyan"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "shuogua"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As atribuições do Shuogua, como família, animal e parte do corpo de cada trigrama, são conferíveis nas fichas do Cap. 4, e o curso as apresenta como classificações simbólicas da tradição."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Wenyan associa as quatro palavras do julgamento de Qian, yuan, heng, li e zhen, a quatro virtudes. As traduções dessas virtudes variam entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos comentadores veem em Qian e Kun o par de princípios dos quais os outros hexagramas derivam, o que justifica um comentário só para eles."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha dois trigramas e use o Shuogua para escrever uma frase que descreva o hexagrama formado por eles, com um como superior e outro como inferior."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que a correspondência entre um trigrama e uma parte do corpo tem valor médico é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o segmento ao seu foco:",
+     "pairs": [
+      [
+       "Wenyan",
+       "hexagramas Qian e Kun"
+      ],
+      [
+       "Shuogua",
+       "atributos dos oito trigramas"
+      ],
+      [
+       "Xici",
+       "teoria geral do Yi"
+      ]
+     ],
+     "e": "Cada comentário tem um foco."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais hexagramas são tratados pelo Wenyan?",
+     "o": [
+      "Os 64",
+      "Qian (1) e Kun (2)",
+      "Os hexagramas 63 e 64",
+      "Os trigramas Kan e Li",
+      "Os hexagramas 31 e 32"
+     ],
+     "a": 1,
+     "e": "O Wenyan é dedicado aos dois primeiros."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual segmento oferece o material das fichas de trigramas do Cap. 4?",
+     "o": [
+      "Xugua",
+      "Zagua",
+      "Shuogua",
+      "Tuanzhuan",
+      "Wenyan"
+     ],
+     "a": 2,
+     "e": "As atribuições vêm do Shuogua."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento para ler um hexagrama com o Shuogua:",
+     "items": [
+      "Identificar os dois trigramas",
+      "Consultar a imagem de cada trigrama",
+      "Combinar as imagens do superior e do inferior",
+      "Escrever a síntese e marcar o que é interpretação"
+     ],
+     "e": "Da estrutura à síntese."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o papel do Xugua como narrativa da sequência King Wen.",
+      "Reconhecer o método de contraste do Zagua.",
+      "Perceber como o Xugua e o Zagua ajudam a ler pares de hexagramas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A ordem e o contraste"
+    },
+    {
+     "type": "p",
+     "text": "O Xugua conta, passo a passo, por que cada hexagrama vem depois do anterior. O Zagua faz o oposto: junta hexagramas em pares de contraste, em uma ordem própria."
+    },
+    {
+     "type": "wingsheet",
+     "wing": "xugua"
+    },
+    {
+     "type": "wingsheet",
+     "wing": "zagua"
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A sequência King Wen organiza os hexagramas em 32 pares: em cada par, o segundo é o invertido do primeiro ou, nos oito pares simétricos, o complementar. O Cap. 5 mostra esse cálculo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Xugua oferece à tradição uma explicação narrativa da ordem dos hexagramas, e o Zagua oferece uma lógica de contraste. Ambos são comentários posteriores ao Zhouyi."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Ler a sequência como narrativa é uma escolha interpretativa: a tradição vê processo e continuidade, enquanto outros leitores veem a ordem como convenção."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Pegue os pares 11-12 e 63-64 e escreva uma frase do Xugua e outra do Zagua, em suas palavras, para cada um."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A afirmação de que a ordem dos hexagramas revela o curso necessário da vida de uma pessoa é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o segmento ao seu método:",
+     "pairs": [
+      [
+       "Xugua",
+       "explica a transição de um hexagrama ao seguinte"
+      ],
+      [
+       "Zagua",
+       "contrasta hexagramas em pares"
+      ],
+      [
+       "Tuanzhuan",
+       "explica o julgamento pela estrutura"
+      ]
+     ],
+     "e": "Cada segmento tem uma lógica."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que se distingue a ordem do Zagua?",
+     "o": [
+      "É igual à de King Wen",
+      "Segue a ordem numérica binária",
+      "Ordena por trigramas",
+      "Usa uma ordem própria, diferente da de King Wen",
+      "Ordena pelo nome em pinyin"
+     ],
+     "a": 3,
+     "e": "O Zagua tem ordem própria."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Xugua termina com qual hexagrama?",
+     "o": [
+      "Antes da Conclusão (64)",
+      "Qian (1)",
+      "A Paz (11)",
+      "Depois da Conclusão (63)",
+      "O Receptivo (2)"
+     ],
+     "a": 0,
+     "e": "Em aberto, com Wei Ji."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os primeiros pares da sequência:",
+     "items": [
+      "1 e 2 (Qian e Kun)",
+      "3 e 4",
+      "5 e 6",
+      "7 e 8"
+     ],
+     "e": "Os pares seguem a numeração."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar o Zhouyi e os comentários como camadas distintas do texto.",
+      "Aplicar as camadas à leitura de um hexagrama.",
+      "Registrar diferenças entre comentários sem tratá-las como erros."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As camadas do texto"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Camada",
+      "O que é",
+      "Segmento"
+     ],
+     "rows": [
+      [
+       "Hexagrama",
+       "figura de seis linhas",
+       "Zhouyi"
+      ],
+      [
+       "Julgamento",
+       "texto geral do hexagrama",
+       "Zhouyi; explicado pelo Tuanzhuan"
+      ],
+      [
+       "Textos das linhas",
+       "um texto por posição",
+       "Zhouyi; explicado pelo Xiaoxiang"
+      ],
+      [
+       "Imagem do hexagrama",
+       "união dos dois trigramas e conduta do junzi",
+       "Grande Imagem (Xiangzhuan)"
+      ],
+      [
+       "Trigramas",
+       "atributos dos oito trigramas",
+       "Shuogua"
+      ],
+      [
+       "Teoria geral",
+       "yin, yang, taiji e varetas",
+       "Xici"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Em um estudo de comparação, o leitor registra o que diz cada camada sobre o mesmo hexagrama, sem fundi-las. Assim fica claro o que vem do texto antigo e o que vem do comentário."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Em geral, o texto do Zhouyi é anterior aos comentários. Cada comentário é uma interpretação posterior, que mostra como leitores de épocas diferentes entenderam o texto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os comentários posteriores fazem parte da tradição de leitura do Yi, mas escolas diferentes dão pesos diferentes a cada um deles."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando dois comentários parecem divergir, uma leitura útil é tratá-los como pontos de vista complementares, e não como erro de um deles."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Monte uma tabela com cinco colunas (hexagrama, julgamento, linha, Grande Imagem, observação) e preencha para o hexagrama 1, parafraseando e marcando a camada de cada trecho."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que um comentário 'prova' o significado de um hexagrama para a vida de alguém é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a camada ao segmento:",
+     "pairs": [
+      [
+       "Teoria geral",
+       "Xici"
+      ],
+      [
+       "Atributos dos trigramas",
+       "Shuogua"
+      ],
+      [
+       "Qian e Kun em detalhe",
+       "Wenyan"
+      ],
+      [
+       "Ordem dos hexagramas",
+       "Xugua"
+      ]
+     ],
+     "e": "As camadas se distribuem entre os segmentos."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que registrar separadamente o que cada camada diz de um hexagrama?",
+     "o": [
+      "Para eliminar comentários divergentes",
+      "Para provar a autoria",
+      "Para saber o que vem do texto antigo e o que vem do comentário",
+      "Para prever eventos",
+      "Para fundir todas as fontes em uma só"
+     ],
+     "a": 2,
+     "e": "A separação preserva a distinção de camadas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Dois comentários divergem sobre uma linha. Uma leitura prudente é:",
+     "o": [
+      "Descartar um dos dois",
+      "Tratá-los como pontos de vista, e registrar a diferença",
+      "Considerar o mais recente verdadeiro",
+      "Ignorar ambos",
+      "Escolher o que agrada mais ao consulente"
+     ],
+     "a": 1,
+     "e": "As diferenças fazem parte da tradição."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o estudo de um hexagrama com camadas:",
+     "items": [
+      "Identificar o hexagrama e as linhas",
+      "Ler o julgamento",
+      "Ler a Grande Imagem",
+      "Escrever a síntese distinguindo camadas"
+     ],
+     "e": "Do dado ao texto e à síntese."
+    }
+   ]
+  }
+ }
+}

@@ -57,6 +57,12 @@ async function trigramData() {
   return { list: d.trigrams.slice().sort((x, y) => x.order - y.order), trigrams: Object.fromEntries(d.trigrams.map(x => [x.id, x])) };
 }
 
+// Dez Asas do I Ching (indexadas por id) para blocos wingsheet.
+async function wingData() {
+  const d = await getJSON('content/data/iching-ten-wings.json');
+  return { wings: Object.fromEntries(d.wings.map(x => [x.id, x])) };
+}
+
 // Hexagramas do I Ching: catálogo (n → nome), fichas (n → ficha) e trigramas, para blocos hexagramlist e páginas.
 async function hexagramData() {
   const [c, h, t] = await Promise.all([getJSON('content/data/iching-hexagrams.json'), getJSON('content/data/iching-hexagram-sheets.json'), trigramData()]);
@@ -201,7 +207,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis') ? await hexagramData() : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];

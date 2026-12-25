@@ -162,3 +162,13 @@
 - Verificado no navegador: 5 aulas com 20 exercícios resolvidos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal na página, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa a explicação de 九 e 六 e a leitura do Qian por posição.
 - Próximo: Cap. 7 (as Dez Asas).
+
+## 2026-12-25 (19) — I Ching Cap. 7: As Dez Asas (Shi Yi)
+- TDD: `tests/iching-wings.test.mjs` (5) e `tests/iching-ch07.test.mjs` (5) antes do conteúdo; 171 testes passando.
+- Dados: `content/data/iching-ten-wings.json` com os 10 segmentos (Tuanzhuan I e II, Xiangzhuan I e II, Xici I e II, Wenyan, Shuogua, Xugua, Zagua): hanzi, pinyin, tema, contexto, conteúdo, conceitos, relação com os hexagramas, autoria, leitura filosófica, exemplo e três pistas de identificação. Os testes conferem os intervalos de hexagramas (1-30 e 31-64 em Tuan e Xiang; 1-2 no Wenyan; 1-64 no Xugua e no Zagua).
+- UI: `js/ui/wingsheet.js` e bloco `wingsheet` (validado por `wingIds`), com aviso de autoria e datação em cada ficha. Não há páginas próprias para as asas (decisão de escopo: o conteúdo está nas aulas).
+- Conteúdo: 6 aulas (origem, autoria e datação; Tuanzhuan e Xiangzhuan; Xici; Wenyan e Shuogua; Xugua e Zagua; comparação de camadas), 40 questões (8 por posição; 8 com campo `check` conferido com os dados) e prática de 30 itens (10 por tentativa) que associa descrições ao segmento.
+- Rigor: atribuição a Confúcio tratada como tradição (Shiji), autoria e datação como questões em aberto, Mawangdui como indício de circulação no início da Han; as fichas são resumos em paráfrase; correspondências do Shuogua rotuladas como classificações simbólicas.
+- Verificado no navegador: 6 aulas com 24 exercícios resolvidos e 10 fichas de asas exibidas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa o relato de Sima Qian sobre Confúcio e o Yi, a tradução das quatro virtudes de Qian, os detalhes do Mawangdui e a divisão em capítulos do Xici.
+- Próximo: Cap. 8 (métodos de consulta e lançamento).

@@ -218,9 +218,43 @@
     {
       "id": "ch07",
       "title": "As Dez Asas (Shi Yi)",
-      "status": "planned",
+      "status": "ready",
       "summary": "Os comentários tradicionais, a atribuição a Confúcio e as questões de autoria e datação.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "As Dez Asas: origem, autoria e datação",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Tuanzhuan e Xiangzhuan: julgamentos e imagens",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Xici: o Grande Tratado",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Wenyan e Shuogua: Qian, Kun e os trigramas",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Xugua e Zagua: sequência e contraste",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Zhouyi e comentários: comparando as camadas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-07.json",
+      "questionsFile": "content/questions/iching-chapter-07.json",
+      "practicalFile": "content/practical-exams/iching-chapter-07-classify.json"
     },
     {
       "id": "ch08",

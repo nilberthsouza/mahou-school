@@ -1,0 +1,550 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch07",
+ "questions": [
+  {
+   "id": "i07-01",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Comentário que explica os julgamentos dos hexagramas de 1 a 30, a partir da estrutura das linhas.»?",
+   "o": [
+    "Wenyan",
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Xici I",
+    "Zagua"
+   ],
+   "a": 2,
+   "e": "A descrição corresponde ao Tuanzhuan I.",
+   "check": {
+    "wing": "tuan1"
+   }
+  },
+  {
+   "id": "i07-02",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Segunda parte do comentário das imagens, que cobre os hexagramas de 31 a 64.»?",
+   "o": [
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Tuanzhuan II",
+    "Shuogua",
+    "Xici II"
+   ],
+   "a": 0,
+   "e": "A descrição corresponde ao Xiangzhuan II.",
+   "check": {
+    "wing": "xiang2"
+   }
+  },
+  {
+   "id": "i07-03",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Tratado geral sobre o Yi, que descreve o taiji, a alternância de yin e yang e o método das varetas.»?",
+   "o": [
+    "Tuanzhuan II",
+    "Wenyan",
+    "Xici II",
+    "Tuanzhuan I",
+    "Xici I"
+   ],
+   "a": 4,
+   "e": "A descrição corresponde ao Xici I.",
+   "check": {
+    "wing": "xici1"
+   }
+  },
+  {
+   "id": "i07-04",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Comentário longo dedicado apenas aos hexagramas Qian e Kun.»?",
+   "o": [
+    "Zagua",
+    "Wenyan",
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Shuogua"
+   ],
+   "a": 1,
+   "e": "A descrição corresponde ao Wenyan.",
+   "check": {
+    "wing": "wenyan"
+   }
+  },
+  {
+   "id": "i07-05",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Segmento que lista imagens, família, animais e partes do corpo dos oito trigramas.»?",
+   "o": [
+    "Wenyan",
+    "Zagua",
+    "Tuanzhuan I",
+    "Shuogua",
+    "Tuanzhuan II"
+   ],
+   "a": 3,
+   "e": "A descrição corresponde ao Shuogua.",
+   "check": {
+    "wing": "shuogua"
+   }
+  },
+  {
+   "id": "i07-06",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Segmento que explica por que cada hexagrama vem depois do anterior na sequência King Wen.»?",
+   "o": [
+    "Xugua",
+    "Tuanzhuan II",
+    "Wenyan",
+    "Tuanzhuan I",
+    "Xici I"
+   ],
+   "a": 0,
+   "e": "A descrição corresponde ao Xugua.",
+   "check": {
+    "wing": "xugua"
+   }
+  },
+  {
+   "id": "i07-07",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Segmento mais curto e enigmático, com frases que contrastam hexagramas em pares.»?",
+   "o": [
+    "Tuanzhuan II",
+    "Xiangzhuan II",
+    "Zagua",
+    "Xici II",
+    "Wenyan"
+   ],
+   "a": 2,
+   "e": "A descrição corresponde ao Zagua.",
+   "check": {
+    "wing": "zagua"
+   }
+  },
+  {
+   "id": "i07-08",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: «Segunda parte do tratado geral, que conta a lenda de Fu Xi e discute o papel das linhas.»?",
+   "o": [
+    "Tuanzhuan I",
+    "Shuogua",
+    "Zagua",
+    "Tuanzhuan II",
+    "Xici II"
+   ],
+   "a": 4,
+   "e": "A descrição corresponde ao Xici II.",
+   "check": {
+    "wing": "xici2"
+   }
+  },
+  {
+   "id": "i07-09",
+   "q": "O que é o Zhouyi, em relação às Dez Asas?",
+   "o": [
+    "Um comentário posterior às Dez Asas",
+    "O núcleo antigo, ao qual os comentários se juntaram",
+    "Uma tradução moderna",
+    "Outro nome do Xici",
+    "Um tratado de astronomia"
+   ],
+   "a": 1,
+   "e": "As Dez Asas comentam o Zhouyi."
+  },
+  {
+   "id": "i07-10",
+   "q": "O que significa 'asas' (yi) no nome Shiyi, segundo a tradição?",
+   "o": [
+    "Que o texto voa",
+    "Que há dez manuscritos alados",
+    "Que foram escritos em penas",
+    "Que os comentários auxiliam a compreensão do texto",
+    "Que são vinte e quatro"
+   ],
+   "a": 3,
+   "e": "A explicação é tradicional."
+  },
+  {
+   "id": "i07-11",
+   "q": "Quantos segmentos formam as Dez Asas?",
+   "o": [
+    "Sete",
+    "Doze",
+    "Quatro",
+    "Seis",
+    "Dez"
+   ],
+   "a": 4,
+   "e": "Seis com partes I e II e quatro com parte única."
+  },
+  {
+   "id": "i07-12",
+   "q": "Que segmentos das Dez Asas têm duas partes?",
+   "o": [
+    "Wenyan, Shuogua e Xugua",
+    "Zagua e Xugua",
+    "Tuanzhuan, Xiangzhuan e Xici",
+    "Shuogua e Zagua",
+    "Wenyan e Tuanzhuan"
+   ],
+   "a": 2,
+   "e": "São três com partes I e II."
+  },
+  {
+   "id": "i07-13",
+   "q": "Como o curso trata a autoria das Dez Asas?",
+   "o": [
+    "Como questão debatida: a tradição cita Confúcio, e a pesquisa discute",
+    "Como fato resolvido a favor de Confúcio",
+    "Como fato resolvido contra qualquer autor",
+    "Como irrelevante para os estudos",
+    "Como segredo de escolas"
+   ],
+   "a": 0,
+   "e": "A autoria é debatida."
+  },
+  {
+   "id": "i07-14",
+   "q": "Quem registra a tradição que liga Confúcio ao Yi em uma passagem muito citada?",
+   "o": [
+    "O rei Wen",
+    "Fu Xi",
+    "Zhu Xi",
+    "O historiador Sima Qian",
+    "Wang Bi"
+   ],
+   "a": 3,
+   "e": "A passagem aparece no Shiji."
+  },
+  {
+   "id": "i07-15",
+   "q": "O que os manuscritos de Mawangdui indicam sobre as Dez Asas?",
+   "o": [
+    "Que Confúcio foi o autor",
+    "Que parte do material de comentário circulava no início da dinastia Han",
+    "Que o Zhouyi é posterior",
+    "Que o I Ching nasceu na Europa",
+    "Que as Dez Asas são falsas"
+   ],
+   "a": 1,
+   "e": "Eles trazem uma versão do Xici."
+  },
+  {
+   "id": "i07-16",
+   "q": "Que hexagramas cobre o Tuanzhuan II?",
+   "o": [
+    "Os hexagramas 1 a 30",
+    "Apenas Qian e Kun",
+    "Os hexagramas 31 a 64",
+    "Os oito trigramas",
+    "Os 64 em ordem do Zagua"
+   ],
+   "a": 2,
+   "e": "A parte II segue o cânone inferior."
+  },
+  {
+   "id": "i07-17",
+   "q": "Que hexagramas cobre o Xiangzhuan I?",
+   "o": [
+    "Os hexagramas 31 a 64",
+    "Apenas Kan e Li",
+    "Os 64 em ordem do Zagua",
+    "Nenhum hexagrama específico",
+    "Os hexagramas 1 a 30"
+   ],
+   "a": 4,
+   "e": "A parte I segue o cânone superior."
+  },
+  {
+   "id": "i07-18",
+   "q": "O que a Grande Imagem de um hexagrama combina?",
+   "o": [
+    "As imagens dos dois trigramas e uma conduta para o junzi",
+    "As linhas mutáveis e o resultado",
+    "Os números de 1 a 64",
+    "As datas de composição",
+    "Os nomes de autores"
+   ],
+   "a": 0,
+   "e": "É a estrutura da Grande Imagem."
+  },
+  {
+   "id": "i07-19",
+   "q": "A Pequena Imagem (Xiaoxiang) comenta:",
+   "o": [
+    "Apenas o hexagrama completo",
+    "Os oito trigramas",
+    "A sequência dos 64",
+    "Cada linha do hexagrama",
+    "As quatro virtudes de Qian"
+   ],
+   "a": 3,
+   "e": "Ela trata as linhas."
+  },
+  {
+   "id": "i07-20",
+   "q": "Qual é a natureza do Xici?",
+   "o": [
+    "Um comentário linha a linha",
+    "Um tratado geral sobre o Yi, que não segue a ordem dos hexagramas",
+    "Um dicionário de trigramas",
+    "Uma lista de datas",
+    "Um manual de astrologia"
+   ],
+   "a": 1,
+   "e": "O Xici é reflexão geral."
+  },
+  {
+   "id": "i07-21",
+   "q": "Que método de consulta o Xici descreve?",
+   "o": [
+    "O das três moedas",
+    "O das cinquenta varetas de milefólio",
+    "O dos dados",
+    "O das cartas",
+    "O das runas"
+   ],
+   "a": 1,
+   "e": "É o método dayan."
+  },
+  {
+   "id": "i07-22",
+   "q": "Qual é a sequência de geração apresentada pelo Xici?",
+   "o": [
+    "Oito trigramas, quatro emblemas e dois modos",
+    "Dois modos, taiji e hexagramas",
+    "Cinco elementos e nove palácios",
+    "Taiji, dois modos, quatro emblemas e oito trigramas",
+    "Quatro estações e oito ventos"
+   ],
+   "a": 3,
+   "e": "Cada nível divide o anterior."
+  },
+  {
+   "id": "i07-23",
+   "q": "A lenda de Fu Xi observando a natureza deve ser tratada como:",
+   "o": [
+    "Fato arqueológico",
+    "Regra de consulta",
+    "Narrativa tradicional, e não fato histórico demonstrado",
+    "Mero erro de cópia",
+    "Dado astronômico"
+   ],
+   "a": 2,
+   "e": "É doutrina e lenda."
+  },
+  {
+   "id": "i07-24",
+   "q": "A que hexagramas se dedica o Wenyan?",
+   "o": [
+    "Todos os 64",
+    "Kan e Li",
+    "Os últimos dois",
+    "Os que têm linhas mutáveis",
+    "Qian (1) e Kun (2)"
+   ],
+   "a": 4,
+   "e": "Só os dois primeiros."
+  },
+  {
+   "id": "i07-25",
+   "q": "Que quatro palavras do julgamento de Qian o Wenyan associa a virtudes?",
+   "o": [
+    "Yuan, heng, li e zhen",
+    "Qian, kun, kan e li",
+    "Zhen, xun, gen e dui",
+    "Yin, yang, taiji e dao",
+    "Tuan, xiang, xici e wenyan"
+   ],
+   "a": 0,
+   "e": "São as quatro qualidades de Qian."
+  },
+  {
+   "id": "i07-26",
+   "q": "Como as correspondências do Shuogua, como animais e partes do corpo, são tratadas no curso?",
+   "o": [
+    "Como fatos biológicos",
+    "Como diagnóstico médico",
+    "Como leis da física",
+    "Como classificações simbólicas da tradição",
+    "Como erros do texto"
+   ],
+   "a": 3,
+   "e": "São classificações simbólicas."
+  },
+  {
+   "id": "i07-27",
+   "q": "O que o Xugua procura explicar?",
+   "o": [
+    "Quem escreveu cada hexagrama",
+    "Por que cada hexagrama vem depois do anterior",
+    "Como lançar moedas",
+    "Quais trigramas são mais antigos",
+    "Como dividir varetas"
+   ],
+   "a": 1,
+   "e": "É uma narrativa da sequência."
+  },
+  {
+   "id": "i07-28",
+   "q": "Qual é o hexagrama que fecha o Xugua?",
+   "o": [
+    "Qian (1)",
+    "Kun (2)",
+    "Antes da Conclusão (Wei Ji, 64)",
+    "A Paz (11)",
+    "Depois da Conclusão (63)"
+   ],
+   "a": 2,
+   "e": "Termina em aberto."
+  },
+  {
+   "id": "i07-29",
+   "q": "Que característica define o Zagua?",
+   "o": [
+    "Contrasta hexagramas em pares, em ordem própria",
+    "Segue a ordem King Wen",
+    "Descreve o método das varetas",
+    "Trata só de Qian e Kun",
+    "Lista os trigramas"
+   ],
+   "a": 0,
+   "e": "É o mais curto e enigmático."
+  },
+  {
+   "id": "i07-30",
+   "q": "Que par ilustra bem o contraste do Zagua?",
+   "o": [
+    "Qian (1) e Kan (29)",
+    "Zhen (51) e Gen (52)",
+    "Li (30) e Dui (58)",
+    "Xun (57) e Kun (2)",
+    "A Paz (11) e A Estagnação (12)"
+   ],
+   "a": 4,
+   "e": "São invertidos e complementares ao mesmo tempo."
+  },
+  {
+   "id": "i07-31",
+   "q": "Como o curso trata a diferença entre dois comentários sobre a mesma linha?",
+   "o": [
+    "Como pontos de vista a registrar, e não como erro",
+    "Como erro de um dos autores",
+    "Como prova de falsificação",
+    "Como ruído a eliminar",
+    "Como previsão"
+   ],
+   "a": 0,
+   "e": "As diferenças fazem parte da tradição."
+  },
+  {
+   "id": "i07-32",
+   "q": "Por que separar camadas do texto ao comparar fontes?",
+   "o": [
+    "Para eliminar o comentário",
+    "Para provar a data",
+    "Para determinar o futuro",
+    "Para fundir as fontes",
+    "Para distinguir o texto antigo do comentário posterior"
+   ],
+   "a": 4,
+   "e": "A distinção preserva a rastreabilidade."
+  },
+  {
+   "id": "i07-33",
+   "q": "Qual segmento é descrito como o mais citado das Dez Asas?",
+   "o": [
+    "Zagua",
+    "Xugua",
+    "Wenyan",
+    "Xici",
+    "Xiangzhuan"
+   ],
+   "a": 3,
+   "e": "O Xici é o mais citado."
+  },
+  {
+   "id": "i07-34",
+   "q": "A fórmula do junzi aparece sobretudo em qual segmento?",
+   "o": [
+    "Zagua",
+    "Xiangzhuan, na Grande Imagem",
+    "Xugua",
+    "Shuogua",
+    "Xici"
+   ],
+   "a": 1,
+   "e": "A lição do junzi encerra a Grande Imagem."
+  },
+  {
+   "id": "i07-35",
+   "q": "O Tuanzhuan explica o julgamento de cada hexagrama principalmente por meio de:",
+   "o": [
+    "Datas astronômicas",
+    "Números de varetas",
+    "Estrutura de trigramas e de linhas",
+    "Nomes de autores",
+    "Frases soltas"
+   ],
+   "a": 2,
+   "e": "É um comentário estrutural."
+  },
+  {
+   "id": "i07-36",
+   "q": "Quantos textos de linha o Zhouyi tem, ao todo?",
+   "o": [
+    "64",
+    "192",
+    "256",
+    "448",
+    "384, fora os textos extras de Qian e Kun"
+   ],
+   "a": 4,
+   "e": "64 hexagramas vezes 6 linhas."
+  },
+  {
+   "id": "i07-37",
+   "q": "Qual afirmação sobre as Dez Asas é prudente?",
+   "o": [
+    "A atribuição a Confúcio é uma tradição, e a datação varia entre os estudiosos",
+    "Todas foram escritas no mesmo ano",
+    "São anteriores ao Zhouyi",
+    "Foram escritas por Fu Xi",
+    "Foram comprovadas por experimentos"
+   ],
+   "a": 0,
+   "e": "O curso evita afirmações absolutas."
+  },
+  {
+   "id": "i07-38",
+   "q": "O que o curso faz ao citar trechos dos comentários?",
+   "o": [
+    "Reproduz traduções integrais",
+    "Apresenta paráfrases didáticas, e não citações literais",
+    "Inventa textos novos",
+    "Cita só em chinês",
+    "Omite as fontes"
+   ],
+   "a": 1,
+   "e": "Os trechos são paráfrases."
+  },
+  {
+   "id": "i07-39",
+   "q": "Qual segmento fornece a base do arranjo Houtian, associado ao rei Wen?",
+   "o": [
+    "Zagua",
+    "Xugua",
+    "Tuanzhuan",
+    "Shuogua",
+    "Wenyan"
+   ],
+   "a": 3,
+   "e": "O Shuogua traz direções e estações dos trigramas."
+  },
+  {
+   "id": "i07-40",
+   "q": "Qual é a relação entre Xugua e a sequência King Wen?",
+   "o": [
+    "Substitui a ordem por outra",
+    "Ignora a sequência",
+    "Procura explicar a ordem dos 64 hexagramas",
+    "Explica só os oito trigramas",
+    "Descreve a divisão das varetas"
+   ],
+   "a": 2,
+   "e": "É uma narrativa da ordem."
+  }
+ ]
+}

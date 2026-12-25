@@ -1,0 +1,296 @@
+{
+ "note": "Resumos didáticos das Dez Asas (Shiyi). Autoria e datação são debatidas: a tradição atribui o conjunto a Confúcio, e a pesquisa moderna o vê como compilação de vários autores. As datações variam, e os detalhes devem ser conferidos em fonte impressa.",
+ "wings": [
+  {
+   "id": "tuan1",
+   "order": 1,
+   "hanzi": "彖傳上",
+   "pinyin": "Tuanzhuan shang",
+   "title": "Tuanzhuan I",
+   "pt": "Comentário sobre os Julgamentos, parte I",
+   "range": [
+    1,
+    30
+   ],
+   "theme": "Explica o julgamento de cada um dos primeiros 30 hexagramas.",
+   "context": "O Zhouyi traz, para cada hexagrama, um julgamento curto. O Tuanzhuan é um comentário posterior que explica esse julgamento. Segue a divisão tradicional do cânone: a primeira parte vai do hexagrama 1 ao 30.",
+   "content": "Para cada hexagrama, o comentário explica por que o julgamento é como é, em geral a partir da estrutura: os trigramas superior e inferior, a posição das linhas e a relação entre elas.",
+   "concepts": [
+    "Julgamento (guaci) como objeto de explicação",
+    "Leitura pela estrutura dos trigramas e das linhas",
+    "Linhas firmes e flexíveis em posição central ou própria",
+    "Ideia de que o hexagrama expressa um momento (shi)"
+   ],
+   "hexagramRelation": "Cobre os hexagramas 1 a 30, na ordem King Wen, com um comentário para cada um.",
+   "philosophical": "Para a tradição, o Tuanzhuan mostra que o julgamento não é arbitrário: nasce da configuração das linhas. É um exemplo de leitura que une imagem e raciocínio.",
+   "example": "Ao ler o hexagrama 11 (A Paz), o comentário relaciona o julgamento ao fato de o trigrama de céu estar embaixo e o de terra, em cima, o que sugere interação entre os dois.",
+   "clues": [
+    "Comentário que explica os julgamentos dos hexagramas de 1 a 30, a partir da estrutura das linhas.",
+    "Primeira parte do comentário sobre os julgamentos, que acompanha o cânone superior.",
+    "Segmento que explica por que o julgamento de cada hexagrama é como é, para os trinta primeiros."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "tuan2",
+   "order": 2,
+   "hanzi": "彖傳下",
+   "pinyin": "Tuanzhuan xia",
+   "title": "Tuanzhuan II",
+   "pt": "Comentário sobre os Julgamentos, parte II",
+   "range": [
+    31,
+    64
+   ],
+   "theme": "Explica o julgamento de cada um dos hexagramas 31 a 64.",
+   "context": "É a segunda metade do mesmo comentário. A divisão em duas partes segue a do Zhouyi em cânone superior (hexagramas 1 a 30) e inferior (31 a 64).",
+   "content": "Continua o método da primeira parte: explica os julgamentos pela estrutura, com atenção a trigramas, linhas e posições. Inclui o comentário sobre os dois últimos hexagramas da sequência.",
+   "concepts": [
+    "Julgamento (guaci) como objeto de explicação",
+    "Continuidade do método estrutural",
+    "Divisão do cânone em superior e inferior",
+    "Fecho do ciclo nos hexagramas 63 e 64"
+   ],
+   "hexagramRelation": "Cobre os hexagramas 31 a 64, na ordem King Wen.",
+   "philosophical": "Ao terminar com os hexagramas 63 e 64, a tradição vê o ciclo como aberto: a conclusão aparente leva a um novo começo.",
+   "example": "No hexagrama 64 (Antes da Conclusão), o comentário observa que as linhas não estão em posição própria, mas se correspondem, o que se lê como uma situação com potencial de mudança.",
+   "clues": [
+    "Segunda parte do comentário sobre os julgamentos, que cobre os hexagramas de 31 a 64.",
+    "Segmento que explica os julgamentos do cânone inferior pela estrutura das linhas.",
+    "Comentário que fecha a explicação dos julgamentos e inclui os hexagramas 63 e 64."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "xiang1",
+   "order": 3,
+   "hanzi": "象傳上",
+   "pinyin": "Xiangzhuan shang",
+   "title": "Xiangzhuan I",
+   "pt": "Comentário sobre as Imagens, parte I",
+   "range": [
+    1,
+    30
+   ],
+   "theme": "Imagens dos hexagramas e das linhas, nos hexagramas 1 a 30.",
+   "context": "O Xiangzhuan (comentário das imagens) acompanha o Zhouyi e liga cada hexagrama a uma imagem natural. Tem duas partes principais por hexagrama: a Grande Imagem (Daxiang) e a Pequena Imagem (Xiaoxiang).",
+   "content": "A Grande Imagem descreve o hexagrama pela combinação das imagens dos dois trigramas e acrescenta uma lição, em geral para o junzi, o homem exemplar. A Pequena Imagem comenta cada linha.",
+   "concepts": [
+    "Grande Imagem (Daxiang)",
+    "Pequena Imagem (Xiaoxiang)",
+    "O junzi (homem exemplar) como destinatário da lição",
+    "Imagem natural dos trigramas (céu, terra, trovão, vento, água, fogo, montanha, lago)"
+   ],
+   "hexagramRelation": "Cobre os hexagramas 1 a 30; as fichas dos hexagramas do curso parafraseiam a Grande Imagem.",
+   "philosophical": "A tradição lê as imagens como ponte entre o mundo natural e a conduta humana: observar a natureza ensina uma atitude.",
+   "example": "Na imagem do hexagrama 1, o céu se move com vigor, e o junzi cultiva-se sem cessar; é um exemplo da passagem da imagem natural à conduta.",
+   "clues": [
+    "Comentário das imagens, com a Grande e a Pequena Imagem, para os hexagramas de 1 a 30.",
+    "Segmento que combina as imagens de dois trigramas e extrai uma lição para o junzi, nos trinta primeiros hexagramas.",
+    "Primeira parte do comentário das imagens, que acompanha o cânone superior."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "xiang2",
+   "order": 4,
+   "hanzi": "象傳下",
+   "pinyin": "Xiangzhuan xia",
+   "title": "Xiangzhuan II",
+   "pt": "Comentário sobre as Imagens, parte II",
+   "range": [
+    31,
+    64
+   ],
+   "theme": "Imagens dos hexagramas e das linhas, nos hexagramas 31 a 64.",
+   "context": "É a segunda metade do comentário das imagens e segue a mesma estrutura da primeira, agora para o cânone inferior.",
+   "content": "Cada hexagrama traz a Grande Imagem, com a lição para o junzi, e a Pequena Imagem, que comenta as linhas, em formulações curtas e paralelas.",
+   "concepts": [
+    "Grande Imagem (Daxiang) do cânone inferior",
+    "Pequena Imagem (Xiaoxiang) das linhas",
+    "Fórmula do junzi",
+    "Paralelismo entre natureza e conduta"
+   ],
+   "hexagramRelation": "Cobre os hexagramas 31 a 64, em ordem King Wen.",
+   "philosophical": "A recorrência da fórmula do junzi sugere uma ética de cultivo pessoal: cada situação simbólica pede uma atitude adequada.",
+   "example": "No hexagrama 41 (Diminuição), a imagem da montanha sobre o lago leva a uma lição de moderar a ira e os desejos, uma aplicação clássica da fórmula.",
+   "clues": [
+    "Segunda parte do comentário das imagens, que cobre os hexagramas de 31 a 64.",
+    "Segmento com a Grande e a Pequena Imagem do cânone inferior.",
+    "Comentário que extrai a lição do junzi das imagens de hexagramas como o 41 e o 49."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "xici1",
+   "order": 5,
+   "hanzi": "繫辭傳上",
+   "pinyin": "Xici zhuan shang",
+   "title": "Xici I",
+   "pt": "Textos Anexos (Grande Tratado), parte I",
+   "range": null,
+   "theme": "Tratado geral sobre o Yi, sua natureza, seu uso e seus conceitos.",
+   "context": "O Xici (às vezes chamado de Grande Tratado) não comenta hexagramas um a um. É uma reflexão geral sobre o que é o Yi e como ele funciona. É o segmento mais citado das Dez Asas.",
+   "content": "Trata do Céu e da Terra como modelos dos hexagramas, da alternância de yin e yang como o dao, da formação de trigramas e hexagramas e do procedimento da divisão das varetas de milefólio.",
+   "concepts": [
+    "Yin e yang como alternância (uma de yin, uma de yang é o dao)",
+    "Taiji gerando os dois modos, os quatro emblemas e os oito trigramas",
+    "Método das cinquenta varetas (dayan)",
+    "O Yi como modelo do mundo e como guia de conduta"
+   ],
+   "hexagramRelation": "Não segue a ordem dos hexagramas. Cita alguns hexagramas como exemplos, e a descrição das varetas é a fonte antiga do método.",
+   "philosophical": "É o texto que dá ao I Ching sua dimensão cosmológica: o livro seria um modelo do processo de mudança do mundo, e não só um manual de consulta.",
+   "example": "A passagem do taiji aos dois modos, quatro emblemas e oito trigramas é muitas vezes usada para explicar a estrutura binária que o Cap. 3 mostrou.",
+   "clues": [
+    "Tratado geral sobre o Yi, que descreve o taiji, a alternância de yin e yang e o método das varetas.",
+    "Segmento mais citado das Dez Asas, que não comenta hexagramas um a um, parte I.",
+    "Texto que apresenta o Yi como modelo do mundo e descreve o método das cinquenta varetas."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "xici2",
+   "order": 6,
+   "hanzi": "繫辭傳下",
+   "pinyin": "Xici zhuan xia",
+   "title": "Xici II",
+   "pt": "Textos Anexos (Grande Tratado), parte II",
+   "range": null,
+   "theme": "Origem dos hexagramas, conduta, linhas e exemplos de leitura.",
+   "context": "A segunda parte continua a reflexão geral do Xici, com mais atenção à origem tradicional dos hexagramas, à natureza das linhas e à ética da leitura.",
+   "content": "Conta a tradição de que os hexagramas foram criados por Fu Xi observando o céu, a terra e as aves e animais, discute as linhas e seus papéis e traz comentários curtos sobre linhas de vários hexagramas.",
+   "concepts": [
+    "Lenda de Fu Xi e a criação dos hexagramas",
+    "Mudança (yi) como princípio",
+    "Papel das linhas e das posições",
+    "Cautela e conduta diante do perigo"
+   ],
+   "hexagramRelation": "Cita linhas de vários hexagramas como exemplo, sem seguir a ordem King Wen.",
+   "philosophical": "Ao pôr a origem dos hexagramas na observação da natureza, a tradição apresenta o Yi como saber derivado da experiência do mundo.",
+   "example": "A tradição de Fu Xi observando padrões naturais é usada em aula para discutir a diferença entre lenda e história, tema do Cap. 1.",
+   "clues": [
+    "Segunda parte do tratado geral, que conta a lenda de Fu Xi e discute o papel das linhas.",
+    "Segmento que comenta linhas de vários hexagramas como exemplos de conduta, sem seguir a sequência.",
+    "Parte final dos Textos Anexos, que liga a origem dos hexagramas à observação da natureza."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "wenyan",
+   "order": 7,
+   "hanzi": "文言傳",
+   "pinyin": "Wenyan zhuan",
+   "title": "Wenyan",
+   "pt": "Comentário das Palavras do Texto",
+   "range": [
+    1,
+    2
+   ],
+   "theme": "Comentário aprofundado dos hexagramas 1 (Qian) e 2 (Kun).",
+   "context": "Apenas os dois primeiros hexagramas, Qian e Kun, recebem um comentário próprio e longo. A tradição os vê como as portas do livro, o puro yang e o puro yin.",
+   "content": "Retoma o julgamento de Qian e Kun e o texto de suas linhas, com explicações morais. Associa as quatro palavras do julgamento de Qian (yuan, heng, li, zhen) a virtudes.",
+   "concepts": [
+    "Quatro qualidades de Qian: origem, penetração, benefício e perseverança (yuan, heng, li, zhen)",
+    "Qian como o criativo e Kun como o receptivo",
+    "Virtude do junzi",
+    "Linhas de Qian lidas como estágios de cultivo"
+   ],
+   "hexagramRelation": "Trata apenas dos hexagramas 1 e 2, com atenção também às suas linhas.",
+   "philosophical": "Para a tradição, os dois primeiros hexagramas contêm em germe todos os outros, e o comentário os usa para ensinar a ética da iniciativa e da receptividade.",
+   "example": "A associação de yuan, heng, li, zhen a quatro virtudes (bondade, ordem, justiça e firmeza, em uma tradução comum) é usada para refletir sobre o papel de cada qualidade em um projeto.",
+   "clues": [
+    "Comentário longo dedicado apenas aos hexagramas Qian e Kun.",
+    "Segmento que associa as quatro palavras do julgamento de Qian a virtudes.",
+    "Texto que trata os dois primeiros hexagramas como portas do livro."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "shuogua",
+   "order": 8,
+   "hanzi": "說卦傳",
+   "pinyin": "Shuogua zhuan",
+   "title": "Shuogua",
+   "pt": "Explicação dos Trigramas",
+   "range": null,
+   "theme": "Atributos dos oito trigramas: imagens, qualidades, família, animais, partes do corpo.",
+   "context": "O Shuogua reúne as correspondências dos oito trigramas e dá a base dos arranjos Xiantian e Houtian. As fichas do Cap. 4 usam esse material.",
+   "content": "Lista, para cada trigrama, a imagem natural, a qualidade, o membro da família, o animal e a parte do corpo. Apresenta também o arranjo associado ao rei Wen, o Houtian, com direções e estações.",
+   "concepts": [
+    "Família simbólica dos trigramas",
+    "Animais e partes do corpo",
+    "Direções e estações",
+    "Arranjos Xiantian e Houtian"
+   ],
+   "hexagramRelation": "Não segue a ordem dos hexagramas; fornece o repertório de imagens usado na leitura das estruturas superior e inferior.",
+   "philosophical": "O texto mostra o pensamento correlativo chinês: tudo se organiza em séries de correspondências, que são classificações simbólicas.",
+   "example": "Para ler o hexagrama 39 (Obstáculo), o leitor combina as imagens de água e montanha obtidas do Shuogua.",
+   "clues": [
+    "Segmento que lista imagens, família, animais e partes do corpo dos oito trigramas.",
+    "Texto que dá a base do arranjo Houtian, associado ao rei Wen.",
+    "Comentário usado nas fichas do Cap. 4 para as correspondências dos trigramas."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "xugua",
+   "order": 9,
+   "hanzi": "序卦傳",
+   "pinyin": "Xugua zhuan",
+   "title": "Xugua",
+   "pt": "Comentário da Sequência dos Hexagramas",
+   "range": [
+    1,
+    64
+   ],
+   "theme": "Explica por que cada hexagrama segue o anterior na sequência King Wen.",
+   "context": "O Xugua oferece uma narrativa para a ordem dos 64 hexagramas: cada um nasce do anterior por uma razão, do Criativo e do Receptivo até a conclusão em aberto.",
+   "content": "Em frases curtas, liga cada hexagrama ao seguinte (por exemplo, a reunião leva à ascensão). Começa pelos dois primeiros e termina com 'Antes da Conclusão', que fecha o livro em aberto.",
+   "concepts": [
+    "Sequência King Wen como narrativa",
+    "Transição de um hexagrama ao seguinte",
+    "Início com Qian e Kun",
+    "Fim em aberto com Wei Ji"
+   ],
+   "hexagramRelation": "Cobre os 64 hexagramas, em ordem King Wen, um a um.",
+   "philosophical": "A leitura em sequência sugere que a vida é um processo de transformações encadeadas, e não uma lista de situações isoladas.",
+   "example": "Ao estudar os pares de hexagramas (3 e 4, 5 e 6), o Xugua ajuda a ver a continuidade entre dificuldade, educação, espera e conflito.",
+   "clues": [
+    "Segmento que explica por que cada hexagrama vem depois do anterior na sequência King Wen.",
+    "Texto que narra a ordem dos 64 hexagramas, de Qian a Wei Ji.",
+    "Comentário que dá uma razão para a transição de cada hexagrama ao seguinte."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  },
+  {
+   "id": "zagua",
+   "order": 10,
+   "hanzi": "雜卦傳",
+   "pinyin": "Zagua zhuan",
+   "title": "Zagua",
+   "pt": "Comentário dos Hexagramas Misturados",
+   "range": [
+    1,
+    64
+   ],
+   "theme": "Frases curtas que contrastam hexagramas em pares, fora da ordem King Wen.",
+   "context": "O Zagua é o mais curto e enigmático dos segmentos. Reúne frases que definem os hexagramas em pares opostos e usa uma ordem diferente da sequência King Wen.",
+   "content": "Cada par, em geral, é de hexagramas invertidos ou complementares, descritos por qualidades contrastantes (por exemplo, o firme e o flexível). Usa uma ordem própria, diferente da sequência King Wen.",
+   "concepts": [
+    "Pares contrastantes",
+    "Hexagramas invertidos e complementares",
+    "Ordem alternativa à de King Wen",
+    "Definição curta de cada hexagrama"
+   ],
+   "hexagramRelation": "Cobre os 64 hexagramas, em uma ordem própria, geralmente em pares de contraste.",
+   "philosophical": "A lógica do contraste ensina a ver cada situação pelo seu oposto, como no jogo de yin e yang.",
+   "example": "O par 11 (A Paz) e 12 (A Estagnação) ilustra o método: cada um se define pelo contraste com o outro.",
+   "clues": [
+    "Segmento mais curto e enigmático, com frases que contrastam hexagramas em pares.",
+    "Texto que usa uma ordem diferente da sequência King Wen.",
+    "Comentário que define cada hexagrama por oposição a outro, como o firme e o flexível."
+   ],
+   "authorship": "A tradição atribui as Dez Asas a Confúcio, com base em um relato do historiador Sima Qian (Shiji). Estudiosos modernos duvidam dessa autoria e veem os textos como obra de vários autores, compilada entre o período dos Reinos Combatentes e o início da dinastia Han; as datações variam."
+  }
+ ]
+}

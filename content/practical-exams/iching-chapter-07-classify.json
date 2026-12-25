@@ -1,0 +1,458 @@
+{
+ "kind": "classify",
+ "title": "Prática: reconhecendo as Dez Asas",
+ "instructions": "Associe cada descrição ao segmento das Dez Asas a que ela corresponde.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Tratado geral sobre o Yi, que descreve o taiji, a alternância de yin e yang e o método das varetas.",
+   "o": [
+    "Xici I",
+    "Xugua",
+    "Wenyan",
+    "Xiangzhuan I",
+    "Tuanzhuan II"
+   ],
+   "a": 0,
+   "wing": "xici1",
+   "clue": "Tratado geral sobre o Yi, que descreve o taiji, a alternância de yin e yang e o método das varetas.",
+   "e": "A descrição corresponde ao Xici I."
+  },
+  {
+   "id": "p02",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que explica por que o julgamento de cada hexagrama é como é, para os trinta primeiros.",
+   "o": [
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Xici I",
+    "Tuanzhuan II",
+    "Xici II"
+   ],
+   "a": 1,
+   "wing": "tuan1",
+   "clue": "Segmento que explica por que o julgamento de cada hexagrama é como é, para os trinta primeiros.",
+   "e": "A descrição corresponde ao Tuanzhuan I."
+  },
+  {
+   "id": "p03",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento com a Grande e a Pequena Imagem do cânone inferior.",
+   "o": [
+    "Xici II",
+    "Xugua",
+    "Xiangzhuan II",
+    "Xiangzhuan I",
+    "Wenyan"
+   ],
+   "a": 2,
+   "wing": "xiang2",
+   "clue": "Segmento com a Grande e a Pequena Imagem do cânone inferior.",
+   "e": "A descrição corresponde ao Xiangzhuan II."
+  },
+  {
+   "id": "p04",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segunda parte do tratado geral, que conta a lenda de Fu Xi e discute o papel das linhas.",
+   "o": [
+    "Xugua",
+    "Xici I",
+    "Zagua",
+    "Xici II",
+    "Tuanzhuan I"
+   ],
+   "a": 3,
+   "wing": "xici2",
+   "clue": "Segunda parte do tratado geral, que conta a lenda de Fu Xi e discute o papel das linhas.",
+   "e": "A descrição corresponde ao Xici II."
+  },
+  {
+   "id": "p05",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário usado nas fichas do Cap. 4 para as correspondências dos trigramas.",
+   "o": [
+    "Tuanzhuan II",
+    "Wenyan",
+    "Zagua",
+    "Xiangzhuan I",
+    "Shuogua"
+   ],
+   "a": 4,
+   "wing": "shuogua",
+   "clue": "Comentário usado nas fichas do Cap. 4 para as correspondências dos trigramas.",
+   "e": "A descrição corresponde ao Shuogua."
+  },
+  {
+   "id": "p06",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Texto que apresenta o Yi como modelo do mundo e descreve o método das cinquenta varetas.",
+   "o": [
+    "Xici I",
+    "Xiangzhuan I",
+    "Xugua",
+    "Xiangzhuan II",
+    "Tuanzhuan I"
+   ],
+   "a": 0,
+   "wing": "xici1",
+   "clue": "Texto que apresenta o Yi como modelo do mundo e descreve o método das cinquenta varetas.",
+   "e": "A descrição corresponde ao Xici I."
+  },
+  {
+   "id": "p07",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que combina as imagens de dois trigramas e extrai uma lição para o junzi, nos trinta primeiros hexagramas.",
+   "o": [
+    "Tuanzhuan II",
+    "Xiangzhuan I",
+    "Wenyan",
+    "Xiangzhuan II",
+    "Xugua"
+   ],
+   "a": 1,
+   "wing": "xiang1",
+   "clue": "Segmento que combina as imagens de dois trigramas e extrai uma lição para o junzi, nos trinta primeiros hexagramas.",
+   "e": "A descrição corresponde ao Xiangzhuan I."
+  },
+  {
+   "id": "p08",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que comenta linhas de vários hexagramas como exemplos de conduta, sem seguir a sequência.",
+   "o": [
+    "Wenyan",
+    "Xugua",
+    "Xici II",
+    "Xici I",
+    "Xiangzhuan II"
+   ],
+   "a": 2,
+   "wing": "xici2",
+   "clue": "Segmento que comenta linhas de vários hexagramas como exemplos de conduta, sem seguir a sequência.",
+   "e": "A descrição corresponde ao Xici II."
+  },
+  {
+   "id": "p09",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário que explica os julgamentos dos hexagramas de 1 a 30, a partir da estrutura das linhas.",
+   "o": [
+    "Xiangzhuan I",
+    "Zagua",
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Xici I"
+   ],
+   "a": 3,
+   "wing": "tuan1",
+   "clue": "Comentário que explica os julgamentos dos hexagramas de 1 a 30, a partir da estrutura das linhas.",
+   "e": "A descrição corresponde ao Tuanzhuan I."
+  },
+  {
+   "id": "p10",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que associa as quatro palavras do julgamento de Qian a virtudes.",
+   "o": [
+    "Tuanzhuan II",
+    "Tuanzhuan I",
+    "Xici II",
+    "Shuogua",
+    "Wenyan"
+   ],
+   "a": 4,
+   "wing": "wenyan",
+   "clue": "Segmento que associa as quatro palavras do julgamento de Qian a virtudes.",
+   "e": "A descrição corresponde ao Wenyan."
+  },
+  {
+   "id": "p11",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que explica por que cada hexagrama vem depois do anterior na sequência King Wen.",
+   "o": [
+    "Xugua",
+    "Xici I",
+    "Shuogua",
+    "Xiangzhuan I",
+    "Xici II"
+   ],
+   "a": 0,
+   "wing": "xugua",
+   "clue": "Segmento que explica por que cada hexagrama vem depois do anterior na sequência King Wen.",
+   "e": "A descrição corresponde ao Xugua."
+  },
+  {
+   "id": "p12",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário que extrai a lição do junzi das imagens de hexagramas como o 41 e o 49.",
+   "o": [
+    "Shuogua",
+    "Xiangzhuan II",
+    "Wenyan",
+    "Tuanzhuan I",
+    "Xici I"
+   ],
+   "a": 1,
+   "wing": "xiang2",
+   "clue": "Comentário que extrai a lição do junzi das imagens de hexagramas como o 41 e o 49.",
+   "e": "A descrição corresponde ao Xiangzhuan II."
+  },
+  {
+   "id": "p13",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Primeira parte do comentário das imagens, que acompanha o cânone superior.",
+   "o": [
+    "Wenyan",
+    "Xiangzhuan II",
+    "Xiangzhuan I",
+    "Xici II",
+    "Tuanzhuan I"
+   ],
+   "a": 2,
+   "wing": "xiang1",
+   "clue": "Primeira parte do comentário das imagens, que acompanha o cânone superior.",
+   "e": "A descrição corresponde ao Xiangzhuan I."
+  },
+  {
+   "id": "p14",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário que define cada hexagrama por oposição a outro, como o firme e o flexível.",
+   "o": [
+    "Shuogua",
+    "Tuanzhuan I",
+    "Tuanzhuan II",
+    "Zagua",
+    "Xiangzhuan I"
+   ],
+   "a": 3,
+   "wing": "zagua",
+   "clue": "Comentário que define cada hexagrama por oposição a outro, como o firme e o flexível.",
+   "e": "A descrição corresponde ao Zagua."
+  },
+  {
+   "id": "p15",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Texto que trata os dois primeiros hexagramas como portas do livro.",
+   "o": [
+    "Xiangzhuan I",
+    "Xiangzhuan II",
+    "Xugua",
+    "Shuogua",
+    "Wenyan"
+   ],
+   "a": 4,
+   "wing": "wenyan",
+   "clue": "Texto que trata os dois primeiros hexagramas como portas do livro.",
+   "e": "A descrição corresponde ao Wenyan."
+  },
+  {
+   "id": "p16",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário das imagens, com a Grande e a Pequena Imagem, para os hexagramas de 1 a 30.",
+   "o": [
+    "Xiangzhuan I",
+    "Xugua",
+    "Tuanzhuan II",
+    "Zagua",
+    "Xici I"
+   ],
+   "a": 0,
+   "wing": "xiang1",
+   "clue": "Comentário das imagens, com a Grande e a Pequena Imagem, para os hexagramas de 1 a 30.",
+   "e": "A descrição corresponde ao Xiangzhuan I."
+  },
+  {
+   "id": "p17",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que lista imagens, família, animais e partes do corpo dos oito trigramas.",
+   "o": [
+    "Wenyan",
+    "Shuogua",
+    "Xici I",
+    "Tuanzhuan II",
+    "Xiangzhuan II"
+   ],
+   "a": 1,
+   "wing": "shuogua",
+   "clue": "Segmento que lista imagens, família, animais e partes do corpo dos oito trigramas.",
+   "e": "A descrição corresponde ao Shuogua."
+  },
+  {
+   "id": "p18",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário que fecha a explicação dos julgamentos e inclui os hexagramas 63 e 64.",
+   "o": [
+    "Zagua",
+    "Xici II",
+    "Tuanzhuan II",
+    "Wenyan",
+    "Xici I"
+   ],
+   "a": 2,
+   "wing": "tuan2",
+   "clue": "Comentário que fecha a explicação dos julgamentos e inclui os hexagramas 63 e 64.",
+   "e": "A descrição corresponde ao Tuanzhuan II."
+  },
+  {
+   "id": "p19",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Texto que dá a base do arranjo Houtian, associado ao rei Wen.",
+   "o": [
+    "Xici II",
+    "Wenyan",
+    "Tuanzhuan II",
+    "Shuogua",
+    "Xugua"
+   ],
+   "a": 3,
+   "wing": "shuogua",
+   "clue": "Texto que dá a base do arranjo Houtian, associado ao rei Wen.",
+   "e": "A descrição corresponde ao Shuogua."
+  },
+  {
+   "id": "p20",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Texto que narra a ordem dos 64 hexagramas, de Qian a Wei Ji.",
+   "o": [
+    "Tuanzhuan II",
+    "Xiangzhuan I",
+    "Zagua",
+    "Wenyan",
+    "Xugua"
+   ],
+   "a": 4,
+   "wing": "xugua",
+   "clue": "Texto que narra a ordem dos 64 hexagramas, de Qian a Wei Ji.",
+   "e": "A descrição corresponde ao Xugua."
+  },
+  {
+   "id": "p21",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário longo dedicado apenas aos hexagramas Qian e Kun.",
+   "o": [
+    "Wenyan",
+    "Xiangzhuan II",
+    "Tuanzhuan I",
+    "Zagua",
+    "Xici I"
+   ],
+   "a": 0,
+   "wing": "wenyan",
+   "clue": "Comentário longo dedicado apenas aos hexagramas Qian e Kun.",
+   "e": "A descrição corresponde ao Wenyan."
+  },
+  {
+   "id": "p22",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segunda parte do comentário sobre os julgamentos, que cobre os hexagramas de 31 a 64.",
+   "o": [
+    "Xiangzhuan II",
+    "Tuanzhuan II",
+    "Xici II",
+    "Zagua",
+    "Tuanzhuan I"
+   ],
+   "a": 1,
+   "wing": "tuan2",
+   "clue": "Segunda parte do comentário sobre os julgamentos, que cobre os hexagramas de 31 a 64.",
+   "e": "A descrição corresponde ao Tuanzhuan II."
+  },
+  {
+   "id": "p23",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Texto que usa uma ordem diferente da sequência King Wen.",
+   "o": [
+    "Xiangzhuan I",
+    "Wenyan",
+    "Zagua",
+    "Xici I",
+    "Xugua"
+   ],
+   "a": 2,
+   "wing": "zagua",
+   "clue": "Texto que usa uma ordem diferente da sequência King Wen.",
+   "e": "A descrição corresponde ao Zagua."
+  },
+  {
+   "id": "p24",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Comentário que dá uma razão para a transição de cada hexagrama ao seguinte.",
+   "o": [
+    "Xici II",
+    "Xiangzhuan I",
+    "Zagua",
+    "Xugua",
+    "Xici I"
+   ],
+   "a": 3,
+   "wing": "xugua",
+   "clue": "Comentário que dá uma razão para a transição de cada hexagrama ao seguinte.",
+   "e": "A descrição corresponde ao Xugua."
+  },
+  {
+   "id": "p25",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento mais citado das Dez Asas, que não comenta hexagramas um a um, parte I.",
+   "o": [
+    "Tuanzhuan I",
+    "Xugua",
+    "Shuogua",
+    "Wenyan",
+    "Xici I"
+   ],
+   "a": 4,
+   "wing": "xici1",
+   "clue": "Segmento mais citado das Dez Asas, que não comenta hexagramas um a um, parte I.",
+   "e": "A descrição corresponde ao Xici I."
+  },
+  {
+   "id": "p26",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segunda parte do comentário das imagens, que cobre os hexagramas de 31 a 64.",
+   "o": [
+    "Xiangzhuan II",
+    "Zagua",
+    "Shuogua",
+    "Xici I",
+    "Xugua"
+   ],
+   "a": 0,
+   "wing": "xiang2",
+   "clue": "Segunda parte do comentário das imagens, que cobre os hexagramas de 31 a 64.",
+   "e": "A descrição corresponde ao Xiangzhuan II."
+  },
+  {
+   "id": "p27",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento que explica os julgamentos do cânone inferior pela estrutura das linhas.",
+   "o": [
+    "Shuogua",
+    "Tuanzhuan II",
+    "Xiangzhuan I",
+    "Xici I",
+    "Wenyan"
+   ],
+   "a": 1,
+   "wing": "tuan2",
+   "clue": "Segmento que explica os julgamentos do cânone inferior pela estrutura das linhas.",
+   "e": "A descrição corresponde ao Tuanzhuan II."
+  },
+  {
+   "id": "p28",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Segmento mais curto e enigmático, com frases que contrastam hexagramas em pares.",
+   "o": [
+    "Wenyan",
+    "Tuanzhuan I",
+    "Zagua",
+    "Tuanzhuan II",
+    "Shuogua"
+   ],
+   "a": 2,
+   "wing": "zagua",
+   "clue": "Segmento mais curto e enigmático, com frases que contrastam hexagramas em pares.",
+   "e": "A descrição corresponde ao Zagua."
+  },
+  {
+   "id": "p29",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Parte final dos Textos Anexos, que liga a origem dos hexagramas à observação da natureza.",
+   "o": [
+    "Xiangzhuan II",
+    "Xugua",
+    "Tuanzhuan II",
+    "Xici II",
+    "Tuanzhuan I"
+   ],
+   "a": 3,
+   "wing": "xici2",
+   "clue": "Parte final dos Textos Anexos, que liga a origem dos hexagramas à observação da natureza.",
+   "e": "A descrição corresponde ao Xici II."
+  },
+  {
+   "id": "p30",
+   "q": "Qual segmento das Dez Asas corresponde a esta descrição: Primeira parte do comentário sobre os julgamentos, que acompanha o cânone superior.",
+   "o": [
+    "Wenyan",
+    "Tuanzhuan II",
+    "Xugua",
+    "Shuogua",
+    "Tuanzhuan I"
+   ],
+   "a": 4,
+   "wing": "tuan1",
+   "clue": "Primeira parte do comentário sobre os julgamentos, que acompanha o cânone superior.",
+   "e": "A descrição corresponde ao Tuanzhuan I."
+  }
+ ]
+}
