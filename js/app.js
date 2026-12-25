@@ -10,6 +10,8 @@ import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
+import { gradeLab } from './core/iching-lab.js';
+import { renderLabForm, renderLabResult } from './ui/labview.js';
 import { renderHexagramSheet, filterHexagrams } from './ui/hexagramsheet.js';
 
 // ---------- dados e estado ----------
@@ -355,6 +357,7 @@ async function viewExam(cid, chid, kind) {
   if (kind === 'practical') {
     const pr = await getJSON(ch.practicalFile);
     if (pr.kind === 'reading') return viewReading(pr, { official: true, course, ch });
+    if (pr.kind === 'iching-lab') return viewIChingLab(pr, { official: true, course, ch });
     bank = pr.items; count = pr.count; title = pr.title; instr = pr.instructions;
   } else {
     bank = (await getJSON(ch.questionsFile)).questions;
@@ -457,6 +460,38 @@ async function viewReading(task, ctx) {
       <div class="row">${ctx.official ? `<a class="btn" href="#/course/${ctx.course.id}">Voltar à disciplina</a>` : '<a class="btn" href="#/lab/tarot" data-retry>Nova simulação</a>'}</div>`;
     $('rres').scrollIntoView({ behavior: 'smooth' });
     main.onclick = e => { if (e.target.closest('[data-retry]')) { e.preventDefault(); route(); } };
+  };
+}
+// Laboratório de Consulta e Interpretação do I Ching (prova prática final do Cap. 14).
+async function viewIChingLab(task, ctx) {
+  const h = await hexagramData();
+  const lctx = { catalog: h.catalog, trigrams: h.trigrams };
+  crumbs([['Biblioteca', '#/library'], [ctx.course.title, '#/course/' + ctx.course.id], ['Prova prática']]);
+  show(`<div class="exam"><div class="exam-head"><p class="eyebrow">Prova prática</p><h1 style="margin:0">${esc(task.title)}</h1><p>${esc(task.instructions || '')}</p></div>${renderLabForm(task, lctx)}</div>`);
+  let cast = null;
+  const method = () => { const r = document.querySelector('input[name="lab-method"]:checked'); return r ? r.value : null; };
+  $('lab-cast').onclick = () => {
+    const m = method(); if (!m) { toast('Escolha o método antes de lançar.', 'bad'); return; }
+    cast = castHexagram(makeRng(Date.now() ^ Math.floor(Math.random() * 1e9)), m);
+    $('lab-values').innerHTML = `<ol class="meta" style="list-style:none;padding-left:0">${cast.lines.map(l => `<li>linha ${l.pos}: <strong>${l.line.value}</strong> (${l.line.yang ? 'yang' : 'yin'}${l.line.changing ? ', mutável' : ', fixa'})</li>`).join('')}</ol>`;
+  };
+  $('labf').onsubmit = async ev => {
+    ev.preventDefault();
+    const num = id => { const v = $(id).value; return v ? Number(v) : null; };
+    const sub = {
+      question: $('lab-question').value, method: method(), values: cast ? cast.lines.map(l => l.line.value) : [],
+      originalNumber: num('lab-orig'), upperId: $('lab-upper').value, lowerId: $('lab-lower').value,
+      changing: [1, 2, 3, 4, 5, 6].filter(p => $('lab-ch-' + p).checked), resultingNumber: num('lab-res'),
+      texts: { original: $('lab-t-original').value, resulting: $('lab-t-resulting').value, relation: $('lab-t-relation').value }, synthesis: $('lab-syn').value,
+    };
+    const r = gradeLab(task, sub, lctx);
+    if (ctx.official) {
+      const ok = await confirmModal({ title: 'Entregar consulta?', body: '<p>A tentativa será registrada no histórico.</p>', confirmLabel: 'Entregar' });
+      if (!ok) return;
+      recordAttempt(ctx.course.id, ctx.ch.id, 'practical', r.score, r.status, { criteria: r.criteria.map(c => ({ id: c.id, earned: c.earned, max: c.max })) });
+    }
+    $('lab-result').innerHTML = `${renderLabResult(r, task, lctx)}<div class="row"><a class="btn" href="#/course/${ctx.course.id}">Voltar à disciplina</a></div>`;
+    $('lab-result').scrollIntoView({ behavior: 'smooth' });
   };
 }
 async function viewLab() { await viewReading(await getJSON('content/practical-exams/tarot-practical-01.json'), { official: false }); }

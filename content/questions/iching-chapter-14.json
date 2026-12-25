@@ -1,0 +1,668 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch14",
+ "questions": [
+  {
+   "id": "i14-01",
+   "q": "Quais linhas formam o trigrama superior de um hexagrama?",
+   "o": [
+    "As linhas 1 a 3",
+    "As linhas 2 a 4",
+    "As linhas 4 a 6",
+    "As linhas 3 a 5",
+    "As linhas 1, 3 e 5"
+   ],
+   "a": 2,
+   "e": "Linhas 1 a 3 formam o inferior e 4 a 6 o superior.",
+   "topic": "lines",
+   "level": "basic"
+  },
+  {
+   "id": "i14-02",
+   "q": "Qual segmento das Dez Asas fornece a base do arranjo Houtian, associado ao rei Wen?",
+   "o": [
+    "Shuogua",
+    "Xici",
+    "Xugua",
+    "Zagua",
+    "Wenyan"
+   ],
+   "a": 0,
+   "e": "O Shuogua lista imagens e famílias e sustenta o arranjo Houtian.",
+   "topic": "wings",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-03",
+   "q": "Quais são os três sentidos tradicionais de yi, no título Yijing?",
+   "o": [
+    "Céu, terra e ser humano",
+    "Passado, presente e futuro",
+    "Yin, yang e Dao",
+    "Corpo, mente e espírito",
+    "Facilidade, mudança e constância"
+   ],
+   "a": 4,
+   "e": "A tradição liga yi a facilidade, mudança e constância.",
+   "topic": "philosophy",
+   "level": "basic"
+  },
+  {
+   "id": "i14-04",
+   "q": "Valores 7, 9, 8, 6, 7, 8 da linha 1 à 6. Pela convenção atribuída a Zhu Xi, o que se lê?",
+   "o": [
+    "O texto da linha mutável, no hexagrama original",
+    "Os textos das duas linhas mutáveis, com a superior como principal",
+    "Os textos das duas linhas fixas, no hexagrama resultante",
+    "O texto da única linha fixa, no hexagrama resultante",
+    "Os julgamentos do hexagrama original e do resultante"
+   ],
+   "a": 1,
+   "e": "Depende da quantidade de linhas mutáveis.",
+   "topic": "ethics",
+   "level": "advanced",
+   "check": {
+    "values": [
+     7,
+     9,
+     8,
+     6,
+     7,
+     8
+    ],
+    "ask": "rule"
+   }
+  },
+  {
+   "id": "i14-05",
+   "q": "Qual hexagrama abre a sequência King Wen?",
+   "o": [
+    "Encontro",
+    "O Exército",
+    "A Conduta",
+    "O Criativo",
+    "Diminuição"
+   ],
+   "a": 3,
+   "e": "O hexagrama 1 abre a sequência, seguido do 2.",
+   "topic": "hexagrams",
+   "level": "basic"
+  },
+  {
+   "id": "i14-06",
+   "q": "Qual era o sentido original dos caracteres yin e yang?",
+   "o": [
+    "Lado sombreado e lado ensolarado de uma colina",
+    "Fêmea e macho, em sentido biológico",
+    "Noite e dia, em oposição absoluta",
+    "Frio e calor medidos por instrumento",
+    "Bem e mal"
+   ],
+   "a": 0,
+   "e": "O sentido original é de luz e sombra em uma colina.",
+   "topic": "philosophy",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-07",
+   "q": "Valores lançados, da base ao topo: 6, 8, 7, 9, 8, 7. Qual é o hexagrama resultante?",
+   "o": [
+    "Desintegração",
+    "O Receptivo",
+    "Graça",
+    "O Conflito",
+    "Trabalho sobre o Corrompido"
+   ],
+   "a": 2,
+   "e": "É o 22.",
+   "topic": "changing",
+   "level": "advanced",
+   "check": {
+    "values": [
+     6,
+     8,
+     7,
+     9,
+     8,
+     7
+    ],
+    "ask": "resulting"
+   }
+  },
+  {
+   "id": "i14-08",
+   "q": "No método das varetas de milefólio, qual é a probabilidade de uma linha de valor 9?",
+   "o": [
+    "1/8",
+    "1/16",
+    "5/16",
+    "7/16",
+    "3/16"
+   ],
+   "a": 4,
+   "e": "Varetas: 6=1/16, 7=5/16, 8=7/16 e 9=3/16.",
+   "topic": "methods",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-09",
+   "q": "Qual trigrama representa o Céu?",
+   "o": [
+    "Kun",
+    "Qian",
+    "Li",
+    "Kan",
+    "Gen"
+   ],
+   "a": 1,
+   "e": "Qian é o Céu.",
+   "topic": "trigrams",
+   "level": "basic"
+  },
+  {
+   "id": "i14-10",
+   "q": "Qual é o nome do hexagrama 38?",
+   "o": [
+    "O Poço",
+    "A Espera",
+    "Encontro",
+    "Oposição",
+    "O Abismal"
+   ],
+   "a": 3,
+   "e": "É o hexagrama 38.",
+   "topic": "hexagrams",
+   "level": "basic",
+   "check": {
+    "n": 38,
+    "ask": "name"
+   }
+  },
+  {
+   "id": "i14-11",
+   "q": "Que hexagrama se obtém ao virar de cabeça para baixo o hexagrama 16, Entusiasmo?",
+   "o": [
+    "Encontro",
+    "Obscurecimento da Luz",
+    "Depois da Conclusão",
+    "Trabalho sobre o Corrompido",
+    "Modéstia"
+   ],
+   "a": 4,
+   "e": "O inverso é o 15.",
+   "topic": "math",
+   "level": "intermediate",
+   "check": {
+    "n": 16,
+    "ask": "reverse"
+   }
+  },
+  {
+   "id": "i14-12",
+   "q": "O que fez o imperador Wu, dos Han, em 136 a.C., segundo o curso?",
+   "o": [
+    "Aboliu os cargos de eruditos do Estado",
+    "Introduziu o sistema binário no livro",
+    "Instituiu eruditos oficiais para os Cinco Clássicos, incluindo o Yijing",
+    "Escreveu as Dez Asas",
+    "Atribuiu o texto a Leibniz"
+   ],
+   "a": 2,
+   "e": "Foi um marco da institucionalização do texto.",
+   "topic": "history",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-13",
+   "q": "Quais linhas correspondem ao céu no esquema dos Três Poderes?",
+   "o": [
+    "As duas linhas superiores (5 e 6)",
+    "As duas inferiores (1 e 2)",
+    "As duas centrais (3 e 4)",
+    "Apenas a linha 1",
+    "Apenas a linha 3"
+   ],
+   "a": 0,
+   "e": "Céu em cima, terra embaixo e ser humano no meio.",
+   "topic": "lines",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-14",
+   "q": "Quando as seis linhas são mutáveis, o hexagrama resultante é:",
+   "o": [
+    "O invertido do original",
+    "O mesmo hexagrama",
+    "O nuclear do original",
+    "O complementar do original",
+    "O hexagrama 1"
+   ],
+   "a": 3,
+   "e": "Todas as linhas se trocam, o que dá o complementar.",
+   "topic": "changing",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-15",
+   "q": "Uma pessoa anota que o acontecimento confirmou a leitura e conclui que o I Ching prevê o futuro. Qual é o problema dessa conclusão?",
+   "o": [
+    "Nenhum, pois confirma a previsão",
+    "Trata uma coincidência como prova, sem considerar o viés de confirmação e outras explicações",
+    "O problema está no cálculo do motor",
+    "A conclusão depende da escola escolhida",
+    "A reflexão crítica é proibida no diário"
+   ],
+   "a": 1,
+   "e": "Há outras explicações, e a alegação de previsão segue sem comprovação.",
+   "topic": "ethics",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-16",
+   "q": "Qual é o núcleo antigo do texto, ao qual os comentários se juntaram?",
+   "o": [
+    "O Xici",
+    "O Shuogua",
+    "O Zhouyi",
+    "O Zagua",
+    "O Wenyan"
+   ],
+   "a": 2,
+   "e": "Os comentários posteriores, as Dez Asas, juntaram-se ao Zhouyi.",
+   "topic": "history",
+   "level": "basic"
+  },
+  {
+   "id": "i14-17",
+   "q": "Pela sequência King Wen, com qual hexagrama o 27, Nutrição, forma par?",
+   "o": [
+    "Retorno",
+    "A Jovem que se Casa",
+    "Irromper",
+    "Obscurecimento da Luz",
+    "Preponderância do Grande"
+   ],
+   "a": 4,
+   "e": "Os hexagramas se agrupam em pares consecutivos (27 e 28).",
+   "topic": "hexagrams",
+   "level": "intermediate",
+   "check": {
+    "n": 27,
+    "ask": "pair"
+   }
+  },
+  {
+   "id": "i14-18",
+   "q": "Qual é o número do hexagrama chamado O Incitar?",
+   "o": [
+    "51",
+    "20",
+    "30",
+    "44",
+    "57"
+   ],
+   "a": 0,
+   "e": "É o 51.",
+   "topic": "hexagrams",
+   "level": "basic",
+   "check": {
+    "n": 51,
+    "ask": "number"
+   }
+  },
+  {
+   "id": "i14-19",
+   "q": "Em que posição da ordem de Fu Xi (Céu Anterior) aparece o hexagrama 26, O Poder de Domar do Grande?",
+   "o": [
+    "44",
+    "19",
+    "12",
+    "7",
+    "1"
+   ],
+   "a": 3,
+   "e": "Na ordem de Fu Xi, a posição p tem valor 64−p, com a linha 1 como bit mais significativo.",
+   "topic": "hexagrams",
+   "level": "intermediate",
+   "check": {
+    "n": 26,
+    "ask": "fuxi"
+   }
+  },
+  {
+   "id": "i14-20",
+   "q": "O que o curso diz sobre a atribuição das Dez Asas a Confúcio?",
+   "o": [
+    "É um fato histórico demonstrado",
+    "É uma tradição, e a pesquisa discute a autoria e a datação",
+    "Foi provada pelo manuscrito de Mawangdui",
+    "Foi inventada por Leibniz",
+    "Foi confirmada por Wilhelm"
+   ],
+   "a": 1,
+   "e": "As Dez Asas foram compostas em camadas, depois da época de Confúcio.",
+   "topic": "history",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-21",
+   "q": "Qual é o hexagrama nuclear do hexagrama 20, Contemplação?",
+   "o": [
+    "A Conduta",
+    "Desintegração",
+    "A Paz",
+    "Oposição",
+    "Reunião"
+   ],
+   "a": 1,
+   "e": "O nuclear (linhas 2-3-4 e 3-4-5) é o 23.",
+   "topic": "hexagrams",
+   "level": "intermediate",
+   "check": {
+    "n": 20,
+    "ask": "nuclear"
+   }
+  },
+  {
+   "id": "i14-22",
+   "q": "O que o manuscrito de Mawangdui mostra sobre a ordem dos hexagramas?",
+   "o": [
+    "Que a sequência King Wen é a única conhecida",
+    "Que Leibniz fixou a ordem binária",
+    "Que o Zhouyi não tinha hexagramas",
+    "Que circulou uma ordem diferente da transmitida",
+    "Que o imperador Wu fixou a ordem"
+   ],
+   "a": 3,
+   "e": "Mawangdui traz outra ordem, o que mostra que a sequência transmitida não era única.",
+   "topic": "history",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-23",
+   "q": "Qual convenção de valores o curso usa para as três moedas?",
+   "o": [
+    "Cara vale 1 e coroa vale 0",
+    "Cara vale 2 e coroa vale 3",
+    "Cara vale 3 e coroa vale 2",
+    "Cara vale 6 e coroa vale 7",
+    "Cara vale 9 e coroa vale 6"
+   ],
+   "a": 2,
+   "e": "A soma de três moedas dá 6, 7, 8 ou 9.",
+   "topic": "methods",
+   "level": "basic"
+  },
+  {
+   "id": "i14-24",
+   "q": "Qual é o complementar (todas as linhas trocadas) do trigrama Zhen (1 0 0)?",
+   "o": [
+    "Gen",
+    "Kan",
+    "Dui",
+    "Li",
+    "Xun"
+   ],
+   "a": 4,
+   "e": "Zhen (1 0 0) se torna 0 1 1, que é Xun.",
+   "topic": "trigrams",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-25",
+   "q": "Pela convenção do curso (linha 1 é o bit menos significativo), qual é o valor binário do hexagrama 22, Graça?",
+   "o": [
+    "37",
+    "6",
+    "40",
+    "45",
+    "49"
+   ],
+   "a": 0,
+   "e": "Soma-se 2 elevado a (posição−1) de cada linha yang: 37.",
+   "topic": "math",
+   "level": "intermediate",
+   "check": {
+    "n": 22,
+    "ask": "value"
+   }
+  },
+  {
+   "id": "i14-26",
+   "q": "Em que direção as linhas de um hexagrama são numeradas?",
+   "o": [
+    "De cima para baixo",
+    "Da esquerda para a direita",
+    "Do centro para fora",
+    "De baixo para cima, com a linha 1 na base",
+    "Em ordem alfabética"
+   ],
+   "a": 3,
+   "e": "A construção e a numeração vão da base ao topo.",
+   "topic": "lines",
+   "level": "basic"
+  },
+  {
+   "id": "i14-27",
+   "q": "Qual é o elemento (Wuxing) do trigrama Li, na correspondência do curso?",
+   "o": [
+    "Água",
+    "Fogo",
+    "Madeira",
+    "Metal",
+    "Terra"
+   ],
+   "a": 1,
+   "e": "Li corresponde ao Fogo.",
+   "topic": "trigrams",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-28",
+   "q": "Uma linha yang mutável (valor 9) transforma-se em:",
+   "o": [
+    "Yang fixa",
+    "Linha dupla",
+    "Yin fixa",
+    "Trigrama",
+    "Linha neutra"
+   ],
+   "a": 2,
+   "e": "A linha 9 muda para yin.",
+   "topic": "changing",
+   "level": "basic"
+  },
+  {
+   "id": "i14-29",
+   "q": "Quais são os trigramas superior e inferior do hexagrama 45, Reunião?",
+   "o": [
+    "Lago sobre Terra",
+    "Montanha sobre Céu",
+    "Fogo sobre Água",
+    "Trovão sobre Trovão",
+    "Água sobre Lago"
+   ],
+   "a": 0,
+   "e": "Superior sobre inferior.",
+   "topic": "hexagrams",
+   "level": "intermediate",
+   "check": {
+    "n": 45,
+    "ask": "trigrams"
+   }
+  },
+  {
+   "id": "i14-30",
+   "q": "Qual trigrama tem yang apenas na linha do meio (0 1 0)?",
+   "o": [
+    "Li",
+    "Dui",
+    "Zhen",
+    "Gen",
+    "Kan"
+   ],
+   "a": 4,
+   "e": "Kan tem a linha do meio yang e as outras yin.",
+   "topic": "trigrams",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-31",
+   "q": "Quantos hexagramas podem ser formados com seis linhas, cada uma yin ou yang?",
+   "o": [
+    "64",
+    "8",
+    "16",
+    "32",
+    "128"
+   ],
+   "a": 0,
+   "e": "2 elevado a 6 é 64.",
+   "topic": "math",
+   "level": "basic"
+  },
+  {
+   "id": "i14-32",
+   "q": "Quantos dos 64 hexagramas são iguais ao seu inverso, isto é, não mudam ao virar de cabeça para baixo?",
+   "o": [
+    "4",
+    "6",
+    "12",
+    "16",
+    "8"
+   ],
+   "a": 4,
+   "e": "São 8 hexagramas auto-invertidos (o Cap. 10 os calcula).",
+   "topic": "math",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-33",
+   "q": "No método das três moedas, qual é a probabilidade de uma linha de valor 7?",
+   "o": [
+    "1/8",
+    "5/16",
+    "7/16",
+    "3/8",
+    "1/4"
+   ],
+   "a": 3,
+   "e": "Duas coroas e uma cara: 3 combinações em 8.",
+   "topic": "methods",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-34",
+   "q": "Diante de uma pergunta sobre saúde, dinheiro ou direito, qual postura o curso recomenda?",
+   "o": [
+    "Seguir o hexagrama em lugar de consultar profissionais",
+    "Tratar a leitura como reflexão e procurar profissionais habilitados para decidir",
+    "Repetir a consulta até obter um hexagrama favorável",
+    "Adiar a decisão até a próxima consulta",
+    "Esconder a consulta dos profissionais"
+   ],
+   "a": 1,
+   "e": "A consulta não substitui orientação médica, jurídica ou financeira.",
+   "topic": "ethics",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-35",
+   "q": "Qual é o complementar (todas as linhas trocadas) do hexagrama 25, Inocência?",
+   "o": [
+    "Trabalho sobre o Corrompido",
+    "O Caldeirão",
+    "Ascensão",
+    "Seguir",
+    "Aproximação"
+   ],
+   "a": 2,
+   "e": "O complementar é o 46.",
+   "topic": "math",
+   "level": "intermediate",
+   "check": {
+    "n": 25,
+    "ask": "complement"
+   }
+  },
+  {
+   "id": "i14-36",
+   "q": "No hexagrama 16, Entusiasmo, qual é a relação entre os elementos dos trigramas (Wuxing)?",
+   "o": [
+    "Os dois trigramas têm o mesmo elemento",
+    "O elemento do trigrama superior gera o do inferior",
+    "O elemento do trigrama inferior gera o do superior",
+    "O elemento do trigrama inferior controla o do superior",
+    "O elemento do trigrama superior controla o do inferior"
+   ],
+   "a": 4,
+   "e": "Compara-se o elemento do trigrama superior com o do inferior.",
+   "topic": "hexagrams",
+   "level": "advanced",
+   "check": {
+    "n": 16,
+    "ask": "wuxing"
+   }
+  },
+  {
+   "id": "i14-37",
+   "q": "O que o curso afirma sobre as Cinco Fases (Wuxing) e o núcleo antigo do Zhouyi?",
+   "o": [
+    "Não estão no núcleo; foram combinadas ao Yi na dinastia Han",
+    "Estão em todos os julgamentos do núcleo",
+    "Foram criadas por Leibniz",
+    "Foram acrescentadas por Wilhelm",
+    "São a base do cálculo binário"
+   ],
+   "a": 0,
+   "e": "As correspondências com as Cinco Fases vêm da cosmologia correlativa da era Han.",
+   "topic": "philosophy",
+   "level": "advanced"
+  },
+  {
+   "id": "i14-38",
+   "q": "O que são os Três Poderes (sancai)?",
+   "o": [
+    "Yin, yang e Taiji",
+    "Céu, terra e ser humano",
+    "Madeira, fogo e terra",
+    "Passado, presente e futuro",
+    "Qian, Kun e Kan"
+   ],
+   "a": 1,
+   "e": "Os Três Poderes organizam os pares de linhas do hexagrama.",
+   "topic": "philosophy",
+   "level": "intermediate"
+  },
+  {
+   "id": "i14-39",
+   "q": "Como apresentar a quem consulta um hexagrama de nome difícil?",
+   "o": [
+    "Como sentença inevitável",
+    "Como aviso de castigo",
+    "Como previsão de fracasso",
+    "Como símbolo a refletir, sem anunciar desgraça nem induzir medo",
+    "Escondendo o resultado"
+   ],
+   "a": 3,
+   "e": "Um nome não é sentença; a leitura contextualiza.",
+   "topic": "ethics",
+   "level": "basic"
+  },
+  {
+   "id": "i14-40",
+   "q": "Qual é o propósito do Xugua?",
+   "o": [
+    "Listar imagens e famílias dos trigramas",
+    "Descrever o método das varetas",
+    "Explicar por que cada hexagrama vem depois do anterior",
+    "Comentar cada linha de cada hexagrama",
+    "Contrastar hexagramas em pares"
+   ],
+   "a": 2,
+   "e": "O Xugua trata da ordem dos hexagramas.",
+   "topic": "wings",
+   "level": "intermediate"
+  }
+ ]
+}

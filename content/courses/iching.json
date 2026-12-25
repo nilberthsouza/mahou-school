@@ -505,9 +505,43 @@
     {
       "id": "ch14",
       "title": "Ética, limites e avaliação final",
-      "status": "planned",
-      "summary": "Consentimento, privacidade, limites da consulta, revisão geral e provas final.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Consentimento, privacidade, limites da consulta, revisão geral e provas finais.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Consentimento e privacidade",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Responsabilidade interpretativa e limites",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Medo e dependência",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Símbolo e evidência",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Revisão geral",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Avaliações finais e laboratório",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-14.json",
+      "questionsFile": "content/questions/iching-chapter-14.json",
+      "practicalFile": "content/practical-exams/iching-chapter-14-lab.json"
     }
   ]
 }

@@ -1,0 +1,1093 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o que é consentimento em uma consulta.",
+      "Proteger a privacidade de quem consulta e de terceiros.",
+      "Aplicar cuidados ao registrar consultas no diário e no navegador."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consentimento"
+    },
+    {
+     "type": "p",
+     "text": "Consentimento significa que a pessoa a ser consultada concorda em participar sabendo o que a consulta é e o que não é. Quem consulta para outra pessoa explica que a leitura é simbólica e serve à reflexão, deixa a pessoa livre para recusar, interromper ou discordar e não conduz a conversa para uma conclusão pronta."
+    },
+    {
+     "type": "h",
+     "text": "Privacidade"
+    },
+    {
+     "type": "p",
+     "text": "As perguntas de uma consulta costumam tratar de assuntos íntimos. Privacidade é tratar essas informações com cuidado: não divulgar o que foi dito sem permissão, evitar nomes e dados que identifiquem terceiros e guardar os registros com critério."
+    },
+    {
+     "type": "p",
+     "text": "No Mahou School, o progresso e os registros ficam apenas no LocalStorage do seu navegador: não há servidor, login nem envio de dados. Em contrapartida, limpar os dados do site apaga o histórico, e quem divide o computador com outras pessoas deve levar isso em conta. A exportação de backup, em Configurações, ajuda a guardar uma cópia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Consultar para outra pessoa",
+       "Pedir permissão, explicar que a leitura é simbólica e aceitar a recusa"
+      ],
+      [
+       "Consultar sobre uma terceira pessoa ausente",
+       "Evitar atribuir intenções, culpas ou segredos a quem não participa"
+      ],
+      [
+       "Escrever no diário",
+       "Usar iniciais ou descrições gerais; evitar dados que identifiquem terceiros"
+      ],
+      [
+       "Compartilhar uma leitura",
+       "Pedir licença e retirar o que identifica pessoas"
+      ],
+      [
+       "Usar um computador compartilhado",
+       "Lembrar que o histórico fica no navegador e exportar ou apagar com critério"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Mahou School guarda o progresso apenas no LocalStorage do navegador, sem servidor, login ou envio de dados. Limpar os dados do site apaga esse histórico."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Várias tradições de consulta valorizam a sinceridade e o respeito entre quem consulta e quem lê. Os detalhes variam entre escolas e lugares."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos praticantes entendem o consentimento como parte do respeito à pessoa consultada, e não apenas como formalidade."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Antes de consultar para alguém, diga em uma frase o que é a leitura (simbólica, para reflexão) e peça permissão. No diário, troque nomes por iniciais."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a consulta revela segredos de pessoas ausentes é uma alegação sem comprovação e não deve ser usada para expor ninguém."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é consentimento na consulta?",
+     "o": [
+      "Que a pessoa consultada concorde em participar, sabendo o que a consulta é e o que não é",
+      "Que o consulente aceite qualquer leitura",
+      "Que o leitor decida sozinho a pergunta",
+      "Que a consulta seja repetida até haver acordo"
+     ],
+     "a": 0,
+     "e": "Consentimento é concordar informado, com liberdade para recusar ou interromper."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a situação ao cuidado:",
+     "pairs": [
+      [
+       "Consultar para outra pessoa",
+       "Pedir permissão e aceitar a recusa"
+      ],
+      [
+       "Escrever no diário sobre terceiros",
+       "Usar iniciais ou descrições gerais"
+      ],
+      [
+       "Computador compartilhado",
+       "Lembrar que o histórico fica no navegador"
+      ],
+      [
+       "Compartilhar uma leitura",
+       "Retirar o que identifica pessoas"
+      ]
+     ],
+     "e": "Cada situação pede um cuidado de privacidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde o Mahou School guarda o seu progresso?",
+     "o": [
+      "Em um servidor da escola",
+      "Em uma conta com login",
+      "No LocalStorage do seu navegador, sem servidor",
+      "Em um serviço de nuvem pago"
+     ],
+     "a": 2,
+     "e": "Os dados são locais; limpar os dados do site apaga o histórico."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os cuidados ao consultar para outra pessoa:",
+     "items": [
+      "Explicar que a leitura é simbólica",
+      "Pedir a permissão",
+      "Fazer a consulta com a pergunta dela",
+      "Guardar a leitura com privacidade"
+     ],
+     "e": "Primeiro se explica e se pede licença; depois se consulta e se protege o registro."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a responsabilidade interpretativa de quem lê.",
+      "Reconhecer os limites da consulta em temas de saúde, direito e finanças.",
+      "Indicar quando procurar ajuda profissional ou de emergência."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Responsabilidade interpretativa"
+    },
+    {
+     "type": "p",
+     "text": "Responsabilidade interpretativa é responder pelo modo como se lê. Quem lê separa o que foi calculado (hexagrama original, linhas mutáveis, resultante), o que vem do texto (julgamento, imagem, linhas, conforme a tradução e a escola) e o que é interpretação própria. Apresenta a leitura como hipótese para reflexão, cita a tradução e a convenção usadas, admite a incerteza e corrige quando percebe um erro."
+    },
+    {
+     "type": "h",
+     "text": "Limites da consulta"
+    },
+    {
+     "type": "p",
+     "text": "A consulta é uma prática de reflexão simbólica. Ela não faz diagnóstico, não prescreve tratamento, não dá parecer jurídico e não recomenda investimentos. Decisões médicas, jurídicas e financeiras pedem profissionais habilitados e dados concretos. Em situação de risco à vida ou de sofrimento emocional intenso, o primeiro passo é procurar um serviço de emergência ou um profissional de saúde, e não uma consulta."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Área",
+      "Postura do curso"
+     ],
+     "rows": [
+      [
+       "Saúde",
+       "A leitura não é diagnóstico nem tratamento; procurar profissional de saúde"
+      ],
+      [
+       "Direito",
+       "A leitura não é orientação jurídica; procurar advogado ou defensoria"
+      ],
+      [
+       "Finanças",
+       "A leitura não indica compra, venda ou investimento; procurar profissional habilitado"
+      ],
+      [
+       "Decisões de vida",
+       "Usar a leitura para refletir, junto de dados concretos e de pessoas de confiança"
+      ],
+      [
+       "Emergências",
+       "Procurar atendimento de emergência; a consulta não substitui socorro"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "No Brasil, por exemplo, o SAMU atende emergências pelo telefone 192, e o CVV oferece apoio emocional pelo 188."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As escolas variam quanto ao peso dado às decisões práticas, mas nenhuma tradição histórica do texto foi escrita como substituta de médicos, advogados ou consultores financeiros modernos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma leitura responsável usa a linguagem da possibilidade (pode sugerir, convida a observar) e evita ordens, diagnósticos e prazos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Se a pergunta tocar saúde, dinheiro ou direito, escreva ao lado da leitura o que será verificado com um profissional antes de decidir."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o hexagrama indica o tratamento correto, o resultado de um processo ou o melhor investimento é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é responsabilidade interpretativa?",
+     "o": [
+      "Responder pelo modo como se lê, separando cálculo, texto e interpretação",
+      "Garantir que a leitura se realize",
+      "Escolher a leitura mais favorável",
+      "Evitar citar a tradução"
+     ],
+     "a": 0,
+     "e": "Quem lê responde por sua leitura e a apresenta como hipótese."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a área à postura do curso:",
+     "pairs": [
+      [
+       "Saúde",
+       "Procurar profissional de saúde"
+      ],
+      [
+       "Direito",
+       "Procurar advogado ou defensoria"
+      ],
+      [
+       "Finanças",
+       "Procurar profissional habilitado"
+      ],
+      [
+       "Emergência",
+       "Procurar atendimento de emergência"
+      ]
+     ],
+     "e": "A consulta não substitui profissionais."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como apresentar uma leitura de forma responsável?",
+     "o": [
+      "Como ordem",
+      "Como hipótese para reflexão, com linguagem de possibilidade",
+      "Como diagnóstico",
+      "Como prazo"
+     ],
+     "a": 1,
+     "e": "Evitar ordens, diagnósticos e prazos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cuidado diante de uma pergunta de saúde:",
+     "items": [
+      "Reconhecer que a leitura não é diagnóstico",
+      "Procurar um profissional de saúde",
+      "Levar os dados concretos à conversa",
+      "Usar a leitura, se quiser, só para refletir"
+     ],
+     "e": "Primeiro se reconhece o limite; depois se busca o profissional."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Evitar que a consulta induza medo.",
+      "Reconhecer sinais de dependência da consulta.",
+      "Manter a decisão com a pessoa que consulta."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Não induzir medo"
+    },
+    {
+     "type": "p",
+     "text": "Alguns hexagramas têm nomes que soam duros, como A Estagnação ou Obstáculo. Um nome não é sentença: o texto de cada figura traz ressalvas, caminhos e imagens de mudança, e as linhas mutáveis mostram movimento. Ler com responsabilidade é contextualizar, evitar a linguagem de condenação e de castigo, apontar possibilidades de ação e nunca anunciar desgraça como certeza."
+    },
+    {
+     "type": "h",
+     "text": "Não criar dependência"
+    },
+    {
+     "type": "p",
+     "text": "A dependência aparece quando a consulta deixa de ajudar a refletir e passa a substituir a decisão. Alguns sinais: repetir a mesma pergunta até surgir uma resposta desejada, sentir ansiedade quando não se consulta, não conseguir decidir sem consultar, deixar de ouvir pessoas e profissionais. A prática saudável tem intervalos, perguntas diferentes e a decisão final com a própria pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Risco",
+      "Como reduzir"
+     ],
+     "rows": [
+      [
+       "Medo diante de um nome difícil",
+       "Ler julgamento, imagem e linhas com contexto e tom de possibilidade"
+      ],
+      [
+       "Fatalismo",
+       "Lembrar que o próprio texto trata de mudança e de adequação ao momento"
+      ],
+      [
+       "Repetir a pergunta",
+       "Registrar a primeira leitura e não buscar outra para encontrar uma resposta agradável"
+      ],
+      [
+       "Consultar por ansiedade",
+       "Fazer uma pausa, conversar com alguém de confiança e retomar depois"
+      ],
+      [
+       "Delegar a decisão",
+       "Escrever os critérios próprios antes e comparar com a leitura"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A ansiedade e o hábito de repetir comportamentos em busca de alívio são fenômenos descritos pela psicologia; o curso não faz diagnóstico, e quem se reconhece nesses sinais pode procurar um profissional."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição, a mudança é um tema central do livro: o próprio nome Yijing se liga à ideia de mutação, e nenhuma figura é tomada como estado final."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores entendem uma figura difícil como um convite à cautela e à observação, e não como aviso de desastre."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao ler uma figura de nome duro, comece pelo que ela pede que se observe e termine com uma pergunta aberta para quem consultou."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que consultar mais vezes protege do azar ou que deixar de consultar traz má sorte é uma alegação sem comprovação e alimenta a dependência."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como lidar com um hexagrama de nome duro?",
+     "o": [
+      "Contextualizar, evitando linguagem de condenação e apontando possibilidades",
+      "Anunciar o pior",
+      "Esconder o resultado",
+      "Repetir a consulta até aparecer outro"
+     ],
+     "a": 0,
+     "e": "Um nome não é sentença."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o risco à redução:",
+     "pairs": [
+      [
+       "Medo diante de um nome difícil",
+       "Ler com contexto e tom de possibilidade"
+      ],
+      [
+       "Repetir a pergunta",
+       "Registrar a primeira leitura"
+      ],
+      [
+       "Delegar a decisão",
+       "Escrever critérios próprios antes"
+      ],
+      [
+       "Consultar por ansiedade",
+       "Fazer uma pausa e conversar com alguém"
+      ]
+     ],
+     "e": "Cada risco tem uma prática de cuidado."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é um sinal de dependência da consulta?",
+     "o": [
+      "Escrever um diário",
+      "Rever uma leitura depois",
+      "Não conseguir decidir sem consultar",
+      "Consultar com pergunta aberta"
+     ],
+     "a": 2,
+     "e": "A decisão deve continuar com a pessoa."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o fechamento de uma leitura de figura difícil:",
+     "items": [
+      "Dizer o que a figura convida a observar",
+      "Apontar possibilidades de ação",
+      "Deixar uma pergunta aberta",
+      "Lembrar que a decisão é de quem consultou"
+     ],
+     "e": "Do que observar até a autonomia de quem consulta."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir símbolo de evidência.",
+      "Explicar por que não há comprovação científica de previsão sobrenatural.",
+      "Reconhecer interpretações deterministas e seus riscos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Símbolo e evidência"
+    },
+    {
+     "type": "p",
+     "text": "Um símbolo oferece uma imagem para refletir: ela pode ser rica, bela e útil sem provar nada sobre o futuro. Evidência é um dado verificável que sustenta uma afirmação, podendo ser testado por outras pessoas. Confundir os dois leva a tratar uma boa metáfora como se fosse um fato."
+    },
+    {
+     "type": "h",
+     "text": "Previsão sobrenatural"
+    },
+    {
+     "type": "p",
+     "text": "Não há comprovação científica de que uma consulta ao I Ching preveja acontecimentos por meios sobrenaturais. O curso trata essa crença como crença: ela pode ser estudada como tradição, prática cultural, texto filosófico e instrumento de reflexão, sem ser apresentada como fato."
+    },
+    {
+     "type": "h",
+     "text": "Por que as leituras parecem acertar"
+    },
+    {
+     "type": "p",
+     "text": "Alguns mecanismos descritos pela psicologia explicam parte dessa impressão. O efeito Forer é a tendência a aceitar descrições gerais como pessoais: em 1948, Bertram Forer mostrou que estudantes avaliaram como muito precisa uma descrição de personalidade genérica, igual para todos. O viés de confirmação é a tendência de lembrar o que confirma a expectativa e esquecer o resto. A profecia autorrealizável, termo associado a Robert K. Merton, ocorre quando uma crença leva a comportamentos que produzem o resultado esperado."
+    },
+    {
+     "type": "h",
+     "text": "Interpretações deterministas"
+    },
+    {
+     "type": "p",
+     "text": "O determinismo trata a figura como destino fixo. Ele traz riscos: tira a responsabilidade da pessoa, alimenta o medo, justifica a passividade e pode causar danos reais se a leitura for usada em decisões de saúde, direito ou finanças. O curso lê o hexagrama como símbolo de uma situação em movimento."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Afirmação",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "O Zhouyi reúne 64 hexagramas",
+       "Fato documentado"
+      ],
+      [
+       "A tradição atribui as Dez Asas a Confúcio",
+       "Atribuição tradicional, debatida pela pesquisa"
+      ],
+      [
+       "Esta figura sugere cautela neste momento",
+       "Interpretação"
+      ],
+      [
+       "Registrar a leitura e rever depois ajuda a refletir",
+       "Prática"
+      ],
+      [
+       "O hexagrama prevê o que vai acontecer",
+       "Alegação sem comprovação"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Em 1948, Bertram Forer aplicou a estudantes uma descrição de personalidade genérica e obteve avaliações altas de precisão. O resultado é conhecido como efeito Forer."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Dentro da tradição, o livro ensina a observar o momento e a mudança, e não a fixar o futuro."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Para muitos leitores, o valor da consulta está em organizar a atenção, e não em antecipar fatos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva a leitura antes do acontecimento e, depois dele, procure também o que não combinou com a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Que o I Ching preveja o futuro por meios sobrenaturais é uma alegação sem comprovação científica."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a diferença entre símbolo e evidência?",
+     "o": [
+      "O símbolo oferece imagem para refletir; a evidência é dado verificável que sustenta uma afirmação",
+      "São a mesma coisa",
+      "A evidência é sempre simbólica",
+      "O símbolo prova o futuro"
+     ],
+     "a": 0,
+     "e": "Uma boa metáfora não é prova."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo à descrição:",
+     "pairs": [
+      [
+       "Efeito Forer",
+       "Aceitar descrições gerais como pessoais"
+      ],
+      [
+       "Viés de confirmação",
+       "Lembrar o que confirma e esquecer o resto"
+      ],
+      [
+       "Profecia autorrealizável",
+       "Crença que leva a ações que realizam o previsto"
+      ],
+      [
+       "Determinismo",
+       "Tratar a figura como destino fixo"
+      ]
+     ],
+     "e": "São quatro ideias distintas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que o curso afirma sobre previsão sobrenatural?",
+     "o": [
+      "Não há comprovação científica",
+      "Está comprovada pelo diário",
+      "Foi demonstrada por Leibniz",
+      "É fato histórico"
+     ],
+     "a": 0,
+     "e": "É uma crença, tratada como tal."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o uso crítico de uma leitura:",
+     "items": [
+      "Escrever a leitura antes do acontecimento",
+      "Esperar o acontecimento posterior",
+      "Procurar o que combinou e o que não combinou",
+      "Concluir sem tratar coincidência como prova"
+     ],
+     "e": "Do registro prévio à conclusão cuidadosa."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar os conteúdos dos Capítulos 1 a 13.",
+      "Relacionar história, filosofia, estrutura, textos, métodos e escolas.",
+      "Identificar pontos a reforçar antes das avaliações finais."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão geral"
+    },
+    {
+     "type": "p",
+     "text": "Esta revisão geral percorre os temas do curso, do mais antigo ao mais prático. Use a tabela como mapa: se algum item parecer pouco firme, volte ao capítulo indicado antes das avaliações finais."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Capítulo",
+      "Ideia central"
+     ],
+     "rows": [
+      [
+       "História",
+       "1",
+       "O Zhouyi é o núcleo antigo, da dinastia Zhou; as Dez Asas são comentários posteriores; as atribuições a Fu Xi, ao rei Wen, ao duque de Zhou e a Confúcio são tradição; os Han o incluíram nos Cinco Clássicos"
+      ],
+      [
+       "Filosofia, yin e yang",
+       "2",
+       "Yin e yang são interdependentes; yi significa facilidade, mudança e constância; céu, terra e ser humano formam os Três Poderes"
+      ],
+      [
+       "Estrutura matemática",
+       "3",
+       "Seis linhas de dois tipos formam 64 hexagramas (2 elevado a 6); o valor binário e a ordem King Wen, em pares, são formas de ordenar"
+      ],
+      [
+       "Bagua",
+       "4",
+       "Os oito trigramas combinam três linhas, cada um com imagem, família e elemento"
+      ],
+      [
+       "64 hexagramas",
+       "5",
+       "Cada hexagrama junta dois trigramas e tem nome, julgamento e imagem"
+      ],
+      [
+       "Seis linhas",
+       "6",
+       "As linhas são numeradas de baixo para cima; as duas superiores correspondem ao céu"
+      ],
+      [
+       "Dez Asas",
+       "7",
+       "São dez segmentos de comentário, entre eles o Xici, o Shuogua, o Xugua e o Zagua; a autoria é debatida"
+      ],
+      [
+       "Métodos de consulta",
+       "8",
+       "Moedas e varetas de milefólio dão valores 6 a 9, com probabilidades diferentes"
+      ],
+      [
+       "Linhas mutáveis",
+       "9",
+       "Os valores 6 e 9 mudam; a mudança produz o hexagrama resultante"
+      ],
+      [
+       "Relações",
+       "10",
+       "Inverso, complementar, nuclear, ordem de Fu Xi e Cinco Fases relacionam hexagramas"
+      ],
+      [
+       "Interpretação",
+       "11",
+       "Calcular, ler os textos pela convenção e sintetizar, com linguagem de hipótese"
+      ],
+      [
+       "Escolas",
+       "12",
+       "Sete fichas de escolas e abordagens mostram como a leitura varia"
+      ],
+      [
+       "Prática",
+       "13",
+       "Estudos de caso e diário, com análise de erros e sem tratar coincidência como prova"
+      ]
+     ]
+    },
+    {
+     "type": "consultation",
+     "cases": [
+      {
+       "question": "Como revisar o que aprendi?",
+       "values": [
+        9,
+        7,
+        7,
+        8,
+        8,
+        6
+       ]
+      },
+      {
+       "values": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há 64 hexagramas porque cada uma das seis linhas tem dois estados possíveis: 2 elevado a 6 é 64."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As Dez Asas pertencem à tradição de comentário do Yijing, e as escolas divergem sobre o peso de cada uma."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A revisão cruzada, ligando nome, trigramas, linhas e escola, ajuda a ler um hexagrama sem decorar tudo isolado."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha três hexagramas e escreva para cada um: trigramas, nuclear, inverso e complementar. Confira com o motor do curso."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que memorizar os 64 nomes dá capacidade de prever acontecimentos é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o capítulo ao tema:",
+     "pairs": [
+      [
+       "Capítulo 1",
+       "História e origens"
+      ],
+      [
+       "Capítulo 4",
+       "Bagua"
+      ],
+      [
+       "Capítulo 8",
+       "Métodos de consulta"
+      ],
+      [
+       "Capítulo 12",
+       "Escolas"
+      ]
+     ],
+     "e": "Use a tabela de revisão para localizar os temas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que há 64 hexagramas?",
+     "o": [
+      "Porque há oito trigramas somados",
+      "Seis linhas com dois estados cada formam 2 elevado a 6",
+      "Porque Confúcio escolheu o número",
+      "Porque há 64 anos de ciclo"
+     ],
+     "a": 1,
+     "e": "2 elevado a 6 é 64, e também 8 vezes 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a revisão cruzada recomenda?",
+     "o": [
+      "Ligar nome, trigramas, linhas e escola de cada hexagrama",
+      "Decorar só os nomes",
+      "Ler apenas o julgamento",
+      "Ignorar as escolas"
+     ],
+     "a": 0,
+     "e": "A leitura integra as camadas do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a revisão de um hexagrama:",
+     "items": [
+      "Identificar os trigramas",
+      "Calcular inverso, complementar e nuclear",
+      "Ler nome, julgamento e imagem",
+      "Escrever uma síntese"
+     ],
+     "e": "Da estrutura ao texto e à síntese."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conhecer o formato e a distribuição da prova teórica final.",
+      "Percorrer as etapas do Laboratório de Consulta e Interpretação.",
+      "Entender a rubrica e como a correção automática funciona."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Prova teórica final"
+    },
+    {
+     "type": "p",
+     "text": "A prova teórica final tem 40 questões de múltipla escolha, com cinco alternativas, nota de 0 a 100 e aprovação a partir de 70%. Cerca de 30% das questões são básicas, 45% intermediárias e 25% avançadas. Há aplicação de conceitos, e não só memorização."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Conteúdo",
+      "Questões"
+     ],
+     "rows": [
+      [
+       "História e origens",
+       "4"
+      ],
+      [
+       "Fundamentos filosóficos",
+       "4"
+      ],
+      [
+       "Estrutura matemática",
+       "5"
+      ],
+      [
+       "Oito trigramas",
+       "4"
+      ],
+      [
+       "64 hexagramas",
+       "8"
+      ],
+      [
+       "Seis linhas",
+       "3"
+      ],
+      [
+       "Dez Asas",
+       "2"
+      ],
+      [
+       "Métodos de consulta",
+       "3"
+      ],
+      [
+       "Linhas mutáveis",
+       "3"
+      ],
+      [
+       "Interpretação e ética",
+       "4"
+      ],
+      [
+       "Total",
+       "40"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório de Consulta e Interpretação do I Ching"
+    },
+    {
+     "type": "p",
+     "text": "A prova prática final é o Laboratório de Consulta e Interpretação. O cenário: uma pessoa está considerando abandonar um projeto profissional que apresenta dificuldades, mas ainda possui potencial de desenvolvimento, e quer compreender a situação atual, os obstáculos e o que considerar antes de decidir. Você formula a pergunta, escolhe o método (moedas ou varetas), lança as seis linhas, constrói o hexagrama, identifica os trigramas e as linhas mutáveis, constrói o resultante, interpreta os símbolos, relaciona os hexagramas e escreve a síntese."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério da rubrica",
+      "Peso",
+      "O que é verificado"
+     ],
+     "rows": [
+      [
+       "Formulação da pergunta",
+       "10",
+       "Pergunta aberta, ligada ao cenário e sem pedir previsão"
+      ],
+      [
+       "Execução correta do método",
+       "15",
+       "Método escolhido e seis valores válidos"
+      ],
+      [
+       "Construção do hexagrama",
+       "15",
+       "Hexagrama original e trigramas superior e inferior, conferidos pelos valores lançados"
+      ],
+      [
+       "Identificação das linhas mutáveis",
+       "15",
+       "Linhas mutáveis e hexagrama resultante, ou a ausência deles"
+      ],
+      [
+       "Interpretação dos textos",
+       "20",
+       "Nome, trigramas, julgamento, imagem e linhas relevantes"
+      ],
+      [
+       "Relação entre hexagramas",
+       "15",
+       "Como o original se transforma no resultante"
+      ],
+      [
+       "Síntese contextualizada",
+       "10",
+       "Une cenário, estrutura e textos, em linguagem de hipótese"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A rubrica soma 100 pontos. A parte estrutural é conferida pelo motor do curso, a partir dos valores que o próprio laboratório lançou."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A leitura dos textos segue a convenção e a edição que você escolher; a tradição aceita mais de uma, e o laboratório pede que você diga qual usou."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A avaliação aceita interpretações fundamentadas e não exige uma única resposta definitiva. O que conta é a coerência entre a consulta, a estrutura dos hexagramas e os textos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escreva em linguagem de hipótese (pode sugerir, convida a observar), cite o nome e os trigramas e relacione original e resultante com um termo de transformação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Esperar que a correção automática reconheça uma leitura como verdadeira ou falsa seria uma alegação sem base: ela confere critérios verificáveis e, na dúvida, deixa o resultado pendente."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a nota mínima de aprovação nas provas finais?",
+     "o": [
+      "70%",
+      "50%",
+      "60%",
+      "90%"
+     ],
+     "a": 0,
+     "e": "A aprovação é a partir de 70%."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o critério da rubrica ao peso:",
+     "pairs": [
+      [
+       "Interpretação dos textos",
+       "20"
+      ],
+      [
+       "Formulação da pergunta",
+       "10"
+      ],
+      [
+       "Construção do hexagrama",
+       "15"
+      ],
+      [
+       "Síntese contextualizada",
+       "10"
+      ]
+     ],
+     "e": "A rubrica soma 100 pontos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a correção do laboratório trata interpretações diferentes?",
+     "o": [
+      "Aceita só uma resposta",
+      "Reprova leituras diferentes",
+      "Aceita interpretações fundamentadas, sem exigir uma única resposta",
+      "Dá nota máxima a qualquer texto"
+     ],
+     "a": 2,
+     "e": "A avaliação confere critérios verificáveis."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas do laboratório:",
+     "items": [
+      "Formular a pergunta",
+      "Escolher o método e lançar as linhas",
+      "Construir e transformar o hexagrama",
+      "Interpretar e sintetizar"
+     ],
+     "e": "Da pergunta à síntese."
+    }
+   ]
+  }
+ }
+}

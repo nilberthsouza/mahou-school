@@ -24,7 +24,7 @@ test('I Ching Cap. 5: disciplina marcada ready na trilha, e só os capítulos co
   const entry = j('content/tracks/divination.json').courses.find(c => c.id === 'iching');
   assert.equal(entry.status, 'ready'); assert.equal(entry.title, course.title);
   const firstPlanned = course.chapters.findIndex(c => c.status === 'planned');
-  assert.ok(course.chapters.slice(firstPlanned).every(c => c.status === 'planned'), 'ready deve ser sequencial');
+  assert.ok(course.chapters.slice(firstPlanned < 0 ? course.chapters.length : firstPlanned).every(c => c.status === 'planned'), 'ready deve ser sequencial');
 });
 
 test('I Ching Cap. 5: aulas válidas, com objetivos, exercícios obrigatórios e as cinco naturezas de nota', () => {

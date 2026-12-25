@@ -1,0 +1,80 @@
+{
+ "kind": "iching-lab",
+ "title": "Laboratório de Consulta e Interpretação do I Ching",
+ "instructions": "Realize uma consulta completa em etapas: formule a pergunta, escolha o método, lance as seis linhas, construa o hexagrama e os trigramas, identifique e transforme as linhas mutáveis, interprete os símbolos e escreva a síntese. Escreva em linguagem de hipótese e consulte uma edição impressa para os textos.",
+ "scenario": "Uma pessoa está considerando abandonar um projeto profissional que apresenta dificuldades, mas que ainda possui potencial de desenvolvimento. Ela deseja compreender a situação atual, os obstáculos e os aspectos que deveria considerar antes de decidir.",
+ "rubric": [
+  {
+   "id": "question",
+   "label": "Formulação da pergunta",
+   "weight": 10
+  },
+  {
+   "id": "method",
+   "label": "Execução correta do método",
+   "weight": 15
+  },
+  {
+   "id": "construction",
+   "label": "Construção do hexagrama",
+   "weight": 15
+  },
+  {
+   "id": "changing",
+   "label": "Identificação das linhas mutáveis",
+   "weight": 15
+  },
+  {
+   "id": "texts",
+   "label": "Interpretação dos textos",
+   "weight": 20
+  },
+  {
+   "id": "relation",
+   "label": "Relação entre hexagramas",
+   "weight": 15
+  },
+  {
+   "id": "synthesis",
+   "label": "Síntese contextualizada",
+   "weight": 10
+  }
+ ],
+ "contextTerms": [
+  "projeto",
+  "profissional",
+  "dificuldade",
+  "obstáculo",
+  "potencial",
+  "desenvolvimento",
+  "decidir",
+  "decisão",
+  "abandonar",
+  "continuar",
+  "situação"
+ ],
+ "relationTerms": [
+  "passa de",
+  "transforma",
+  "transformação",
+  "tendência",
+  "contrasta",
+  "em direção",
+  "enquanto",
+  "em relação",
+  "a partir de",
+  "se torna",
+  "mudança"
+ ],
+ "hedgeTerms": [
+  "pode",
+  "simbólic",
+  "reflex",
+  "hipótese",
+  "possível",
+  "talvez",
+  "sugere",
+  "convida"
+ ],
+ "referenceNotes": "Não existe uma interpretação única: são aceitas interpretações fundamentadas, que respeitam a estrutura calculada e os textos. Uma boa resposta formula uma pergunta aberta ligada ao projeto profissional; registra o método e os seis valores; nomeia o hexagrama original e seus trigramas, as linhas mutáveis e o resultante; lê nome, julgamento, imagem e linhas relevantes pela convenção escolhida (dizendo qual); relaciona o original ao resultante; e termina com uma síntese em linguagem de hipótese, que une cenário, estrutura e textos e lembra que a decisão é da pessoa."
+}

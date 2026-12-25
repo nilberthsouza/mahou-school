@@ -98,5 +98,15 @@ export function validatePractical(p) {
     if (!p.contextTerms || !p.contextTerms.length) e.push('sem contextTerms');
     return e;
   }
+  if (p.kind === 'iching-lab') {
+    const e = []; const W = { question: 10, method: 15, construction: 15, changing: 15, texts: 20, relation: 15, synthesis: 10 };
+    const r = p.rubric || [];
+    if (r.reduce((a, x) => a + x.weight, 0) !== 100) e.push('rubrica não soma 100');
+    for (const [id, w] of Object.entries(W)) if (!r.some(x => x.id === id && x.weight === w)) e.push(`rubrica sem o critério ${id} com peso ${w}`);
+    if (!p.scenario) e.push('sem cenário');
+    for (const k of ['contextTerms', 'relationTerms', 'hedgeTerms']) if (!Array.isArray(p[k]) || !p[k].length) e.push(`sem ${k}`);
+    if (!p.referenceNotes) e.push('sem referenceNotes');
+    return e;
+  }
   return ['kind de prática desconhecido'];
 }

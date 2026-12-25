@@ -17,7 +17,7 @@ test('I Ching Cap. 7: ligado ao curso com 6 aulas e três arquivos', () => {
   for (const k of ['lessonsFile', 'questionsFile', 'practicalFile']) assert.ok(ch[k], k);
   assert.deepEqual(V.validateCourse(course), []);
   const first = course.chapters.findIndex(c => c.status === 'planned');
-  assert.ok(course.chapters.slice(first).every(c => c.status === 'planned'));
+  assert.ok(course.chapters.slice(first < 0 ? course.chapters.length : first).every(c => c.status === 'planned'));
 });
 
 test('I Ching Cap. 7: aulas válidas, objetivos, exercícios obrigatórios, cinco naturezas de nota e três tipos de exercício', () => {
