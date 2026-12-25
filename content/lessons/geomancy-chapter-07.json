@@ -1,0 +1,971 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir linhas ímpares (1 ponto) e pares (2 pontos).",
+      "Representar cada figura por quatro bits.",
+      "Converter contagens de pontos em paridade."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Paridade: ímpar ou par"
+    },
+    {
+     "type": "p",
+     "text": "A geomancia só usa uma informação de cada linha: ela é ímpar ou par. Uma linha ímpar tem um ponto e vale 1; uma linha par tem dois pontos e vale 0. Por isso toda figura equivale a um código de quatro bits, lido de cima para baixo: Fogo, Ar, Água e Terra. Puer, por exemplo, tem um ponto em Fogo, um em Ar, dois em Água e um em Terra: 1101."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linha",
+      "Pontos",
+      "Paridade",
+      "Bit"
+     ],
+     "rows": [
+      [
+       "Ímpar",
+       "1 ponto",
+       "ímpar",
+       "1"
+      ],
+      [
+       "Par",
+       "2 pontos",
+       "par",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Na geração das Mães (Capítulo 5), conta-se uma quantidade qualquer de pontos e usa-se só o resto da divisão por 2: número ímpar de pontos dá linha de 1 ponto, e número par dá linha de 2 pontos. Já nas figuras derivadas não há contagem: as linhas são combinadas por regras de paridade, o assunto dos próximos capítulos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Contagem",
+      "Resto por 2",
+      "Linha"
+     ],
+     "rows": [
+      [
+       "9",
+       "1",
+       "1 ponto"
+      ],
+      [
+       "12",
+       "0",
+       "2 pontos"
+      ],
+      [
+       "5",
+       "1",
+       "1 ponto"
+      ],
+      [
+       "8",
+       "0",
+       "2 pontos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Ímpar",
+       "1 ponto; bit 1."
+      ],
+      [
+       "Par",
+       "2 pontos; bit 0."
+      ],
+      [
+       "Figura",
+       "4 bits, de Fogo a Terra."
+      ],
+      [
+       "Contagem",
+       "Só importa se o número é ímpar ou par."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Reduzir cada linha à paridade é uma simplificação matemática: de qualquer contagem fica só um bit, 0 ou 1."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais associam a linha de um ponto ao movimento ou ao ativo e a de dois pontos ao estável ou ao passivo, com variações entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a oposição ímpar e par como uma polaridade simbólica entre atividade e receptividade."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam cada figura em binário, para poder conferir as operações sem erro."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a paridade de uma contagem aleatória revela a vontade de um espírito é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que bit representa uma linha de um ponto?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "Nenhum"
+     ],
+     "a": 1,
+     "e": "Um ponto é ímpar, bit 1."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a contagem à linha resultante:",
+     "pairs": [
+      [
+       "9",
+       "1 ponto"
+      ],
+      [
+       "12",
+       "2 pontos"
+      ],
+      [
+       "5",
+       "1 ponto"
+      ],
+      [
+       "8",
+       "2 pontos"
+      ]
+     ],
+     "e": "Ímpar dá 1 ponto; par dá 2 pontos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o código de bits de Puer?",
+     "o": [
+      "1101",
+      "0010",
+      "1111",
+      "0000",
+      "1010"
+     ],
+     "a": 0,
+     "e": "1 ponto em Fogo, Ar e Terra e 2 em Água."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as linhas de uma figura, de cima para baixo:",
+     "items": [
+      "Fogo",
+      "Ar",
+      "Água",
+      "Terra"
+     ],
+     "e": "Fogo, Ar, Água, Terra."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar as quatro regras de combinação de paridades.",
+      "Combinar duas figuras linha por linha, da 1ª à 4ª linha.",
+      "Reconhecer que a combinação de duas figuras sempre dá outra figura válida."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A operação de combinação"
+    },
+    {
+     "type": "p",
+     "text": "Combinar duas figuras é comparar suas linhas de mesma posição: Fogo com Fogo, Ar com Ar, Água com Água e Terra com Terra. Cada par de linhas segue as quatro regras abaixo. Em palavras: se as duas linhas têm a mesma paridade, o resultado é par; se têm paridades diferentes, o resultado é ímpar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linha 1",
+      "Linha 2",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "ímpar",
+       "ímpar",
+       "par"
+      ],
+      [
+       "ímpar",
+       "par",
+       "ímpar"
+      ],
+      [
+       "par",
+       "ímpar",
+       "ímpar"
+      ],
+      [
+       "par",
+       "par",
+       "par"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Exemplo: Puer (1101) combinado com Via (1111). Fogo: ímpar + ímpar = par. Ar: ímpar + ímpar = par. Água: par + ímpar = ímpar. Terra: ímpar + ímpar = par. O resultado é 0010, que é Albus. Você pode repetir esse cálculo com qualquer par de figuras no menu Laboratório de combinação."
+    },
+    {
+     "type": "combine",
+     "a": "puer",
+     "b": "via",
+     "caption": "Puer combinada com Via dá Albus. Cada linha segue a tabela de paridade."
+    },
+    {
+     "type": "p",
+     "text": "Como as quatro linhas resultantes são sempre pares ou ímpares, o resultado é sempre um dos 16 códigos de quatro bits, ou seja, uma figura válida. Combinar duas figuras iguais dá sempre Populus (todas as linhas pares), e combinar uma figura com Populus devolve a própria figura."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Mesma paridade",
+       "Resultado par."
+      ],
+      [
+       "Paridades diferentes",
+       "Resultado ímpar."
+      ],
+      [
+       "Figura + ela mesma",
+       "Populus."
+      ],
+      [
+       "Figura + Populus",
+       "A própria figura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A combinação linha por linha de duas figuras sempre resulta em uma das 16 figuras: o conjunto é fechado para a operação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina a combinação para gerar as Sobrinhas, as Testemunhas, o Juiz e o Reconciliador."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a combinação como o encontro de duas influências, cujo resultado carrega algo de cada uma."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes combinam as figuras em duas colunas, linha a linha, para não errar a ordem das linhas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o resultado da combinação sai da vontade das duas figuras é alegação sem comprovação: é uma regra de paridade."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Combinando duas linhas ímpares, o resultado é:",
+     "o": [
+      "ímpar",
+      "depende da figura",
+      "par",
+      "nulo",
+      "a 1ª linha"
+     ],
+     "a": 2,
+     "e": "Ímpar + ímpar = par."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a combinação de linhas ao resultado:",
+     "pairs": [
+      [
+       "ímpar + ímpar",
+       "par"
+      ],
+      [
+       "ímpar + par",
+       "ímpar"
+      ],
+      [
+       "par + ímpar",
+       "ímpar"
+      ],
+      [
+       "par + par",
+       "par"
+      ]
+     ],
+     "e": "Mesma paridade dá par."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Combinando Puer com Via, qual figura resulta?",
+     "o": [
+      "Puer",
+      "Via",
+      "Populus",
+      "Albus",
+      "Carcer"
+     ],
+     "a": 3,
+     "e": "1101 ⊕ 1111 = 0010, Albus"
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas de combinar duas figuras:",
+     "items": [
+      "Escrever os bits das duas figuras",
+      "Combinar a linha de Fogo",
+      "Combinar as linhas de Ar, Água e Terra",
+      "Reconhecer a figura resultante"
+     ],
+     "e": "Da escrita à figura."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Escrever a combinação como a operação XOR (⊕) sobre bits.",
+      "Aplicar as propriedades da operação: comutatividade, Populus como neutro e figura consigo mesma.",
+      "Usar o XOR para combinar figuras em binário."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O XOR"
+    },
+    {
+     "type": "p",
+     "text": "A combinação de paridades é, na matemática dos bits, a operação XOR (ou exclusivo), escrita ⊕. O XOR de dois bits é 1 quando os bits são diferentes e 0 quando são iguais."
+    },
+    {
+     "type": "table",
+     "head": [
+      "a",
+      "b",
+      "a ⊕ b"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para combinar duas figuras, aplica-se o XOR em cada uma das quatro posições. Se Acquisitio é 0101 e Rubeus é 0100, então 0101 ⊕ 0100 = 0001, Tristitia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Propriedade",
+      "Significado",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Comutativa",
+       "A ordem não importa",
+       "Puer ⊕ Via = Via ⊕ Puer"
+      ],
+      [
+       "Populus é o neutro",
+       "Combinar com Populus não muda a figura",
+       "Albus ⊕ Populus = Albus"
+      ],
+      [
+       "Figura consigo mesma",
+       "Dá Populus",
+       "Carcer ⊕ Carcer = Populus"
+      ],
+      [
+       "Via inverte",
+       "Combinar com Via troca ímpar por par",
+       "Puer ⊕ Via = Albus"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Como o XOR é associativo, combinar três figuras dá o mesmo resultado em qualquer agrupamento: (A ⊕ B) ⊕ C = A ⊕ (B ⊕ C). É por essa propriedade que o Juiz pode ser calculado de mais de um jeito, e que um escudo pode ser conferido por caminhos diferentes."
+    },
+    {
+     "type": "combine",
+     "a": "acquisitio",
+     "b": "rubeus",
+     "caption": "Acquisitio (0101) combinada com Rubeus (0100): só a Terra difere."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "XOR",
+       "1 se os bits são diferentes; 0 se iguais."
+      ],
+      [
+       "Neutro",
+       "Populus (0000)."
+      ],
+      [
+       "Inversor",
+       "Via (1111)."
+      ],
+      [
+       "Comutativa e associativa",
+       "A ordem e o agrupamento não mudam o resultado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "XOR é uma operação lógica definida: 0⊕0=0, 0⊕1=1, 1⊕0=1 e 1⊕1=0, aplicada a cada bit independentemente."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados antigos não usam o nome XOR: ensinam apenas as regras de ímpar e par, que são equivalentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O vocabulário binário é uma tradução moderna, útil para o estudo, e não faz parte dos textos tradicionais."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes e programadores calculam o escudo em binário e conferem o resultado com o computador."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o XOR explica por que a geomancia funciona é alegação sem comprovação: ele só explica como se calcula."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quanto vale 1 ⊕ 1?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "10",
+      "Depende"
+     ],
+     "a": 0,
+     "e": "Bits iguais dão 0."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a propriedade ao exemplo:",
+     "pairs": [
+      [
+       "Neutro",
+       "Albus ⊕ Populus = Albus"
+      ],
+      [
+       "Figura consigo mesma",
+       "Carcer ⊕ Carcer = Populus"
+      ],
+      [
+       "Comutativa",
+       "Puer ⊕ Via = Via ⊕ Puer"
+      ],
+      [
+       "Inversor",
+       "Puer ⊕ Via = Albus"
+      ]
+     ],
+     "e": "As quatro propriedades."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Combinando Acquisitio com Rubeus, qual figura resulta?",
+     "o": [
+      "Acquisitio",
+      "Rubeus",
+      "Populus",
+      "Via",
+      "Tristitia"
+     ],
+     "a": 4,
+     "e": "0101 ⊕ 0100 = 0001, Tristitia"
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas de combinar duas figuras com XOR:",
+     "items": [
+      "Escrever as duas figuras em binário",
+      "Aplicar o XOR em cada posição",
+      "Ler o resultado como figura"
+     ],
+     "e": "Do código à figura."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conferir as Sobrinhas, as Testemunhas e o Juiz de um escudo.",
+      "Aplicar a conferência local: cada posição se compara com suas origens.",
+      "Identificar a posição em que o erro começou."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como conferir um escudo"
+    },
+    {
+     "type": "p",
+     "text": "Conferir um escudo é refazer as operações. A regra é local: cada posição é comparada com o que resulta das figuras escritas em suas origens. Assim, se a 1ª Sobrinha estiver errada, as Testemunhas calculadas a partir dela podem estar coerentes com ela, e apontar só a 1ª Sobrinha mostra onde o erro começou. Quando uma posição não bate com suas origens, o erro está nela ou em alguma de suas origens."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Confira as Filhas: a Filha k reúne a linha k das quatro Mães.",
+      "Confira as Sobrinhas: Mães 1+2, Mães 3+4, Filhas 1+2, Filhas 3+4.",
+      "Confira as Testemunhas: Sobrinhas 1+2 e Sobrinhas 3+4.",
+      "Confira o Juiz: Testemunha Direita + Testemunha Esquerda.",
+      "Confira se o Juiz é uma figura par; um Juiz ímpar indica erro em algum ponto do cálculo.",
+      "Se a tradição usar o Reconciliador, confira: Juiz + 1ª Mãe."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No escudo de exemplo (Mães Puer, Via, Albus e Carcer), a 1ª Sobrinha é 1101 ⊕ 1111 = 0010, Albus. A 2ª Sobrinha é 0010 ⊕ 1001 = 1011, Puella. A Testemunha Direita é Albus ⊕ Puella = Carcer. Se alguém escrevesse Populus como 1ª Sobrinha, a conferência da 1ª Sobrinha apontaria o erro, pois o esperado é Albus."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Escudo de exemplo, para conferir posição por posição."
+    },
+    {
+     "type": "p",
+     "text": "Um Juiz ímpar prova que há erro em algum lugar do escudo, mas não diz onde: só a conferência posição por posição encontra a origem. O contrário não vale: um Juiz par não prova que o escudo esteja certo, pois dois erros podem se compensar na paridade."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Conferência local",
+       "Cada posição contra suas origens."
+      ],
+      [
+       "Juiz ímpar",
+       "Sinal de erro em algum ponto."
+      ],
+      [
+       "Juiz par",
+       "Não prova que o escudo está certo."
+      ],
+      [
+       "Origem do erro",
+       "A primeira posição que não bate com suas origens."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Um Juiz ímpar indica que há erro no cálculo; um Juiz par é necessário, mas não suficiente, para um escudo correto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição não prevê uma conferência formal; a verificação por regras é uma prática de estudo moderna."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem encara o escudo como um raciocínio em etapas costuma ver a conferência como parte do respeito ao método."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes preenchem uma folha com as 16 posições e conferem cada uma antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um escudo sem erros de cálculo prova a veracidade da resposta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um Juiz ímpar indica:",
+     "o": [
+      "Que o escudo está correto",
+      "Erro em algum ponto do cálculo do escudo",
+      "Que o Juiz é Via",
+      "Um bom presságio",
+      "Que as Mães são iguais"
+     ],
+     "a": 1,
+     "e": "O Juiz deveria ser par."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição ao que se confere:",
+     "pairs": [
+      [
+       "Sobrinha 1",
+       "Mães 1 + 2"
+      ],
+      [
+       "Sobrinha 3",
+       "Filhas 1 + 2"
+      ],
+      [
+       "Testemunha Direita",
+       "Sobrinhas 1 + 2"
+      ],
+      [
+       "Juiz",
+       "Testemunha Direita + Esquerda"
+      ]
+     ],
+     "e": "A conferência segue a origem."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o Juiz do escudo de exemplo (Mães Puer, Via, Albus e Carcer)?",
+     "o": [
+      "Via",
+      "Populus",
+      "Puer",
+      "Fortuna Major",
+      "Albus"
+     ],
+     "a": 3,
+     "e": "Juiz: 0011."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a conferência de um escudo:",
+     "items": [
+      "Filhas",
+      "Sobrinhas",
+      "Testemunhas",
+      "Juiz",
+      "Paridade do Juiz"
+     ],
+     "e": "Das origens à conclusão."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Completar um escudo a partir de posições dadas.",
+      "Calcular o Juiz a partir das Testemunhas.",
+      "Encontrar e corrigir um erro de construção."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Completar e corrigir escudos"
+    },
+    {
+     "type": "p",
+     "text": "Nem sempre se começa pelas Mães. Se são dadas algumas posições, calcula-se tudo o que as regras permitem e deixa-se em aberto o que depende de figuras desconhecidas. Por exemplo, se são dadas as Sobrinhas 1 a 4, calculam-se as Testemunhas e o Juiz; mas as Filhas e as Mães não podem ser recuperadas só pelas Sobrinhas."
+    },
+    {
+     "type": "p",
+     "text": "Exemplo de Juiz a partir das Testemunhas: se a Testemunha Direita é Fortuna Minor (1100) e a Esquerda é Fortuna Major (0011), o Juiz é 1100 ⊕ 0011 = 1111, que é Via."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Dado",
+      "Calculável",
+      "Resultado no exemplo"
+     ],
+     "rows": [
+      [
+       "Mães 1 e 2",
+       "1ª Sobrinha",
+       "Carcer (1001)"
+      ],
+      [
+       "Mães 3 e 4",
+       "2ª Sobrinha",
+       "Acquisitio (0101)"
+      ],
+      [
+       "Sobrinhas 1 e 2",
+       "Testemunha Direita",
+       "Fortuna Minor (1100)"
+      ],
+      [
+       "Testemunhas",
+       "Juiz",
+       "Via (1111)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para corrigir um escudo, procure a primeira posição que não bate com suas origens. Corrija-a e recalcule as posições seguintes. Um cálculo conferido passo a passo, com o Juiz par ao final, é o que o curso chama de escudo consistente."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "fortuna-minor",
+      "acquisitio",
+      "rubeus",
+      "tristitia"
+     ],
+     "caption": "Escudo completo com as Mães Fortuna Minor, Acquisitio, Rubeus, Tristitia. Experimente apagar uma posição mentalmente e recalculá-la."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Completar",
+       "Calcular tudo o que depende apenas do que já se conhece."
+      ],
+      [
+       "Corrigir",
+       "Achar a primeira posição incoerente e recalcular a partir dela."
+      ],
+      [
+       "Juiz",
+       "Testemunha Direita ⊕ Testemunha Esquerda."
+      ],
+      [
+       "Consistente",
+       "Todas as posições batem com suas origens e o Juiz é par."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dadas as quatro Mães, o escudo é inteiramente determinado; dadas só as Sobrinhas, só as Testemunhas, o Juiz e o Reconciliador (se usado) são recuperáveis."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina a construir o escudo a partir das Mães; completar posições soltas é um exercício moderno."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A interpretação só deve começar depois de o escudo estar consistente, seja qual for a tradição."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes treinam com escudos incompletos, preenchendo a mão e conferindo no computador."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o escudo corrigido muda o destino do consulente é alegação sem comprovação: a correção só repara o cálculo."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Dadas só as Sobrinhas, o que ainda se pode calcular?",
+     "o": [
+      "As Testemunhas, o Juiz e o Reconciliador (se usado)",
+      "As quatro Mães",
+      "As Filhas",
+      "Nada",
+      "A 1ª Mãe"
+     ],
+     "a": 0,
+     "e": "As Sobrinhas bastam para as Testemunhas e o Juiz, mas não para o resto."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a posição ao resultado no escudo de Mães Fortuna Minor, Acquisitio, Rubeus e Tristitia:",
+     "pairs": [
+      [
+       "1ª Sobrinha",
+       "Carcer"
+      ],
+      [
+       "2ª Sobrinha",
+       "Acquisitio"
+      ],
+      [
+       "Testemunha Direita",
+       "Fortuna Minor"
+      ],
+      [
+       "Juiz",
+       "Via"
+      ]
+     ],
+     "e": "Confira com as regras."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como encontrar o erro em um escudo incoerente?",
+     "o": [
+      "Refazendo as Mães ao acaso",
+      "Observando só o Juiz",
+      "Procurando a primeira posição que não bate com suas origens",
+      "Trocando figuras até o Juiz ser Via",
+      "Ignorando as Filhas"
+     ],
+     "a": 2,
+     "e": "A regra é local."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo do Juiz a partir das Sobrinhas:",
+     "items": [
+      "Sobrinhas 1 e 2 dão a Testemunha Direita",
+      "Sobrinhas 3 e 4 dão a Testemunha Esquerda",
+      "As duas Testemunhas dão o Juiz",
+      "Conferir que o Juiz é par"
+     ],
+     "e": "Das Sobrinhas ao Juiz."
+    }
+   ]
+  }
+ }
+}

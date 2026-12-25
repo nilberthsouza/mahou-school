@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch07",
+ "questions": [
+  {
+   "id": "g07-01",
+   "q": "Combinando Conjunctio com Fortuna Major, qual figura resulta?",
+   "o": [
+    "Populus",
+    "Puer",
+    "Acquisitio",
+    "Caput Draconis",
+    "Tristitia"
+   ],
+   "a": 2,
+   "e": "0110 ⊕ 0011 = 0101, Acquisitio"
+  },
+  {
+   "id": "g07-02",
+   "q": "Se a 1ª Sobrinha é Albus ⊕ Carcer, qual é ela?",
+   "o": [
+    "Puella",
+    "Amissio",
+    "Acquisitio",
+    "Albus",
+    "Caput Draconis"
+   ],
+   "a": 0,
+   "e": "0010 ⊕ 1001 = 1011."
+  },
+  {
+   "id": "g07-03",
+   "q": "Combinando Albus com Rubeus, qual figura resulta?",
+   "o": [
+    "Puer",
+    "Rubeus",
+    "Cauda Draconis",
+    "Tristitia",
+    "Conjunctio"
+   ],
+   "a": 4,
+   "e": "0010 ⊕ 0100 = 0110, Conjunctio"
+  },
+  {
+   "id": "g07-04",
+   "q": "Combinando Tristitia com Amissio, qual figura resulta?",
+   "o": [
+    "Albus",
+    "Puella",
+    "Caput Draconis",
+    "Puer",
+    "Fortuna Major"
+   ],
+   "a": 1,
+   "e": "0001 ⊕ 1010 = 1011, Puella"
+  },
+  {
+   "id": "g07-05",
+   "q": "Quanto vale 0 ⊕ 1?",
+   "o": [
+    "0",
+    "2",
+    "10",
+    "1",
+    "Depende da figura"
+   ],
+   "a": 3,
+   "e": "Bits diferentes dão 1."
+  },
+  {
+   "id": "g07-06",
+   "q": "Por que o XOR é útil para conferir o Juiz por caminhos diferentes?",
+   "o": [
+    "Porque é associativo: o agrupamento não muda o resultado",
+    "Porque o Juiz é sorteado",
+    "Porque o XOR é aleatório",
+    "Porque o Juiz é sempre Via",
+    "Porque Populus é ímpar"
+   ],
+   "a": 0,
+   "e": "Associatividade."
+  },
+  {
+   "id": "g07-07",
+   "q": "Combinando Puer com Carcer, qual figura resulta?",
+   "o": [
+    "Conjunctio",
+    "Albus",
+    "Rubeus",
+    "Tristitia",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "1101 ⊕ 1001 = 0100, Rubeus"
+  },
+  {
+   "id": "g07-08",
+   "q": "Os tratados antigos usavam o nome XOR?",
+   "o": [
+    "Sim, em todos os tratados",
+    "Sim, em Agrippa",
+    "Só em Skinner",
+    "Só em Greer",
+    "Não; ensinavam as regras de ímpar e par, que são equivalentes"
+   ],
+   "a": 4,
+   "e": "XOR é vocabulário moderno."
+  },
+  {
+   "id": "g07-09",
+   "q": "Combinando Laetitia com Tristitia, qual figura resulta?",
+   "o": [
+    "Populus",
+    "Carcer",
+    "Tristitia",
+    "Caput Draconis",
+    "Via"
+   ],
+   "a": 1,
+   "e": "1000 ⊕ 0001 = 1001, Carcer"
+  },
+  {
+   "id": "g07-10",
+   "q": "A conferência do Juiz consiste em:",
+   "o": [
+    "Sortear outra figura",
+    "Combinar as quatro Mães",
+    "Copiar a 1ª Mãe",
+    "Combinar a Testemunha Direita com a Esquerda e conferir se o resultado é par",
+    "Contar os pontos da pergunta"
+   ],
+   "a": 3,
+   "e": "Juiz = rw ⊕ lw."
+  },
+  {
+   "id": "g07-11",
+   "q": "Se a 1ª Sobrinha é Rubeus ⊕ Puella, qual é ela?",
+   "o": [
+    "Populus",
+    "Laetitia",
+    "Puella",
+    "Amissio",
+    "Via"
+   ],
+   "a": 4,
+   "e": "0100 ⊕ 1011 = 1111."
+  },
+  {
+   "id": "g07-12",
+   "q": "O que acontece ao combinar uma figura com Via?",
+   "o": [
+    "A figura não muda",
+    "O resultado é Populus",
+    "Suas linhas ímpares viram pares e vice-versa",
+    "O resultado é sempre Via",
+    "As linhas trocam de lugar"
+   ],
+   "a": 2,
+   "e": "Via é 1111: inverte cada bit."
+  },
+  {
+   "id": "g07-13",
+   "q": "A combinação de duas figuras quaisquer resulta em:",
+   "o": [
+    "Uma das 16 figuras",
+    "Uma figura nova fora das 16",
+    "Sempre Populus",
+    "Sempre Via",
+    "Um número"
+   ],
+   "a": 0,
+   "e": "A operação é fechada."
+  },
+  {
+   "id": "g07-14",
+   "q": "Qual afirmação sobre o Juiz está correta?",
+   "o": [
+    "Um Juiz par prova que o escudo está correto",
+    "O Juiz ímpar é um bom sinal",
+    "O Juiz não depende das Testemunhas",
+    "Um Juiz ímpar indica erro de cálculo em algum ponto",
+    "O Juiz depende só da 1ª Mãe"
+   ],
+   "a": 3,
+   "e": "Par é necessário, mas não suficiente."
+  },
+  {
+   "id": "g07-15",
+   "q": "O que dá combinar uma figura com ela mesma?",
+   "o": [
+    "Via",
+    "Populus",
+    "A própria figura",
+    "Carcer",
+    "Depende da figura"
+   ],
+   "a": 1,
+   "e": "Bits iguais dão 0 em todas as linhas."
+  },
+  {
+   "id": "g07-16",
+   "q": "Na 1ª linha (Fogo), combinar ímpar com par dá:",
+   "o": [
+    "par",
+    "nulo",
+    "ímpar",
+    "Populus",
+    "Via"
+   ],
+   "a": 2,
+   "e": "A regra vale para cada linha."
+  },
+  {
+   "id": "g07-17",
+   "q": "Se a 1ª Sobrinha é Acquisitio ⊕ Laetitia, qual é ela?",
+   "o": [
+    "Tristitia",
+    "Carcer",
+    "Laetitia",
+    "Via",
+    "Puer"
+   ],
+   "a": 4,
+   "e": "0101 ⊕ 1000 = 1101."
+  },
+  {
+   "id": "g07-18",
+   "q": "A Testemunha Direita é Fortuna Major e a Esquerda é Acquisitio. Qual é o Juiz?",
+   "o": [
+    "Conjunctio",
+    "Puer",
+    "Fortuna Minor",
+    "Cauda Draconis",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "0011 ⊕ 0101 = 0110, Conjunctio"
+  },
+  {
+   "id": "g07-19",
+   "q": "Como tratar a ideia de que o XOR explica por que a geomancia funciona?",
+   "o": [
+    "Como fato histórico",
+    "Como lei matemática",
+    "Como regra doutrinária",
+    "Como alegação sem comprovação",
+    "Como regra de paridade"
+   ],
+   "a": 3,
+   "e": "O XOR só explica o cálculo."
+  },
+  {
+   "id": "g07-20",
+   "q": "Combinando Fortuna Major com Fortuna Minor, qual figura resulta?",
+   "o": [
+    "Rubeus",
+    "Via",
+    "Fortuna Major",
+    "Amissio",
+    "Tristitia"
+   ],
+   "a": 1,
+   "e": "0011 ⊕ 1100 = 1111, Via"
+  },
+  {
+   "id": "g07-21",
+   "q": "Combinando Puella com Caput Draconis, qual figura resulta?",
+   "o": [
+    "Populus",
+    "Fortuna Minor",
+    "Tristitia",
+    "Albus",
+    "Puer"
+   ],
+   "a": 1,
+   "e": "1011 ⊕ 0111 = 1100, Fortuna Minor"
+  },
+  {
+   "id": "g07-22",
+   "q": "Para que serve anotar a figura em binário?",
+   "o": [
+    "Para prever o futuro",
+    "Para trocar as Mães",
+    "Para evitar o Juiz",
+    "Para conferir as operações sem erro",
+    "Para eliminar a paridade"
+   ],
+   "a": 3,
+   "e": "Auxilia o cálculo."
+  },
+  {
+   "id": "g07-23",
+   "q": "Combinando Acquisitio com Amissio, qual figura resulta?",
+   "o": [
+    "Amissio",
+    "Rubeus",
+    "Via",
+    "Puer",
+    "Cauda Draconis"
+   ],
+   "a": 2,
+   "e": "0101 ⊕ 1010 = 1111, Via"
+  },
+  {
+   "id": "g07-24",
+   "q": "Par combinado com par dá:",
+   "o": [
+    "ímpar",
+    "nulo",
+    "depende da posição",
+    "Via",
+    "par"
+   ],
+   "a": 4,
+   "e": "Mesma paridade: par."
+  },
+  {
+   "id": "g07-25",
+   "q": "Combinando Albus com Via, qual figura resulta?",
+   "o": [
+    "Puer",
+    "Fortuna Minor",
+    "Puella",
+    "Laetitia",
+    "Amissio"
+   ],
+   "a": 0,
+   "e": "0010 ⊕ 1111 = 1101, Puer"
+  },
+  {
+   "id": "g07-26",
+   "q": "Combinando Carcer com Conjunctio, qual figura resulta?",
+   "o": [
+    "Puella",
+    "Caput Draconis",
+    "Rubeus",
+    "Via",
+    "Amissio"
+   ],
+   "a": 3,
+   "e": "1001 ⊕ 0110 = 1111, Via"
+  },
+  {
+   "id": "g07-27",
+   "q": "A Testemunha Direita é Via e a Esquerda é Carcer. Qual é o Juiz?",
+   "o": [
+    "Amissio",
+    "Conjunctio",
+    "Puer",
+    "Carcer",
+    "Fortuna Minor"
+   ],
+   "a": 1,
+   "e": "1111 ⊕ 1001 = 0110, Conjunctio"
+  },
+  {
+   "id": "g07-28",
+   "q": "Combinando Rubeus com Laetitia, qual figura resulta?",
+   "o": [
+    "Albus",
+    "Amissio",
+    "Fortuna Minor",
+    "Puer",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "0100 ⊕ 1000 = 1100, Fortuna Minor"
+  },
+  {
+   "id": "g07-29",
+   "q": "Que figura é o elemento neutro da combinação?",
+   "o": [
+    "Populus",
+    "Via",
+    "Puer",
+    "Carcer",
+    "Fortuna Major"
+   ],
+   "a": 0,
+   "e": "Combinar com Populus (0000) não muda a figura."
+  },
+  {
+   "id": "g07-30",
+   "q": "Quanto vale 1 ⊕ 1?",
+   "o": [
+    "1",
+    "2",
+    "11",
+    "Depende da figura",
+    "0"
+   ],
+   "a": 4,
+   "e": "Bits iguais dão 0."
+  },
+  {
+   "id": "g07-31",
+   "q": "Ímpar combinado com par dá:",
+   "o": [
+    "ímpar",
+    "par",
+    "nulo",
+    "depende da posição",
+    "Populus"
+   ],
+   "a": 0,
+   "e": "Paridades diferentes: ímpar."
+  },
+  {
+   "id": "g07-32",
+   "q": "Em um escudo conferido localmente, o que o erro apontado indica?",
+   "o": [
+    "A figura mais antiga",
+    "Sempre as Mães",
+    "Sempre o Juiz",
+    "A mais ímpar",
+    "A primeira posição que não bate com suas origens"
+   ],
+   "a": 4,
+   "e": "A regra é local."
+  },
+  {
+   "id": "g07-33",
+   "q": "Se a 1ª Sobrinha é Puer ⊕ Via, qual é ela?",
+   "o": [
+    "Via",
+    "Tristitia",
+    "Rubeus",
+    "Albus",
+    "Carcer"
+   ],
+   "a": 3,
+   "e": "1101 ⊕ 1111 = 0010."
+  },
+  {
+   "id": "g07-34",
+   "q": "Dadas só as quatro Sobrinhas, o que é possível calcular?",
+   "o": [
+    "As Mães",
+    "As Testemunhas e o Juiz",
+    "As Filhas",
+    "A 1ª Mãe",
+    "Nada"
+   ],
+   "a": 1,
+   "e": "Elas bastam para os níveis acima."
+  },
+  {
+   "id": "g07-35",
+   "q": "A Testemunha Direita é Albus e a Esquerda é Rubeus. Qual é o Juiz?",
+   "o": [
+    "Laetitia",
+    "Acquisitio",
+    "Conjunctio",
+    "Fortuna Major",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "0010 ⊕ 0100 = 0110, Conjunctio"
+  },
+  {
+   "id": "g07-36",
+   "q": "Combinar A com B dá o mesmo que combinar B com A. Essa propriedade se chama:",
+   "o": [
+    "associatividade",
+    "neutralidade",
+    "transposição",
+    "paridade",
+    "comutatividade"
+   ],
+   "a": 4,
+   "e": "A ordem não importa."
+  },
+  {
+   "id": "g07-37",
+   "q": "Combinando Via com Populus, qual figura resulta?",
+   "o": [
+    "Via",
+    "Rubeus",
+    "Populus",
+    "Puella",
+    "Carcer"
+   ],
+   "a": 0,
+   "e": "1111 ⊕ 0000 = 1111, Via"
+  },
+  {
+   "id": "g07-38",
+   "q": "Combinando Puer com Puella, qual figura resulta?",
+   "o": [
+    "Via",
+    "Conjunctio",
+    "Puella",
+    "Albus",
+    "Amissio"
+   ],
+   "a": 1,
+   "e": "1101 ⊕ 1011 = 0110, Conjunctio"
+  },
+  {
+   "id": "g07-39",
+   "q": "Qual é o Juiz de duas Testemunhas iguais?",
+   "o": [
+    "Via",
+    "A própria Testemunha",
+    "Carcer",
+    "Populus",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "Figura consigo mesma dá Populus."
+  },
+  {
+   "id": "g07-40",
+   "q": "Combinando Caput Draconis com Cauda Draconis, qual figura resulta?",
+   "o": [
+    "Populus",
+    "Caput Draconis",
+    "Carcer",
+    "Puella",
+    "Albus"
+   ],
+   "a": 2,
+   "e": "0111 ⊕ 1110 = 1001, Carcer"
+  }
+ ]
+}

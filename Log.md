@@ -333,3 +333,13 @@
 - Verificado no navegador: escudo interativo, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal. Os erros "trigrams.map" do console são antigos.
 - Pendente: conferir a regra do Reconciliador e a disposição em Skinner/Greer.
 - Próximo: Cap. 7 (operações sobre as figuras).
+
+## 2026-12-25 (36) — Geomancia Cap. 7: As operações geomânticas
+- TDD: `tests/geomancy-operations.test.mjs` (8) e `tests/geomancy-ch07.test.mjs` (7); 359 testes passando.
+- `js/core/geomancy.js`: `XOR_TABLE`, `PARITY_RULES`, `combineSteps` (passo a passo por linha), `judgeFromWitnesses`, `findShieldErrors` (conferência local: cada posição contra suas origens, erro apontado só onde começa; Juiz ímpar também é erro), `completeShield` (completa o que for calculável e lista o que falta).
+- Novo `#/xor` (Laboratório de combinação), `js/ui/xorview.js` e bloco de aula `combine`.
+- 5 aulas (paridade; combinação; XOR; verificação; completar e corrigir), 20 exercícios, 40 questões (cálculos conferidos), prática de 20 itens em 4 formatos (combinar, Juiz a partir das Testemunhas, achar a Sobrinha errada, ler o escudo).
+- Decisão de conteúdo: um Juiz par é condição necessária, não suficiente (dois erros podem se compensar); XOR é apresentado como vocabulário moderno equivalente às regras de ímpar e par dos tratados.
+- Correção: o CLAUDE.md tinha a linha do Tarot alterada por engano no Cap. 6; restaurada.
+- Verificado no navegador: laboratório, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
+- Próximo: Cap. 8 (as doze casas).

@@ -1,0 +1,268 @@
+{
+ "kind": "classify",
+ "title": "Prática: operações geomânticas",
+ "instructions": "Combine as figuras por paridade (XOR), calcule o Juiz a partir das Testemunhas e encontre erros de construção.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Sobrinhas escritas, da 1ª à 4ª: Albus, Conjunctio, Tristitia, Puella. Qual Sobrinha foi escrita errada?",
+   "o": [
+    "1ª Sobrinha",
+    "3ª Sobrinha",
+    "2ª Sobrinha",
+    "4ª Sobrinha",
+    "Nenhuma"
+   ],
+   "a": 2,
+   "e": "Esperado: Albus, Puella, Tristitia, Puella."
+  },
+  {
+   "id": "p02",
+   "q": "Testemunha Direita: Tristitia; Testemunha Esquerda: Laetitia. Qual é o Juiz?",
+   "o": [
+    "Fortuna Minor",
+    "Carcer",
+    "Acquisitio",
+    "Puer",
+    "Cauda Draconis"
+   ],
+   "a": 1,
+   "e": "0001 ⊕ 1000 = 1001, Carcer"
+  },
+  {
+   "id": "p03",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Carcer",
+    "Fortuna Major",
+    "Conjunctio",
+    "Via",
+    "Cauda Draconis"
+   ],
+   "a": 2,
+   "e": "Testemunha Esquerda: 0110, Conjunctio."
+  },
+  {
+   "id": "p04",
+   "q": "Combine Carcer com Rubeus. Qual é a figura resultante?",
+   "o": [
+    "Populus",
+    "Cauda Draconis",
+    "Via",
+    "Puer",
+    "Tristitia"
+   ],
+   "a": 3,
+   "e": "1001 ⊕ 0100 = 1101, Puer"
+  },
+  {
+   "id": "p05",
+   "q": "Combine Laetitia com Albus. Qual é a figura resultante?",
+   "o": [
+    "Amissio",
+    "Populus",
+    "Fortuna Major",
+    "Caput Draconis",
+    "Tristitia"
+   ],
+   "a": 0,
+   "e": "1000 ⊕ 0010 = 1010, Amissio"
+  },
+  {
+   "id": "p06",
+   "q": "Mães, da 1ª à 4ª: Carcer, Albus, Tristitia, Via. Sobrinhas escritas, da 1ª à 4ª: Puella, Cauda Draconis, Cauda Draconis, Cauda Draconis. Qual Sobrinha foi escrita errada?",
+   "o": [
+    "1ª Sobrinha",
+    "2ª Sobrinha",
+    "3ª Sobrinha",
+    "4ª Sobrinha",
+    "Nenhuma"
+   ],
+   "a": 2,
+   "e": "Esperado: Puella, Cauda Draconis, Laetitia, Cauda Draconis."
+  },
+  {
+   "id": "p07",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual é o Juiz?",
+   "o": [
+    "Conjunctio",
+    "Fortuna Minor",
+    "Amissio",
+    "Populus",
+    "Tristitia"
+   ],
+   "a": 3,
+   "e": "Juiz: 0000, Populus."
+  },
+  {
+   "id": "p08",
+   "q": "Combine Caput Draconis com Puer. Qual é a figura resultante?",
+   "o": [
+    "Albus",
+    "Acquisitio",
+    "Laetitia",
+    "Amissio",
+    "Fortuna Minor"
+   ],
+   "a": 3,
+   "e": "0111 ⊕ 1101 = 1010, Amissio"
+  },
+  {
+   "id": "p09",
+   "q": "Testemunha Direita: Rubeus; Testemunha Esquerda: Carcer. Qual é o Juiz?",
+   "o": [
+    "Puer",
+    "Albus",
+    "Acquisitio",
+    "Rubeus",
+    "Puella"
+   ],
+   "a": 0,
+   "e": "0100 ⊕ 1001 = 1101, Puer"
+  },
+  {
+   "id": "p10",
+   "q": "Combine Populus com Tristitia. Qual é a figura resultante?",
+   "o": [
+    "Populus",
+    "Puella",
+    "Tristitia",
+    "Conjunctio",
+    "Via"
+   ],
+   "a": 2,
+   "e": "0000 ⊕ 0001 = 0001, Tristitia"
+  },
+  {
+   "id": "p11",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Sobrinhas escritas, da 1ª à 4ª: Caput Draconis, Amissio, Albus, Acquisitio. Qual Sobrinha foi escrita errada?",
+   "o": [
+    "1ª Sobrinha",
+    "2ª Sobrinha",
+    "3ª Sobrinha",
+    "4ª Sobrinha",
+    "Nenhuma"
+   ],
+   "a": 0,
+   "e": "Esperado: Albus, Amissio, Albus, Acquisitio."
+  },
+  {
+   "id": "p12",
+   "q": "Combine Fortuna Minor com Conjunctio. Qual é a figura resultante?",
+   "o": [
+    "Via",
+    "Amissio",
+    "Rubeus",
+    "Puella",
+    "Laetitia"
+   ],
+   "a": 1,
+   "e": "1100 ⊕ 0110 = 1010, Amissio"
+  },
+  {
+   "id": "p13",
+   "q": "Combine Cauda Draconis com Amissio. Qual é a figura resultante?",
+   "o": [
+    "Rubeus",
+    "Acquisitio",
+    "Via",
+    "Albus",
+    "Cauda Draconis"
+   ],
+   "a": 0,
+   "e": "1110 ⊕ 1010 = 0100, Rubeus"
+  },
+  {
+   "id": "p14",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Sobrinhas escritas, da 1ª à 4ª: Via, Puer, Via, Puer. Qual Sobrinha foi escrita errada?",
+   "o": [
+    "1ª Sobrinha",
+    "2ª Sobrinha",
+    "Nenhuma",
+    "3ª Sobrinha",
+    "4ª Sobrinha"
+   ],
+   "a": 2,
+   "e": "Esperado: Via, Puer, Via, Puer."
+  },
+  {
+   "id": "p15",
+   "q": "Testemunha Direita: Via; Testemunha Esquerda: Albus. Qual é o Juiz?",
+   "o": [
+    "Rubeus",
+    "Populus",
+    "Amissio",
+    "Laetitia",
+    "Puer"
+   ],
+   "a": 4,
+   "e": "1111 ⊕ 0010 = 1101, Puer"
+  },
+  {
+   "id": "p16",
+   "q": "Mães, da 1ª à 4ª: Rubeus, Laetitia, Via, Populus. Sobrinhas escritas, da 1ª à 4ª: Fortuna Minor, Via, Fortuna Minor, Conjunctio. Qual Sobrinha foi escrita errada?",
+   "o": [
+    "4ª Sobrinha",
+    "1ª Sobrinha",
+    "2ª Sobrinha",
+    "3ª Sobrinha",
+    "Nenhuma"
+   ],
+   "a": 0,
+   "e": "Esperado: Fortuna Minor, Via, Fortuna Minor, Populus."
+  },
+  {
+   "id": "p17",
+   "q": "Mães, da 1ª à 4ª: Tristitia, Puer, Carcer, Albus. Qual é o Juiz?",
+   "o": [
+    "Via",
+    "Amissio",
+    "Fortuna Minor",
+    "Rubeus",
+    "Albus"
+   ],
+   "a": 1,
+   "e": "Juiz: 1010, Amissio."
+  },
+  {
+   "id": "p18",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual é a Testemunha Direita?",
+   "o": [
+    "Laetitia",
+    "Cauda Draconis",
+    "Populus",
+    "Tristitia",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "Testemunha Direita: 0000, Populus."
+  },
+  {
+   "id": "p19",
+   "q": "Testemunha Direita: Acquisitio; Testemunha Esquerda: Puella. Qual é o Juiz?",
+   "o": [
+    "Acquisitio",
+    "Cauda Draconis",
+    "Caput Draconis",
+    "Via",
+    "Laetitia"
+   ],
+   "a": 1,
+   "e": "0101 ⊕ 1011 = 1110, Cauda Draconis"
+  },
+  {
+   "id": "p20",
+   "q": "Combine Puella com Via. Qual é a figura resultante?",
+   "o": [
+    "Rubeus",
+    "Carcer",
+    "Via",
+    "Caput Draconis",
+    "Puella"
+   ],
+   "a": 0,
+   "e": "1011 ⊕ 1111 = 0100, Rubeus"
+  }
+ ]
+}

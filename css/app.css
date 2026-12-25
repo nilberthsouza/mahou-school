@@ -196,3 +196,12 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .scell .figdots{gap:.3rem;margin:.1rem 0}.scell .figdots .pt{width:.5rem;height:.5rem}.scell .figdots .fl{gap:.4rem;min-height:.5rem}
 .scell.judge,.scell.reconciler{border-color:var(--primary)}
 @media (max-width:480px){.scell .pl{font-size:.6rem}.scell .fn{font-size:.72rem}.srow{gap:.3rem}}
+/* Combinação de figuras (XOR) */
+.xor{margin:1rem 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:.8rem}
+.xhead{display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap}
+.xfig{display:flex;flex-direction:column;align-items:center;gap:.1rem;min-width:4.5rem}
+.xfig .fn{font-family:var(--font-title);font-size:.9rem}.xhead .op{font-size:1.4rem;color:var(--primary)}
+.xrows{display:flex;flex-direction:column;gap:.25rem;margin-top:.7rem}
+.xrow{display:grid;grid-template-columns:3.2rem 1fr 1fr 1fr;gap:.4rem;align-items:center;font-size:.9rem;border-top:1px solid var(--border);padding-top:.25rem}
+.xrow .meta{grid-column:1/-1;font-size:.75rem}
+@media (min-width:560px){.xrow{grid-template-columns:3.5rem 4rem 4rem 4rem 1fr}.xrow .meta{grid-column:auto}}

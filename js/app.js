@@ -13,6 +13,7 @@ import { filterFigures } from './core/geomancy-tools.js';
 import { renderMothers } from './ui/mothersview.js';
 import { METHODS, castMothersBy, validateMothers, FIGURES, shieldFromIds, checkShield, explainPosition } from './core/geomancy.js';
 import { renderShield } from './ui/shieldview.js';
+import { renderCombine } from './ui/xorview.js';
 import { figure as geoFigure } from './core/geomancy.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
@@ -96,7 +97,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['#/xor', 'Laboratório de combinação'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -329,6 +330,14 @@ async function viewMothers() {
     const errs = validateMothers(r.mothers);
     $('mout').innerHTML = renderMothers(r) + `<p class="meta">${errs.length ? esc(errs.join(' ')) : 'Verificação: as quatro Mães são figuras válidas.'}</p>`;
   };
+}
+async function viewXor() {
+  crumbs([['Laboratório de combinação']]);
+  const sel = (id, v) => `<select id="${id}">${FIGURES.map(f => `<option value="${esc(f.id)}"${f.id === v ? ' selected' : ''}>${esc(f.la)} (${esc(f.bits)})</option>`).join('')}</select>`;
+  show(`<h1>Laboratório de combinação</h1><p class="lead">Combine duas figuras linha por linha. Ímpar com ímpar dá par; par com par dá par; ímpar com par dá ímpar (é o XOR). Experimente Populus, Via ou a mesma figura duas vezes.</p>
+   <div class="filters"><label for="xa" class="meta">1ª figura</label>${sel('xa', 'puer')}<label for="xb" class="meta">2ª figura</label>${sel('xb', 'via')}</div><div id="xout" aria-live="polite"></div>`);
+  const paint = () => { $('xout').innerHTML = renderCombine(geoFigure($('xa').value), geoFigure($('xb').value)); };
+  $('xa').onchange = paint; $('xb').onchange = paint; paint();
 }
 async function viewShield() {
   crumbs([['Escudo geomântico']]);
@@ -692,7 +701,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/xor$/, viewXor], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

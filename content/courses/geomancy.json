@@ -203,9 +203,38 @@
     {
       "id": "ch07",
       "title": "As operações geomânticas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Paridade, combinação de figuras, XOR e verificação da consistência do escudo.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Paridade: ímpar e par",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "A operação de combinação",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "XOR: a matemática dos bits",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Verificação do escudo",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Completar e corrigir escudos",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-07.json",
+      "questionsFile": "content/questions/geomancy-chapter-07.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-07-classify.json"
     },
     {
       "id": "ch08",

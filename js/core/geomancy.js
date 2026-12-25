@@ -168,3 +168,68 @@ export function explainPosition(shield, id) {
   }
   return { id, label: pos.label, kind: pos.kind, figure: f, from, rule: o.rule, text };
 }
+
+// ---- Operações geomânticas (Cap. 7) ----
+// Cada linha da tabela: [a, b, a XOR b]. 1 = ímpar (1 ponto), 0 = par (2 pontos).
+export const XOR_TABLE = Object.freeze([[0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 0]].map(r => Object.freeze(r)));
+const PAR = b => (b ? 'ímpar' : 'par');
+export const PARITY_RULES = Object.freeze(XOR_TABLE.map(([a, b, r]) => Object.freeze([PAR(a), PAR(b), PAR(r)])));
+export function combineSteps(a, b) {
+  if (!isFig(a) || !isFig(b)) throw new Error('combinação exige duas figuras');
+  const steps = [...a.bits].map((x, i) => {
+    const p = +x, q = +b.bits[i], r = xorBits(p, q);
+    return { line: LINE_NAMES[i], a: p, b: q, r, rule: `${PAR(p)} + ${PAR(q)} = ${PAR(r)}` };
+  });
+  return { steps, result: combine(a, b) };
+}
+export function judgeFromWitnesses(rw, lw) {
+  const judge = combine(rw, lw);
+  return { judge, even: judge.totalDots % 2 === 0 };
+}
+const ORIGIN_IDS = SHIELD_POSITIONS.map(p => p.id);
+function deriveOne(id, by) {
+  const o = SHIELD_ORIGIN[id];
+  if (!o.from.every(x => by[x])) return null;
+  if (o.rule === 'transposição') { const k = +id.slice(1) - 1; return figureFromBits(o.from.map(m => by[m].bits[k]).join('')); }
+  return combine(by[o.from[0]], by[o.from[1]]);
+}
+function toFigures(entered) {
+  const by = {};
+  for (const [id, v] of Object.entries(entered || {})) {
+    if (!ORIGIN_IDS.includes(id)) throw new Error('posição desconhecida: ' + id);
+    if (v == null || v === '') continue;
+    by[id] = figure(v);
+  }
+  return by;
+}
+// Confere um escudo digitado por posição (id -> id de figura). A regra é local: cada posição é comparada
+// com o que resulta das figuras escritas em suas origens; assim um erro não é contado de novo nas posições seguintes.
+export function findShieldErrors(entered) {
+  const by = toFigures(entered);
+  if (!['m1', 'm2', 'm3', 'm4'].every(m => by[m])) throw new Error('as quatro Mães são necessárias para conferir o escudo');
+  const errs = [];
+  for (const p of SHIELD_POSITIONS.filter(q => q.kind !== 'mother')) {
+    const exp = deriveOne(p.id, by);
+    if (!by[p.id]) { if (exp) errs.push({ id: p.id, kind: 'missing', expected: exp.id, found: null }); continue; }
+    if (exp && exp.id !== by[p.id].id) errs.push({ id: p.id, kind: 'wrong', expected: exp.id, found: by[p.id].id });
+    else if (p.id === 'judge' && by.judge.totalDots % 2 !== 0) errs.push({ id: 'judge', kind: 'wrong', expected: exp ? exp.id : null, found: by.judge.id });
+  }
+  return errs;
+}
+// Completa tudo o que pode ser calculado a partir do que foi dado; devolve também o que continua desconhecido.
+export function completeShield(partial) {
+  const by = toFigures(partial);
+  const given = new Set(Object.keys(by));
+  const filled = [];
+  for (let changed = true; changed;) {
+    changed = false;
+    for (const id of ORIGIN_IDS) {
+      if (by[id] || SHIELD_ORIGIN[id].rule === 'gerada') continue;
+      const f = deriveOne(id, by);
+      if (f) { by[id] = f; filled.push(id); changed = true; }
+    }
+  }
+  const out = {}; for (const id of ORIGIN_IDS) if (by[id]) out[id] = by[id].id;
+  void given;
+  return { byId: out, filled, missing: ORIGIN_IDS.filter(id => !by[id]) };
+}
