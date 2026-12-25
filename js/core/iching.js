@@ -89,3 +89,12 @@ export function reading(castLines) {
     : null;
   return { original, changingPositions, resulting };
 }
+
+// ---- Relações entre hexagramas ----
+// Na sequência King Wen os hexagramas vêm em pares: 1-2, 3-4, ..., 63-64.
+export const pairOf = n => { hexagram(n); return n % 2 ? n + 1 : n - 1; };
+export function relations(n) {
+  const h = hexagram(n);
+  const num = lines => hexagramFromLines(lines).number;
+  return { pair: pairOf(n), reverse: num(reverse(h.lines)), complement: num(complement(h.lines)), nuclear: num(nuclear(h.lines)) };
+}

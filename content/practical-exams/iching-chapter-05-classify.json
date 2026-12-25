@@ -1,0 +1,516 @@
+{
+ "kind": "classify",
+ "title": "Prática: identificando hexagramas",
+ "instructions": "Identifique o hexagrama por suas linhas, por seus trigramas ou por uma relação com outro hexagrama.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Linhas, de baixo para cima: yin, yin, yang, yin, yang, yin. Qual hexagrama é?",
+   "o": [
+    "Progresso",
+    "Obstáculo",
+    "A Conduta",
+    "Morder e Unir",
+    "Aumento"
+   ],
+   "a": 1,
+   "kind": "lines",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "e": "É o hexagrama 39."
+  },
+  {
+   "id": "p02",
+   "q": "Qual hexagrama tem Xun (Vento / Madeira) em cima e Li (Fogo) embaixo?",
+   "o": [
+    "A Família",
+    "Dificuldade Inicial",
+    "Quietude",
+    "O Poder de Domar do Pequeno",
+    "A Jovem que se Casa"
+   ],
+   "a": 0,
+   "kind": "trigrams",
+   "upper": "xun",
+   "lower": "li",
+   "e": "É o hexagrama 37."
+  },
+  {
+   "id": "p03",
+   "q": "Qual é o par na sequência King Wen do hexagrama 61 (Verdade Interior)?",
+   "o": [
+    "O Poder de Domar do Grande",
+    "Encontro",
+    "Preponderância do Pequeno",
+    "Abundância",
+    "Opressão"
+   ],
+   "a": 2,
+   "kind": "relation",
+   "of": 61,
+   "rel": "pair",
+   "e": "É o hexagrama 62."
+  },
+  {
+   "id": "p04",
+   "q": "Qual é o par na sequência King Wen do hexagrama 4 (A Insensatez Juvenil)?",
+   "o": [
+    "Influência",
+    "Dificuldade Inicial",
+    "Retorno",
+    "Inocência",
+    "Reunião"
+   ],
+   "a": 1,
+   "kind": "relation",
+   "of": 4,
+   "rel": "pair",
+   "e": "É o hexagrama 3."
+  },
+  {
+   "id": "p05",
+   "q": "Qual hexagrama tem Zhen (Trovão) em cima e Kan (Água) embaixo?",
+   "o": [
+    "Influência",
+    "Libertação",
+    "O Poder do Grande",
+    "Irromper",
+    "O Suave"
+   ],
+   "a": 1,
+   "kind": "trigrams",
+   "upper": "zhen",
+   "lower": "kan",
+   "e": "É o hexagrama 40."
+  },
+  {
+   "id": "p06",
+   "q": "Qual hexagrama tem Kan (Água) em cima e Kan (Água) embaixo?",
+   "o": [
+    "Libertação",
+    "O Sereno (Lago)",
+    "O Abismal",
+    "Revolução",
+    "Dispersão"
+   ],
+   "a": 2,
+   "kind": "trigrams",
+   "upper": "kan",
+   "lower": "kan",
+   "e": "É o hexagrama 29."
+  },
+  {
+   "id": "p07",
+   "q": "Linhas, de baixo para cima: yin, yin, yin, yin, yin, yang. Qual hexagrama é?",
+   "o": [
+    "O Abismal",
+    "Antes da Conclusão",
+    "Modéstia",
+    "Desintegração",
+    "Retirada"
+   ],
+   "a": 3,
+   "kind": "lines",
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "e": "É o hexagrama 23."
+  },
+  {
+   "id": "p08",
+   "q": "Qual é o hexagrama nuclear do hexagrama 55 (Abundância)?",
+   "o": [
+    "Preponderância do Grande",
+    "Libertação",
+    "Oposição",
+    "Ascensão",
+    "Opressão"
+   ],
+   "a": 0,
+   "kind": "relation",
+   "of": 55,
+   "rel": "nuclear",
+   "e": "É o hexagrama 28."
+  },
+  {
+   "id": "p09",
+   "q": "Qual hexagrama tem Dui (Lago) em cima e Gen (Montanha) embaixo?",
+   "o": [
+    "A Família",
+    "Trabalho sobre o Corrompido",
+    "Influência",
+    "Entusiasmo",
+    "Verdade Interior"
+   ],
+   "a": 2,
+   "kind": "trigrams",
+   "upper": "dui",
+   "lower": "gen",
+   "e": "É o hexagrama 31."
+  },
+  {
+   "id": "p10",
+   "q": "Linhas, de baixo para cima: yang, yang, yin, yang, yang, yin. Qual hexagrama é?",
+   "o": [
+    "O Sereno (Lago)",
+    "Inocência",
+    "Depois da Conclusão",
+    "Abundância",
+    "Limitação"
+   ],
+   "a": 0,
+   "kind": "lines",
+   "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "e": "É o hexagrama 58."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é o par na sequência King Wen do hexagrama 44 (Encontro)?",
+   "o": [
+    "Irromper",
+    "Libertação",
+    "Aproximação",
+    "O Poço",
+    "O Poder do Grande"
+   ],
+   "a": 0,
+   "kind": "relation",
+   "of": 44,
+   "rel": "pair",
+   "e": "É o hexagrama 43."
+  },
+  {
+   "id": "p12",
+   "q": "Linhas, de baixo para cima: yang, yin, yin, yang, yang, yang. Qual hexagrama é?",
+   "o": [
+    "Preponderância do Grande",
+    "O Receptivo",
+    "Morder e Unir",
+    "Inocência",
+    "Preponderância do Pequeno"
+   ],
+   "a": 3,
+   "kind": "lines",
+   "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "e": "É o hexagrama 25."
+  },
+  {
+   "id": "p13",
+   "q": "Qual hexagrama tem Qian (Céu) em cima e Dui (Lago) embaixo?",
+   "o": [
+    "Nutrição",
+    "A Conduta",
+    "O Criativo",
+    "Duração",
+    "Obscurecimento da Luz"
+   ],
+   "a": 1,
+   "kind": "trigrams",
+   "upper": "qian",
+   "lower": "dui",
+   "e": "É o hexagrama 10."
+  },
+  {
+   "id": "p14",
+   "q": "Linhas, de baixo para cima: yang, yang, yang, yang, yang, yang. Qual hexagrama é?",
+   "o": [
+    "Antes da Conclusão",
+    "Morder e Unir",
+    "O Criativo",
+    "Retirada",
+    "Trabalho sobre o Corrompido"
+   ],
+   "a": 2,
+   "kind": "lines",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "e": "É o hexagrama 1."
+  },
+  {
+   "id": "p15",
+   "q": "Qual é o hexagrama invertido do hexagrama 59 (Dispersão)?",
+   "o": [
+    "Encontro",
+    "Dispersão",
+    "O Exército",
+    "Limitação",
+    "O Suave"
+   ],
+   "a": 3,
+   "kind": "relation",
+   "of": 59,
+   "rel": "reverse",
+   "e": "É o hexagrama 60."
+  },
+  {
+   "id": "p16",
+   "q": "Linhas, de baixo para cima: yin, yin, yang, yin, yang, yang. Qual hexagrama é?",
+   "o": [
+    "Aproximação",
+    "Influência",
+    "Antes da Conclusão",
+    "Ascensão",
+    "Desenvolvimento Gradual"
+   ],
+   "a": 4,
+   "kind": "lines",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "e": "É o hexagrama 53."
+  },
+  {
+   "id": "p17",
+   "q": "Qual hexagrama tem Kun (Terra) em cima e Dui (Lago) embaixo?",
+   "o": [
+    "Morder e Unir",
+    "Contemplação",
+    "Obscurecimento da Luz",
+    "Opressão",
+    "Aproximação"
+   ],
+   "a": 4,
+   "kind": "trigrams",
+   "upper": "kun",
+   "lower": "dui",
+   "e": "É o hexagrama 19."
+  },
+  {
+   "id": "p18",
+   "q": "Qual hexagrama tem Dui (Lago) em cima e Qian (Céu) embaixo?",
+   "o": [
+    "Irromper",
+    "O Poço",
+    "Aproximação",
+    "Duração",
+    "Obstáculo"
+   ],
+   "a": 0,
+   "kind": "trigrams",
+   "upper": "dui",
+   "lower": "qian",
+   "e": "É o hexagrama 43."
+  },
+  {
+   "id": "p19",
+   "q": "Qual é o hexagrama invertido do hexagrama 17 (Seguir)?",
+   "o": [
+    "Dificuldade Inicial",
+    "O Criativo",
+    "Trabalho sobre o Corrompido",
+    "Seguir",
+    "A Família"
+   ],
+   "a": 2,
+   "kind": "relation",
+   "of": 17,
+   "rel": "reverse",
+   "e": "É o hexagrama 18."
+  },
+  {
+   "id": "p20",
+   "q": "Qual hexagrama tem Zhen (Trovão) em cima e Kun (Terra) embaixo?",
+   "o": [
+    "A União",
+    "O Receptivo",
+    "O Caldeirão",
+    "Entusiasmo",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 3,
+   "kind": "trigrams",
+   "upper": "zhen",
+   "lower": "kun",
+   "e": "É o hexagrama 16."
+  },
+  {
+   "id": "p21",
+   "q": "Qual hexagrama tem Kun (Terra) em cima e Kun (Terra) embaixo?",
+   "o": [
+    "Duração",
+    "Quietude",
+    "A Insensatez Juvenil",
+    "O Receptivo",
+    "Seguir"
+   ],
+   "a": 3,
+   "kind": "trigrams",
+   "upper": "kun",
+   "lower": "kun",
+   "e": "É o hexagrama 2."
+  },
+  {
+   "id": "p22",
+   "q": "Linhas, de baixo para cima: yin, yang, yang, yin, yin, yang. Qual hexagrama é?",
+   "o": [
+    "Trabalho sobre o Corrompido",
+    "Graça",
+    "Oposição",
+    "Limitação",
+    "Diminuição"
+   ],
+   "a": 0,
+   "kind": "lines",
+   "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "e": "É o hexagrama 18."
+  },
+  {
+   "id": "p23",
+   "q": "Qual é o hexagrama nuclear do hexagrama 62 (Preponderância do Pequeno)?",
+   "o": [
+    "O Viajante",
+    "Preponderância do Grande",
+    "Limitação",
+    "Abundância",
+    "Inocência"
+   ],
+   "a": 1,
+   "kind": "relation",
+   "of": 62,
+   "rel": "nuclear",
+   "e": "É o hexagrama 28."
+  },
+  {
+   "id": "p24",
+   "q": "Linhas, de baixo para cima: yin, yang, yin, yang, yang, yang. Qual hexagrama é?",
+   "o": [
+    "O Sereno (Lago)",
+    "Dispersão",
+    "O Conflito",
+    "Oposição",
+    "O Poder de Domar do Grande"
+   ],
+   "a": 2,
+   "kind": "lines",
+   "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "e": "É o hexagrama 6."
+  },
+  {
+   "id": "p25",
+   "q": "Qual é o hexagrama complementar do hexagrama 25 (Inocência)?",
+   "o": [
+    "O Criativo",
+    "Preponderância do Grande",
+    "O Incitar",
+    "Desenvolvimento Gradual",
+    "Ascensão"
+   ],
+   "a": 4,
+   "kind": "relation",
+   "of": 25,
+   "rel": "complement",
+   "e": "É o hexagrama 46."
+  },
+  {
+   "id": "p26",
+   "q": "Qual hexagrama tem Kan (Água) em cima e Kun (Terra) embaixo?",
+   "o": [
+    "Retirada",
+    "Aproximação",
+    "O Viajante",
+    "A Paz",
+    "A União"
+   ],
+   "a": 4,
+   "kind": "trigrams",
+   "upper": "kan",
+   "lower": "kun",
+   "e": "É o hexagrama 8."
+  },
+  {
+   "id": "p27",
+   "q": "Linhas, de baixo para cima: yin, yang, yin, yin, yin, yin. Qual hexagrama é?",
+   "o": [
+    "Antes da Conclusão",
+    "Morder e Unir",
+    "Retirada",
+    "Verdade Interior",
+    "O Exército"
+   ],
+   "a": 4,
+   "kind": "lines",
+   "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "e": "É o hexagrama 7."
+  },
+  {
+   "id": "p28",
+   "q": "Linhas, de baixo para cima: yang, yang, yang, yang, yang, yin. Qual hexagrama é?",
+   "o": [
+    "A Paz",
+    "Irromper",
+    "Obstáculo",
+    "Seguir",
+    "Revolução"
+   ],
+   "a": 1,
+   "kind": "lines",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "e": "É o hexagrama 43."
+  }
+ ]
+}

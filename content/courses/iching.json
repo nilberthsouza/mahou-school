@@ -131,9 +131,53 @@
     {
       "id": "ch05",
       "title": "Os 64 hexagramas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Um estudo por hexagrama na sequência King Wen: estrutura, julgamento, imagem e interpretação.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Hexagramas 1 a 8: Os primeiros oito: Qian, Kun e os começos",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Hexagramas 9 a 16: Contenção, conduta e harmonia",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Hexagramas 17 a 24: Seguir, reparar e recomeçar",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Hexagramas 25 a 32: Inocência, nutrição e duração",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Hexagramas 33 a 40: Retirada, avanço e libertação",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Hexagramas 41 a 48: Diminuir, aumentar e sustentar",
+          "required": true
+        },
+        {
+          "id": "l7",
+          "title": "Hexagramas 49 a 56: Mudar, consolidar e viajar",
+          "required": true
+        },
+        {
+          "id": "l8",
+          "title": "Hexagramas 57 a 64: Suavidade, limite e conclusão",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-05.json",
+      "questionsFile": "content/questions/iching-chapter-05.json",
+      "practicalFile": "content/practical-exams/iching-chapter-05-classify.json"
     },
     {
       "id": "ch06",

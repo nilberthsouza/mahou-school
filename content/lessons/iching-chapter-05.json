@@ -1,0 +1,1549 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 1 a 8: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como estudar os 64 hexagramas"
+    },
+    {
+     "type": "p",
+     "text": "Cada hexagrama tem seis linhas, lidas de baixo para cima, e é formado por um trigrama inferior e um trigrama superior. Os 64 estão numerados na sequência King Wen, e cada ficha apresenta 17 elementos: número, nome, transliteração, tradução, gráfico, trigramas, linhas, julgamento, imagem, simbolismo, interpretação filosófica, interpretação oracular, orientação para ação, relações, exemplo de consulta e exercício. Os 64 hexagramas são estudados em oito aulas de oito hexagramas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "1",
+       "乾",
+       "Qián",
+       "O Criativo",
+       "Qian (Céu)",
+       "Qian (Céu)"
+      ],
+      [
+       "2",
+       "坤",
+       "Kūn",
+       "O Receptivo",
+       "Kun (Terra)",
+       "Kun (Terra)"
+      ],
+      [
+       "3",
+       "屯",
+       "Zhūn",
+       "Dificuldade Inicial",
+       "Kan (Água)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "4",
+       "蒙",
+       "Méng",
+       "A Insensatez Juvenil",
+       "Gen (Montanha)",
+       "Kan (Água)"
+      ],
+      [
+       "5",
+       "需",
+       "Xū",
+       "A Espera",
+       "Kan (Água)",
+       "Qian (Céu)"
+      ],
+      [
+       "6",
+       "訟",
+       "Sòng",
+       "O Conflito",
+       "Qian (Céu)",
+       "Kan (Água)"
+      ],
+      [
+       "7",
+       "師",
+       "Shī",
+       "O Exército",
+       "Kun (Terra)",
+       "Kan (Água)"
+      ],
+      [
+       "8",
+       "比",
+       "Bǐ",
+       "A União",
+       "Kan (Água)",
+       "Kun (Terra)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A sequência King Wen, a ordem em que os 64 hexagramas aparecem no texto transmitido, organiza-os em 32 pares. Na maioria dos pares, o segundo é o primeiro virado de cabeça para baixo; nos oito pares simétricos, é o complementar."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os julgamentos (guaci) e as imagens (daxiang) são textos da tradição. Aqui aparecem em paráfrase, e não em citação de uma tradução, e os nomes variam entre traduções e escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As interpretações filosófica e oracular das fichas são leituras simbólicas do curso, apoiadas na tradição de comentário, e não regras do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao estudar uma ficha, leia primeiro a estrutura (trigramas e linhas), depois o julgamento e a imagem, e só então as interpretações. Anote em que ponto a leitura é fato, tradição ou interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A ideia de que o hexagrama obtido em uma consulta revela o futuro com exatidão é alegação sem comprovação científica. As fichas oferecem símbolos para reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "5",
+       "A Espera"
+      ],
+      [
+       "6",
+       "O Conflito"
+      ],
+      [
+       "3",
+       "Dificuldade Inicial"
+      ],
+      [
+       "8",
+       "A União"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 1 (O Criativo)?",
+     "o": [
+      "Qian (Céu)",
+      "Kan (Água)",
+      "Zhen (Trovão)",
+      "Gen (Montanha)",
+      "Dui (Lago)"
+     ],
+     "a": 0,
+     "e": "No hexagrama 1, o trigrama inferior é Qian (Céu)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 4 (A Insensatez Juvenil)?",
+     "o": [
+      "Kan (Água)",
+      "Xun (Vento / Madeira)",
+      "Gen (Montanha)",
+      "Li (Fogo)",
+      "Qian (Céu)"
+     ],
+     "a": 2,
+     "e": "No hexagrama 4, o trigrama superior é Gen (Montanha)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "1 — O Criativo",
+      "2 — O Receptivo",
+      "6 — O Conflito"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 9 a 16: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 9 a 16"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 9 a 16 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "9",
+       "小畜",
+       "Xiǎo Chù",
+       "O Poder de Domar do Pequeno",
+       "Xun (Vento / Madeira)",
+       "Qian (Céu)"
+      ],
+      [
+       "10",
+       "履",
+       "Lǚ",
+       "A Conduta",
+       "Qian (Céu)",
+       "Dui (Lago)"
+      ],
+      [
+       "11",
+       "泰",
+       "Tài",
+       "A Paz",
+       "Kun (Terra)",
+       "Qian (Céu)"
+      ],
+      [
+       "12",
+       "否",
+       "Pǐ",
+       "A Estagnação",
+       "Qian (Céu)",
+       "Kun (Terra)"
+      ],
+      [
+       "13",
+       "同人",
+       "Tóng Rén",
+       "Comunidade com os Homens",
+       "Qian (Céu)",
+       "Li (Fogo)"
+      ],
+      [
+       "14",
+       "大有",
+       "Dà Yǒu",
+       "Grandes Posses",
+       "Li (Fogo)",
+       "Qian (Céu)"
+      ],
+      [
+       "15",
+       "謙",
+       "Qiān",
+       "Modéstia",
+       "Kun (Terra)",
+       "Gen (Montanha)"
+      ],
+      [
+       "16",
+       "豫",
+       "Yù",
+       "Entusiasmo",
+       "Zhen (Trovão)",
+       "Kun (Terra)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada hexagrama tem quatro relações calculáveis: o par na sequência, o invertido (de cabeça para baixo), o complementar (todas as linhas trocadas) e o nuclear (linhas 2-3-4 e 3-4-5). As fichas as listam, e o motor do curso as confere por teste."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Compare o hexagrama 11 (A Paz) com o 12 (A Estagnação): são par, invertido e complementar ao mesmo tempo."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "15",
+       "Modéstia"
+      ],
+      [
+       "11",
+       "A Paz"
+      ],
+      [
+       "10",
+       "A Conduta"
+      ],
+      [
+       "12",
+       "A Estagnação"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 11 (A Paz)?",
+     "o": [
+      "Kan (Água)",
+      "Qian (Céu)",
+      "Zhen (Trovão)",
+      "Gen (Montanha)",
+      "Xun (Vento / Madeira)"
+     ],
+     "a": 1,
+     "e": "No hexagrama 11, o trigrama inferior é Qian (Céu)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 9 (O Poder de Domar do Pequeno)?",
+     "o": [
+      "Zhen (Trovão)",
+      "Li (Fogo)",
+      "Gen (Montanha)",
+      "Xun (Vento / Madeira)",
+      "Kan (Água)"
+     ],
+     "a": 3,
+     "e": "No hexagrama 9, o trigrama superior é Xun (Vento / Madeira)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "10 — A Conduta",
+      "11 — A Paz",
+      "13 — Comunidade com os Homens"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 17 a 24: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 17 a 24"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 17 a 24 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "17",
+       "隨",
+       "Suí",
+       "Seguir",
+       "Dui (Lago)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "18",
+       "蠱",
+       "Gǔ",
+       "Trabalho sobre o Corrompido",
+       "Gen (Montanha)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "19",
+       "臨",
+       "Lín",
+       "Aproximação",
+       "Kun (Terra)",
+       "Dui (Lago)"
+      ],
+      [
+       "20",
+       "觀",
+       "Guān",
+       "Contemplação",
+       "Xun (Vento / Madeira)",
+       "Kun (Terra)"
+      ],
+      [
+       "21",
+       "噬嗑",
+       "Shì Hé",
+       "Morder e Unir",
+       "Li (Fogo)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "22",
+       "賁",
+       "Bì",
+       "Graça",
+       "Gen (Montanha)",
+       "Li (Fogo)"
+      ],
+      [
+       "23",
+       "剝",
+       "Bō",
+       "Desintegração",
+       "Gen (Montanha)",
+       "Kun (Terra)"
+      ],
+      [
+       "24",
+       "復",
+       "Fù",
+       "Retorno",
+       "Kun (Terra)",
+       "Zhen (Trovão)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Hexagramas como o 18 (reparar o que se estragou) e o 24 (retorno) são lidos pela tradição como tarefas e momentos de um processo. A leitura é simbólica e não depende de um evento específico."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "20",
+       "Contemplação"
+      ],
+      [
+       "18",
+       "Trabalho sobre o Corrompido"
+      ],
+      [
+       "22",
+       "Graça"
+      ],
+      [
+       "23",
+       "Desintegração"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 23 (Desintegração)?",
+     "o": [
+      "Dui (Lago)",
+      "Xun (Vento / Madeira)",
+      "Kun (Terra)",
+      "Kan (Água)",
+      "Zhen (Trovão)"
+     ],
+     "a": 2,
+     "e": "No hexagrama 23, o trigrama inferior é Kun (Terra)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 19 (Aproximação)?",
+     "o": [
+      "Zhen (Trovão)",
+      "Dui (Lago)",
+      "Xun (Vento / Madeira)",
+      "Gen (Montanha)",
+      "Kun (Terra)"
+     ],
+     "a": 4,
+     "e": "No hexagrama 19, o trigrama superior é Kun (Terra)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "18 — Trabalho sobre o Corrompido",
+      "19 — Aproximação",
+      "23 — Desintegração"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 25 a 32: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 25 a 32"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 25 a 32 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "25",
+       "無妄",
+       "Wú Wàng",
+       "Inocência",
+       "Qian (Céu)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "26",
+       "大畜",
+       "Dà Chù",
+       "O Poder de Domar do Grande",
+       "Gen (Montanha)",
+       "Qian (Céu)"
+      ],
+      [
+       "27",
+       "頤",
+       "Yí",
+       "Nutrição",
+       "Gen (Montanha)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "28",
+       "大過",
+       "Dà Guò",
+       "Preponderância do Grande",
+       "Dui (Lago)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "29",
+       "坎",
+       "Kǎn",
+       "O Abismal",
+       "Kan (Água)",
+       "Kan (Água)"
+      ],
+      [
+       "30",
+       "離",
+       "Lí",
+       "O Aderir",
+       "Li (Fogo)",
+       "Li (Fogo)"
+      ],
+      [
+       "31",
+       "咸",
+       "Xián",
+       "Influência",
+       "Dui (Lago)",
+       "Gen (Montanha)"
+      ],
+      [
+       "32",
+       "恆",
+       "Héng",
+       "Duração",
+       "Zhen (Trovão)",
+       "Xun (Vento / Madeira)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição relaciona o nome do hexagrama às imagens do trigrama superior e do inferior. A ficha traz a imagem do comentário Daxiang, em paráfrase."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "29",
+       "O Abismal"
+      ],
+      [
+       "28",
+       "Preponderância do Grande"
+      ],
+      [
+       "30",
+       "O Aderir"
+      ],
+      [
+       "27",
+       "Nutrição"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 27 (Nutrição)?",
+     "o": [
+      "Li (Fogo)",
+      "Gen (Montanha)",
+      "Kan (Água)",
+      "Zhen (Trovão)",
+      "Qian (Céu)"
+     ],
+     "a": 3,
+     "e": "No hexagrama 27, o trigrama inferior é Zhen (Trovão)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 31 (Influência)?",
+     "o": [
+      "Dui (Lago)",
+      "Kan (Água)",
+      "Kun (Terra)",
+      "Li (Fogo)",
+      "Gen (Montanha)"
+     ],
+     "a": 0,
+     "e": "No hexagrama 31, o trigrama superior é Dui (Lago)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "25 — Inocência",
+      "28 — Preponderância do Grande",
+      "32 — Duração"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 33 a 40: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 33 a 40"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 33 a 40 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "33",
+       "遯",
+       "Dùn",
+       "Retirada",
+       "Qian (Céu)",
+       "Gen (Montanha)"
+      ],
+      [
+       "34",
+       "大壯",
+       "Dà Zhuàng",
+       "O Poder do Grande",
+       "Zhen (Trovão)",
+       "Qian (Céu)"
+      ],
+      [
+       "35",
+       "晉",
+       "Jìn",
+       "Progresso",
+       "Li (Fogo)",
+       "Kun (Terra)"
+      ],
+      [
+       "36",
+       "明夷",
+       "Míng Yí",
+       "Obscurecimento da Luz",
+       "Kun (Terra)",
+       "Li (Fogo)"
+      ],
+      [
+       "37",
+       "家人",
+       "Jiā Rén",
+       "A Família",
+       "Xun (Vento / Madeira)",
+       "Li (Fogo)"
+      ],
+      [
+       "38",
+       "睽",
+       "Kuí",
+       "Oposição",
+       "Li (Fogo)",
+       "Dui (Lago)"
+      ],
+      [
+       "39",
+       "蹇",
+       "Jiǎn",
+       "Obstáculo",
+       "Kan (Água)",
+       "Gen (Montanha)"
+      ],
+      [
+       "40",
+       "解",
+       "Xiè",
+       "Libertação",
+       "Zhen (Trovão)",
+       "Kan (Água)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O trigrama superior e o inferior de cada hexagrama seguem a tabela King Wen e podem ser conferidos nas fichas e no motor do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "35",
+       "Progresso"
+      ],
+      [
+       "37",
+       "A Família"
+      ],
+      [
+       "34",
+       "O Poder do Grande"
+      ],
+      [
+       "33",
+       "Retirada"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 36 (Obscurecimento da Luz)?",
+     "o": [
+      "Qian (Céu)",
+      "Dui (Lago)",
+      "Gen (Montanha)",
+      "Kan (Água)",
+      "Li (Fogo)"
+     ],
+     "a": 4,
+     "e": "No hexagrama 36, o trigrama inferior é Li (Fogo)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 40 (Libertação)?",
+     "o": [
+      "Kun (Terra)",
+      "Zhen (Trovão)",
+      "Gen (Montanha)",
+      "Dui (Lago)",
+      "Li (Fogo)"
+     ],
+     "a": 1,
+     "e": "No hexagrama 40, o trigrama superior é Zhen (Trovão)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "33 — Retirada",
+      "34 — O Poder do Grande",
+      "39 — Obstáculo"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 41 a 48: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 41 a 48"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 41 a 48 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "41",
+       "損",
+       "Sǔn",
+       "Diminuição",
+       "Gen (Montanha)",
+       "Dui (Lago)"
+      ],
+      [
+       "42",
+       "益",
+       "Yì",
+       "Aumento",
+       "Xun (Vento / Madeira)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "43",
+       "夬",
+       "Guài",
+       "Irromper",
+       "Dui (Lago)",
+       "Qian (Céu)"
+      ],
+      [
+       "44",
+       "姤",
+       "Gòu",
+       "Encontro",
+       "Qian (Céu)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "45",
+       "萃",
+       "Cuì",
+       "Reunião",
+       "Dui (Lago)",
+       "Kun (Terra)"
+      ],
+      [
+       "46",
+       "升",
+       "Shēng",
+       "Ascensão",
+       "Kun (Terra)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "47",
+       "困",
+       "Kùn",
+       "Opressão",
+       "Dui (Lago)",
+       "Kan (Água)"
+      ],
+      [
+       "48",
+       "井",
+       "Jǐng",
+       "O Poço",
+       "Kan (Água)",
+       "Xun (Vento / Madeira)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Escolha um hexagrama do lote e escreva, com suas palavras, uma situação em que sua imagem faça sentido. Depois diga o que a ficha não consegue responder."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "46",
+       "Ascensão"
+      ],
+      [
+       "45",
+       "Reunião"
+      ],
+      [
+       "47",
+       "Opressão"
+      ],
+      [
+       "43",
+       "Irromper"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 43 (Irromper)?",
+     "o": [
+      "Qian (Céu)",
+      "Xun (Vento / Madeira)",
+      "Gen (Montanha)",
+      "Li (Fogo)",
+      "Dui (Lago)"
+     ],
+     "a": 0,
+     "e": "No hexagrama 43, o trigrama inferior é Qian (Céu)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 44 (Encontro)?",
+     "o": [
+      "Xun (Vento / Madeira)",
+      "Gen (Montanha)",
+      "Qian (Céu)",
+      "Kan (Água)",
+      "Zhen (Trovão)"
+     ],
+     "a": 2,
+     "e": "No hexagrama 44, o trigrama superior é Qian (Céu)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "41 — Diminuição",
+      "45 — Reunião",
+      "48 — O Poço"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l7": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 49 a 56: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 49 a 56"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 49 a 56 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "49",
+       "革",
+       "Gé",
+       "Revolução",
+       "Dui (Lago)",
+       "Li (Fogo)"
+      ],
+      [
+       "50",
+       "鼎",
+       "Dǐng",
+       "O Caldeirão",
+       "Li (Fogo)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "51",
+       "震",
+       "Zhèn",
+       "O Incitar",
+       "Zhen (Trovão)",
+       "Zhen (Trovão)"
+      ],
+      [
+       "52",
+       "艮",
+       "Gèn",
+       "Quietude",
+       "Gen (Montanha)",
+       "Gen (Montanha)"
+      ],
+      [
+       "53",
+       "漸",
+       "Jiàn",
+       "Desenvolvimento Gradual",
+       "Xun (Vento / Madeira)",
+       "Gen (Montanha)"
+      ],
+      [
+       "54",
+       "歸妹",
+       "Guī Mèi",
+       "A Jovem que se Casa",
+       "Zhen (Trovão)",
+       "Dui (Lago)"
+      ],
+      [
+       "55",
+       "豐",
+       "Fēng",
+       "Abundância",
+       "Zhen (Trovão)",
+       "Li (Fogo)"
+      ],
+      [
+       "56",
+       "旅",
+       "Lǚ",
+       "O Viajante",
+       "Li (Fogo)",
+       "Gen (Montanha)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Hexagramas de mudança, como o 49 (Revolução), são lidos pela tradição como convites à ação oportuna, e não como ordens."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "55",
+       "Abundância"
+      ],
+      [
+       "49",
+       "Revolução"
+      ],
+      [
+       "50",
+       "O Caldeirão"
+      ],
+      [
+       "53",
+       "Desenvolvimento Gradual"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 54 (A Jovem que se Casa)?",
+     "o": [
+      "Li (Fogo)",
+      "Dui (Lago)",
+      "Gen (Montanha)",
+      "Qian (Céu)",
+      "Kan (Água)"
+     ],
+     "a": 1,
+     "e": "No hexagrama 54, o trigrama inferior é Dui (Lago)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 55 (Abundância)?",
+     "o": [
+      "Gen (Montanha)",
+      "Kan (Água)",
+      "Kun (Terra)",
+      "Zhen (Trovão)",
+      "Dui (Lago)"
+     ],
+     "a": 3,
+     "e": "No hexagrama 55, o trigrama superior é Zhen (Trovão)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "49 — Revolução",
+      "50 — O Caldeirão",
+      "55 — Abundância"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  },
+  "l8": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os hexagramas 57 a 64: nome, trigramas e linhas.",
+      "Ler a ficha de cada hexagrama: julgamento, imagem, interpretações e relações.",
+      "Separar o que é estrutura, tradição e interpretação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hexagramas 57 a 64"
+    },
+    {
+     "type": "p",
+     "text": "Nesta aula, os hexagramas 57 a 64 são vistos pela estrutura e pelo tema. Abra a ficha de cada um para ler o julgamento, a imagem e as interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Caractere",
+      "Pinyin",
+      "Nome de referência",
+      "Trigrama superior",
+      "Trigrama inferior"
+     ],
+     "rows": [
+      [
+       "57",
+       "巽",
+       "Xùn",
+       "O Suave",
+       "Xun (Vento / Madeira)",
+       "Xun (Vento / Madeira)"
+      ],
+      [
+       "58",
+       "兌",
+       "Duì",
+       "O Sereno (Lago)",
+       "Dui (Lago)",
+       "Dui (Lago)"
+      ],
+      [
+       "59",
+       "渙",
+       "Huàn",
+       "Dispersão",
+       "Xun (Vento / Madeira)",
+       "Kan (Água)"
+      ],
+      [
+       "60",
+       "節",
+       "Jié",
+       "Limitação",
+       "Kan (Água)",
+       "Dui (Lago)"
+      ],
+      [
+       "61",
+       "中孚",
+       "Zhōng Fú",
+       "Verdade Interior",
+       "Xun (Vento / Madeira)",
+       "Dui (Lago)"
+      ],
+      [
+       "62",
+       "小過",
+       "Xiǎo Guò",
+       "Preponderância do Pequeno",
+       "Zhen (Trovão)",
+       "Gen (Montanha)"
+      ],
+      [
+       "63",
+       "既濟",
+       "Jì Jì",
+       "Depois da Conclusão",
+       "Kan (Água)",
+       "Li (Fogo)"
+      ],
+      [
+       "64",
+       "未濟",
+       "Wèi Jì",
+       "Antes da Conclusão",
+       "Li (Fogo)",
+       "Kan (Água)"
+      ]
+     ]
+    },
+    {
+     "type": "hexagramlist",
+     "hexagrams": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Atribuir a um hexagrama o poder de decidir o resultado de um projeto é alegação sem comprovação. O texto deve servir como espelho de reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o número do hexagrama ao nome de referência:",
+     "pairs": [
+      [
+       "63",
+       "Depois da Conclusão"
+      ],
+      [
+       "59",
+       "Dispersão"
+      ],
+      [
+       "58",
+       "O Sereno (Lago)"
+      ],
+      [
+       "57",
+       "O Suave"
+      ]
+     ],
+     "e": "Os nomes seguem a tabela do curso; variam entre traduções."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama inferior do hexagrama 63 (Depois da Conclusão)?",
+     "o": [
+      "Qian (Céu)",
+      "Kan (Água)",
+      "Li (Fogo)",
+      "Kun (Terra)",
+      "Gen (Montanha)"
+     ],
+     "a": 2,
+     "e": "No hexagrama 63, o trigrama inferior é Li (Fogo)."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o trigrama superior do hexagrama 60 (Limitação)?",
+     "o": [
+      "Qian (Céu)",
+      "Xun (Vento / Madeira)",
+      "Dui (Lago)",
+      "Zhen (Trovão)",
+      "Kan (Água)"
+     ],
+     "a": 4,
+     "e": "No hexagrama 60, o trigrama superior é Kan (Água)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene pela sequência King Wen (do menor número ao maior):",
+     "items": [
+      "58 — O Sereno (Lago)",
+      "60 — Limitação",
+      "64 — Antes da Conclusão"
+     ],
+     "e": "A ordem é a dos números."
+    }
+   ]
+  }
+ }
+}

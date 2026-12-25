@@ -8,6 +8,7 @@ import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
+import { renderHexagramSheet, filterHexagrams } from './ui/hexagramsheet.js';
 
 // ---------- dados e estado ----------
 let storageOk = true;
@@ -56,7 +57,15 @@ async function trigramData() {
   return { list: d.trigrams.slice().sort((x, y) => x.order - y.order), trigrams: Object.fromEntries(d.trigrams.map(x => [x.id, x])) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+// Hexagramas do I Ching: catálogo (n → nome), fichas (n → ficha) e trigramas, para blocos hexagramlist e páginas.
+async function hexagramData() {
+  const [c, h, t] = await Promise.all([getJSON('content/data/iching-hexagrams.json'), getJSON('content/data/iching-hexagram-sheets.json'), trigramData()]);
+  const sheets = Object.fromEntries(h.sheets.map(x => [x.n, x]));
+  const catalog = Object.fromEntries(c.hexagrams.map(x => [x.n, { ...x, hanzi: sheets[x.n] && sheets[x.n].hanzi }]));
+  return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
+}
+
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -192,7 +201,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'hexagramlist') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];
@@ -265,6 +274,30 @@ async function viewTrigram(id) {
   const i = list.findIndex(x => x.id === id); const prev = list[i - 1]; const next = list[i + 1];
   show(`${renderTrigramSheet(t, { trigrams })}
    <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/trigram/${prev.id}">← ${esc(prev.pt)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/trigram/${next.id}">${esc(next.pt)} →</a>` : ''}</div></div>`);
+}
+
+async function viewHexagrams() {
+  const { list, sheets } = await hexagramData();
+  const done = list.filter(h => sheets[h.n]).length;
+  crumbs([['Hexagramas do I Ching']]);
+  show(`<h1>Hexagramas do I Ching</h1><p class="lead">Os 64 hexagramas na sequência King Wen: ${done} de 64 com ficha. Cada ficha tem estrutura, julgamento, imagem, interpretações, relações e um exercício.</p>
+   <label for="hq" class="meta">Buscar por número, nome, pinyin ou caractere (ex.: 11, Paz, Tai, 泰)</label><br><input id="hq" type="search" autocomplete="off" style="margin:.4rem 0 1rem;max-width:22rem;width:100%">
+   <div class="tcards" id="hgrid"></div><p class="meta" id="hnone" hidden>Nenhum hexagrama encontrado.</p>`);
+  const paint = () => {
+    const f = filterHexagrams(list, $('hq').value).filter(h => sheets[h.n]);
+    $('hgrid').innerHTML = f.map(h => `<a class="tcard" href="#/hexagram/${h.n}" style="text-decoration:none;color:inherit"><span class="n">${h.n}</span><span class="nm">${esc(h.hanzi)}</span><small>${esc(h.pt)}</small></a>`).join('');
+    $('hnone').hidden = f.length > 0;
+  };
+  $('hq').oninput = paint; paint();
+}
+async function viewHexagram(id) {
+  const d = await hexagramData(); const n = Number(id);
+  const h = d.catalog[n]; const s = d.sheets[n];
+  if (!h || !s) { crumbs([['Hexagramas do I Ching', '#/hexagrams'], ['Hexagrama']]); return show(`<h1>Ficha indisponível</h1><div class="empty">Este hexagrama não tem ficha.<br><br><a class="btn" href="#/hexagrams">Ver hexagramas</a></div>`); }
+  crumbs([['Hexagramas do I Ching', '#/hexagrams'], [`${n}. ${h.pt}`]]);
+  const prev = d.sheets[n - 1] && d.catalog[n - 1]; const next = d.sheets[n + 1] && d.catalog[n + 1];
+  show(`${renderHexagramSheet(s, h, d)}
+   <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/hexagram/${prev.n}">← ${prev.n}. ${esc(prev.pt)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/hexagram/${next.n}">${next.n}. ${esc(next.pt)} →</a>` : ''}</div></div>`);
 }
 
 // ---------- avaliações ----------
@@ -449,7 +482,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

@@ -53,7 +53,7 @@ export function validateCourse(course) {
   return e;
 }
 
-export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, trigramIds = null } = {}) {
+export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, trigramIds = null, hexagramIds = null } = {}) {
   const e = [];
   for (const l of courseChapter.lessons) {
     const blocks = lessonsFile.lessons[l.id] && lessonsFile.lessons[l.id].blocks;
@@ -63,6 +63,7 @@ export function validateLessons(courseChapter, lessonsFile, { sheetIds = null, t
       if (b.type === 'note' && !['fact', 'doctrine', 'interpretation', 'practice', 'claim'].includes(b.kind)) e.push(`aula ${l.id}: nota sem kind válido`);
       if (b.type === 'cardsheet' && sheetIds && !sheetIds.has(b.card)) e.push(`aula ${l.id}: cardsheet sem ficha para ${b.card}`);
       if (b.type === 'trigramsheet' && trigramIds && !trigramIds.has(b.trigram)) e.push(`aula ${l.id}: trigramsheet sem ficha para ${b.trigram}`);
+      if (b.type === 'hexagramlist' && hexagramIds) for (const n of b.hexagrams || []) if (!hexagramIds.has(n)) e.push(`aula ${l.id}: hexagramlist com hexagrama inexistente ${n}`);
       if (b.type === 'exercise') {
         if (exIds.has(b.id)) e.push(`aula ${l.id}: exercício duplicado ${b.id}`);
         exIds.add(b.id);

@@ -140,3 +140,14 @@
 - Verificado no navegador: lista de 8 com busca (nome sem acento, hanzi, sem resultado), ficha, página inexistente, 375 px sem rolagem horizontal, 14 exercícios de aula (cada aula com 2 fichas), teórica 100%, prática 100%, capítulo concluído, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa os tons de pinyin, os animais e partes do corpo do Shuogua, as direções e estações e as fases de cada trigrama; a pronúncia em português é aproximação.
 - Próximo: Cap. 5 (64 hexagramas), em lotes e com ficha própria, reaproveitando `iching-hexagrams.json` e o motor.
+
+## 2026-12-25 (17) — I Ching Cap. 5: Os 64 hexagramas
+- TDD: `tests/iching-relations.test.mjs` (3), `tests/iching-hexagram-sheets.test.mjs` (6) e `tests/iching-ch05.test.mjs` (8) antes do conteúdo; 145 testes passando.
+- Motor: `pairOf(n)` e `relations(n)` (par, invertido, complementar, nuclear) em `js/core/iching.js`. Estrutura e relações das fichas são calculadas, não escritas à mão.
+- Dados: 64 fichas com hanzi, pinyin com tons, tema, julgamento, imagem, simbolismo, leituras filosófica e oracular, orientação, exemplo e exercício. O teste exige que a imagem cite o trigrama superior e o inferior e que os textos não se repitam.
+- UI: `js/ui/hexagramsheet.js` (ficha com 17 elementos, selos de natureza do texto, links para trigramas e relações), bloco `hexagramlist` (validado por `hexagramIds`), rotas `#/hexagrams` (busca por número, nome, pinyin ou hanzi) e `#/hexagram/:n` com anterior e próximo, item no menu. Corrigida a grade de `.study` no celular (`minmax(0,1fr)`), que causava rolagem horizontal em aulas com tabela.
+- Conteúdo: 8 aulas de 8 hexagramas, 40 questões (8 por posição, campo `check` conferido com o motor) e prática de 28 itens (linhas, trigramas e relações).
+- Rigor: julgamentos e imagens são paráfrases; os nomes variam entre traduções; as leituras oracular e filosófica são interpretações; alegações de previsão são rotuladas como sem comprovação.
+- Verificado no navegador: lista de 64 e busca (número, nome, hanzi, sem resultado), ficha, página inexistente, 375 px sem rolagem horizontal, 32 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, sem erros no console.
+- Pendências de conteúdo: os julgamentos, as imagens, os caracteres e os tons de pinyin foram escritos de memória e precisam ser conferidos em fonte impressa antes de qualquer uso como referência.
+- Próximo: Cap. 6 (as seis linhas).

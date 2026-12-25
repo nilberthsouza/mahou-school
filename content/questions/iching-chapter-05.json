@@ -1,0 +1,628 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch05",
+ "questions": [
+  {
+   "id": "i05-01",
+   "q": "Qual é o nome de referência do hexagrama 15 na sequência King Wen?",
+   "o": [
+    "Desintegração",
+    "A Estagnação",
+    "Modéstia",
+    "O Conflito",
+    "Retirada"
+   ],
+   "a": 2,
+   "e": "O hexagrama 15 é Modéstia.",
+   "check": {
+    "name": 15
+   }
+  },
+  {
+   "id": "i05-02",
+   "q": "Qual é o nome de referência do hexagrama 25 na sequência King Wen?",
+   "o": [
+    "Inocência",
+    "Trabalho sobre o Corrompido",
+    "O Poder do Grande",
+    "Quietude",
+    "A Família"
+   ],
+   "a": 0,
+   "e": "O hexagrama 25 é Inocência.",
+   "check": {
+    "name": 25
+   }
+  },
+  {
+   "id": "i05-03",
+   "q": "Qual é o nome de referência do hexagrama 53 na sequência King Wen?",
+   "o": [
+    "O Suave",
+    "Retirada",
+    "Retorno",
+    "A Espera",
+    "Desenvolvimento Gradual"
+   ],
+   "a": 4,
+   "e": "O hexagrama 53 é Desenvolvimento Gradual.",
+   "check": {
+    "name": 53
+   }
+  },
+  {
+   "id": "i05-04",
+   "q": "Qual é o nome de referência do hexagrama 35 na sequência King Wen?",
+   "o": [
+    "Quietude",
+    "Progresso",
+    "O Incitar",
+    "Desintegração",
+    "Ascensão"
+   ],
+   "a": 1,
+   "e": "O hexagrama 35 é Progresso.",
+   "check": {
+    "name": 35
+   }
+  },
+  {
+   "id": "i05-05",
+   "q": "Qual é o nome de referência do hexagrama 12 na sequência King Wen?",
+   "o": [
+    "Obstáculo",
+    "Encontro",
+    "Dificuldade Inicial",
+    "A Estagnação",
+    "O Caldeirão"
+   ],
+   "a": 3,
+   "e": "O hexagrama 12 é A Estagnação.",
+   "check": {
+    "name": 12
+   }
+  },
+  {
+   "id": "i05-06",
+   "q": "Qual é o nome de referência do hexagrama 41 na sequência King Wen?",
+   "o": [
+    "Diminuição",
+    "Contemplação",
+    "Retorno",
+    "Obscurecimento da Luz",
+    "Opressão"
+   ],
+   "a": 0,
+   "e": "O hexagrama 41 é Diminuição.",
+   "check": {
+    "name": 41
+   }
+  },
+  {
+   "id": "i05-07",
+   "q": "Qual é o nome de referência do hexagrama 32 na sequência King Wen?",
+   "o": [
+    "Encontro",
+    "Trabalho sobre o Corrompido",
+    "Duração",
+    "Abundância",
+    "Retirada"
+   ],
+   "a": 2,
+   "e": "O hexagrama 32 é Duração.",
+   "check": {
+    "name": 32
+   }
+  },
+  {
+   "id": "i05-08",
+   "q": "Qual é o nome de referência do hexagrama 56 na sequência King Wen?",
+   "o": [
+    "Seguir",
+    "O Caldeirão",
+    "Antes da Conclusão",
+    "Reunião",
+    "O Viajante"
+   ],
+   "a": 4,
+   "e": "O hexagrama 56 é O Viajante.",
+   "check": {
+    "name": 56
+   }
+  },
+  {
+   "id": "i05-09",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Oposição\"?",
+   "o": [
+    "1",
+    "38",
+    "31",
+    "36",
+    "51"
+   ],
+   "a": 1,
+   "e": "Oposição é o hexagrama 38."
+  },
+  {
+   "id": "i05-10",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Preponderância do Pequeno\"?",
+   "o": [
+    "17",
+    "21",
+    "43",
+    "62",
+    "18"
+   ],
+   "a": 3,
+   "e": "Preponderância do Pequeno é o hexagrama 62."
+  },
+  {
+   "id": "i05-11",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Verdade Interior\"?",
+   "o": [
+    "30",
+    "19",
+    "53",
+    "33",
+    "61"
+   ],
+   "a": 4,
+   "e": "Verdade Interior é o hexagrama 61."
+  },
+  {
+   "id": "i05-12",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Graça\"?",
+   "o": [
+    "43",
+    "45",
+    "22",
+    "53",
+    "24"
+   ],
+   "a": 2,
+   "e": "Graça é o hexagrama 22."
+  },
+  {
+   "id": "i05-13",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Aumento\"?",
+   "o": [
+    "42",
+    "23",
+    "18",
+    "43",
+    "49"
+   ],
+   "a": 0,
+   "e": "Aumento é o hexagrama 42."
+  },
+  {
+   "id": "i05-14",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"A Estagnação\"?",
+   "o": [
+    "62",
+    "55",
+    "28",
+    "12",
+    "24"
+   ],
+   "a": 3,
+   "e": "A Estagnação é o hexagrama 12."
+  },
+  {
+   "id": "i05-15",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Antes da Conclusão\"?",
+   "o": [
+    "60",
+    "64",
+    "54",
+    "12",
+    "56"
+   ],
+   "a": 1,
+   "e": "Antes da Conclusão é o hexagrama 64."
+  },
+  {
+   "id": "i05-16",
+   "q": "Qual é o número, na sequência King Wen, do hexagrama chamado \"Abundância\"?",
+   "o": [
+    "57",
+    "45",
+    "55",
+    "29",
+    "64"
+   ],
+   "a": 2,
+   "e": "Abundância é o hexagrama 55."
+  },
+  {
+   "id": "i05-17",
+   "q": "Qual é o trigrama inferior do hexagrama 47 (Opressão)?",
+   "o": [
+    "Dui (Lago)",
+    "Kun (Terra)",
+    "Li (Fogo)",
+    "Zhen (Trovão)",
+    "Kan (Água)"
+   ],
+   "a": 4,
+   "e": "Trigrama inferior de 47: Kan (Água).",
+   "check": {
+    "part": "lower",
+    "of": 47
+   }
+  },
+  {
+   "id": "i05-18",
+   "q": "Qual é o trigrama inferior do hexagrama 62 (Preponderância do Pequeno)?",
+   "o": [
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Kan (Água)",
+    "Qian (Céu)",
+    "Zhen (Trovão)"
+   ],
+   "a": 0,
+   "e": "Trigrama inferior de 62: Gen (Montanha).",
+   "check": {
+    "part": "lower",
+    "of": 62
+   }
+  },
+  {
+   "id": "i05-19",
+   "q": "Qual é o trigrama inferior do hexagrama 22 (Graça)?",
+   "o": [
+    "Dui (Lago)",
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Li (Fogo)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 3,
+   "e": "Trigrama inferior de 22: Li (Fogo).",
+   "check": {
+    "part": "lower",
+    "of": 22
+   }
+  },
+  {
+   "id": "i05-20",
+   "q": "Qual é o trigrama inferior do hexagrama 34 (O Poder do Grande)?",
+   "o": [
+    "Zhen (Trovão)",
+    "Qian (Céu)",
+    "Kan (Água)",
+    "Gen (Montanha)",
+    "Kun (Terra)"
+   ],
+   "a": 1,
+   "e": "Trigrama inferior de 34: Qian (Céu).",
+   "check": {
+    "part": "lower",
+    "of": 34
+   }
+  },
+  {
+   "id": "i05-21",
+   "q": "Qual é o trigrama inferior do hexagrama 10 (A Conduta)?",
+   "o": [
+    "Gen (Montanha)",
+    "Dui (Lago)",
+    "Qian (Céu)",
+    "Li (Fogo)",
+    "Kan (Água)"
+   ],
+   "a": 1,
+   "e": "Trigrama inferior de 10: Dui (Lago).",
+   "check": {
+    "part": "lower",
+    "of": 10
+   }
+  },
+  {
+   "id": "i05-22",
+   "q": "Qual é o trigrama inferior do hexagrama 61 (Verdade Interior)?",
+   "o": [
+    "Kan (Água)",
+    "Xun (Vento / Madeira)",
+    "Kun (Terra)",
+    "Dui (Lago)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "e": "Trigrama inferior de 61: Dui (Lago).",
+   "check": {
+    "part": "lower",
+    "of": 61
+   }
+  },
+  {
+   "id": "i05-23",
+   "q": "Qual é o trigrama superior do hexagrama 16 (Entusiasmo)?",
+   "o": [
+    "Gen (Montanha)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Qian (Céu)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 2,
+   "e": "Trigrama superior de 16: Zhen (Trovão).",
+   "check": {
+    "part": "upper",
+    "of": 16
+   }
+  },
+  {
+   "id": "i05-24",
+   "q": "Qual é o trigrama superior do hexagrama 53 (Desenvolvimento Gradual)?",
+   "o": [
+    "Dui (Lago)",
+    "Kun (Terra)",
+    "Qian (Céu)",
+    "Gen (Montanha)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 4,
+   "e": "Trigrama superior de 53: Xun (Vento / Madeira).",
+   "check": {
+    "part": "upper",
+    "of": 53
+   }
+  },
+  {
+   "id": "i05-25",
+   "q": "Qual é o trigrama superior do hexagrama 48 (O Poço)?",
+   "o": [
+    "Kan (Água)",
+    "Qian (Céu)",
+    "Li (Fogo)",
+    "Dui (Lago)",
+    "Zhen (Trovão)"
+   ],
+   "a": 0,
+   "e": "Trigrama superior de 48: Kan (Água).",
+   "check": {
+    "part": "upper",
+    "of": 48
+   }
+  },
+  {
+   "id": "i05-26",
+   "q": "Qual é o trigrama superior do hexagrama 13 (Comunidade com os Homens)?",
+   "o": [
+    "Li (Fogo)",
+    "Kan (Água)",
+    "Dui (Lago)",
+    "Qian (Céu)",
+    "Xun (Vento / Madeira)"
+   ],
+   "a": 3,
+   "e": "Trigrama superior de 13: Qian (Céu).",
+   "check": {
+    "part": "upper",
+    "of": 13
+   }
+  },
+  {
+   "id": "i05-27",
+   "q": "Qual hexagrama tem Kan (Água) como trigrama superior e Dui (Lago) como inferior?",
+   "o": [
+    "Oposição",
+    "Limitação",
+    "Grandes Posses",
+    "Entusiasmo",
+    "Ascensão"
+   ],
+   "a": 1,
+   "e": "É o hexagrama 60.",
+   "check": {
+    "name": 60
+   }
+  },
+  {
+   "id": "i05-28",
+   "q": "Qual hexagrama tem Gen (Montanha) como trigrama superior e Kun (Terra) como inferior?",
+   "o": [
+    "Dispersão",
+    "Inocência",
+    "Desintegração",
+    "O Criativo",
+    "Retorno"
+   ],
+   "a": 2,
+   "e": "É o hexagrama 23.",
+   "check": {
+    "name": 23
+   }
+  },
+  {
+   "id": "i05-29",
+   "q": "Qual hexagrama tem Qian (Céu) como trigrama superior e Zhen (Trovão) como inferior?",
+   "o": [
+    "Inocência",
+    "Nutrição",
+    "Preponderância do Pequeno",
+    "Trabalho sobre o Corrompido",
+    "O Viajante"
+   ],
+   "a": 0,
+   "e": "É o hexagrama 25.",
+   "check": {
+    "name": 25
+   }
+  },
+  {
+   "id": "i05-30",
+   "q": "Qual hexagrama tem Dui (Lago) como trigrama superior e Qian (Céu) como inferior?",
+   "o": [
+    "Nutrição",
+    "O Suave",
+    "A União",
+    "Ascensão",
+    "Irromper"
+   ],
+   "a": 4,
+   "e": "É o hexagrama 43.",
+   "check": {
+    "name": 43
+   }
+  },
+  {
+   "id": "i05-31",
+   "q": "Qual hexagrama tem Zhen (Trovão) como trigrama superior e Kan (Água) como inferior?",
+   "o": [
+    "Libertação",
+    "Abundância",
+    "Obscurecimento da Luz",
+    "Retorno",
+    "Depois da Conclusão"
+   ],
+   "a": 0,
+   "e": "É o hexagrama 40.",
+   "check": {
+    "name": 40
+   }
+  },
+  {
+   "id": "i05-32",
+   "q": "Qual hexagrama tem Kan (Água) como trigrama superior e Qian (Céu) como inferior?",
+   "o": [
+    "Dificuldade Inicial",
+    "A Família",
+    "Diminuição",
+    "Morder e Unir",
+    "A Espera"
+   ],
+   "a": 4,
+   "e": "É o hexagrama 5.",
+   "check": {
+    "name": 5
+   }
+  },
+  {
+   "id": "i05-33",
+   "q": "Qual é o par na sequência King Wen do hexagrama 13 (Comunidade com os Homens)?",
+   "o": [
+    "Contemplação",
+    "Obscurecimento da Luz",
+    "O Poder do Grande",
+    "Grandes Posses",
+    "Desintegração"
+   ],
+   "a": 3,
+   "e": "O par na sequência king wen de 13 é 14 (Grandes Posses).",
+   "check": {
+    "rel": "pair",
+    "of": 13
+   }
+  },
+  {
+   "id": "i05-34",
+   "q": "Qual é o par na sequência King Wen do hexagrama 38 (Oposição)?",
+   "o": [
+    "Depois da Conclusão",
+    "A Família",
+    "Desintegração",
+    "A Jovem que se Casa",
+    "O Poder de Domar do Pequeno"
+   ],
+   "a": 1,
+   "e": "O par na sequência king wen de 38 é 37 (A Família).",
+   "check": {
+    "rel": "pair",
+    "of": 38
+   }
+  },
+  {
+   "id": "i05-35",
+   "q": "Qual é o hexagrama invertido (de cabeça para baixo) do hexagrama 54 (A Jovem que se Casa)?",
+   "o": [
+    "Nutrição",
+    "A Jovem que se Casa",
+    "Desenvolvimento Gradual",
+    "A Família",
+    "Aumento"
+   ],
+   "a": 2,
+   "e": "O hexagrama invertido (de cabeça para baixo) de 54 é 53 (Desenvolvimento Gradual).",
+   "check": {
+    "rel": "reverse",
+    "of": 54
+   }
+  },
+  {
+   "id": "i05-36",
+   "q": "Qual é o hexagrama complementar (todas as linhas trocadas) do hexagrama 48 (O Poço)?",
+   "o": [
+    "Influência",
+    "A Conduta",
+    "A Paz",
+    "Libertação",
+    "Morder e Unir"
+   ],
+   "a": 4,
+   "e": "O hexagrama complementar (todas as linhas trocadas) de 48 é 21 (Morder e Unir).",
+   "check": {
+    "rel": "complement",
+    "of": 48
+   }
+  },
+  {
+   "id": "i05-37",
+   "q": "Qual é o hexagrama nuclear (linhas 2-3-4 e 3-4-5) do hexagrama 49 (Revolução)?",
+   "o": [
+    "Encontro",
+    "A Família",
+    "Influência",
+    "Depois da Conclusão",
+    "Comunidade com os Homens"
+   ],
+   "a": 0,
+   "e": "O hexagrama nuclear (linhas 2-3-4 e 3-4-5) de 49 é 44 (Encontro).",
+   "check": {
+    "rel": "nuclear",
+    "of": 49
+   }
+  },
+  {
+   "id": "i05-38",
+   "q": "Quantos pares formam a sequência King Wen?",
+   "o": [
+    "Dezesseis",
+    "Trinta e dois",
+    "Sessenta e quatro",
+    "Oito",
+    "Cento e vinte e oito"
+   ],
+   "a": 1,
+   "e": "64 hexagramas em pares: 32."
+  },
+  {
+   "id": "i05-39",
+   "q": "O que é o hexagrama complementar?",
+   "o": [
+    "O virado de cabeça para baixo",
+    "O das linhas 2-3-4",
+    "O que vem logo depois na sequência",
+    "O que tem todas as linhas trocadas, yang por yin",
+    "O de mesmo nome"
+   ],
+   "a": 3,
+   "e": "Complementar é o de linhas trocadas."
+  },
+  {
+   "id": "i05-40",
+   "q": "Que linhas formam o hexagrama nuclear?",
+   "o": [
+    "As linhas 1-2-3 e 4-5-6",
+    "Somente a linha 1",
+    "As linhas 2-3-4 (inferior) e 3-4-5 (superior)",
+    "As linhas 1, 3 e 5",
+    "As linhas 4, 5 e 6 repetidas"
+   ],
+   "a": 2,
+   "e": "O nuclear usa as linhas centrais."
+  }
+ ]
+}
