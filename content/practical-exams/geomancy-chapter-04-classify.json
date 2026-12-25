@@ -1,0 +1,255 @@
+{
+ "kind": "classify",
+ "title": "Prática: correspondências astrológicas",
+ "instructions": "Responda usando a tabela do curso (tradição geomântica medieval europeia) e as classificações da astrologia tradicional.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Touro?",
+   "o": [
+    "Fortuna Major",
+    "Puella",
+    "Amissio",
+    "Conjunctio",
+    "Puer"
+   ],
+   "a": 2,
+   "e": "Amissio é de Touro."
+  },
+  {
+   "id": "p02",
+   "q": "Qual é a natureza tradicional de Saturno?",
+   "o": [
+    "neutro",
+    "maléfico",
+    "luminar",
+    "ponto lunar",
+    "benéfico"
+   ],
+   "a": 1,
+   "e": "Saturno: maléfico."
+  },
+  {
+   "id": "p03",
+   "q": "Qual é o temperamento tradicional do elemento Ar?",
+   "o": [
+    "neutro",
+    "fleumático",
+    "sanguíneo",
+    "colérico",
+    "melancólico"
+   ],
+   "a": 2,
+   "e": "Ar: sanguíneo."
+  },
+  {
+   "id": "p04",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Gêmeos?",
+   "o": [
+    "Conjunctio",
+    "Caput Draconis",
+    "Cauda Draconis",
+    "Albus",
+    "Acquisitio"
+   ],
+   "a": 3,
+   "e": "Albus é de Gêmeos."
+  },
+  {
+   "id": "p05",
+   "q": "Qual é o planeta da figura Albus, na tabela do curso?",
+   "o": [
+    "Mercúrio",
+    "Júpiter",
+    "Vênus",
+    "Sol",
+    "Lua"
+   ],
+   "a": 0,
+   "e": "Albus: Mercúrio."
+  },
+  {
+   "id": "p06",
+   "q": "Qual é o planeta da figura Rubeus, na tabela do curso?",
+   "o": [
+    "Júpiter",
+    "Sol",
+    "Marte",
+    "Lua",
+    "Vênus"
+   ],
+   "a": 2,
+   "e": "Rubeus: Marte."
+  },
+  {
+   "id": "p07",
+   "q": "Qual é a natureza tradicional de Sol?",
+   "o": [
+    "maléfico",
+    "ponto lunar",
+    "benéfico",
+    "luminar",
+    "neutro"
+   ],
+   "a": 3,
+   "e": "Sol: luminar."
+  },
+  {
+   "id": "p08",
+   "q": "Qual é a natureza tradicional de Vênus?",
+   "o": [
+    "neutro",
+    "luminar",
+    "maléfico",
+    "benéfico",
+    "ponto lunar"
+   ],
+   "a": 3,
+   "e": "Vênus: benéfico."
+  },
+  {
+   "id": "p09",
+   "q": "Qual é o temperamento tradicional do elemento Água?",
+   "o": [
+    "fleumático",
+    "neutro",
+    "colérico",
+    "sanguíneo",
+    "melancólico"
+   ],
+   "a": 0,
+   "e": "Água: fleumático."
+  },
+  {
+   "id": "p10",
+   "q": "Qual planeta rege o signo Câncer?",
+   "o": [
+    "Marte",
+    "Mercúrio",
+    "Lua",
+    "Sol",
+    "Vênus"
+   ],
+   "a": 2,
+   "e": "Câncer: Lua."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é o temperamento tradicional do elemento Fogo?",
+   "o": [
+    "colérico",
+    "melancólico",
+    "neutro",
+    "sanguíneo",
+    "fleumático"
+   ],
+   "a": 0,
+   "e": "Fogo: colérico."
+  },
+  {
+   "id": "p12",
+   "q": "Qual planeta rege o signo Capricórnio?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Lua",
+    "Marte",
+    "Vênus"
+   ],
+   "a": 1,
+   "e": "Capricórnio: Saturno."
+  },
+  {
+   "id": "p13",
+   "q": "Qual é o planeta da figura Tristitia, na tabela do curso?",
+   "o": [
+    "Saturno",
+    "Vênus",
+    "Lua",
+    "Mercúrio",
+    "Júpiter"
+   ],
+   "a": 0,
+   "e": "Tristitia: Saturno."
+  },
+  {
+   "id": "p14",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Peixes?",
+   "o": [
+    "Cauda Draconis",
+    "Albus",
+    "Laetitia",
+    "Conjunctio",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "Laetitia é de Peixes."
+  },
+  {
+   "id": "p15",
+   "q": "Qual planeta rege o signo Libra?",
+   "o": [
+    "Sol",
+    "Marte",
+    "Saturno",
+    "Lua",
+    "Vênus"
+   ],
+   "a": 4,
+   "e": "Libra: Vênus."
+  },
+  {
+   "id": "p16",
+   "q": "Qual é a polaridade tradicional do elemento Ar?",
+   "o": [
+    "ativa",
+    "passiva",
+    "neutra",
+    "mutável",
+    "fixa"
+   ],
+   "a": 0,
+   "e": "Ar é ativo."
+  },
+  {
+   "id": "p17",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Aquário?",
+   "o": [
+    "Populus",
+    "Tristitia",
+    "Rubeus",
+    "Puer",
+    "Puella"
+   ],
+   "a": 1,
+   "e": "Tristitia é de Aquário."
+  },
+  {
+   "id": "p18",
+   "q": "Qual planeta rege o signo Áries?",
+   "o": [
+    "Sol",
+    "Vênus",
+    "Marte",
+    "Júpiter",
+    "Mercúrio"
+   ],
+   "a": 2,
+   "e": "Áries: Marte."
+  },
+  {
+   "id": "p19",
+   "q": "Qual planeta rege o signo Escorpião?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Vênus",
+    "Sol",
+    "Lua"
+   ],
+   "a": 1,
+   "e": "Escorpião: Marte."
+  }
+ ]
+}

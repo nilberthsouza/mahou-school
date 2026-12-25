@@ -1,0 +1,800 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Listar os sete planetas tradicionais e os dois Nodos da Lua e as figuras de cada um.",
+      "Distinguir planetas benéficos, maléficos, luminares e neutro na astrologia tradicional.",
+      "Entender por que cada planeta tem duas figuras, e os Nodos, uma."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os sete planetas da astrologia tradicional"
+    },
+    {
+     "type": "p",
+     "text": "A astrologia medieval e renascentista trabalhava com sete planetas visíveis a olho nu: Sol, Lua, Mercúrio, Vênus, Marte, Júpiter e Saturno. A geomancia herdou esse quadro. Na tabela do curso, cada um desses sete planetas governa duas figuras, e as duas figuras restantes, Caput Draconis e Cauda Draconis, correspondem aos Nodos Norte e Sul da Lua, que não são planetas, e sim pontos astronômicos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Planeta",
+      "Natureza tradicional",
+      "Figuras"
+     ],
+     "rows": [
+      [
+       "Sol",
+       "luminar",
+       "Fortuna Major e Fortuna Minor"
+      ],
+      [
+       "Lua",
+       "luminar",
+       "Via e Populus"
+      ],
+      [
+       "Mercúrio",
+       "neutro",
+       "Albus e Conjunctio"
+      ],
+      [
+       "Vênus",
+       "benéfico",
+       "Amissio e Puella"
+      ],
+      [
+       "Marte",
+       "maléfico",
+       "Puer e Rubeus"
+      ],
+      [
+       "Júpiter",
+       "benéfico",
+       "Acquisitio e Laetitia"
+      ],
+      [
+       "Saturno",
+       "maléfico",
+       "Tristitia e Carcer"
+      ],
+      [
+       "Nodo Norte",
+       "ponto lunar",
+       "Caput Draconis"
+      ],
+      [
+       "Nodo Sul",
+       "ponto lunar",
+       "Cauda Draconis"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Benéficos, maléficos, luminares e neutro"
+    },
+    {
+     "type": "p",
+     "text": "Na astrologia tradicional, Júpiter e Vênus são chamados benéficos, Saturno e Marte são maléficos, o Sol e a Lua são os luminares e Mercúrio é neutro, pois toma a natureza dos planetas com que se associa. Na geomancia, essa classificação ajuda a explicar a tendência de algumas figuras: as de Júpiter e de Vênus costumam ser favoráveis, e as de Saturno e Marte, desfavoráveis ou intensas. Há exceções, e por isso a ficha de cada figura fala em tendência, e não em regra."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Luminares",
+       "Sol e Lua."
+      ],
+      [
+       "Benéficos",
+       "Júpiter e Vênus."
+      ],
+      [
+       "Maléficos",
+       "Saturno e Marte."
+      ],
+      [
+       "Nodos da Lua",
+       "Pontos astronômicos, e não planetas; correspondem a Caput e Cauda Draconis."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há sete planetas tradicionais e dois Nodos da Lua; as 16 figuras se dividem em 7 × 2 mais 2."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A astrologia tradicional classifica os planetas em benéficos, maléficos, luminares e neutro, e a geomancia herda essa classificação."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a figura de um planeta benéfico como favorecida e a de um maléfico como difícil, mas ressaltam que a pergunta e a casa mudam a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes memorizam a tabela de planetas e figuras com cartões de memória e a recitam em voz alta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Saturno ou Marte trazem azar a quem consulta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos planetas tradicionais há na astrologia clássica?",
+     "o": [
+      "Cinco",
+      "Oito",
+      "Sete",
+      "Nove",
+      "Doze"
+     ],
+     "a": 2,
+     "e": "Sol, Lua, Mercúrio, Vênus, Marte, Júpiter e Saturno."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o planeta à sua natureza tradicional:",
+     "pairs": [
+      [
+       "Júpiter",
+       "benéfico"
+      ],
+      [
+       "Saturno",
+       "maléfico"
+      ],
+      [
+       "Sol",
+       "luminar"
+      ],
+      [
+       "Mercúrio",
+       "neutro"
+      ]
+     ],
+     "e": "Classificação da astrologia tradicional."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que são Caput e Cauda Draconis na tabela?",
+     "o": [
+      "Figuras dos Nodos Norte e Sul da Lua, que não são planetas",
+      "Figuras de Marte e Saturno",
+      "Figuras do Sol e da Lua",
+      "Planetas dos signos",
+      "Figuras sem correspondência"
+     ],
+     "a": 0,
+     "e": "Nodos são pontos astronômicos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os planetas em ordem alfabética:",
+     "items": [
+      "Marte",
+      "Mercúrio",
+      "Saturno",
+      "Sol"
+     ],
+     "e": "Marte, Mercúrio, Saturno, Sol."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Listar os doze signos e o regente tradicional de cada um.",
+      "Associar cada signo às suas figuras na tabela do curso.",
+      "Reconhecer que o planeta da figura é o regente do seu signo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os doze signos e seus regentes"
+    },
+    {
+     "type": "p",
+     "text": "O zodíaco tem doze signos. Cada signo tem um regente tradicional, o planeta que o governa: Marte em Áries e Escorpião, Vênus em Touro e Libra, Mercúrio em Gêmeos e Virgem, a Lua em Câncer, o Sol em Leão, Júpiter em Sagitário e Peixes, e Saturno em Capricórnio e Aquário. Cada signo pertence a um dos quatro elementos, três signos por elemento."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Signo",
+      "Elemento do signo",
+      "Regente",
+      "Figuras"
+     ],
+     "rows": [
+      [
+       "Áries",
+       "Fogo",
+       "Marte",
+       "Puer"
+      ],
+      [
+       "Touro",
+       "Terra",
+       "Vênus",
+       "Amissio"
+      ],
+      [
+       "Gêmeos",
+       "Ar",
+       "Mercúrio",
+       "Albus"
+      ],
+      [
+       "Câncer",
+       "Água",
+       "Lua",
+       "Via e Populus"
+      ],
+      [
+       "Leão",
+       "Fogo",
+       "Sol",
+       "Fortuna Major e Fortuna Minor"
+      ],
+      [
+       "Virgem",
+       "Terra",
+       "Mercúrio",
+       "Conjunctio e Cauda Draconis"
+      ],
+      [
+       "Libra",
+       "Ar",
+       "Vênus",
+       "Puella"
+      ],
+      [
+       "Escorpião",
+       "Água",
+       "Marte",
+       "Rubeus"
+      ],
+      [
+       "Sagitário",
+       "Fogo",
+       "Júpiter",
+       "Acquisitio e Caput Draconis"
+      ],
+      [
+       "Capricórnio",
+       "Terra",
+       "Saturno",
+       "Carcer"
+      ],
+      [
+       "Aquário",
+       "Ar",
+       "Saturno",
+       "Tristitia"
+      ],
+      [
+       "Peixes",
+       "Água",
+       "Júpiter",
+       "Laetitia"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A regra que conecta planetas e signos"
+    },
+    {
+     "type": "p",
+     "text": "Repare que o planeta de cada uma das 14 figuras planetárias é o regente do signo atribuído a ela: Puer é de Marte e de Áries, regido por Marte; Acquisitio é de Júpiter e de Sagitário, regido por Júpiter. Os quatro signos que têm duas figuras são Câncer (Via e Populus), Leão (Fortuna Major e Fortuna Minor), Sagitário (Acquisitio e Caput Draconis) e Virgem (Conjunctio e Cauda Draconis). Os Nodos, sem planeta próprio, dividem o signo com uma figura planetária, e a atribuição deles varia entre autores."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Áries e Escorpião",
+       "Regente Marte: Puer e Rubeus."
+      ],
+      [
+       "Touro e Libra",
+       "Regente Vênus: Amissio e Puella."
+      ],
+      [
+       "Gêmeos e Virgem",
+       "Regente Mercúrio: Albus (Gêmeos); Conjunctio e Cauda Draconis (Virgem)."
+      ],
+      [
+       "Capricórnio e Aquário",
+       "Regente Saturno: Carcer e Tristitia."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os doze signos e seus regentes tradicionais formam uma tabela fixa da astrologia tradicional; as figuras de planetas conferem com ela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A atribuição de um signo a cada figura é doutrina da tradição geomântica medieval europeia, que reaproveita o regente de cada signo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns autores leem o signo como o ambiente em que o planeta da figura age, o que dá um tom especial à leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Treine em voz alta: diga o signo e responda qual é o regente e qual é a figura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o signo da figura determina o signo de nascimento de quem consulta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual planeta rege o signo de Leão?",
+     "o": [
+      "Lua",
+      "Sol",
+      "Marte",
+      "Júpiter",
+      "Saturno"
+     ],
+     "a": 1,
+     "e": "O Sol rege Leão."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o signo ao regente:",
+     "pairs": [
+      [
+       "Áries",
+       "Marte"
+      ],
+      [
+       "Touro",
+       "Vênus"
+      ],
+      [
+       "Câncer",
+       "Lua"
+      ],
+      [
+       "Capricórnio",
+       "Saturno"
+      ]
+     ],
+     "e": "Regentes tradicionais."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais figuras correspondem a Câncer, na tabela do curso?",
+     "o": [
+      "Fortuna Major e Fortuna Minor",
+      "Puer e Puella",
+      "Albus e Rubeus",
+      "Via e Populus",
+      "Carcer e Tristitia"
+     ],
+     "a": 3,
+     "e": "Ambas são da Lua em Câncer."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os signos de fogo por sua ordem no zodíaco:",
+     "items": [
+      "Áries",
+      "Leão",
+      "Sagitário"
+     ],
+     "e": "Áries, Leão, Sagitário."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever os quatro elementos e a polaridade e o temperamento tradicionais de cada um.",
+      "Distinguir qualidade, estabilidade, movimento, direção e velocidade das figuras.",
+      "Ver quais correspondências são mais estáveis e quais mais variáveis entre as tradições."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os quatro elementos"
+    },
+    {
+     "type": "p",
+     "text": "Fogo, Ar, Água e Terra são os quatro elementos da física antiga. Na geomancia, eles aparecem de dois modos: como as quatro linhas de cada figura (Fogo, Ar, Água e Terra, de cima para baixo) e como o elemento da figura, que é o da sua linha ativa. Os signos também têm elemento, e as duas informações nem sempre coincidem: Laetitia é uma figura de Fogo, mas seu signo, Peixes, é de Água."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Polaridade tradicional",
+      "Temperamento tradicional",
+      "Direção (hermetismo ocidental)",
+      "Figuras do elemento"
+     ],
+     "rows": [
+      [
+       "Fogo",
+       "ativa",
+       "colérico",
+       "Sul",
+       "Fortuna Minor, Amissio, Laetitia, Cauda Draconis"
+      ],
+      [
+       "Ar",
+       "ativa",
+       "sanguíneo",
+       "Leste",
+       "Acquisitio, Puer, Rubeus, Conjunctio"
+      ],
+      [
+       "Água",
+       "passiva",
+       "fleumático",
+       "Oeste",
+       "Via, Populus, Puella, Albus"
+      ],
+      [
+       "Terra",
+       "passiva",
+       "melancólico",
+       "Norte",
+       "Fortuna Major, Tristitia, Carcer, Caput Draconis"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Outras correspondências"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Polaridade: Fogo e Ar são ativos (masculinos, na terminologia antiga); Água e Terra são passivos (femininos). É também a polaridade das linhas: um ponto é ativo, dois pontos é passivo.",
+      "Qualidade e estabilidade: oito figuras são estáveis e oito são móveis; a estável tende à permanência e ao sim, e a móvel, à mudança e ao não.",
+      "Movimento: entrando, saindo ou ambos, conforme a figura puxe a situação para dentro ou para fora.",
+      "Temperamento: os quatro humores da medicina antiga (colérico, sanguíneo, fleumático e melancólico), atribuídos aos elementos.",
+      "Direção: a ligação entre elementos e pontos cardeais varia entre as tradições; a do hermetismo ocidental, usada aqui, não é a única.",
+      "Velocidade: alguns autores associam a figura móvel a eventos rápidos e a estável a eventos lentos; é uma leitura de uso, e não uma regra comprovada."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A polaridade de uma linha (um ponto, ativa; dois pontos, passiva) é um fato da estrutura da figura; os humores e as direções dos elementos são doutrina."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A associação de elementos a temperamentos vem da teoria dos quatro humores da medicina antiga, e as direções vêm de sistemas simbólicos que variam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A velocidade, a direção e o temperamento são camadas de leitura que alguns autores acrescentam; muitos praticantes as ignoram."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes usam apenas planeta, signo, elemento e qualidade, e deixam as demais correspondências para casos especiais."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o temperamento do consulente é revelado pela figura é alegação sem comprovação: a teoria dos humores não tem base científica."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual temperamento a tradição atribui ao elemento Fogo?",
+     "o": [
+      "Sanguíneo",
+      "Fleumático",
+      "Melancólico",
+      "Apático",
+      "Colérico"
+     ],
+     "a": 4,
+     "e": "Fogo, colérico."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o elemento ao temperamento:",
+     "pairs": [
+      [
+       "Fogo",
+       "colérico"
+      ],
+      [
+       "Ar",
+       "sanguíneo"
+      ],
+      [
+       "Água",
+       "fleumático"
+      ],
+      [
+       "Terra",
+       "melancólico"
+      ]
+     ],
+     "e": "Teoria dos quatro humores."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a polaridade tradicional de Água e Terra?",
+     "o": [
+      "Ativa",
+      "Passiva",
+      "Mutável",
+      "Neutra",
+      "Fixa"
+     ],
+     "a": 1,
+     "e": "Água e Terra são passivos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as linhas de cima para baixo:",
+     "items": [
+      "Fogo",
+      "Ar",
+      "Água",
+      "Terra"
+     ],
+     "e": "Convenção do curso."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar como as atribuições planetárias e zodiacais complementam a leitura de uma figura.",
+      "Comparar tabelas de correspondência de autores e tradições diferentes.",
+      "Declarar a tradição adotada ao usar uma correspondência."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como usar as correspondências na leitura"
+    },
+    {
+     "type": "p",
+     "text": "As atribuições não substituem o significado da figura: elas o complementam. O planeta indica a natureza da força em jogo, o signo indica o ambiente e o estilo, o elemento indica a esfera de vida, e a qualidade e o movimento indicam a duração e a direção. Uma figura como Fortuna Minor, do Sol em Leão, e móvel, sugere sucesso brilhante, mas passageiro. O leitor sempre deve ter em mente que essas leituras são convenções simbólicas, e não medições."
+    },
+    {
+     "type": "h",
+     "text": "Tabelas de autores e tradições diferentes"
+    },
+    {
+     "type": "p",
+     "text": "As tabelas de correspondência variam. Agrippa, os textos medievais, a Golden Dawn e autores modernos como Skinner e Greer concordam na maior parte, mas divergem em pontos específicos, sobretudo nos signos dos Nodos da Lua e em algumas classificações de tendência. A tabela do curso segue a tradição medieval europeia, com a atribuição de Gerard of Cremona para os Nodos (Sagitário para Caput Draconis e Virgem para Cauda Draconis); outros autores trocam ou alteram essas atribuições. Quando duas tabelas divergem, o praticante deve escolher uma, declarar qual escolheu e manter a escolha na leitura inteira."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ponto",
+      "Onde há acordo",
+      "Onde há divergência"
+     ],
+     "rows": [
+      [
+       "Planetas das 12 figuras planetárias",
+       "Amplo acordo",
+       "Poucas variantes"
+      ],
+      [
+       "Signos das 12 figuras planetárias",
+       "Amplo acordo, pois seguem o regente",
+       "Raras variantes"
+      ],
+      [
+       "Signos dos Nodos da Lua",
+       "Poucos",
+       "Várias atribuições, como a de Gerard of Cremona e outras"
+      ],
+      [
+       "Tendência favorável ou desfavorável",
+       "Em figuras extremas, como Fortuna Major e Cauda Draconis",
+       "Em figuras mistas, como Puer, Via e Conjunctio"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Tradição adotada",
+       "Tabela medieval europeia, citada com autores e variantes."
+      ],
+      [
+       "Divergência",
+       "Onde autores trocam planeta, signo ou tendência."
+      ],
+      [
+       "Regra do curso",
+       "Citar a tradição sempre que usar uma correspondência."
+      ],
+      [
+       "Escolha declarada",
+       "Escolher uma tabela e mantê-la durante a leitura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As tabelas de correspondência existentes em livros de Agrippa, Skinner, Greer e da Golden Dawn diferem em alguns pontos; isso se verifica comparando as edições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição geomântica trata sua tabela como parte da doutrina da arte."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns autores leem as divergências como adaptações regionais; outros, como erros de cópia. Os estudiosos discutem a questão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje o praticante cuidadoso escolhe uma tabela, anota qual é e a mantém em todo o diário."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma única tabela é a verdadeira e as demais erradas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como se deve proceder quando duas tabelas divergem?",
+     "o": [
+      "Misturar as duas ao acaso",
+      "Ignorar a divergência",
+      "Usar só a mais antiga, sempre",
+      "Escolher uma, declarar qual é e mantê-la na leitura",
+      "Trocar de tabela a cada figura"
+     ],
+     "a": 3,
+     "e": "A escolha deve ser declarada e constante."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o ponto ao nível de acordo entre autores:",
+     "pairs": [
+      [
+       "Planetas das figuras planetárias",
+       "Amplo acordo"
+      ],
+      [
+       "Signos dos Nodos",
+       "Muita divergência"
+      ],
+      [
+       "Signos das figuras planetárias",
+       "Seguem o regente"
+      ],
+      [
+       "Tendência de figuras mistas",
+       "Varia"
+      ]
+     ],
+     "e": "Ver a tabela da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem atribuiu Sagitário ao Nodo Norte e Virgem ao Nodo Sul, segundo a fonte do curso?",
+     "o": [
+      "Gerard of Cremona",
+      "Skinner",
+      "Greer",
+      "A Golden Dawn",
+      "Cattan"
+     ],
+     "a": 0,
+     "e": "Atribuição com variantes entre autores."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura de uma figura com suas correspondências:",
+     "items": [
+      "Identificar a figura",
+      "Ver planeta e signo",
+      "Ver elemento e qualidade",
+      "Declarar a tradição usada"
+     ],
+     "e": "Do reconhecimento à declaração da tradição."
+    }
+   ]
+  }
+ }
+}

@@ -105,9 +105,33 @@
     {
       "id": "ch04",
       "title": "Correspondências astrológicas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Sete planetas, doze signos, quatro elementos, polaridade, qualidade e temperamento, com as divergências entre autores.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Os sete planetas e os Nodos da Lua",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Os doze signos e seus regentes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Elementos e outras correspondências",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Interpretar e comparar tradições",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-04.json",
+      "questionsFile": "content/questions/geomancy-chapter-04.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-04-classify.json"
     },
     {
       "id": "ch05",

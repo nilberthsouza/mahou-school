@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "g04-01",
+   "q": "Qual é o planeta da figura Rubeus, na tabela do curso?",
+   "o": [
+    "Mercúrio",
+    "Vênus",
+    "Marte",
+    "Nodo Norte",
+    "Sol"
+   ],
+   "a": 2,
+   "e": "Rubeus: Marte."
+  },
+  {
+   "id": "g04-02",
+   "q": "De que elemento é o signo Libra?",
+   "o": [
+    "Ar",
+    "Terra",
+    "Éter",
+    "Água",
+    "Fogo"
+   ],
+   "a": 0,
+   "e": "Libra é um signo de Ar."
+  },
+  {
+   "id": "g04-03",
+   "q": "Qual é o temperamento tradicional do elemento Terra?",
+   "o": [
+    "neutro",
+    "colérico",
+    "sanguíneo",
+    "fleumático",
+    "melancólico"
+   ],
+   "a": 4,
+   "e": "Terra: melancólico."
+  },
+  {
+   "id": "g04-04",
+   "q": "Qual afirmação descreve a relação entre o planeta de uma figura e o signo dela?",
+   "o": [
+    "O planeta não tem relação com o signo",
+    "O planeta é o regente do signo, nas figuras planetárias",
+    "O signo é regido por outro planeta sempre",
+    "O planeta é sempre Saturno",
+    "O signo é sempre de Fogo"
+   ],
+   "a": 1,
+   "e": "Ex.: Puer, de Marte e Áries."
+  },
+  {
+   "id": "g04-05",
+   "q": "Qual é a polaridade tradicional do elemento Terra?",
+   "o": [
+    "fixa",
+    "neutra",
+    "mutável",
+    "passiva",
+    "ativa"
+   ],
+   "a": 3,
+   "e": "Terra é passiva."
+  },
+  {
+   "id": "g04-06",
+   "q": "Qual planeta rege o signo Áries?",
+   "o": [
+    "Marte",
+    "Vênus",
+    "Saturno",
+    "Júpiter",
+    "Mercúrio"
+   ],
+   "a": 0,
+   "e": "Áries é regido por Marte."
+  },
+  {
+   "id": "g04-07",
+   "q": "Qual planeta rege o signo Câncer?",
+   "o": [
+    "Júpiter",
+    "Mercúrio",
+    "Lua",
+    "Vênus",
+    "Sol"
+   ],
+   "a": 2,
+   "e": "Câncer é regido por Lua."
+  },
+  {
+   "id": "g04-08",
+   "q": "Qual destas figuras é do planeta Vênus, na tabela do curso?",
+   "o": [
+    "Laetitia",
+    "Fortuna Major",
+    "Tristitia",
+    "Populus",
+    "Puella"
+   ],
+   "a": 4,
+   "e": "Puella é de Vênus."
+  },
+  {
+   "id": "g04-09",
+   "q": "Qual planeta rege o signo Capricórnio?",
+   "o": [
+    "Júpiter",
+    "Saturno",
+    "Mercúrio",
+    "Lua",
+    "Vênus"
+   ],
+   "a": 1,
+   "e": "Capricórnio é regido por Saturno."
+  },
+  {
+   "id": "g04-10",
+   "q": "Qual é o planeta da figura Fortuna Minor, na tabela do curso?",
+   "o": [
+    "Vênus",
+    "Nodo Norte",
+    "Júpiter",
+    "Sol",
+    "Mercúrio"
+   ],
+   "a": 3,
+   "e": "Fortuna Minor: Sol."
+  },
+  {
+   "id": "g04-11",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Escorpião?",
+   "o": [
+    "Tristitia",
+    "Laetitia",
+    "Populus",
+    "Carcer",
+    "Rubeus"
+   ],
+   "a": 4,
+   "e": "Rubeus é de Escorpião."
+  },
+  {
+   "id": "g04-12",
+   "q": "Em que ponto Agrippa, a Golden Dawn, Skinner e Greer mais divergem na tabela de correspondências?",
+   "o": [
+    "Nos nomes dos planetas",
+    "No número de figuras",
+    "Nos signos dos Nodos da Lua",
+    "Na existência do Sol",
+    "No número de linhas"
+   ],
+   "a": 2,
+   "e": "As atribuições de Caput e Cauda variam."
+  },
+  {
+   "id": "g04-13",
+   "q": "Como proceder quando duas tabelas divergem?",
+   "o": [
+    "Escolher uma, declarar qual é e mantê-la na leitura",
+    "Misturar as duas ao acaso",
+    "Ignorar a divergência",
+    "Trocar de tabela a cada figura",
+    "Usar uma tabela inventada"
+   ],
+   "a": 0,
+   "e": "Escolha declarada e constante."
+  },
+  {
+   "id": "g04-14",
+   "q": "De que elemento é o signo Leão?",
+   "o": [
+    "Terra",
+    "Éter",
+    "Ar",
+    "Fogo",
+    "Água"
+   ],
+   "a": 3,
+   "e": "Leão é um signo de Fogo."
+  },
+  {
+   "id": "g04-15",
+   "q": "Qual é a natureza tradicional de Saturno?",
+   "o": [
+    "ponto lunar",
+    "maléfico",
+    "benéfico",
+    "luminar",
+    "neutro"
+   ],
+   "a": 1,
+   "e": "Saturno é maléfico."
+  },
+  {
+   "id": "g04-16",
+   "q": "Qual é o planeta da figura Conjunctio, na tabela do curso?",
+   "o": [
+    "Sol",
+    "Nodo Norte",
+    "Mercúrio",
+    "Vênus",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "Conjunctio: Mercúrio."
+  },
+  {
+   "id": "g04-17",
+   "q": "Qual é o planeta da figura Tristitia, na tabela do curso?",
+   "o": [
+    "Lua",
+    "Nodo Norte",
+    "Júpiter",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 4,
+   "e": "Tristitia: Saturno."
+  },
+  {
+   "id": "g04-18",
+   "q": "Qual destas figuras é do planeta Lua, na tabela do curso?",
+   "o": [
+    "Populus",
+    "Fortuna Minor",
+    "Puer",
+    "Fortuna Major",
+    "Albus"
+   ],
+   "a": 0,
+   "e": "Populus é de Lua."
+  },
+  {
+   "id": "g04-19",
+   "q": "Qual planeta rege o signo Peixes?",
+   "o": [
+    "Lua",
+    "Vênus",
+    "Saturno",
+    "Júpiter",
+    "Marte"
+   ],
+   "a": 3,
+   "e": "Peixes é regido por Júpiter."
+  },
+  {
+   "id": "g04-20",
+   "q": "De que elemento é o signo Aquário?",
+   "o": [
+    "Água",
+    "Ar",
+    "Éter",
+    "Fogo",
+    "Terra"
+   ],
+   "a": 1,
+   "e": "Aquário é um signo de Ar."
+  },
+  {
+   "id": "g04-21",
+   "q": "Qual é a natureza tradicional de Mercúrio?",
+   "o": [
+    "ponto lunar",
+    "neutro",
+    "benéfico",
+    "luminar",
+    "maléfico"
+   ],
+   "a": 1,
+   "e": "Mercúrio é neutro."
+  },
+  {
+   "id": "g04-22",
+   "q": "Qual destas figuras é do planeta Júpiter, na tabela do curso?",
+   "o": [
+    "Populus",
+    "Albus",
+    "Via",
+    "Acquisitio",
+    "Fortuna Major"
+   ],
+   "a": 3,
+   "e": "Acquisitio é de Júpiter."
+  },
+  {
+   "id": "g04-23",
+   "q": "Como tratar o temperamento atribuído a um elemento?",
+   "o": [
+    "Como fato da psicologia",
+    "Como medição",
+    "Como doutrina da teoria antiga dos humores, sem base científica",
+    "Como resultado de laboratório",
+    "Como lei natural"
+   ],
+   "a": 2,
+   "e": "A teoria dos humores é antiga."
+  },
+  {
+   "id": "g04-24",
+   "q": "Como tratar a afirmação de que o planeta da figura determina o destino de quem consulta?",
+   "o": [
+    "Como fato histórico",
+    "Como regra astronômica",
+    "Como lei física",
+    "Como doutrina comprovada",
+    "Como alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "As correspondências são convenções simbólicas."
+  },
+  {
+   "id": "g04-25",
+   "q": "Qual planeta rege o signo Touro?",
+   "o": [
+    "Vênus",
+    "Lua",
+    "Júpiter",
+    "Marte",
+    "Sol"
+   ],
+   "a": 0,
+   "e": "Touro é regido por Vênus."
+  },
+  {
+   "id": "g04-26",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Gêmeos?",
+   "o": [
+    "Amissio",
+    "Populus",
+    "Tristitia",
+    "Albus",
+    "Via"
+   ],
+   "a": 3,
+   "e": "Albus é de Gêmeos."
+  },
+  {
+   "id": "g04-27",
+   "q": "Qual é a natureza tradicional de Lua?",
+   "o": [
+    "ponto lunar",
+    "luminar",
+    "neutro",
+    "benéfico",
+    "maléfico"
+   ],
+   "a": 1,
+   "e": "Lua é luminar."
+  },
+  {
+   "id": "g04-28",
+   "q": "Qual planeta rege o signo Libra?",
+   "o": [
+    "Saturno",
+    "Júpiter",
+    "Vênus",
+    "Mercúrio",
+    "Lua"
+   ],
+   "a": 2,
+   "e": "Libra é regido por Vênus."
+  },
+  {
+   "id": "g04-29",
+   "q": "Qual destas figuras é do planeta Mercúrio, na tabela do curso?",
+   "o": [
+    "Albus",
+    "Populus",
+    "Rubeus",
+    "Puella",
+    "Cauda Draconis"
+   ],
+   "a": 0,
+   "e": "Albus é de Mercúrio."
+  },
+  {
+   "id": "g04-30",
+   "q": "Qual destas figuras é do planeta Marte, na tabela do curso?",
+   "o": [
+    "Via",
+    "Conjunctio",
+    "Caput Draconis",
+    "Tristitia",
+    "Puer"
+   ],
+   "a": 4,
+   "e": "Puer é de Marte."
+  },
+  {
+   "id": "g04-31",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Áries?",
+   "o": [
+    "Puer",
+    "Acquisitio",
+    "Cauda Draconis",
+    "Puella",
+    "Caput Draconis"
+   ],
+   "a": 0,
+   "e": "Puer é de Áries."
+  },
+  {
+   "id": "g04-32",
+   "q": "Que figuras correspondem aos Nodos da Lua?",
+   "o": [
+    "Via e Populus",
+    "Puer e Puella",
+    "Albus e Rubeus",
+    "Carcer e Conjunctio",
+    "Caput Draconis e Cauda Draconis"
+   ],
+   "a": 4,
+   "e": "Cabeça e Cauda do Dragão."
+  },
+  {
+   "id": "g04-33",
+   "q": "O que a regra do curso exige ao usar uma correspondência?",
+   "o": [
+    "Esconder a fonte",
+    "Usar a tabela mais curta",
+    "Misturar as tradições",
+    "Citar a tradição de onde ela vem",
+    "Usar apenas o nome latino"
+   ],
+   "a": 3,
+   "e": "Há divergências entre autores."
+  },
+  {
+   "id": "g04-34",
+   "q": "Qual é o temperamento tradicional do elemento Ar?",
+   "o": [
+    "colérico",
+    "sanguíneo",
+    "neutro",
+    "melancólico",
+    "fleumático"
+   ],
+   "a": 1,
+   "e": "Ar: sanguíneo."
+  },
+  {
+   "id": "g04-35",
+   "q": "Qual destas figuras é do planeta Saturno, na tabela do curso?",
+   "o": [
+    "Rubeus",
+    "Albus",
+    "Carcer",
+    "Conjunctio",
+    "Cauda Draconis"
+   ],
+   "a": 2,
+   "e": "Carcer é de Saturno."
+  },
+  {
+   "id": "g04-36",
+   "q": "Qual é a natureza tradicional de Júpiter?",
+   "o": [
+    "maléfico",
+    "neutro",
+    "ponto lunar",
+    "luminar",
+    "benéfico"
+   ],
+   "a": 4,
+   "e": "Júpiter é benéfico."
+  },
+  {
+   "id": "g04-37",
+   "q": "Qual figura, que não é de um Nodo, tem como signo Touro?",
+   "o": [
+    "Amissio",
+    "Fortuna Minor",
+    "Puella",
+    "Via",
+    "Fortuna Major"
+   ],
+   "a": 0,
+   "e": "Amissio é de Touro."
+  },
+  {
+   "id": "g04-38",
+   "q": "Qual é o temperamento tradicional do elemento Fogo?",
+   "o": [
+    "neutro",
+    "colérico",
+    "melancólico",
+    "sanguíneo",
+    "fleumático"
+   ],
+   "a": 1,
+   "e": "Fogo: colérico."
+  },
+  {
+   "id": "g04-39",
+   "q": "Qual é a polaridade tradicional do elemento Fogo?",
+   "o": [
+    "fixa",
+    "mutável",
+    "passiva",
+    "ativa",
+    "neutra"
+   ],
+   "a": 3,
+   "e": "Fogo é ativa."
+  },
+  {
+   "id": "g04-40",
+   "q": "Por que os Nodos da Lua não têm planeta?",
+   "o": [
+    "Porque são idênticos ao Sol",
+    "Porque a tradição os rejeita",
+    "Porque são pontos astronômicos, e não planetas",
+    "Porque são figuras estáveis",
+    "Porque são signos"
+   ],
+   "a": 2,
+   "e": "Nodos são pontos."
+  }
+ ]
+}

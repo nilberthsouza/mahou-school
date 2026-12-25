@@ -304,3 +304,13 @@
 - Decisão: Caput Draconis classificada como neutra, favorável para começos (a fonte a chama de figura neutra); Fortuna Minor, Puer, Via, Populus e Conjunctio como neutras; classificações variam entre autores.
 - Verificado no navegador: enciclopédia (filtros, ficha, navegação), 5 aulas com 20 exercícios corretos e 16 fichas nas aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: Cap. 4 (correspondências astrológicas).
+
+## 2026-12-25 (33) — Geomancia Cap. 4: Correspondências astrológicas
+- TDD: `tests/geomancy-corr.test.mjs` (4) e `tests/geomancy-ch04.test.mjs` (9) antes do conteúdo; 319 testes passando.
+- `js/core/geomancy-tools.js`: `signRuler`, `planetNature`, `elementPolarity`, `elementTemperament`, `figuresBySign`, `figuresByPlanet`, `compareTables`.
+- Invariante testado: nas 14 figuras planetárias, o planeta é o regente tradicional do signo atribuído; os Nodos (Caput em Sagitário, Cauda em Virgem) dividem o signo com uma figura planetária.
+- 4 aulas (planetas e Nodos; signos e regentes; elementos, polaridade, temperamento, direção, velocidade, qualidade e movimento; interpretar e comparar tradições), 16 exercícios, 40 questões, prática de 19 itens conferidos com as ferramentas.
+- Decisões de conteúdo: temperamentos e direções dos elementos apresentados como doutrina (teoria dos humores; direções do hermetismo ocidental, que variam); velocidade tratada como leitura de uso, não regra; a tabela do curso é declarada e a regra é citar a tradição usada.
+- Pendência: conferir em Skinner, Greer e Agrippa onde exatamente divergem as tabelas (a aula afirma divergência principalmente nos Nodos e em figuras de tendência mista, a partir da fonte enciclopédica).
+- Verificado no navegador: 4 aulas com 16 exercícios corretos, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Próximo: Cap. 5 (geração das figuras: métodos de consulta).
