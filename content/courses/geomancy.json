@@ -38,9 +38,33 @@
     {
       "id": "ch02",
       "title": "Fundamentos matemáticos e simbólicos",
-      "status": "planned",
+      "status": "ready",
       "summary": "Quatro linhas de pontos, paridade, representação binária (2^4 = 16 figuras), estrutura das figuras e operações de paridade e XOR.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Pontos, linhas e paridade",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Representação binária: as 16 figuras",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Estrutura das figuras",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Operações: paridade, XOR e combinação",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-02.json",
+      "questionsFile": "content/questions/geomancy-chapter-02.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-02-classify.json"
     },
     {
       "id": "ch03",

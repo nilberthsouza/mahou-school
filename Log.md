@@ -284,3 +284,12 @@
 - Pendência de conteúdo: conferir em fonte impressa datas e títulos citados (Cattan 1558, Turner 1655, Heydon 1664, Skinner 1980, Greer 2009; Hugh of Santalla e Gerard of Cremona) antes da versão final.
 - Verificado no navegador: 4 aulas com exercícios corretos, prova teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Próximo: Cap. 2 (fundamentos matemáticos e simbólicos).
+
+## 2026-12-25 (31) — Geomancia Cap. 2: Fundamentos matemáticos e simbólicos
+- TDD: `tests/geomancy-ch02.test.mjs` (7) antes do conteúdo; 296 testes passando.
+- 4 aulas (pontos, linhas e paridade; representação binária e as 16 figuras; estrutura, de cabeça para baixo, invertida e simétricas; paridade, XOR e combinação), 16 exercícios, 40 questões (g02-01…g02-40; os cálculos das questões e da prática foram gerados com a mesma tabela de bits do motor).
+- Prática: 21 itens de cálculo (combinar figuras, código binário, linhas de pontos para figura, total de pontos), 10 sorteados; o teste recalcula cada resposta com `js/core/geomancy.js`.
+- Decisão: a notação binária (1 = ímpar, 0 = par; Fogo a Terra) é apresentada como convenção do curso, e não como notação histórica.
+- Pendência: a tabela de bits continua a conferir em Skinner ou Greer antes do Cap. 3; os exemplos desta aula usam Via, Populus, Laetitia, Tristitia, Puer, Puella, Carcer, Conjunctio, Amissio, Acquisitio, Albus e Rubeus.
+- Verificado no navegador: aulas, teórica 100%, prática 100%, desbloqueio do Cap. 2 pelo Cap. 1, 375 px sem rolagem horizontal, sem erros no console.
+- Próximo: Cap. 3 (as 16 figuras).

@@ -1,0 +1,803 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar como uma linha de pontos vira ímpar ou par.",
+      "Identificar as quatro linhas de uma figura: Fogo, Ar, Água e Terra.",
+      "Distinguir a convenção do curso das variações entre as tradições."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A linha de pontos"
+    },
+    {
+     "type": "p",
+     "text": "A geomancia trabalha com figuras de quatro linhas. Cada linha é formada por pontos: um ponto representa uma quantidade ímpar, e dois pontos representam uma quantidade par. Na geração tradicional, o consulente marca uma fileira de pontos sem contá-los e depois os conta aos pares; se sobra um, a linha é ímpar e fica com um ponto, e se não sobra nenhum, a linha é par e fica com dois pontos. Só a paridade importa: 3, 7 e 11 pontos dão o mesmo resultado, um ponto."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Contagem",
+      "Resto ao contar de dois em dois",
+      "Linha",
+      "Paridade"
+     ],
+     "rows": [
+      [
+       "5 pontos",
+       "1",
+       "1 ponto",
+       "Ímpar"
+      ],
+      [
+       "8 pontos",
+       "0",
+       "2 pontos",
+       "Par"
+      ],
+      [
+       "11 pontos",
+       "1",
+       "1 ponto",
+       "Ímpar"
+      ],
+      [
+       "12 pontos",
+       "0",
+       "2 pontos",
+       "Par"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As quatro linhas"
+    },
+    {
+     "type": "p",
+     "text": "As quatro linhas de uma figura são lidas de cima para baixo e recebem os nomes dos quatro elementos: Fogo (primeira linha), Ar (segunda), Água (terceira) e Terra (quarta). Essa convenção do curso é a mesma que costuma ser adotada em obras modernas de geomancia; algumas tradições e autores descrevem a ordem de outro modo, e o curso sempre dirá quando uma convenção for escolha didática."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Linha",
+      "Elemento"
+     ],
+     "rows": [
+      [
+       "1ª",
+       "Primeira linha, no alto",
+       "Fogo"
+      ],
+      [
+       "2ª",
+       "Segunda linha",
+       "Ar"
+      ],
+      [
+       "3ª",
+       "Terceira linha",
+       "Água"
+      ],
+      [
+       "4ª",
+       "Quarta linha, embaixo",
+       "Terra"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Ponto único",
+       "Linha ímpar."
+      ],
+      [
+       "Dois pontos",
+       "Linha par."
+      ],
+      [
+       "Primeira linha",
+       "Fogo, no alto da figura."
+      ],
+      [
+       "Quarta linha",
+       "Terra, embaixo da figura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Contar de dois em dois e olhar o resto é uma operação aritmética simples: o resto é 1 para ímpar e 0 para par."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais associam as quatro linhas aos quatro elementos, e dizem que a figura reúne o que há de fogo, ar, água e terra na questão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a linha como um eixo simbólico: a de Fogo diz respeito ao impulso, a de Terra à matéria. Essas leituras variam entre tradições."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes marcam os pontos em papel ou geram as linhas por programa de computador; o resultado é sempre ímpar ou par."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o número exato de pontos marcados revela o futuro é alegação sem comprovação; só a paridade entra no método."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma linha com um ponto é:",
+     "o": [
+      "Par",
+      "Dupla",
+      "Ímpar",
+      "Mutável",
+      "Neutra"
+     ],
+     "a": 2,
+     "e": "Um ponto é ímpar, dois pontos é par."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a linha ao elemento:",
+     "pairs": [
+      [
+       "Primeira linha",
+       "Fogo"
+      ],
+      [
+       "Segunda linha",
+       "Ar"
+      ],
+      [
+       "Terceira linha",
+       "Água"
+      ],
+      [
+       "Quarta linha",
+       "Terra"
+      ]
+     ],
+     "e": "Convenção do curso, de cima para baixo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Marcados 11 pontos e contados de dois em dois, que linha resulta?",
+     "o": [
+      "Um ponto, ímpar",
+      "Dois pontos, par",
+      "Três pontos",
+      "Nenhuma linha",
+      "Uma linha mutável"
+     ],
+     "a": 0,
+     "e": "Sobra um ponto, e o resto 1 indica linha ímpar."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as linhas de cima para baixo:",
+     "items": [
+      "Fogo",
+      "Ar",
+      "Água",
+      "Terra"
+     ],
+     "e": "Convenção do curso."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Mostrar por que existem exatamente 16 figuras (2^4).",
+      "Converter uma figura em código binário de quatro dígitos e de volta.",
+      "Entender a convenção de bits adotada neste curso."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Dois estados, quatro posições"
+    },
+    {
+     "type": "p",
+     "text": "Cada linha tem dois estados possíveis: ímpar (um ponto) ou par (dois pontos). Uma figura tem quatro linhas. O número de figuras possíveis é 2 × 2 × 2 × 2 = 2^4 = 16. Não há figura de cinco linhas nem figuras repetidas: as 16 figuras esgotam todas as combinações."
+    },
+    {
+     "type": "h",
+     "text": "A convenção do curso"
+    },
+    {
+     "type": "p",
+     "text": "Neste curso, uma linha ímpar (um ponto) vale 1 e uma linha par (dois pontos) vale 0. O código de uma figura é lido de cima para baixo: Fogo, Ar, Água, Terra. Por exemplo, Via tem quatro linhas de um ponto e se escreve 1111; Populus tem quatro linhas de dois pontos e se escreve 0000; Laetitia tem um ponto na linha de Fogo e dois pontos nas outras, e se escreve 1000. Essa é a convenção do curso, escolhida para o cálculo; outras obras podem usar outra notação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Fogo",
+      "Ar",
+      "Água",
+      "Terra",
+      "Código"
+     ],
+     "rows": [
+      [
+       "Via",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1111"
+      ],
+      [
+       "Populus",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0000"
+      ],
+      [
+       "Laetitia",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1000"
+      ],
+      [
+       "Amissio",
+       "1",
+       "0",
+       "1",
+       "0",
+       "1010"
+      ],
+      [
+       "Acquisitio",
+       "0",
+       "1",
+       "0",
+       "1",
+       "0101"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O código binário também pode ser lido como um número de 0 a 15. Por exemplo, 1010 vale 10, e 0101 vale 5. Isso é útil para ordenar as figuras e para conferir cálculos, mas o número não é um símbolo divinatório; é apenas um jeito de escrever a figura."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Com quatro posições de dois estados cada, existem 2^4 = 16 combinações. Esse é um fato matemático."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que as 16 figuras cobrem todas as situações possíveis de uma questão. É uma doutrina, e não uma conclusão matemática."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos estudiosos veem na geomancia um sistema binário avant la lettre, ainda que os autores medievais não escrevessem em binário. A leitura binária é nossa ferramenta de estudo moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje, quem estuda a geomancia costuma escrever as figuras em código binário para calcular combinações e conferir o escudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que o número 16 prova uma ordem cósmica oculta é alegação sem comprovação; é consequência de contar duas opções em quatro posições."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas figuras geomânticas diferentes existem?",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "32"
+     ],
+     "a": 3,
+     "e": "2^4 = 16."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura ao código (Fogo a Terra):",
+     "pairs": [
+      [
+       "Via",
+       "1111"
+      ],
+      [
+       "Populus",
+       "0000"
+      ],
+      [
+       "Laetitia",
+       "1000"
+      ],
+      [
+       "Amissio",
+       "1010"
+      ]
+     ],
+     "e": "Ímpar vale 1 e par vale 0."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que existem exatamente 16 figuras?",
+     "o": [
+      "Porque são 16 planetas",
+      "Porque há duas opções em cada uma das quatro linhas, e 2^4 = 16",
+      "Porque cada figura tem 16 pontos",
+      "Porque a tradição fixou esse número arbitrariamente",
+      "Porque são 4 elementos vezes 4 casas"
+     ],
+     "a": 1,
+     "e": "É uma consequência matemática."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas para obter o código de uma figura:",
+     "items": [
+      "Observar cada linha, de cima para baixo",
+      "Marcar 1 para ímpar e 0 para par",
+      "Escrever os quatro dígitos em sequência",
+      "Ler o código como número de 0 a 15, se quiser"
+     ],
+     "e": "Do desenho ao código."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a estrutura de uma figura: linhas, pontos e código.",
+      "Reconhecer figuras invertidas e de cabeça para baixo.",
+      "Identificar as figuras simétricas e contar os pontos de uma figura."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Pontos, linhas e código"
+    },
+    {
+     "type": "p",
+     "text": "Uma figura pode ser escrita de três maneiras equivalentes: por pontos (um ou dois por linha), por linhas (os mesmos pontos desenhados em coluna) e por código binário (1 e 0). A figura Puer, por exemplo, tem dois pontos na linha de Água, e um ponto nas outras três, e se escreve 1101. Contar os pontos é simples: cada linha tem um ou dois, então uma figura tem de 4 a 8 pontos no total; Via tem 4 e Populus tem 8."
+    },
+    {
+     "type": "h",
+     "text": "Figura de cabeça para baixo e figura invertida"
+    },
+    {
+     "type": "p",
+     "text": "Duas transformações aparecem na tradição. A figura de cabeça para baixo é a mesma figura lida de baixo para cima: o código é escrito ao contrário. Laetitia (1000) de cabeça para baixo é Tristitia (0001). A figura invertida troca cada linha pelo seu oposto: 1 vira 0 e 0 vira 1. Laetitia (1000) invertida é Caput Draconis (0111). Via invertida é Populus."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "De cabeça para baixo",
+      "Invertida"
+     ],
+     "rows": [
+      [
+       "Laetitia",
+       "1000",
+       "Tristitia (0001)",
+       "Caput Draconis (0111)"
+      ],
+      [
+       "Puer",
+       "1101",
+       "Puella (1011)",
+       "Albus (0010)"
+      ],
+      [
+       "Via",
+       "1111",
+       "Via (1111)",
+       "Populus (0000)"
+      ],
+      [
+       "Carcer",
+       "1001",
+       "Carcer (1001)",
+       "Conjunctio (0110)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quatro figuras são simétricas, isto é, iguais de cabeça para baixo: Via, Populus, Carcer e Conjunctio. As outras doze formam seis pares de figuras reversas: Laetitia e Tristitia, Caput Draconis e Cauda Draconis, Fortuna Major e Fortuna Minor, Acquisitio e Amissio, Puer e Puella, Albus e Rubeus."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "De cabeça para baixo",
+       "Código lido de trás para frente (de baixo para cima)."
+      ],
+      [
+       "Invertida",
+       "Cada linha trocada pelo seu oposto (1 vira 0)."
+      ],
+      [
+       "Figura simétrica",
+       "Igual de cabeça para baixo: Via, Populus, Carcer e Conjunctio."
+      ],
+      [
+       "Pontos totais",
+       "De 4 (Via) a 8 (Populus)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os códigos acima são consequência da convenção do curso; as quatro figuras simétricas e os seis pares reversos seguem de simples manipulação de bits."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais associam as figuras reversas a significados complementares, como Laetitia (alegria) e Tristitia (tristeza)."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A figura invertida é uma ferramenta de estudo: algumas escolas a leem como o aspecto contrário da figura original. Essa leitura varia entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje o estudante costuma treinar desenhando cada figura em pontos, em linhas e em binário, até reconhecê-la nas três formas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a figura de cabeça para baixo prevê o contrário do que ocorrerá é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual figura é a de cabeça para baixo de Laetitia (1000)?",
+     "o": [
+      "Caput Draconis (0111)",
+      "Via (1111)",
+      "Populus (0000)",
+      "Carcer (1001)",
+      "Tristitia (0001)"
+     ],
+     "a": 4,
+     "e": "O código lido de trás para frente."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura à sua simetria:",
+     "pairs": [
+      [
+       "Via",
+       "Simétrica"
+      ],
+      [
+       "Carcer",
+       "Simétrica"
+      ],
+      [
+       "Laetitia",
+       "Tem figura reversa diferente: Tristitia"
+      ],
+      [
+       "Puer",
+       "Tem figura reversa diferente: Puella"
+      ]
+     ],
+     "e": "Quatro figuras são simétricas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a figura invertida de Via (1111)?",
+     "o": [
+      "Populus (0000)",
+      "Via",
+      "Carcer",
+      "Conjunctio",
+      "Albus"
+     ],
+     "a": 0,
+     "e": "Cada 1 vira 0."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da figura com menos pontos para a com mais pontos:",
+     "items": [
+      "Via",
+      "Puer",
+      "Laetitia",
+      "Populus"
+     ],
+     "e": "Via 4, Puer 5, Laetitia 7, Populus 8."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar a paridade e o XOR à combinação de linhas e de figuras.",
+      "Calcular figuras derivadas com a regra de combinação.",
+      "Reconhecer as propriedades da combinação: Populus como neutro e figura que é a própria inversa."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Paridade e soma modular"
+    },
+    {
+     "type": "p",
+     "text": "Combinar duas linhas é somar os pontos módulo 2, ou seja, olhar só a paridade do resultado. As quatro regras são: ímpar com ímpar dá par; ímpar com par dá ímpar; par com ímpar dá ímpar; par com par dá par. Em código (1 ímpar, 0 par) isso é o XOR, ou exclusivo: o resultado é 1 quando as duas linhas são diferentes e 0 quando são iguais."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Linha A",
+      "Linha B",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "1 (ímpar)",
+       "1 (ímpar)",
+       "0 (par)"
+      ],
+      [
+       "1 (ímpar)",
+       "0 (par)",
+       "1 (ímpar)"
+      ],
+      [
+       "0 (par)",
+       "1 (ímpar)",
+       "1 (ímpar)"
+      ],
+      [
+       "0 (par)",
+       "0 (par)",
+       "0 (par)"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Combinar figuras"
+    },
+    {
+     "type": "p",
+     "text": "Para combinar duas figuras, aplica-se o XOR linha por linha, de Fogo a Terra. Exemplo: Puer (1101) com Via (1111): 1⊕1=0, 1⊕1=0, 0⊕1=1, 1⊕1=0, resultado 0010, que é Albus. Outro: Laetitia (1000) com Tristitia (0001) dá 1001, Carcer. Esse resultado é uma figura derivada: no escudo geomântico, as Sobrinhas, as Testemunhas e o Juiz são figuras derivadas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura A",
+      "Figura B",
+      "Cálculo",
+      "Resultado"
+     ],
+     "rows": [
+      [
+       "Puer",
+       "Via",
+       "1101 ⊕ 1111",
+       "Albus (0010)"
+      ],
+      [
+       "Laetitia",
+       "Tristitia",
+       "1000 ⊕ 0001",
+       "Carcer (1001)"
+      ],
+      [
+       "Amissio",
+       "Acquisitio",
+       "1010 ⊕ 0101",
+       "Via (1111)"
+      ],
+      [
+       "Rubeus",
+       "Rubeus",
+       "0100 ⊕ 0100",
+       "Populus (0000)"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Propriedades da combinação"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Populus (0000) é o elemento neutro: combinar qualquer figura com Populus devolve a própria figura.",
+      "Toda figura é a própria inversa: combinar uma figura com ela mesma dá Populus.",
+      "A ordem não importa: combinar A com B dá o mesmo que B com A.",
+      "Combinar uma figura com Via a inverte (troca 1 por 0 e 0 por 1)."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O XOR é uma operação matemática bem definida, e as propriedades acima são consequências dela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados tradicionais ensinam a derivar as Sobrinhas, as Testemunhas e o Juiz combinando figuras, com a regra de paridade que aqui chamamos de XOR."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O significado simbólico da figura derivada depende da tradição: muitos autores veem na combinação a fusão de duas influências."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes verificam o escudo recalculando cada combinação em binário, como no Laboratório de XOR que o curso oferecerá."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a combinação de figuras produz a resposta certa por ser uma conta exata é alegação sem comprovação: a conta é exata, a previsão não é."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o resultado de combinar uma linha ímpar com outra linha ímpar?",
+     "o": [
+      "Ímpar",
+      "Par",
+      "Linha tripla",
+      "Linha mutável",
+      "Resultado inválido"
+     ],
+     "a": 1,
+     "e": "1 XOR 1 = 0."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a combinação ao resultado:",
+     "pairs": [
+      [
+       "Puer + Via",
+       "Albus"
+      ],
+      [
+       "Laetitia + Tristitia",
+       "Carcer"
+      ],
+      [
+       "Amissio + Acquisitio",
+       "Via"
+      ],
+      [
+       "Rubeus + Rubeus",
+       "Populus"
+      ]
+     ],
+     "e": "Aplique o XOR linha por linha."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual figura é o elemento neutro da combinação?",
+     "o": [
+      "Via",
+      "Carcer",
+      "Populus",
+      "Albus",
+      "Fortuna Major"
+     ],
+     "a": 2,
+     "e": "Combinar com Populus devolve a mesma figura."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cálculo de Puer (1101) com Via (1111):",
+     "items": [
+      "Escrever os dois códigos alinhados",
+      "Aplicar o XOR em cada linha, de Fogo a Terra",
+      "Obter 0010",
+      "Reconhecer o resultado como Albus"
+     ],
+     "e": "Do alinhamento ao nome."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch02",
+ "questions": [
+  {
+   "id": "g02-01",
+   "q": "Qual é o resultado de combinar uma linha par com uma linha ímpar?",
+   "o": [
+    "Par",
+    "Inválido",
+    "Ímpar",
+    "Dupla",
+    "Nulo"
+   ],
+   "a": 2,
+   "e": "0 XOR 1 = 1."
+  },
+  {
+   "id": "g02-02",
+   "q": "Qual é o código de Laetitia de cabeça para baixo, e que figura é?",
+   "o": [
+    "0001, Tristitia",
+    "0111, Caput Draconis",
+    "1111, Via",
+    "0000, Populus",
+    "1001, Carcer"
+   ],
+   "a": 0,
+   "e": "Lê-se o código ao contrário."
+  },
+  {
+   "id": "g02-03",
+   "q": "Quantas figuras geomânticas diferentes existem?",
+   "o": [
+    "4",
+    "8",
+    "12",
+    "32",
+    "16"
+   ],
+   "a": 4,
+   "e": "2^4 = 16."
+  },
+  {
+   "id": "g02-04",
+   "q": "Qual é o código binário de Via?",
+   "o": [
+    "0000",
+    "1111",
+    "1000",
+    "0101",
+    "1010"
+   ],
+   "a": 1,
+   "e": "Quatro linhas ímpares."
+  },
+  {
+   "id": "g02-05",
+   "q": "Qual grupo contém só figuras simétricas?",
+   "o": [
+    "Via, Puer, Albus e Rubeus",
+    "Laetitia, Tristitia, Carcer e Via",
+    "Populus, Amissio, Albus e Carcer",
+    "Via, Populus, Carcer e Conjunctio",
+    "Puer, Puella, Via e Populus"
+   ],
+   "a": 3,
+   "e": "Essas quatro são iguais de cabeça para baixo."
+  },
+  {
+   "id": "g02-06",
+   "q": "Qual é o código binário de Amissio, de Fogo a Terra?",
+   "o": [
+    "1010",
+    "0001",
+    "0111",
+    "1100",
+    "1001"
+   ],
+   "a": 0,
+   "e": "Amissio é 1010."
+  },
+  {
+   "id": "g02-07",
+   "q": "Quantos pontos tem a figura Via, no total?",
+   "o": [
+    "5",
+    "6",
+    "4",
+    "7",
+    "8"
+   ],
+   "a": 2,
+   "e": "Quatro linhas de um ponto."
+  },
+  {
+   "id": "g02-08",
+   "q": "O que importa na contagem dos pontos de cada fileira?",
+   "o": [
+    "O número exato, que revela o futuro",
+    "A cor dos pontos",
+    "A direção em que foram marcados",
+    "O tamanho da fileira",
+    "Apenas a paridade, ímpar ou par"
+   ],
+   "a": 4,
+   "e": "Só a paridade entra no método."
+  },
+  {
+   "id": "g02-09",
+   "q": "Qual é a figura invertida de Via?",
+   "o": [
+    "Via",
+    "Populus",
+    "Carcer",
+    "Albus",
+    "Puer"
+   ],
+   "a": 1,
+   "e": "Via invertida é 0000."
+  },
+  {
+   "id": "g02-10",
+   "q": "Qual é o resultado de combinar Puer e Via?",
+   "o": [
+    "Cauda Draconis",
+    "Puer",
+    "Amissio",
+    "Albus",
+    "Fortuna Minor"
+   ],
+   "a": 3,
+   "e": "1101 XOR 1111 = 0010."
+  },
+  {
+   "id": "g02-11",
+   "q": "Qual é o código binário de Laetitia, de Fogo a Terra?",
+   "o": [
+    "1001",
+    "0001",
+    "0100",
+    "1101",
+    "1000"
+   ],
+   "a": 4,
+   "e": "Laetitia é 1000."
+  },
+  {
+   "id": "g02-12",
+   "q": "Qual é o código binário de Populus?",
+   "o": [
+    "1111",
+    "1000",
+    "0000",
+    "0101",
+    "1010"
+   ],
+   "a": 2,
+   "e": "Quatro linhas pares."
+  },
+  {
+   "id": "g02-13",
+   "q": "Qual é o resultado de combinar Fortuna Major e Fortuna Minor?",
+   "o": [
+    "Via",
+    "Conjunctio",
+    "Cauda Draconis",
+    "Caput Draconis",
+    "Rubeus"
+   ],
+   "a": 0,
+   "e": "0011 XOR 1100 = 1111."
+  },
+  {
+   "id": "g02-14",
+   "q": "Qual é o resultado de combinar Carcer e Conjunctio?",
+   "o": [
+    "Puer",
+    "Fortuna Minor",
+    "Tristitia",
+    "Via",
+    "Cauda Draconis"
+   ],
+   "a": 3,
+   "e": "1001 XOR 0110 = 1111."
+  },
+  {
+   "id": "g02-15",
+   "q": "A ordem importa ao combinar duas figuras?",
+   "o": [
+    "Sim, sempre",
+    "Não: combinar A com B dá o mesmo que B com A",
+    "Só se uma delas for Via",
+    "Só se forem do mesmo elemento",
+    "Depende da casa"
+   ],
+   "a": 1,
+   "e": "O XOR é comutativo."
+  },
+  {
+   "id": "g02-16",
+   "q": "Na convenção do curso, que valor tem uma linha ímpar?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ímpar vale 1."
+  },
+  {
+   "id": "g02-17",
+   "q": "Qual é a regra de combinar duas linhas ímpares?",
+   "o": [
+    "O resultado é ímpar",
+    "O resultado é mutável",
+    "O resultado é inválido",
+    "O resultado é tripla",
+    "O resultado é par"
+   ],
+   "a": 4,
+   "e": "1 XOR 1 = 0."
+  },
+  {
+   "id": "g02-18",
+   "q": "Qual figura tem o código 0011?",
+   "o": [
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Carcer",
+    "Albus",
+    "Puer"
+   ],
+   "a": 0,
+   "e": "O código 0011 é Fortuna Major."
+  },
+  {
+   "id": "g02-19",
+   "q": "Qual é a ordem das linhas de cima para baixo na convenção do curso?",
+   "o": [
+    "Terra, Água, Ar, Fogo",
+    "Ar, Fogo, Terra, Água",
+    "Água, Terra, Fogo, Ar",
+    "Fogo, Ar, Água, Terra",
+    "Fogo, Água, Ar, Terra"
+   ],
+   "a": 3,
+   "e": "Convenção do curso."
+  },
+  {
+   "id": "g02-20",
+   "q": "Qual é o resultado de combinar Amissio e Acquisitio?",
+   "o": [
+    "Carcer",
+    "Via",
+    "Caput Draconis",
+    "Rubeus",
+    "Puella"
+   ],
+   "a": 1,
+   "e": "1010 XOR 0101 = 1111."
+  },
+  {
+   "id": "g02-21",
+   "q": "Uma linha com um ponto representa quantidade:",
+   "o": [
+    "par",
+    "ímpar",
+    "nula",
+    "tripla",
+    "mutável"
+   ],
+   "a": 1,
+   "e": "Um ponto é ímpar."
+  },
+  {
+   "id": "g02-22",
+   "q": "Que operação matemática dá o número de figuras?",
+   "o": [
+    "4 elevado a 2",
+    "2 vezes 4",
+    "16 mais 2",
+    "2 elevado a 4",
+    "4 fatorial"
+   ],
+   "a": 3,
+   "e": "Duas opções, quatro posições."
+  },
+  {
+   "id": "g02-23",
+   "q": "Na convenção do curso, que valor tem uma linha par?",
+   "o": [
+    "1",
+    "2",
+    "0",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Par vale 0."
+  },
+  {
+   "id": "g02-24",
+   "q": "Uma linha com dois pontos representa quantidade:",
+   "o": [
+    "ímpar",
+    "nula",
+    "tripla",
+    "mutável",
+    "par"
+   ],
+   "a": 4,
+   "e": "Dois pontos é par."
+  },
+  {
+   "id": "g02-25",
+   "q": "Quando se contam os pontos de uma fileira de dois em dois, sobra um. Que linha resulta?",
+   "o": [
+    "Um ponto, ímpar",
+    "Dois pontos, par",
+    "Nenhuma linha",
+    "Uma linha tripla",
+    "Um ponto duplo"
+   ],
+   "a": 0,
+   "e": "O resto 1 indica ímpar."
+  },
+  {
+   "id": "g02-26",
+   "q": "Qual é a figura de cabeça para baixo de Puer?",
+   "o": [
+    "Albus",
+    "Rubeus",
+    "Via",
+    "Puella",
+    "Carcer"
+   ],
+   "a": 3,
+   "e": "Puer 1101 lido ao contrário é 1011."
+  },
+  {
+   "id": "g02-27",
+   "q": "Quantos pontos tem a figura Populus, no total?",
+   "o": [
+    "4",
+    "8",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "e": "Quatro linhas de dois pontos."
+  },
+  {
+   "id": "g02-28",
+   "q": "Qual é o resultado de combinar duas linhas pares?",
+   "o": [
+    "Ímpar",
+    "Inválido",
+    "Par",
+    "Mutável",
+    "Tripla"
+   ],
+   "a": 2,
+   "e": "0 XOR 0 = 0."
+  },
+  {
+   "id": "g02-29",
+   "q": "Qual é o nome da primeira linha, de cima, na convenção do curso?",
+   "o": [
+    "Fogo",
+    "Terra",
+    "Ar",
+    "Água",
+    "Éter"
+   ],
+   "a": 0,
+   "e": "Fogo, Ar, Água, Terra, de cima para baixo."
+  },
+  {
+   "id": "g02-30",
+   "q": "Qual é o resultado de combinar Albus e Rubeus?",
+   "o": [
+    "Fortuna Minor",
+    "Caput Draconis",
+    "Laetitia",
+    "Amissio",
+    "Conjunctio"
+   ],
+   "a": 4,
+   "e": "0010 XOR 0100 = 0110."
+  },
+  {
+   "id": "g02-31",
+   "q": "Qual figura é o elemento neutro da combinação?",
+   "o": [
+    "Populus",
+    "Via",
+    "Carcer",
+    "Albus",
+    "Fortuna Major"
+   ],
+   "a": 0,
+   "e": "Combinar com Populus devolve a figura."
+  },
+  {
+   "id": "g02-32",
+   "q": "Como tratar a afirmação de que 16 figuras comprovam uma ordem cósmica?",
+   "o": [
+    "Como fato matemático",
+    "Como doutrina comprovada",
+    "Como prova científica",
+    "Como lei física",
+    "Como alegação sem comprovação: 16 vem de 2^4"
+   ],
+   "a": 4,
+   "e": "A matemática explica o número."
+  },
+  {
+   "id": "g02-33",
+   "q": "Qual figura tem o código 0101?",
+   "o": [
+    "Amissio",
+    "Carcer",
+    "Conjunctio",
+    "Acquisitio",
+    "Albus"
+   ],
+   "a": 3,
+   "e": "O código 0101 é Acquisitio."
+  },
+  {
+   "id": "g02-34",
+   "q": "Combinar uma figura com Via produz:",
+   "o": [
+    "A mesma figura",
+    "A figura invertida",
+    "A figura de cabeça para baixo",
+    "Populus sempre",
+    "Carcer sempre"
+   ],
+   "a": 1,
+   "e": "Via tem todas as linhas ímpares, então troca cada linha."
+  },
+  {
+   "id": "g02-35",
+   "q": "O que se obtém ao combinar uma figura com ela mesma?",
+   "o": [
+    "Via",
+    "A própria figura",
+    "Populus",
+    "Carcer",
+    "Uma figura aleatória"
+   ],
+   "a": 2,
+   "e": "Toda figura é a própria inversa."
+  },
+  {
+   "id": "g02-36",
+   "q": "O que significa XOR?",
+   "o": [
+    "E lógico",
+    "Soma comum sem módulo",
+    "Multiplicação",
+    "Subtração",
+    "Ou exclusivo: o resultado é 1 quando as linhas diferem"
+   ],
+   "a": 4,
+   "e": "É a paridade da soma."
+  },
+  {
+   "id": "g02-37",
+   "q": "Qual é o código binário de Rubeus, de Fogo a Terra?",
+   "o": [
+    "0100",
+    "0001",
+    "0111",
+    "1110",
+    "1111"
+   ],
+   "a": 0,
+   "e": "Rubeus é 0100."
+  },
+  {
+   "id": "g02-38",
+   "q": "Qual é o código binário de Puer, de Fogo a Terra?",
+   "o": [
+    "0100",
+    "1101",
+    "1000",
+    "1111",
+    "0111"
+   ],
+   "a": 1,
+   "e": "Puer é 1101."
+  },
+  {
+   "id": "g02-39",
+   "q": "Qual é o resultado de combinar Laetitia e Tristitia?",
+   "o": [
+    "Fortuna Minor",
+    "Tristitia",
+    "Albus",
+    "Carcer",
+    "Puella"
+   ],
+   "a": 3,
+   "e": "1000 XOR 0001 = 1001."
+  },
+  {
+   "id": "g02-40",
+   "q": "Quantas linhas tem uma figura geomântica?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "e": "São quatro linhas."
+  }
+ ]
+}

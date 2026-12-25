@@ -1,0 +1,281 @@
+{
+ "kind": "classify",
+ "title": "Prática: construir, converter e combinar figuras",
+ "instructions": "Resolva cada cálculo geomântico usando a convenção do curso (1 = ímpar, 0 = par; Fogo, Ar, Água, Terra).",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Combine Via e Via.",
+   "o": [
+    "Albus",
+    "Laetitia",
+    "Populus",
+    "Fortuna Major",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "1111 ⊕ 1111 = 0000."
+  },
+  {
+   "id": "p02",
+   "q": "Linhas de cima para baixo com 2, 1, 2, 1 pontos formam qual figura?",
+   "o": [
+    "Acquisitio",
+    "Puer",
+    "Conjunctio",
+    "Albus",
+    "Fortuna Major"
+   ],
+   "a": 0,
+   "e": "Código 0101: Acquisitio."
+  },
+  {
+   "id": "p03",
+   "q": "Quantos pontos, no total, tem a figura Populus?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "a": 4,
+   "e": "Populus tem 8 pontos."
+  },
+  {
+   "id": "p04",
+   "q": "Qual o código binário da figura Laetitia, de Fogo a Terra?",
+   "o": [
+    "1110",
+    "1000",
+    "0110",
+    "0011",
+    "0101"
+   ],
+   "a": 1,
+   "e": "Laetitia é 1000."
+  },
+  {
+   "id": "p05",
+   "q": "Combine Carcer e Conjunctio.",
+   "o": [
+    "Laetitia",
+    "Tristitia",
+    "Fortuna Minor",
+    "Via",
+    "Acquisitio"
+   ],
+   "a": 3,
+   "e": "1001 ⊕ 0110 = 1111."
+  },
+  {
+   "id": "p06",
+   "q": "Qual o código binário da figura Puer, de Fogo a Terra?",
+   "o": [
+    "1101",
+    "0110",
+    "0101",
+    "0100",
+    "1001"
+   ],
+   "a": 0,
+   "e": "Puer é 1101."
+  },
+  {
+   "id": "p07",
+   "q": "Combine Amissio e Acquisitio.",
+   "o": [
+    "Acquisitio",
+    "Carcer",
+    "Via",
+    "Tristitia",
+    "Caput Draconis"
+   ],
+   "a": 2,
+   "e": "1010 ⊕ 0101 = 1111."
+  },
+  {
+   "id": "p08",
+   "q": "Linhas de cima para baixo com 2, 2, 2, 1 pontos formam qual figura?",
+   "o": [
+    "Rubeus",
+    "Puella",
+    "Puer",
+    "Fortuna Major",
+    "Tristitia"
+   ],
+   "a": 4,
+   "e": "Código 0001: Tristitia."
+  },
+  {
+   "id": "p09",
+   "q": "Quantos pontos, no total, tem a figura Via?",
+   "o": [
+    "5",
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "a": 1,
+   "e": "Via tem 4 pontos."
+  },
+  {
+   "id": "p10",
+   "q": "Combine Puella e Via.",
+   "o": [
+    "Populus",
+    "Albus",
+    "Puer",
+    "Rubeus",
+    "Laetitia"
+   ],
+   "a": 3,
+   "e": "1011 ⊕ 1111 = 0100."
+  },
+  {
+   "id": "p11",
+   "q": "Combine Laetitia e Tristitia.",
+   "o": [
+    "Amissio",
+    "Conjunctio",
+    "Via",
+    "Puella",
+    "Carcer"
+   ],
+   "a": 4,
+   "e": "1000 ⊕ 0001 = 1001."
+  },
+  {
+   "id": "p12",
+   "q": "Qual o código binário da figura Amissio, de Fogo a Terra?",
+   "o": [
+    "0111",
+    "0010",
+    "1010",
+    "0100",
+    "1101"
+   ],
+   "a": 2,
+   "e": "Amissio é 1010."
+  },
+  {
+   "id": "p13",
+   "q": "Qual o código binário da figura Rubeus, de Fogo a Terra?",
+   "o": [
+    "0100",
+    "1110",
+    "0011",
+    "1101",
+    "0111"
+   ],
+   "a": 0,
+   "e": "Rubeus é 0100."
+  },
+  {
+   "id": "p14",
+   "q": "Quantos pontos, no total, tem a figura Puer?",
+   "o": [
+    "4",
+    "6",
+    "7",
+    "5",
+    "8"
+   ],
+   "a": 3,
+   "e": "Puer tem 5 pontos."
+  },
+  {
+   "id": "p15",
+   "q": "Linhas de cima para baixo com 2, 1, 1, 2 pontos formam qual figura?",
+   "o": [
+    "Tristitia",
+    "Conjunctio",
+    "Via",
+    "Caput Draconis",
+    "Fortuna Major"
+   ],
+   "a": 1,
+   "e": "Código 0110: Conjunctio."
+  },
+  {
+   "id": "p16",
+   "q": "Quantos pontos, no total, tem a figura Laetitia?",
+   "o": [
+    "4",
+    "5",
+    "7",
+    "6",
+    "8"
+   ],
+   "a": 2,
+   "e": "Laetitia tem 7 pontos."
+  },
+  {
+   "id": "p17",
+   "q": "Combine Fortuna Major e Fortuna Minor.",
+   "o": [
+    "Puella",
+    "Laetitia",
+    "Caput Draconis",
+    "Fortuna Major",
+    "Via"
+   ],
+   "a": 4,
+   "e": "0011 ⊕ 1100 = 1111."
+  },
+  {
+   "id": "p18",
+   "q": "Combine Caput Draconis e Cauda Draconis.",
+   "o": [
+    "Carcer",
+    "Fortuna Minor",
+    "Puella",
+    "Amissio",
+    "Via"
+   ],
+   "a": 0,
+   "e": "0111 ⊕ 1110 = 1001."
+  },
+  {
+   "id": "p19",
+   "q": "Combine Albus e Rubeus.",
+   "o": [
+    "Puer",
+    "Carcer",
+    "Puella",
+    "Conjunctio",
+    "Amissio"
+   ],
+   "a": 3,
+   "e": "0010 ⊕ 0100 = 0110."
+  },
+  {
+   "id": "p20",
+   "q": "Linhas de cima para baixo com 1, 1, 1, 2 pontos formam qual figura?",
+   "o": [
+    "Amissio",
+    "Cauda Draconis",
+    "Rubeus",
+    "Albus",
+    "Tristitia"
+   ],
+   "a": 1,
+   "e": "Código 1110: Cauda Draconis."
+  },
+  {
+   "id": "p21",
+   "q": "Combine Puer e Via.",
+   "o": [
+    "Caput Draconis",
+    "Albus",
+    "Tristitia",
+    "Carcer",
+    "Fortuna Minor"
+   ],
+   "a": 1,
+   "e": "1101 ⊕ 1111 = 0010."
+  }
+ ]
+}
