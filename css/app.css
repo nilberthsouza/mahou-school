@@ -172,3 +172,6 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .diaryform .val select{width:4.2rem}
 .diarylist .diaryentry{margin:1rem 0;padding:.8rem 1rem;border:1px solid var(--border,#3a3a3a);border-radius:8px}
 .diaryentry dt{font-weight:600}.diaryentry dd{margin:0 0 .4rem}
+.cmp-pair .tlines.cmp{width:7rem;flex:none}
+.cmp-item ul.meta{display:block;padding-left:1.2rem;margin:.4rem 0 0}
+.cmp-item ul.meta li{display:list-item}

@@ -260,3 +260,8 @@
 - Decisão fora do escopo: o diário não tem busca nem exportação própria (só o backup geral) e não importa consultas do simulador com um clique.
 - Verificado no navegador: filtros, construtor (hexagrama 11), comparador (11 com linhas 2 e 5), diário (salvar, validar, recarregar, editar, excluir), 375 px sem rolagem horizontal. Um erro de console inicial (`trigrams.map`) veio de um dado já indexado por id e foi corrigido antes da verificação final.
 - Próximo: prints do I Ching para o README, Geomancia.
+
+## 2026-12-25 (28) — Prints do I Ching no README
+- Quatro capturas em `docs/img/` (ficha do hexagrama 11, simulador de moedas, comparador, diário), referenciadas no README no mesmo padrão do Tarot.
+- Ajuste visual achado na captura: as linhas do comparador ocupavam a largura toda; passaram a 7rem e a lista de trigramas virou lista vertical.
+- Pendência: os prints do Laboratório (prova prática final) e do construtor não foram incluídos; a captura do diário mostra o aviso "Consulta salva".

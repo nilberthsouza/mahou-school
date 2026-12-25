@@ -27,7 +27,15 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 
 ### I Ching
 
-O I Ching já tem as páginas dos oito trigramas (menu "Trigramas do I Ching", rota `#/trigrams`), com linhas desenhadas, atribuições do Shuogua e leitura. As telas do construtor de hexagramas e do simulador de moedas ainda não existem; os prints do I Ching entram aqui quando forem publicadas.
+| Ficha de hexagrama (11, A Paz) | Simulador de moedas |
+|---|---|
+| ![Ficha do hexagrama 11, A Paz, com estrutura, julgamento e imagem](docs/img/iching-hexagrama-paz.jpg) | ![Simulador de três moedas com as seis linhas lançadas e o hexagrama construído](docs/img/iching-simulador.jpg) |
+
+| Comparador de hexagramas | Diário de consultas |
+|---|---|
+| ![Comparador do hexagrama 11 com o resultante, o nuclear, o invertido e o complementar](docs/img/iching-comparador.jpg) | ![Diário de consultas com uma entrada salva no navegador](docs/img/iching-diario.jpg) |
+
+Fora dos prints: os 14 capítulos do curso, com o Laboratório de Consulta e Interpretação como prova prática final, e as páginas dos oito trigramas e do construtor de hexagramas.
 
 ## Como rodar
 
