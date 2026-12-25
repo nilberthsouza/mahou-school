@@ -1,0 +1,413 @@
+{
+ "kind": "classify",
+ "title": "Prática: identificando trigramas",
+ "instructions": "Identifique o trigrama descrito por suas linhas (de baixo para cima) ou pela posição em um hexagrama.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Linhas, de baixo para cima: yang, yang, yang.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 0,
+   "lines": [
+    1,
+    1,
+    1
+   ],
+   "e": "Qian (Céu) tem as linhas 111."
+  },
+  {
+   "id": "p02",
+   "q": "Linhas, de baixo para cima: yin, yin, yin.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 1,
+   "lines": [
+    0,
+    0,
+    0
+   ],
+   "e": "Kun (Terra) tem as linhas 000."
+  },
+  {
+   "id": "p03",
+   "q": "Linhas, de baixo para cima: yang, yin, yin.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "lines": [
+    1,
+    0,
+    0
+   ],
+   "e": "Zhen (Trovão) tem as linhas 100."
+  },
+  {
+   "id": "p04",
+   "q": "Linhas, de baixo para cima: yin, yang, yin.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "lines": [
+    0,
+    1,
+    0
+   ],
+   "e": "Kan (Água) tem as linhas 010."
+  },
+  {
+   "id": "p05",
+   "q": "Linhas, de baixo para cima: yang, yin, yang.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "lines": [
+    1,
+    0,
+    1
+   ],
+   "e": "Li (Fogo) tem as linhas 101."
+  },
+  {
+   "id": "p06",
+   "q": "Trigrama escrito em binário (1 = yang, base primeiro): 111.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 0,
+   "lines": [
+    1,
+    1,
+    1
+   ],
+   "e": "111 corresponde a Qian (Céu)."
+  },
+  {
+   "id": "p07",
+   "q": "Trigrama escrito em binário (1 = yang, base primeiro): 000.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 1,
+   "lines": [
+    0,
+    0,
+    0
+   ],
+   "e": "000 corresponde a Kun (Terra)."
+  },
+  {
+   "id": "p08",
+   "q": "Trigrama escrito em binário (1 = yang, base primeiro): 100.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "lines": [
+    1,
+    0,
+    0
+   ],
+   "e": "100 corresponde a Zhen (Trovão)."
+  },
+  {
+   "id": "p09",
+   "q": "Trigrama escrito em binário (1 = yang, base primeiro): 010.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "lines": [
+    0,
+    1,
+    0
+   ],
+   "e": "010 corresponde a Kan (Água)."
+  },
+  {
+   "id": "p10",
+   "q": "Trigrama escrito em binário (1 = yang, base primeiro): 101.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "lines": [
+    1,
+    0,
+    1
+   ],
+   "e": "101 corresponde a Li (Fogo)."
+  },
+  {
+   "id": "p11",
+   "q": "Trigrama inferior do hexagrama 1.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 0,
+   "hex": 1,
+   "part": "lower",
+   "e": "No hexagrama 1, o trigrama inferior é Qian (Céu)."
+  },
+  {
+   "id": "p12",
+   "q": "Trigrama superior do hexagrama 1.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 0,
+   "hex": 1,
+   "part": "upper",
+   "e": "No hexagrama 1, o trigrama superior é Qian (Céu)."
+  },
+  {
+   "id": "p13",
+   "q": "Trigrama inferior do hexagrama 2.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 1,
+   "hex": 2,
+   "part": "lower",
+   "e": "No hexagrama 2, o trigrama inferior é Kun (Terra)."
+  },
+  {
+   "id": "p14",
+   "q": "Trigrama superior do hexagrama 2.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 1,
+   "hex": 2,
+   "part": "upper",
+   "e": "No hexagrama 2, o trigrama superior é Kun (Terra)."
+  },
+  {
+   "id": "p15",
+   "q": "Trigrama inferior do hexagrama 3.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "hex": 3,
+   "part": "lower",
+   "e": "No hexagrama 3, o trigrama inferior é Zhen (Trovão)."
+  },
+  {
+   "id": "p16",
+   "q": "Trigrama superior do hexagrama 3.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "hex": 3,
+   "part": "upper",
+   "e": "No hexagrama 3, o trigrama superior é Kan (Água)."
+  },
+  {
+   "id": "p17",
+   "q": "Trigrama inferior do hexagrama 4.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "hex": 4,
+   "part": "lower",
+   "e": "No hexagrama 4, o trigrama inferior é Kan (Água)."
+  },
+  {
+   "id": "p18",
+   "q": "Trigrama inferior do hexagrama 5.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 0,
+   "hex": 5,
+   "part": "lower",
+   "e": "No hexagrama 5, o trigrama inferior é Qian (Céu)."
+  },
+  {
+   "id": "p19",
+   "q": "Trigrama superior do hexagrama 5.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 3,
+   "hex": 5,
+   "part": "upper",
+   "e": "No hexagrama 5, o trigrama superior é Kan (Água)."
+  },
+  {
+   "id": "p20",
+   "q": "Trigrama superior do hexagrama 7.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 1,
+   "hex": 7,
+   "part": "upper",
+   "e": "No hexagrama 7, o trigrama superior é Kun (Terra)."
+  },
+  {
+   "id": "p21",
+   "q": "Trigrama inferior do hexagrama 13.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "hex": 13,
+   "part": "lower",
+   "e": "No hexagrama 13, o trigrama inferior é Li (Fogo)."
+  },
+  {
+   "id": "p22",
+   "q": "Trigrama superior do hexagrama 14.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "hex": 14,
+   "part": "upper",
+   "e": "No hexagrama 14, o trigrama superior é Li (Fogo)."
+  },
+  {
+   "id": "p23",
+   "q": "Trigrama superior do hexagrama 16.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "hex": 16,
+   "part": "upper",
+   "e": "No hexagrama 16, o trigrama superior é Zhen (Trovão)."
+  },
+  {
+   "id": "p24",
+   "q": "Trigrama inferior do hexagrama 17.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 2,
+   "hex": 17,
+   "part": "lower",
+   "e": "No hexagrama 17, o trigrama inferior é Zhen (Trovão)."
+  },
+  {
+   "id": "p25",
+   "q": "Trigrama superior do hexagrama 21.",
+   "o": [
+    "Qian (Céu)",
+    "Kun (Terra)",
+    "Zhen (Trovão)",
+    "Kan (Água)",
+    "Li (Fogo)"
+   ],
+   "a": 4,
+   "hex": 21,
+   "part": "upper",
+   "e": "No hexagrama 21, o trigrama superior é Li (Fogo)."
+  }
+ ]
+}

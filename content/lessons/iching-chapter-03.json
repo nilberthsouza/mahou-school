@@ -1,0 +1,719 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir a linha yang (inteira) da linha yin (partida).",
+      "Construir os oito trigramas e calcular 2³ = 8.",
+      "Aplicar a regra de construção de baixo para cima."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As duas linhas fundamentais"
+    },
+    {
+     "type": "p",
+     "text": "Todo o sistema parte de dois tipos de linha: a linha yang, contínua (——), e a linha yin, interrompida (— —). Nas tabelas deste curso, yang é escrito como 1 e yin como 0."
+    },
+    {
+     "type": "h",
+     "text": "Construindo trigramas"
+    },
+    {
+     "type": "p",
+     "text": "Três linhas formam um trigrama. Cada posição pode estar em dois estados, de modo que o número de combinações é 2 × 2 × 2 = 2³ = 8: os oito trigramas (bagua)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trigrama",
+      "Símbolo",
+      "Linhas (de baixo para cima)"
+     ],
+     "rows": [
+      [
+       "Qian",
+       "☰",
+       "1 1 1"
+      ],
+      [
+       "Dui",
+       "☱",
+       "1 1 0"
+      ],
+      [
+       "Li",
+       "☲",
+       "1 0 1"
+      ],
+      [
+       "Zhen",
+       "☳",
+       "1 0 0"
+      ],
+      [
+       "Xun",
+       "☴",
+       "0 1 1"
+      ],
+      [
+       "Kan",
+       "☵",
+       "0 1 0"
+      ],
+      [
+       "Gen",
+       "☶",
+       "0 0 1"
+      ],
+      [
+       "Kun",
+       "☷",
+       "0 0 0"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "De baixo para cima"
+    },
+    {
+     "type": "p",
+     "text": "A construção e a leitura das linhas seguem sempre a mesma ordem: a primeira linha é a de baixo (a base) e a última é a de cima (o topo). Um trigrama se desenha de baixo para cima, e um hexagrama também."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A convenção de escrever o hexagrama de baixo para cima é a da tradição do texto: a primeira linha é a mais baixa, e os textos das linhas (\"nove no início\", \"seis no topo\") seguem essa ordem."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Nos comentários, a posição de cada linha tem significado próprio: a base como começo, o topo como fim ou excesso. Essa leitura posicional será estudada no Capítulo 6."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Para praticar, desenhe os oito trigramas em uma folha, de baixo para cima, e confira com a tabela: cada linha adicionada dobra o número de possibilidades."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Linha yang",
+       "Contínua (——), escrita como 1."
+      ],
+      [
+       "Linha yin",
+       "Interrompida (— —), escrita como 0."
+      ],
+      [
+       "2³",
+       "8 trigramas."
+      ],
+      [
+       "Direção de construção",
+       "De baixo para cima."
+      ]
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos trigramas existem?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "16",
+      "64"
+     ],
+     "a": 2,
+     "e": "Três linhas com dois estados: 2³ = 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as posições de um trigrama, na ordem de construção:",
+     "items": [
+      "Linha 1 (base)",
+      "Linha 2",
+      "Linha 3 (topo)"
+     ],
+     "e": "Constrói-se de baixo para cima."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama às linhas (de baixo para cima):",
+     "pairs": [
+      [
+       "Qian",
+       "1 1 1"
+      ],
+      [
+       "Kun",
+       "0 0 0"
+      ],
+      [
+       "Zhen",
+       "1 0 0"
+      ],
+      [
+       "Kan",
+       "0 1 0"
+      ]
+     ],
+     "e": "Qian é todo yang; Kun, todo yin; Zhen tem yang na base; Kan tem yang no meio."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Calcular 2⁶ = 64 e explicar de onde vem.",
+      "Identificar o trigrama inferior e o superior de um hexagrama.",
+      "Ler as seis posições, da base ao topo.",
+      "Encontrar um hexagrama a partir de suas linhas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Seis linhas, 64 possibilidades"
+    },
+    {
+     "type": "p",
+     "text": "Seis linhas, cada uma com dois estados, dão 2⁶ = 64 combinações: os 64 hexagramas. O mesmo número resulta da sobreposição de dois trigramas: 8 × 8 = 64."
+    },
+    {
+     "type": "h",
+     "text": "Trigramas inferior e superior"
+    },
+    {
+     "type": "p",
+     "text": "As três primeiras linhas formam o trigrama inferior (interno) e as três últimas, o superior (externo). Na tradição, o nome do hexagrama costuma ser relacionado à combinação dos dois trigramas: por exemplo, Kan sobre Kan é o hexagrama 29."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Linha",
+      "Trigrama"
+     ],
+     "rows": [
+      [
+       "Base",
+       "Linha 1",
+       "Inferior"
+      ],
+      [
+       "",
+       "Linha 2",
+       "Inferior"
+      ],
+      [
+       "",
+       "Linha 3",
+       "Inferior"
+      ],
+      [
+       "",
+       "Linha 4",
+       "Superior"
+      ],
+      [
+       "",
+       "Linha 5",
+       "Superior"
+      ],
+      [
+       "Topo",
+       "Linha 6",
+       "Superior"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Exemplo: o hexagrama 11"
+    },
+    {
+     "type": "p",
+     "text": "O hexagrama 11 é formado por Qian (☰) embaixo e Kun (☷) em cima. Escrito de baixo para cima, suas linhas são 111000. Já o hexagrama 12 tem Kun embaixo e Qian em cima: 000111."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Inferior",
+      "Superior",
+      "Linhas (de baixo para cima)"
+     ],
+     "rows": [
+      [
+       "11",
+       "Qian",
+       "Kun",
+       "111000"
+      ],
+      [
+       "12",
+       "Kun",
+       "Qian",
+       "000111"
+      ],
+      [
+       "29",
+       "Kan",
+       "Kan",
+       "010010"
+      ],
+      [
+       "3",
+       "Zhen",
+       "Kan",
+       "100010"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Em um hexagrama, inverter as posições dos trigramas produz outro hexagrama: o 11 vira o 12. A posição (inferior ou superior) importa tanto quanto os trigramas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição dos comentários, o trigrama inferior representa a situação interna ou o ponto de partida, e o superior, a externa ou o ambiente. A atribuição varia entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que a combinação de trigramas \"prova\" o significado do hexagrama não tem base: os nomes e textos pertencem ao texto antigo e à tradição, e não derivam de uma regra matemática."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos hexagramas existem?",
+     "o": [
+      "8",
+      "16",
+      "32",
+      "64",
+      "128"
+     ],
+     "a": 3,
+     "e": "2⁶ = 64, ou 8 × 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais linhas formam o trigrama superior?",
+     "o": [
+      "Linhas 1 a 3",
+      "Linhas 2 a 4",
+      "Linhas 4 a 6",
+      "Linhas 1, 3 e 5",
+      "Linhas 2, 4 e 6"
+     ],
+     "a": 2,
+     "e": "Superior: 4, 5 e 6."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o hexagrama aos trigramas (inferior + superior):",
+     "pairs": [
+      [
+       "11",
+       "Qian + Kun"
+      ],
+      [
+       "12",
+       "Kun + Qian"
+      ],
+      [
+       "29",
+       "Kan + Kan"
+      ],
+      [
+       "3",
+       "Zhen + Kan"
+      ]
+     ],
+     "e": "Confira com a tabela."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as seis posições de um hexagrama, da construção:",
+     "items": [
+      "Linha 1 (base)",
+      "Linha 2",
+      "Linha 3",
+      "Linha 4",
+      "Linha 5",
+      "Linha 6 (topo)"
+     ],
+     "e": "Constrói-se de baixo para cima."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Converter linhas em números binários e de volta.",
+      "Explicar a diferença entre a estrutura e a leitura binária moderna.",
+      "Reconhecer o papel de Leibniz e de Shao Yong."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linhas como bits"
+    },
+    {
+     "type": "p",
+     "text": "Como cada linha tem dois estados, ela pode ser representada por um bit: 1 (yang) ou 0 (yin). Neste curso, usamos a convenção do motor de cálculo: a linha 1 (base) vale 1, a linha 2 vale 2, a linha 3 vale 4, e assim por diante até 32 na linha 6."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Trigrama",
+      "Linhas",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Kun",
+       "000",
+       "0"
+      ],
+      [
+       "Zhen",
+       "100",
+       "1"
+      ],
+      [
+       "Kan",
+       "010",
+       "2"
+      ],
+      [
+       "Dui",
+       "110",
+       "3"
+      ],
+      [
+       "Gen",
+       "001",
+       "4"
+      ],
+      [
+       "Li",
+       "101",
+       "5"
+      ],
+      [
+       "Xun",
+       "011",
+       "6"
+      ],
+      [
+       "Qian",
+       "111",
+       "7"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Um hexagrama de seis linhas varia de 0 (hexagrama 2, 000000) a 63 (hexagrama 1, 111111). O hexagrama 11, com linhas 111000, vale 7; o 12, com 000111, vale 56; o 29, com 010010, vale 18."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A leitura das linhas como bits é uma convenção de cálculo: outras convenções (por exemplo, o topo como bit mais significativo) são possíveis, e os valores mudam conforme a escolha. É importante declarar a convenção usada."
+    },
+    {
+     "type": "h",
+     "text": "Leibniz e Shao Yong"
+    },
+    {
+     "type": "p",
+     "text": "Em 1701, o jesuíta Joachim Bouvet enviou a Leibniz um diagrama dos hexagramas. A ordem em que eles estavam dispostos, atribuída pela tradição a Fu Xi e difundida por Shao Yong (século XI), é a de uma contagem de 0 a 63 em binário, e Leibniz reconheceu isso em 1703."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O reconhecimento de Leibniz é documentado. Isso não significa que os autores chineses antigos usassem o sistema binário: ler o I Ching como aritmética binária é uma interpretação moderna e, para o texto antigo, anacrônica."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o I Ching é um \"código binário\" pré-histórico, ou que antecipou a computação, é alegação sem comprovação. O que se pode afirmar é que a estrutura de linhas permite uma leitura binária."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o trigrama ao valor (convenção do curso):",
+     "pairs": [
+      [
+       "Kun (000)",
+       "0"
+      ],
+      [
+       "Zhen (100)",
+       "1"
+      ],
+      [
+       "Kan (010)",
+       "2"
+      ],
+      [
+       "Qian (111)",
+       "7"
+      ]
+     ],
+     "e": "Linha 1 vale 1, linha 2 vale 2, linha 3 vale 4."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o valor do hexagrama 1 (111111) na convenção do curso?",
+     "o": [
+      "6",
+      "32",
+      "42",
+      "63",
+      "64"
+     ],
+     "a": 3,
+     "e": "1+2+4+8+16+32 = 63."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como entender a leitura binária do I Ching?",
+     "o": [
+      "Como método dos autores antigos",
+      "Como leitura moderna possível, sem prova de uso antigo",
+      "Como invenção de Confúcio",
+      "Como prova de computação antiga",
+      "Como regra do Zhouyi"
+     ],
+     "a": 1,
+     "e": "É leitura moderna, e atribuí-la aos antigos seria anacronismo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Estrutura de linhas do I Ching",
+      "Disposição de Shao Yong (séc. XI)",
+      "Carta de Bouvet a Leibniz (1701)",
+      "Leibniz e a aritmética binária (1703)"
+     ],
+     "e": "Do mais antigo ao mais recente."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir a sequência King Wen e a ordem binária (atribuída a Fu Xi).",
+      "Reconhecer o princípio dos pares na sequência King Wen.",
+      "Entender que estrutura não é significado."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Duas ordens para os 64"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sequência",
+      "Característica",
+      "Fonte"
+     ],
+     "rows": [
+      [
+       "King Wen",
+       "Transmitida no texto; organiza os hexagramas em 32 pares",
+       "Zhouyi transmitido; o Xugua comenta a ordem"
+      ],
+      [
+       "Binária (Fu Xi / Shao Yong)",
+       "Contagem de 0 a 63",
+       "Difundida por Shao Yong (séc. XI)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O manuscrito de Mawangdui (168 a.C.) organiza os hexagramas em uma terceira ordem, diferente da transmitida. Isso mostra que a ordem King Wen não é a única que circulou."
+    },
+    {
+     "type": "h",
+     "text": "O princípio dos pares"
+    },
+    {
+     "type": "p",
+     "text": "Na sequência King Wen, os hexagramas vêm aos pares: 1-2, 3-4, 5-6 e assim por diante. Em cada par, o segundo é o primeiro virado de cabeça para baixo. Nos oito pares em que isso não muda a figura (como 1, 2, 27, 28, 29, 30, 61 e 62), o segundo é o complementar (todas as linhas trocadas)."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Essa regra é verificável por cálculo: virar 3 (100010) de cabeça para baixo dá 010001, que é o hexagrama 4. Já 1 (111111) virado dá a si mesmo, e seu par, o 2, é o complementar (000000)."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Xugua (\"Ordem dos hexagramas\"), uma das Dez Asas, explica a ordem como uma narrativa: cada hexagrama \"leva\" ao seguinte. É uma leitura da tradição, não uma derivação matemática."
+    },
+    {
+     "type": "h",
+     "text": "Estrutura e significado"
+    },
+    {
+     "type": "p",
+     "text": "A estrutura (quais linhas, quais trigramas) é matemática e verificável. O significado de cada hexagrama (nome, julgamento, textos) pertence ao texto e às suas interpretações. Os dois níveis se relacionam, mas um não é consequência automática do outro."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os comentadores relacionaram imagens dos trigramas aos nomes e julgamentos (por exemplo, \"Céu sobre Terra\" como harmonia no hexagrama 11). São leituras de escolas, úteis para estudar, mas não leis."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao estudar um hexagrama, registre separadamente: número, trigrama inferior, trigrama superior, linhas, nome e texto. A separação ajuda a não confundir estrutura com interpretação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos pares formam a sequência King Wen?",
+     "o": [
+      "8",
+      "16",
+      "32",
+      "64",
+      "128"
+     ],
+     "a": 2,
+     "e": "64 hexagramas em pares: 32."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a sequência à característica:",
+     "pairs": [
+      [
+       "King Wen",
+       "32 pares, transmitida no texto"
+      ],
+      [
+       "Binária (Shao Yong)",
+       "Contagem de 0 a 63"
+      ],
+      [
+       "Xugua",
+       "Comentário sobre a ordem"
+      ],
+      [
+       "Mawangdui",
+       "Outra ordem de hexagramas"
+      ]
+     ],
+     "e": "São quatro referências do capítulo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que acontece com o hexagrama 3, ao virá-lo de cabeça para baixo?",
+     "o": [
+      "Vira o 4",
+      "Vira o 1",
+      "Vira o 2",
+      "Continua igual",
+      "Vira o 64"
+     ],
+     "a": 0,
+     "e": "100010 de cabeça para baixo dá 010001, o hexagrama 4."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que estrutura e significado não devem ser confundidos?",
+     "o": [
+      "Porque a matemática é falsa",
+      "Porque o significado vem do texto e das interpretações, não de uma regra de cálculo",
+      "Porque não existem trigramas",
+      "Porque a ordem é aleatória",
+      "Porque o texto não existe"
+     ],
+     "a": 1,
+     "e": "A estrutura é verificável; o significado é textual e interpretativo."
+    }
+   ]
+  }
+ }
+}

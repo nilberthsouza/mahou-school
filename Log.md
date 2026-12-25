@@ -121,3 +121,12 @@
 - Verificado no navegador: 15 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, Cap. 3 liberado, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa o Guoyu como atestado antigo de yin-yang, a atribuição dos três sentidos de yi a Zheng Xuan, e as datas de Zhou Dunyi.
 - Próximo: Cap. 3 (matemática: 2³=8, 2⁶=64, binário, usando o motor já testado).
+
+## 2026-12-25 (15) — I Ching Cap. 3: A matemática e a estrutura
+- TDD: `tests/iching-ch03.test.mjs` (9 testes) antes do conteúdo; 112 testes passando.
+- Conteúdo: 4 aulas (linhas e trigramas 2³=8; hexagramas 2⁶=64 e trigramas inferior/superior; linhas como bits; sequências King Wen e binária e relação estrutura/significado), 40 questões (8 por posição) e prática de 25 itens (10 por tentativa) identificando trigramas por linhas, binário ou posição em um hexagrama.
+- Conferência com o motor: cada item da prática traz `lines` ou `hex`+`part`, e o teste compara a resposta com `trigramOf` e `hexagram` de `js/core/iching.js`; também confere 64 valores binários distintos e exemplos citados (11 = 111000 = 7; 12 = 56; 29 = 18; 3 virado de cabeça para baixo = 4).
+- Rigor: a leitura binária é declarada convenção moderna (linha 1 = bit menos significativo) e a ideia de que os antigos usavam binário é rotulada anacrônica; "I Ching é código binário antigo" aparece como alegação sem comprovação; Mawangdui citado como outra ordem de hexagramas.
+- Verificado no navegador: 15 exercícios de aula, teórica 100%, prática 100%, capítulo concluído, sem erros no console.
+- Pendências de conteúdo: conferir a atribuição da ordem binária a Shao Yong e a convenção de leitura do binário nas fontes impressas.
+- Próximo: Cap. 4 (oito trigramas, uma página cada), que pede a primeira tela do I Ching (como as fichas do Tarot) e os dados em JSON.

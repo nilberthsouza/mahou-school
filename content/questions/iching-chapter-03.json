@@ -1,0 +1,526 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "i03-01",
+   "q": "Quais são os dois tipos fundamentais de linha?",
+   "o": [
+    "Longa e curta",
+    "Dupla e simples",
+    "Yang (contínua) e yin (interrompida)",
+    "Cheia e vazia apenas",
+    "Reta e curva"
+   ],
+   "a": 2,
+   "e": "Yang é inteira; yin é partida."
+  },
+  {
+   "id": "i03-02",
+   "q": "Como a linha yang é representada nas tabelas do curso?",
+   "o": [
+    "Como 1",
+    "Como 0",
+    "Como 2",
+    "Como -1",
+    "Como 6"
+   ],
+   "a": 0,
+   "e": "Yang = 1, yin = 0."
+  },
+  {
+   "id": "i03-03",
+   "q": "Quantos trigramas existem?",
+   "o": [
+    "Quatro",
+    "Seis",
+    "Dezesseis",
+    "Sessenta e quatro",
+    "Oito"
+   ],
+   "a": 4,
+   "e": "2³ = 8."
+  },
+  {
+   "id": "i03-04",
+   "q": "Qual é o cálculo que resulta no número de trigramas?",
+   "o": [
+    "2 + 2 + 2",
+    "2 × 2 × 2",
+    "3 × 3",
+    "3 × 2",
+    "8 × 8"
+   ],
+   "a": 1,
+   "e": "Três posições, dois estados cada."
+  },
+  {
+   "id": "i03-05",
+   "q": "Em que direção se constrói um hexagrama?",
+   "o": [
+    "De cima para baixo",
+    "Da esquerda para a direita",
+    "Do meio para as pontas",
+    "De baixo para cima",
+    "Aleatoriamente"
+   ],
+   "a": 3,
+   "e": "A primeira linha é a base."
+  },
+  {
+   "id": "i03-06",
+   "q": "Como é chamada a primeira linha de um hexagrama?",
+   "o": [
+    "Base",
+    "Topo",
+    "Núcleo",
+    "Centro",
+    "Cume"
+   ],
+   "a": 0,
+   "e": "A linha 1 é a base."
+  },
+  {
+   "id": "i03-07",
+   "q": "Como é chamada a sexta linha?",
+   "o": [
+    "Base",
+    "Núcleo",
+    "Topo",
+    "Raiz",
+    "Meio"
+   ],
+   "a": 2,
+   "e": "A linha 6 é o topo."
+  },
+  {
+   "id": "i03-08",
+   "q": "Qual trigrama tem as três linhas yang?",
+   "o": [
+    "Kun",
+    "Zhen",
+    "Kan",
+    "Li",
+    "Qian"
+   ],
+   "a": 4,
+   "e": "Qian é todo yang."
+  },
+  {
+   "id": "i03-09",
+   "q": "Qual trigrama tem as três linhas yin?",
+   "o": [
+    "Qian",
+    "Kun",
+    "Dui",
+    "Xun",
+    "Gen"
+   ],
+   "a": 1,
+   "e": "Kun é todo yin."
+  },
+  {
+   "id": "i03-10",
+   "q": "Qual trigrama tem yang só na base (linhas 1 0 0)?",
+   "o": [
+    "Kan",
+    "Gen",
+    "Xun",
+    "Zhen",
+    "Li"
+   ],
+   "a": 3,
+   "e": "Zhen = 1 0 0."
+  },
+  {
+   "id": "i03-11",
+   "q": "Qual trigrama tem yang só no meio (0 1 0)?",
+   "o": [
+    "Zhen",
+    "Gen",
+    "Li",
+    "Dui",
+    "Kan"
+   ],
+   "a": 4,
+   "e": "Kan = 0 1 0."
+  },
+  {
+   "id": "i03-12",
+   "q": "Qual trigrama tem yang só no topo (0 0 1)?",
+   "o": [
+    "Zhen",
+    "Kan",
+    "Gen",
+    "Kun",
+    "Xun"
+   ],
+   "a": 2,
+   "e": "Gen = 0 0 1."
+  },
+  {
+   "id": "i03-13",
+   "q": "Qual trigrama tem as linhas 1 0 1?",
+   "o": [
+    "Li",
+    "Kan",
+    "Dui",
+    "Xun",
+    "Gen"
+   ],
+   "a": 0,
+   "e": "Li = 1 0 1."
+  },
+  {
+   "id": "i03-14",
+   "q": "Qual trigrama tem as linhas 0 1 1?",
+   "o": [
+    "Dui",
+    "Li",
+    "Kan",
+    "Xun",
+    "Zhen"
+   ],
+   "a": 3,
+   "e": "Xun = 0 1 1."
+  },
+  {
+   "id": "i03-15",
+   "q": "Qual trigrama tem as linhas 1 1 0?",
+   "o": [
+    "Xun",
+    "Dui",
+    "Li",
+    "Gen",
+    "Qian"
+   ],
+   "a": 1,
+   "e": "Dui = 1 1 0."
+  },
+  {
+   "id": "i03-16",
+   "q": "Quantos hexagramas existem?",
+   "o": [
+    "Oito",
+    "Dezesseis",
+    "Sessenta e quatro",
+    "Trinta e dois",
+    "Cento e vinte e oito"
+   ],
+   "a": 2,
+   "e": "2⁶ = 64."
+  },
+  {
+   "id": "i03-17",
+   "q": "Que outra conta resulta em 64 hexagramas?",
+   "o": [
+    "8 + 8",
+    "6 × 6",
+    "4 × 16 apenas",
+    "2 × 6",
+    "8 × 8, pela sobreposição de dois trigramas"
+   ],
+   "a": 4,
+   "e": "Oito trigramas inferiores e oito superiores."
+  },
+  {
+   "id": "i03-18",
+   "q": "Quais linhas formam o trigrama inferior?",
+   "o": [
+    "Linhas 1 a 3",
+    "Linhas 4 a 6",
+    "Linhas 2 a 4",
+    "Linhas 1, 3 e 5",
+    "Linhas 2, 4 e 6"
+   ],
+   "a": 0,
+   "e": "Inferior: base e as duas seguintes."
+  },
+  {
+   "id": "i03-19",
+   "q": "Quais linhas formam o trigrama superior?",
+   "o": [
+    "Linhas 1 a 3",
+    "Linhas 3 a 5",
+    "Linhas 2, 4 e 6",
+    "Linhas 4 a 6",
+    "Linhas 1, 3 e 5"
+   ],
+   "a": 3,
+   "e": "Superior: 4, 5 e 6."
+  },
+  {
+   "id": "i03-20",
+   "q": "Qual hexagrama é formado por Kan sobre Kan?",
+   "o": [
+    "O 1",
+    "O 29",
+    "O 2",
+    "O 11",
+    "O 64"
+   ],
+   "a": 1,
+   "e": "Kan sobre Kan é o 29."
+  },
+  {
+   "id": "i03-21",
+   "q": "Quais são as linhas do hexagrama 11, de baixo para cima?",
+   "o": [
+    "000111",
+    "111000",
+    "101010",
+    "110011",
+    "010010"
+   ],
+   "a": 1,
+   "e": "Qian embaixo, Kun em cima."
+  },
+  {
+   "id": "i03-22",
+   "q": "Qual hexagrama tem Kun embaixo e Qian em cima?",
+   "o": [
+    "O 11",
+    "O 1",
+    "O 2",
+    "O 12",
+    "O 29"
+   ],
+   "a": 3,
+   "e": "É o inverso do 11."
+  },
+  {
+   "id": "i03-23",
+   "q": "O que ocorre ao inverter as posições dos trigramas de um hexagrama?",
+   "o": [
+    "Nada muda",
+    "Perde-se o significado",
+    "Resulta, em geral, outro hexagrama",
+    "O número fica igual",
+    "Vira o hexagrama 1"
+   ],
+   "a": 2,
+   "e": "11 vira 12."
+  },
+  {
+   "id": "i03-24",
+   "q": "Afirmar que a combinação de trigramas prova o significado do hexagrama é:",
+   "o": [
+    "Fato matemático",
+    "Regra do Xici",
+    "Teorema comprovado",
+    "Resultado de escavação",
+    "Alegação sem base: o significado vem do texto e da tradição"
+   ],
+   "a": 4,
+   "e": "Os textos não derivam de uma regra de cálculo."
+  },
+  {
+   "id": "i03-25",
+   "q": "Qual é o valor binário do trigrama Qian na convenção do curso?",
+   "o": [
+    "7",
+    "0",
+    "1",
+    "4",
+    "8"
+   ],
+   "a": 0,
+   "e": "1+2+4 = 7."
+  },
+  {
+   "id": "i03-26",
+   "q": "Qual é o valor binário de Kun na convenção do curso?",
+   "o": [
+    "1",
+    "7",
+    "8",
+    "0",
+    "63"
+   ],
+   "a": 3,
+   "e": "Todas as linhas yin."
+  },
+  {
+   "id": "i03-27",
+   "q": "Qual é o valor do hexagrama 1 (111111)?",
+   "o": [
+    "6",
+    "63",
+    "32",
+    "64",
+    "127"
+   ],
+   "a": 1,
+   "e": "1+2+4+8+16+32."
+  },
+  {
+   "id": "i03-28",
+   "q": "Qual é o valor do hexagrama 2 (000000)?",
+   "o": [
+    "1",
+    "32",
+    "0",
+    "63",
+    "64"
+   ],
+   "a": 2,
+   "e": "Todas as linhas yin."
+  },
+  {
+   "id": "i03-29",
+   "q": "Qual é o valor do hexagrama 11 (111000)?",
+   "o": [
+    "7",
+    "56",
+    "63",
+    "32",
+    "18"
+   ],
+   "a": 0,
+   "e": "1+2+4 = 7."
+  },
+  {
+   "id": "i03-30",
+   "q": "Por que a leitura das linhas como bits exige declarar a convenção?",
+   "o": [
+    "Porque o binário não existe",
+    "Porque só há uma maneira possível",
+    "Porque os valores são sempre iguais",
+    "Porque o texto proíbe números",
+    "Porque outras escolhas, como o topo mais significativo, mudam os valores"
+   ],
+   "a": 4,
+   "e": "A convenção define a ordem dos bits."
+  },
+  {
+   "id": "i03-31",
+   "q": "Quem recebeu de Bouvet, em 1701, um diagrama dos hexagramas?",
+   "o": [
+    "Leibniz",
+    "Legge",
+    "Wilhelm",
+    "Jung",
+    "Shao Yong"
+   ],
+   "a": 0,
+   "e": "Bouvet era jesuíta na China."
+  },
+  {
+   "id": "i03-32",
+   "q": "Quem difundiu, no século XI, a disposição atribuída a Fu Xi?",
+   "o": [
+    "Wang Bi",
+    "Confúcio",
+    "Leibniz",
+    "Zhou Dunyi",
+    "Shao Yong"
+   ],
+   "a": 4,
+   "e": "A ordem binária é associada a ele."
+  },
+  {
+   "id": "i03-33",
+   "q": "Qual afirmação sobre Leibniz e o I Ching é correta?",
+   "o": [
+    "Ele escreveu o Zhouyi",
+    "Ele traduziu o Xici",
+    "Ele foi aluno de Confúcio",
+    "Ele reconheceu uma notação binária nos hexagramas, em 1703",
+    "Ele criou os trigramas"
+   ],
+   "a": 3,
+   "e": "O reconhecimento é documentado."
+  },
+  {
+   "id": "i03-34",
+   "q": "Dizer que os autores antigos usavam aritmética binária é:",
+   "o": [
+    "Fato bem documentado",
+    "Anacronismo: a leitura binária é moderna",
+    "Doutrina do Xici",
+    "Regra do Zhouyi",
+    "Prova de Mawangdui"
+   ],
+   "a": 1,
+   "e": "Interpretação moderna aplicada ao texto antigo."
+  },
+  {
+   "id": "i03-35",
+   "q": "Qual é a sequência transmitida no texto, organizada em pares?",
+   "o": [
+    "Fu Xi",
+    "Binária",
+    "King Wen",
+    "Mawangdui",
+    "Shuogua"
+   ],
+   "a": 2,
+   "e": "King Wen é a sequência do texto."
+  },
+  {
+   "id": "i03-36",
+   "q": "Quantos pares há na sequência King Wen?",
+   "o": [
+    "Oito",
+    "Dezesseis",
+    "Sessenta e quatro",
+    "Cento e vinte e oito",
+    "Trinta e dois"
+   ],
+   "a": 4,
+   "e": "64 hexagramas em pares."
+  },
+  {
+   "id": "i03-37",
+   "q": "Em um par típico da sequência King Wen, o segundo hexagrama é:",
+   "o": [
+    "O primeiro virado de cabeça para baixo",
+    "Um hexagrama aleatório",
+    "O primeiro sem a linha 6",
+    "O primeiro com a linha 1 trocada",
+    "O hexagrama 1"
+   ],
+   "a": 0,
+   "e": "Nos oito pares simétricos, é o complementar."
+  },
+  {
+   "id": "i03-38",
+   "q": "Qual das Dez Asas comenta a ordem dos hexagramas?",
+   "o": [
+    "Wenyan",
+    "Xugua",
+    "Shuogua",
+    "Xici",
+    "Zagua"
+   ],
+   "a": 1,
+   "e": "O Xugua explica a ordem como narrativa."
+  },
+  {
+   "id": "i03-39",
+   "q": "O que mostra o manuscrito de Mawangdui sobre a ordem dos hexagramas?",
+   "o": [
+    "Que a ordem é a binária",
+    "Que não há ordem",
+    "Que a ordem é de Leibniz",
+    "Que circulou uma ordem diferente da transmitida",
+    "Que só há 8 hexagramas"
+   ],
+   "a": 3,
+   "e": "Mawangdui usa outra disposição."
+  },
+  {
+   "id": "i03-40",
+   "q": "Quantas linhas tem um hexagrama?",
+   "o": [
+    "Três",
+    "Quatro",
+    "Seis",
+    "Oito",
+    "Doze"
+   ],
+   "a": 2,
+   "e": "Seis linhas: três inferiores e três superiores."
+  }
+ ]
+}

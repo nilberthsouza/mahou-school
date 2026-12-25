@@ -69,9 +69,33 @@
     {
       "id": "ch03",
       "title": "A matemática e a estrutura do I Ching",
-      "status": "planned",
+      "status": "ready",
       "summary": "Linhas yang e yin, 2³ = 8 trigramas, 2⁶ = 64 hexagramas, construção de baixo para cima, binário.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Linhas e trigramas: 2³ = 8",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Hexagramas: 2⁶ = 64, trigramas inferior e superior",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Representação binária: linhas como bits",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "A sequência dos hexagramas e a relação entre estrutura e significado",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-03.json",
+      "questionsFile": "content/questions/iching-chapter-03.json",
+      "practicalFile": "content/practical-exams/iching-chapter-03-classify.json"
     },
     {
       "id": "ch04",
