@@ -1,0 +1,99 @@
+{
+  "id": "geomancy",
+  "title": "Geomancia — A Ciência das Figuras",
+  "description": "História, matemática, as 16 figuras, o escudo geomântico, as doze casas e a interpretação da geomancia divinatória, com provas teórica e prática.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "História e origens da Geomancia",
+      "status": "planned",
+      "summary": "Etimologia (raml, ʿilm al-raml, khatt al-raml), origens árabes, chegada à Europa nos séculos XII e XIII, Renascimento e ocultismo moderno.",
+      "lessons": []
+    },
+    {
+      "id": "ch02",
+      "title": "Fundamentos matemáticos e simbólicos",
+      "status": "planned",
+      "summary": "Quatro linhas de pontos, paridade, representação binária (2^4 = 16 figuras), estrutura das figuras e operações de paridade e XOR.",
+      "lessons": []
+    },
+    {
+      "id": "ch03",
+      "title": "As 16 figuras geomânticas",
+      "status": "planned",
+      "summary": "As dezesseis figuras, uma a uma, com estrutura, correspondências por tradição, interpretação, significado em cada casa e exemplos.",
+      "lessons": []
+    },
+    {
+      "id": "ch04",
+      "title": "Correspondências astrológicas",
+      "status": "planned",
+      "summary": "Sete planetas, doze signos, quatro elementos, polaridade, qualidade e temperamento, com as divergências entre autores.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Geração das figuras: métodos de consulta",
+      "status": "planned",
+      "summary": "Preparação da consulta, método dos pontos, sementes ou objetos, método digital e construção das quatro Mães.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "O escudo geomântico",
+      "status": "planned",
+      "summary": "Mães, Filhas por transposição, Sobrinhas, Testemunhas, Juiz e Reconciliador: as 16 posições do escudo.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "As operações geomânticas",
+      "status": "planned",
+      "summary": "Paridade, combinação de figuras, XOR e verificação da consistência do escudo.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "As doze casas geomânticas",
+      "status": "planned",
+      "summary": "Os doze temas das casas, da casa do consulente às questões ocultas, e a ligação com as casas astrológicas.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "O mapa das casas",
+      "status": "planned",
+      "summary": "Mapa das casas: casas angulares, sucedentes e cadentes, significadores e distribuição das figuras.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Métodos de interpretação",
+      "status": "planned",
+      "summary": "Leitura das Mães, das Testemunhas, do Juiz e das casas; erros comuns de interpretação.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Técnicas avançadas e correspondências",
+      "status": "planned",
+      "summary": "Perfeições por ocupação, conjunção, mutação e translação; Via Puncti, dignidades, Golden Dawn e sigilos.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Prática supervisionada e estudos de caso",
+      "status": "planned",
+      "summary": "Consultas completas de exemplo, estudos de caso e diário geomântico, com prática supervisionada.",
+      "lessons": []
+    },
+    {
+      "id": "ch13",
+      "title": "Ética, limites e avaliação final",
+      "status": "planned",
+      "summary": "Consentimento, privacidade, limites da consulta, revisão geral e avaliações finais.",
+      "lessons": []
+    }
+  ]
+}

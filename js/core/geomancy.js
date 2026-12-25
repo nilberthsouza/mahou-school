@@ -1,0 +1,94 @@
+// Geomancia: figuras, operações e escudo. Puro, sem DOM.
+// Convenção do curso: cada figura tem quatro linhas, de cima para baixo (Fogo, Ar, Água, Terra).
+// Uma linha com 1 ponto é ímpar e vale 1; uma linha com 2 pontos é par e vale 0.
+// As tradições divergem em detalhes de correspondência; a estrutura abaixo é a mesma em todas.
+export const LINE_NAMES = ['Fogo', 'Ar', 'Água', 'Terra'];
+
+const RAW = [
+  ['via', 'Via', 'Caminho', '1111'], ['populus', 'Populus', 'Povo', '0000'],
+  ['fortuna-major', 'Fortuna Major', 'Grande Fortuna', '0011'], ['fortuna-minor', 'Fortuna Minor', 'Pequena Fortuna', '1100'],
+  ['acquisitio', 'Acquisitio', 'Ganho', '0101'], ['amissio', 'Amissio', 'Perda', '1010'],
+  ['laetitia', 'Laetitia', 'Alegria', '1000'], ['tristitia', 'Tristitia', 'Tristeza', '0001'],
+  ['puer', 'Puer', 'Rapaz', '1101'], ['puella', 'Puella', 'Moça', '1011'],
+  ['albus', 'Albus', 'Branco', '0010'], ['rubeus', 'Rubeus', 'Vermelho', '0100'],
+  ['conjunctio', 'Conjunctio', 'União', '0110'], ['carcer', 'Carcer', 'Prisão', '1001'],
+  ['caput-draconis', 'Caput Draconis', 'Cabeça do Dragão', '0111'], ['cauda-draconis', 'Cauda Draconis', 'Cauda do Dragão', '1110'],
+];
+const toDots = bits => [...bits].map(b => (b === '1' ? 1 : 2));
+export const FIGURES = Object.freeze(RAW.map(([id, la, pt, bits]) => Object.freeze({ id, la, pt, bits, dots: toDots(bits), value: parseInt(bits, 2), totalDots: toDots(bits).reduce((a, b) => a + b, 0) })));
+const BY_ID = Object.fromEntries(FIGURES.map(f => [f.id, f]));
+const BY_BITS = Object.fromEntries(FIGURES.map(f => [f.bits, f]));
+
+export function figure(id) { if (!BY_ID[id]) throw new Error('figura desconhecida: ' + id); return BY_ID[id]; }
+export function figureFromBits(bits) {
+  if (typeof bits !== 'string' || !/^[01]{4}$/.test(bits)) throw new Error('são necessários quatro bits (0 ou 1)');
+  return BY_BITS[bits];
+}
+export function figureFromDots(dots) {
+  if (!Array.isArray(dots) || dots.length !== 4 || dots.some(d => d !== 1 && d !== 2)) throw new Error('são necessárias quatro linhas de 1 ou 2 pontos');
+  return BY_BITS[dots.map(d => (d === 1 ? '1' : '0')).join('')];
+}
+const bitsMap = (f, fn) => figureFromBits([...f.bits].map(fn).join(''));
+export const reverseFigure = f => figureFromBits([...f.bits].reverse().join(''));   // de cabeça para baixo
+export const invertFigure = f => bitsMap(f, b => (b === '1' ? '0' : '1'));        // linhas trocadas
+
+// ---- Operações ----
+export const xorBits = (a, b) => (a ^ b) & 1;
+export function combine(a, b) { return figureFromBits([...a.bits].map((x, i) => xorBits(+x, +b.bits[i])).join('')); }
+export function parityOfDots(n) {
+  if (!Number.isInteger(n) || n < 1) throw new Error('a linha precisa de pelo menos um ponto');
+  return n % 2; // ímpar = 1, par = 0
+}
+export const motherFromCounts = counts => {
+  if (!Array.isArray(counts) || counts.length !== 4) throw new Error('quatro contagens de pontos');
+  return figureFromBits(counts.map(n => parityOfDots(n)).join(''));
+};
+
+// ---- Escudo ----
+const KINDS = ['mother', 'daughter', 'niece', 'witness', 'judge', 'reconciler'];
+export const SHIELD_POSITIONS = Object.freeze([
+  ...[1, 2, 3, 4].map(i => ({ id: 'm' + i, kind: 'mother', label: i + 'ª Mãe' })),
+  ...[1, 2, 3, 4].map(i => ({ id: 'd' + i, kind: 'daughter', label: i + 'ª Filha' })),
+  ...[1, 2, 3, 4].map(i => ({ id: 'n' + i, kind: 'niece', label: i + 'ª Sobrinha' })),
+  { id: 'rw', kind: 'witness', label: 'Testemunha Direita' }, { id: 'lw', kind: 'witness', label: 'Testemunha Esquerda' },
+  { id: 'judge', kind: 'judge', label: 'Juiz' }, { id: 'reconciler', kind: 'reconciler', label: 'Reconciliador' },
+]);
+void KINDS;
+const isFig = f => f && typeof f === 'object' && BY_BITS[f.bits] && BY_BITS[f.bits].id === f.id;
+
+// Regras de derivação (origem de cada figura a partir das anteriores).
+function derive(by) {
+  const d = {};
+  for (let k = 0; k < 4; k++) d['d' + (k + 1)] = figureFromBits(['m1', 'm2', 'm3', 'm4'].map(m => by[m].bits[k]).join(''));
+  d.n1 = combine(by.m1, by.m2); d.n2 = combine(by.m3, by.m4); d.n3 = combine(d.d1, d.d2); d.n4 = combine(d.d3, d.d4);
+  d.rw = combine(d.n1, d.n2); d.lw = combine(d.n3, d.n4); d.judge = combine(d.rw, d.lw); d.reconciler = combine(d.judge, by.m1);
+  return d;
+}
+export function buildShield(mothers) {
+  if (!Array.isArray(mothers) || mothers.length !== 4 || !mothers.every(isFig)) throw new Error('são necessárias quatro figuras (as Mães)');
+  const by = { m1: mothers[0], m2: mothers[1], m3: mothers[2], m4: mothers[3] };
+  Object.assign(by, derive(by));
+  const positions = SHIELD_POSITIONS.map(p => ({ ...p, figure: by[p.id] }));
+  return { positions, byId: by };
+}
+// Confere cada posição derivada contra a regra de origem; devolve a lista de erros.
+export function checkShield(s) {
+  const e = [];
+  const by = {}; for (const p of s.positions) by[p.id] = p.figure;
+  for (const id of ['m1', 'm2', 'm3', 'm4']) if (!isFig(by[id])) e.push(`${id}: Mãe inválida`);
+  if (e.length) return e;
+  const exp = derive(by);
+  for (const p of SHIELD_POSITIONS.filter(q => q.kind !== 'mother')) {
+    if (!by[p.id] || by[p.id].id !== exp[p.id].id) e.push(`${p.label} (${p.id}): esperado ${exp[p.id].la}${by[p.id] ? `, encontrado ${by[p.id].la}` : ''}`);
+  }
+  if (by.judge && by.judge.totalDots % 2 !== 0) e.push('Juiz (judge): o Juiz deve ser uma figura par');
+  return e;
+}
+
+// ---- Geração ----
+// Método dos pontos: cada linha recebe de 1 a 12 pontos (conta-se e usa-se só a paridade).
+export function castMothers(rng) {
+  const counts = [0, 1, 2, 3].map(() => [0, 1, 2, 3].map(() => 1 + Math.floor(rng() * 12)));
+  return { counts, mothers: counts.map(motherFromCounts) };
+}
+export function castShield(rng) { const c = castMothers(rng); return { ...buildShield(c.mothers), counts: c.counts }; }

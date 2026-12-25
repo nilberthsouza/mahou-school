@@ -265,3 +265,13 @@
 - Quatro capturas em `docs/img/` (ficha do hexagrama 11, simulador de moedas, comparador, diário), referenciadas no README no mesmo padrão do Tarot.
 - Ajuste visual achado na captura: as linhas do comparador ocupavam a largura toda; passaram a 7rem e a lista de trigramas virou lista vertical.
 - Pendência: os prints do Laboratório (prova prática final) e do construtor não foram incluídos; a captura do diário mostra o aviso "Consulta salva".
+
+## 2026-12-25 (29) — Geomancia: fundação (motor e esqueleto)
+- A especificação completa foi recuperada do histórico da conversa e guardada em `docs/geomancia-spec.md`.
+- TDD: `tests/geomancy.test.mjs` (7) e `tests/geomancy-course.test.mjs` (3) antes do código; 281 testes passando.
+- Motor `js/core/geomancy.js`: 16 figuras na ordem da especificação (latim e tradução), convenção do curso (4 linhas de cima para baixo: Fogo, Ar, Água, Terra; 1 ponto = ímpar = 1; 2 pontos = par = 0), `reverseFigure` (de cabeça para baixo), `invertFigure` (linhas trocadas), `combine` (paridade = XOR; Populus é o neutro e toda figura é sua própria inversa), escudo de 16 posições (Filhas por transposição das linhas das Mães, Sobrinhas, Testemunhas, Juiz, Reconciliador = Juiz combinado com a 1ª Mãe), `checkShield` e geração pelo método dos pontos.
+- Verificação matemática: o Juiz é sempre uma figura par, uma das 8 (Via, Populus, Fortuna Major, Fortuna Minor, Acquisitio, Amissio, Conjunctio, Carcer); testado nas 65 536 combinações de Mães. Os pares invertidos tradicionais (Laetitia/Tristitia, Caput/Cauda, Fortuna Major/Minor, Acquisitio/Amissio, Puer/Puella, Albus/Rubeus) e as 4 figuras simétricas conferem com a codificação.
+- Decisão: a trilha mantém a Geomancia como `planned` até existir um capítulo `ready` (regra 4); o esqueleto fica em `content/courses/geomancy.json`. Correspondências (planeta, signo, elemento) ficam para o Cap. 4 e serão sempre atribuídas a uma tradição.
+- Decisão: o Reconciliador usa a regra Juiz + 1ª Mãe; a especificação diz "quando utilizada pela tradição adotada", e o Cap. 6 deverá registrar que nem toda tradição o usa.
+- Pendência de conteúdo: a tabela de bits de cada figura foi escrita de memória, validada pelos invariantes acima (pares invertidos, Juiz par), mas deve ser conferida em Skinner ou Greer antes do Cap. 3.
+- Próximo: Cap. 1 (história e origens), com a spec em `docs/geomancia-spec.md`.
