@@ -259,9 +259,43 @@
     {
       "id": "ch08",
       "title": "Métodos de consulta e lançamento",
-      "status": "planned",
+      "status": "ready",
       "summary": "Pergunta, três moedas, varetas de milefólio e métodos modernos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Preparação da consulta",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "O método das três moedas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "O método das varetas de milefólio",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Outros métodos: dados, números e geradores",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Construindo hexagramas e o simulador",
+          "required": true
+        },
+        {
+          "id": "l6",
+          "title": "Erros de lançamento e comparação de métodos",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/iching-chapter-08.json",
+      "questionsFile": "content/questions/iching-chapter-08.json",
+      "practicalFile": "content/practical-exams/iching-chapter-08-classify.json"
     },
     {
       "id": "ch09",

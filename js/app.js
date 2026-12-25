@@ -8,6 +8,8 @@ import { esc, toast, confirmModal, progressBar, badge, fmtDate } from './ui/dom.
 import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
+import { renderCastResult, renderCastSteps } from './ui/castview.js';
+import { castHexagram } from './core/iching.js';
 import { renderHexagramSheet, filterHexagrams } from './ui/hexagramsheet.js';
 
 // ---------- dados e estado ----------
@@ -71,7 +73,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -306,6 +308,28 @@ async function viewHexagram(id) {
    <div class="lessonfoot"><div>${prev ? `<a class="btn secondary" href="#/hexagram/${prev.n}">← ${prev.n}. ${esc(prev.pt)}</a>` : ''}</div><div>${next ? `<a class="btn secondary" href="#/hexagram/${next.n}">${next.n}. ${esc(next.pt)} →</a>` : ''}</div></div>`);
 }
 
+// Simulador de consulta do I Ching: moedas ou varetas, linha a linha, da base ao topo.
+async function viewCast() {
+  const { catalog } = await hexagramData();
+  crumbs([['Simulador de consulta']]);
+  let method = 'coins'; let cast = null; let shown = 0;
+  const paint = () => {
+    const part = cast ? { ...cast, lines: cast.lines.slice(0, shown) } : null;
+    const done = cast && shown === 6;
+    show(`<h1>Simulador de consulta</h1><p class="lead">Pratique a construção de um hexagrama, linha a linha, da base ao topo. É uma simulação didática: não prevê nada.</p>
+     <fieldset class="meta"><legend>Método</legend>
+      <label><input type="radio" name="m" value="coins" ${method === 'coins' ? 'checked' : ''}> Três moedas</label>
+      <label><input type="radio" name="m" value="yarrow" ${method === 'yarrow' ? 'checked' : ''}> Varetas de milefólio</label></fieldset>
+     <div class="actions"><button class="btn" id="cnext" ${done ? 'disabled' : ''}>${cast ? 'Lançar próxima linha' : 'Começar'}</button> <button class="btn secondary" id="call" ${done ? 'disabled' : ''}>Lançar as seis</button> <button class="btn secondary" id="creset">Reiniciar</button></div>
+     ${part && shown ? (done ? renderCastResult(part, { catalog }) : `${renderCastSteps(part)}<p class="meta">Linhas lançadas: ${shown} de 6.</p>`) : ''}`);
+    document.querySelectorAll('input[name=m]').forEach(r => { r.onchange = () => { method = r.value; cast = null; shown = 0; paint(); }; });
+    $('cnext').onclick = () => { if (!cast) cast = castHexagram(makeRng(Date.now() ^ Math.floor(Math.random() * 1e9)), method); shown = Math.min(6, shown + 1); paint(); };
+    $('call').onclick = () => { if (!cast) cast = castHexagram(makeRng(Date.now() ^ Math.floor(Math.random() * 1e9)), method); shown = 6; paint(); };
+    $('creset').onclick = () => { cast = null; shown = 0; paint(); };
+  };
+  paint();
+}
+
 // ---------- avaliações ----------
 let X = null; // sessão de prova em memória
 const KIND_LABEL = { theory: 'Prova teórica', practical: 'Prova prática', quiz: 'Quiz de revisão' };
@@ -488,7 +512,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

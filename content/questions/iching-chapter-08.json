@@ -1,0 +1,757 @@
+{
+ "courseId": "iching",
+ "chapterId": "ch08",
+ "questions": [
+  {
+   "id": "i08-01",
+   "q": "Valores lançados, da base ao topo: 7, 8, 9, 7, 7, 6. Qual é o hexagrama original?",
+   "o": [
+    "O Conflito",
+    "O Poder de Domar do Pequeno",
+    "Revolução",
+    "Entusiasmo",
+    "Desenvolvimento Gradual"
+   ],
+   "a": 2,
+   "e": "É o hexagrama 49.",
+   "check": {
+    "hex": {
+     "values": [
+      7,
+      8,
+      9,
+      7,
+      7,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-02",
+   "q": "Valores lançados, da base ao topo: 7, 9, 6, 9, 9, 9. Qual é o hexagrama original?",
+   "o": [
+    "A Conduta",
+    "O Poder de Domar do Grande",
+    "Retirada",
+    "Oposição",
+    "Grandes Posses"
+   ],
+   "a": 0,
+   "e": "É o hexagrama 10.",
+   "check": {
+    "hex": {
+     "values": [
+      7,
+      9,
+      6,
+      9,
+      9,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-03",
+   "q": "Valores lançados, da base ao topo: 9, 6, 9, 7, 6, 8. Qual é o hexagrama original?",
+   "o": [
+    "O Poder do Grande",
+    "Nutrição",
+    "Influência",
+    "Dispersão",
+    "Abundância"
+   ],
+   "a": 4,
+   "e": "É o hexagrama 55.",
+   "check": {
+    "hex": {
+     "values": [
+      9,
+      6,
+      9,
+      7,
+      6,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-04",
+   "q": "Valores lançados, da base ao topo: 9, 6, 8, 6, 6, 9. Qual é o hexagrama original?",
+   "o": [
+    "Diminuição",
+    "Nutrição",
+    "Abundância",
+    "Inocência",
+    "O Exército"
+   ],
+   "a": 1,
+   "e": "É o hexagrama 27.",
+   "check": {
+    "hex": {
+     "values": [
+      9,
+      6,
+      8,
+      6,
+      6,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-05",
+   "q": "Valores lançados, da base ao topo: 6, 8, 7, 6, 9, 7. Qual é o hexagrama original?",
+   "o": [
+    "Oposição",
+    "Quietude",
+    "A Conduta",
+    "Desenvolvimento Gradual",
+    "Obstáculo"
+   ],
+   "a": 3,
+   "e": "É o hexagrama 53.",
+   "check": {
+    "hex": {
+     "values": [
+      6,
+      8,
+      7,
+      6,
+      9,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-06",
+   "q": "Valores lançados, da base ao topo: 6, 6, 9, 7, 7, 9. Qual é o hexagrama original?",
+   "o": [
+    "Retirada",
+    "O Poço",
+    "Obstáculo",
+    "O Sereno (Lago)",
+    "O Abismal"
+   ],
+   "a": 0,
+   "e": "É o hexagrama 33.",
+   "check": {
+    "hex": {
+     "values": [
+      6,
+      6,
+      9,
+      7,
+      7,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-07",
+   "q": "Valores, da base ao topo: 8, 8, 9, 7, 7, 6. Qual é o hexagrama resultante, depois de mudar as linhas mutáveis?",
+   "o": [
+    "Obscurecimento da Luz",
+    "Ascensão",
+    "A Estagnação",
+    "Graça",
+    "Retorno"
+   ],
+   "a": 2,
+   "e": "O resultante é o 12.",
+   "check": {
+    "resulting": {
+     "values": [
+      8,
+      8,
+      9,
+      7,
+      7,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-08",
+   "q": "Valores, da base ao topo: 9, 7, 8, 7, 8, 8. Qual é o hexagrama resultante, depois de mudar as linhas mutáveis?",
+   "o": [
+    "Retirada",
+    "Encontro",
+    "A Espera",
+    "Desenvolvimento Gradual",
+    "Libertação"
+   ],
+   "a": 4,
+   "e": "O resultante é o 40.",
+   "check": {
+    "resulting": {
+     "values": [
+      9,
+      7,
+      8,
+      7,
+      8,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-09",
+   "q": "Valores, da base ao topo: 7, 8, 7, 6, 8, 8. Qual é o hexagrama resultante, depois de mudar as linhas mutáveis?",
+   "o": [
+    "Modéstia",
+    "Abundância",
+    "Trabalho sobre o Corrompido",
+    "Dificuldade Inicial",
+    "Preponderância do Grande"
+   ],
+   "a": 1,
+   "e": "O resultante é o 55.",
+   "check": {
+    "resulting": {
+     "values": [
+      7,
+      8,
+      7,
+      6,
+      8,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-10",
+   "q": "Valores, da base ao topo: 8, 9, 8, 9, 7, 9. Qual é o hexagrama resultante, depois de mudar as linhas mutáveis?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "A Estagnação",
+    "Verdade Interior",
+    "A União",
+    "Encontro"
+   ],
+   "a": 3,
+   "e": "O resultante é o 8.",
+   "check": {
+    "resulting": {
+     "values": [
+      8,
+      9,
+      8,
+      9,
+      7,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-11",
+   "q": "Quantas linhas mutáveis tem o lançamento 6, 7, 7, 8, 6, 6?",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "5",
+    "3"
+   ],
+   "a": 4,
+   "e": "São mutáveis os valores 6 e 9: 3.",
+   "check": {
+    "mutable": {
+     "values": [
+      6,
+      7,
+      7,
+      8,
+      6,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-12",
+   "q": "Quantas linhas mutáveis tem o lançamento 9, 7, 7, 9, 9, 9?",
+   "o": [
+    "3",
+    "0",
+    "4",
+    "5",
+    "1"
+   ],
+   "a": 2,
+   "e": "São mutáveis os valores 6 e 9: 4.",
+   "check": {
+    "mutable": {
+     "values": [
+      9,
+      7,
+      7,
+      9,
+      9,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-13",
+   "q": "Quantas linhas mutáveis tem o lançamento 6, 6, 6, 6, 8, 7?",
+   "o": [
+    "4",
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "a": 0,
+   "e": "São mutáveis os valores 6 e 9: 4.",
+   "check": {
+    "mutable": {
+     "values": [
+      6,
+      6,
+      6,
+      6,
+      8,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-14",
+   "q": "Quantas linhas mutáveis tem o lançamento 6, 7, 6, 7, 8, 9?",
+   "o": [
+    "6",
+    "5",
+    "0",
+    "3",
+    "2"
+   ],
+   "a": 3,
+   "e": "São mutáveis os valores 6 e 9: 3.",
+   "check": {
+    "mutable": {
+     "values": [
+      6,
+      7,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "id": "i08-15",
+   "q": "No método das três moedas, qual é a probabilidade de uma linha de valor 7?",
+   "o": [
+    "3/16",
+    "3/8",
+    "1/2",
+    "1/4",
+    "7/16"
+   ],
+   "a": 1,
+   "e": "A probabilidade é 3/8.",
+   "check": {
+    "prob": {
+     "method": "coins",
+     "value": 7
+    }
+   }
+  },
+  {
+   "id": "i08-16",
+   "q": "No método das varetas de milefólio, qual é a probabilidade de uma linha de valor 8?",
+   "o": [
+    "1/16",
+    "1/4",
+    "7/16",
+    "5/16",
+    "1/8"
+   ],
+   "a": 2,
+   "e": "A probabilidade é 7/16.",
+   "check": {
+    "prob": {
+     "method": "yarrow",
+     "value": 8
+    }
+   }
+  },
+  {
+   "id": "i08-17",
+   "q": "No método das varetas de milefólio, qual é a probabilidade de uma linha de valor 9?",
+   "o": [
+    "1/16",
+    "3/8",
+    "1/2",
+    "1/8",
+    "3/16"
+   ],
+   "a": 4,
+   "e": "A probabilidade é 3/16.",
+   "check": {
+    "prob": {
+     "method": "yarrow",
+     "value": 9
+    }
+   }
+  },
+  {
+   "id": "i08-18",
+   "q": "No método das três moedas, qual é a probabilidade de uma linha de valor 6?",
+   "o": [
+    "1/8",
+    "3/16",
+    "5/16",
+    "7/16",
+    "3/8"
+   ],
+   "a": 0,
+   "e": "A probabilidade é 1/8.",
+   "check": {
+    "prob": {
+     "method": "coins",
+     "value": 6
+    }
+   }
+  },
+  {
+   "id": "i08-19",
+   "q": "Um registro de lançamento traz os valores 7, 8, 5, 9, 7, 6. O que há de errado?",
+   "o": [
+    "O registro está correto",
+    "O registro tem 7 valores",
+    "Os valores estão em ordem do topo à base",
+    "A terceira linha tem valor fora de 6 a 9",
+    "Todas as linhas são mutáveis"
+   ],
+   "a": 3,
+   "e": "A conferência é objetiva: seis valores, entre 6 e 9.",
+   "check": {
+    "record": [
+     7,
+     8,
+     5,
+     9,
+     7,
+     6
+    ]
+   }
+  },
+  {
+   "id": "i08-20",
+   "q": "Um registro de lançamento traz os valores 6, 7, 8, 10, 7, 8. O que há de errado?",
+   "o": [
+    "O registro está correto",
+    "A quarta linha tem valor fora de 6 a 9",
+    "O registro tem 7 valores",
+    "Os valores estão em ordem do topo à base",
+    "Todas as linhas são mutáveis"
+   ],
+   "a": 1,
+   "e": "A conferência é objetiva: seis valores, entre 6 e 9.",
+   "check": {
+    "record": [
+     6,
+     7,
+     8,
+     10,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "id": "i08-21",
+   "q": "Um registro de lançamento traz os valores 7, 8, 9, 6, 7, 12. O que há de errado?",
+   "o": [
+    "O registro está correto",
+    "A sexta linha tem valor fora de 6 a 9",
+    "O registro tem 7 valores",
+    "Os valores estão em ordem do topo à base",
+    "Todas as linhas são mutáveis"
+   ],
+   "a": 1,
+   "e": "A conferência é objetiva: seis valores, entre 6 e 9.",
+   "check": {
+    "record": [
+     7,
+     8,
+     9,
+     6,
+     7,
+     12
+    ]
+   }
+  },
+  {
+   "id": "i08-22",
+   "q": "Um registro de lançamento traz os valores 7, 8, 7, 9, 7. O que há de errado?",
+   "o": [
+    "O registro está correto",
+    "A terceira linha tem valor fora de 6 a 9",
+    "Os valores estão em ordem do topo à base",
+    "O registro tem 5 valores, e deveriam ser seis",
+    "Faltam apenas as linhas mutáveis"
+   ],
+   "a": 3,
+   "e": "A conferência é objetiva: seis valores, entre 6 e 9.",
+   "check": {
+    "record": [
+     7,
+     8,
+     7,
+     9,
+     7
+    ]
+   }
+  },
+  {
+   "id": "i08-23",
+   "q": "Qual convenção de valores o curso usa para as três moedas?",
+   "o": [
+    "Cara vale 1 e coroa vale 0",
+    "Cara vale 6 e coroa vale 9",
+    "Cara vale 3 e coroa vale 2",
+    "Cara vale 2 e coroa vale 3, sem exceção",
+    "Cara vale 4 e coroa vale 1"
+   ],
+   "a": 2,
+   "e": "A soma das três vai de 6 a 9."
+  },
+  {
+   "id": "i08-24",
+   "q": "Que tipo de pergunta o curso considera mais adequada à reflexão?",
+   "o": [
+    "De sim ou não, sobre terceiros",
+    "Sobre a hora da morte",
+    "Sobre diagnóstico de doença",
+    "Sobre a loteria",
+    "Aberta, sobre a própria conduta"
+   ],
+   "a": 4,
+   "e": "Perguntas abertas favorecem a reflexão."
+  },
+  {
+   "id": "i08-25",
+   "q": "O que um registro completo de consulta inclui?",
+   "o": [
+    "Pergunta, método, valores, hexagrama original e resultante",
+    "Apenas o resultado",
+    "Apenas o nome do hexagrama",
+    "O nome do consulente e a conta bancária",
+    "A previsão do futuro"
+   ],
+   "a": 0,
+   "e": "Ele permite reconstruir a consulta."
+  },
+  {
+   "id": "i08-26",
+   "q": "Em que direção se lançam as linhas?",
+   "o": [
+    "Do topo à base",
+    "Do meio para fora",
+    "Das pontas para o centro",
+    "Da base ao topo",
+    "Da direita para a esquerda"
+   ],
+   "a": 3,
+   "e": "A linha 1 é a inferior."
+  },
+  {
+   "id": "i08-27",
+   "q": "Quantas varetas começam o método de milefólio?",
+   "o": [
+    "Quarenta e nove, sem reserva",
+    "Cinquenta, com uma posta de lado",
+    "Sessenta e quatro",
+    "Seis",
+    "Oitenta e um"
+   ],
+   "a": 1,
+   "e": "Restam 49 na conta."
+  },
+  {
+   "id": "i08-28",
+   "q": "Quantas varetas restam depois das três mudanças, para uma linha de valor 7?",
+   "o": [
+    "24",
+    "32",
+    "28",
+    "36",
+    "40"
+   ],
+   "a": 2,
+   "e": "28 dividido por 4 dá 7."
+  },
+  {
+   "id": "i08-29",
+   "q": "Qual método tem maior chance de produzir 9 do que 6?",
+   "o": [
+    "Varetas de milefólio",
+    "Três moedas",
+    "Nenhum",
+    "Dois dados",
+    "Todos os métodos"
+   ],
+   "a": 0,
+   "e": "9 tem 3/16 e 6 tem 1/16."
+  },
+  {
+   "id": "i08-30",
+   "q": "O que muda quando se troca o método de moedas pelo de varetas?",
+   "o": [
+    "A estrutura dos hexagramas",
+    "O número de hexagramas",
+    "O significado dos trigramas",
+    "A ordem King Wen",
+    "As probabilidades e o ritual, e não o princípio de formar seis linhas"
+   ],
+   "a": 4,
+   "e": "Os hexagramas são os mesmos."
+  },
+  {
+   "id": "i08-31",
+   "q": "Como o curso trata os dados como método de consulta?",
+   "o": [
+    "Como adaptação moderna",
+    "Como método antigo documentado",
+    "Como método do Xici",
+    "Como proibido",
+    "Como método dos trigramas"
+   ],
+   "a": 0,
+   "e": "Dados não são o método tradicional."
+  },
+  {
+   "id": "i08-32",
+   "q": "Como o curso trata os geradores digitais?",
+   "o": [
+    "Como fonte de previsão comprovada",
+    "Como método antigo",
+    "Como erro de registro",
+    "Como método das varetas",
+    "Como adaptações contemporâneas, com números pseudoaleatórios"
+   ],
+   "a": 4,
+   "e": "O simulador do curso é um gerador digital."
+  },
+  {
+   "id": "i08-33",
+   "q": "Como tratar a atribuição do Meihua Yishu a Shao Yong?",
+   "o": [
+    "Como fato demonstrado",
+    "Como invenção do curso",
+    "Como método das moedas",
+    "Como atribuição debatida",
+    "Como lenda de Fu Xi"
+   ],
+   "a": 3,
+   "e": "A atribuição é discutida."
+  },
+  {
+   "id": "i08-34",
+   "q": "Qual valor de lançamento indica uma linha yin fixa?",
+   "o": [
+    "6",
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "a": 1,
+   "e": "8 é o yin jovem."
+  },
+  {
+   "id": "i08-35",
+   "q": "Qual valor de lançamento indica uma linha yang mutável?",
+   "o": [
+    "6",
+    "7",
+    "9",
+    "8",
+    "5"
+   ],
+   "a": 2,
+   "e": "9 é o yang velho."
+  },
+  {
+   "id": "i08-36",
+   "q": "O que acontece quando nenhuma linha é mutável?",
+   "o": [
+    "O resultado é o complementar",
+    "O hexagrama é inválido",
+    "A consulta é refeita",
+    "O resultante é o primeiro hexagrama",
+    "Não há hexagrama resultante"
+   ],
+   "a": 4,
+   "e": "O resultante só existe com linhas mutáveis."
+  },
+  {
+   "id": "i08-37",
+   "q": "Quando as seis linhas são mutáveis, o resultante é:",
+   "o": [
+    "O hexagrama complementar do original",
+    "O mesmo hexagrama",
+    "O hexagrama invertido",
+    "O hexagrama nuclear",
+    "O par na sequência"
+   ],
+   "a": 0,
+   "e": "Todas as linhas trocam."
+  },
+  {
+   "id": "i08-38",
+   "q": "Como o curso trata a afirmação de que um método tem poder de prever o futuro?",
+   "o": [
+    "Como fato demonstrado",
+    "Como alegação sem comprovação",
+    "Como doutrina obrigatória",
+    "Como regra do cálculo",
+    "Como dado histórico"
+   ],
+   "a": 1,
+   "e": "O curso separa fato, tradição e alegação."
+  },
+  {
+   "id": "i08-39",
+   "q": "Por que o curso recomenda registrar o método usado?",
+   "o": [
+    "Porque o método define o significado dos trigramas",
+    "Porque o método muda o nome do hexagrama",
+    "Porque é exigido pelo Zhouyi",
+    "Porque as probabilidades dependem do método",
+    "Porque protege contra erros do destino"
+   ],
+   "a": 3,
+   "e": "Moedas e varetas têm distribuições diferentes."
+  },
+  {
+   "id": "i08-40",
+   "q": "Qual é o papel do simulador de consulta do curso?",
+   "o": [
+    "Prever acontecimentos",
+    "Substituir o estudo das linhas",
+    "Praticar a construção do hexagrama, sem fins de previsão",
+    "Dar conselhos médicos",
+    "Medir a sorte do aluno"
+   ],
+   "a": 2,
+   "e": "É uma simulação didática."
+  }
+ ]
+}

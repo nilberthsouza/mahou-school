@@ -1,0 +1,632 @@
+{
+ "kind": "classify",
+ "title": "Prática: construindo hexagramas",
+ "instructions": "Some as moedas, identifique a linha e construa o hexagrama original e o resultante.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Valores, da base ao topo: 8, 9, 6, 8, 8, 8. Qual é o hexagrama original?",
+   "o": [
+    "Desenvolvimento Gradual",
+    "O Exército",
+    "A Jovem que se Casa",
+    "Aproximação",
+    "O Poder do Grande"
+   ],
+   "a": 1,
+   "kind": "build",
+   "values": [
+    8,
+    9,
+    6,
+    8,
+    8,
+    8
+   ],
+   "e": "É o hexagrama 7."
+  },
+  {
+   "id": "p02",
+   "q": "Uma linha obteve o valor 8. Que linha é essa?",
+   "o": [
+    "Yin mutável",
+    "Yang fixa",
+    "Valor inválido",
+    "Yang mutável",
+    "Yin fixa"
+   ],
+   "a": 4,
+   "kind": "line",
+   "value": 8,
+   "e": "O valor 8 é yin fixa."
+  },
+  {
+   "id": "p03",
+   "q": "Valores, da base ao topo: 8, 8, 6, 6, 8, 9. Qual é o hexagrama original?",
+   "o": [
+    "Dispersão",
+    "Desintegração",
+    "A Paz",
+    "O Poder de Domar do Grande",
+    "Seguir"
+   ],
+   "a": 1,
+   "kind": "build",
+   "values": [
+    8,
+    8,
+    6,
+    6,
+    8,
+    9
+   ],
+   "e": "É o hexagrama 23."
+  },
+  {
+   "id": "p04",
+   "q": "Uma linha obteve o valor 8. Que linha é essa?",
+   "o": [
+    "Yin mutável",
+    "Yang fixa",
+    "Valor inválido",
+    "Yin fixa",
+    "Yang mutável"
+   ],
+   "a": 3,
+   "kind": "line",
+   "value": 8,
+   "e": "O valor 8 é yin fixa."
+  },
+  {
+   "id": "p05",
+   "q": "Três moedas: coroa, coroa, coroa. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "8",
+    "7",
+    "6",
+    "5",
+    "9"
+   ],
+   "a": 2,
+   "kind": "sum",
+   "faces": [
+    false,
+    false,
+    false
+   ],
+   "e": "A soma é 6."
+  },
+  {
+   "id": "p06",
+   "q": "Valores, da base ao topo: 9, 9, 8, 9, 8, 7. Qual é o hexagrama resultante?",
+   "o": [
+    "Desintegração",
+    "Reunião",
+    "Trabalho sobre o Corrompido",
+    "Contemplação",
+    "Preponderância do Pequeno"
+   ],
+   "a": 0,
+   "kind": "resulting",
+   "values": [
+    9,
+    9,
+    8,
+    9,
+    8,
+    7
+   ],
+   "e": "É o hexagrama 23."
+  },
+  {
+   "id": "p07",
+   "q": "Valores, da base ao topo: 8, 8, 8, 9, 6, 7. Qual é o hexagrama resultante?",
+   "o": [
+    "O Criativo",
+    "Abundância",
+    "Contemplação",
+    "O Conflito",
+    "Ascensão"
+   ],
+   "a": 2,
+   "kind": "resulting",
+   "values": [
+    8,
+    8,
+    8,
+    9,
+    6,
+    7
+   ],
+   "e": "É o hexagrama 20."
+  },
+  {
+   "id": "p08",
+   "q": "Valores, da base ao topo: 7, 8, 7, 9, 7, 7. Qual é o hexagrama resultante?",
+   "o": [
+    "O Poder de Domar do Pequeno",
+    "O Caldeirão",
+    "O Abismal",
+    "A Insensatez Juvenil",
+    "A Família"
+   ],
+   "a": 4,
+   "kind": "resulting",
+   "values": [
+    7,
+    8,
+    7,
+    9,
+    7,
+    7
+   ],
+   "e": "É o hexagrama 37."
+  },
+  {
+   "id": "p09",
+   "q": "Valores, da base ao topo: 9, 8, 7, 9, 7, 9. Qual é o hexagrama resultante?",
+   "o": [
+    "Influência",
+    "Obstáculo",
+    "A União",
+    "Irromper",
+    "Aproximação"
+   ],
+   "a": 1,
+   "kind": "resulting",
+   "values": [
+    9,
+    8,
+    7,
+    9,
+    7,
+    9
+   ],
+   "e": "É o hexagrama 39."
+  },
+  {
+   "id": "p10",
+   "q": "Valores, da base ao topo: 7, 9, 8, 8, 8, 9. Qual é o hexagrama resultante?",
+   "o": [
+    "Revolução",
+    "Encontro",
+    "Aumento",
+    "Inocência",
+    "Retorno"
+   ],
+   "a": 4,
+   "kind": "resulting",
+   "values": [
+    7,
+    9,
+    8,
+    8,
+    8,
+    9
+   ],
+   "e": "É o hexagrama 24."
+  },
+  {
+   "id": "p11",
+   "q": "Três moedas: cara, coroa, cara. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "5",
+    "8",
+    "9",
+    "7",
+    "6"
+   ],
+   "a": 1,
+   "kind": "sum",
+   "faces": [
+    true,
+    false,
+    true
+   ],
+   "e": "A soma é 8."
+  },
+  {
+   "id": "p12",
+   "q": "Três moedas: cara, cara, cara. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "9",
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "a": 0,
+   "kind": "sum",
+   "faces": [
+    true,
+    true,
+    true
+   ],
+   "e": "A soma é 9."
+  },
+  {
+   "id": "p13",
+   "q": "Uma linha obteve o valor 6. Que linha é essa?",
+   "o": [
+    "Yin fixa",
+    "Yang fixa",
+    "Yang mutável",
+    "Yin mutável",
+    "Valor inválido"
+   ],
+   "a": 3,
+   "kind": "line",
+   "value": 6,
+   "e": "O valor 6 é yin mutável."
+  },
+  {
+   "id": "p14",
+   "q": "Três moedas: coroa, cara, coroa. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "5",
+    "8",
+    "7",
+    "6",
+    "9"
+   ],
+   "a": 2,
+   "kind": "sum",
+   "faces": [
+    false,
+    true,
+    false
+   ],
+   "e": "A soma é 7."
+  },
+  {
+   "id": "p15",
+   "q": "Valores, da base ao topo: 7, 8, 7, 7, 9, 7. Qual é o hexagrama original?",
+   "o": [
+    "Entusiasmo",
+    "Desenvolvimento Gradual",
+    "Comunidade com os Homens",
+    "Libertação",
+    "A Jovem que se Casa"
+   ],
+   "a": 2,
+   "kind": "build",
+   "values": [
+    7,
+    8,
+    7,
+    7,
+    9,
+    7
+   ],
+   "e": "É o hexagrama 13."
+  },
+  {
+   "id": "p16",
+   "q": "Três moedas: coroa, coroa, coroa. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "6",
+    "9",
+    "5",
+    "8",
+    "7"
+   ],
+   "a": 0,
+   "kind": "sum",
+   "faces": [
+    false,
+    false,
+    false
+   ],
+   "e": "A soma é 6."
+  },
+  {
+   "id": "p17",
+   "q": "Três moedas: cara, cara, coroa. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "7",
+    "8",
+    "9",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "kind": "sum",
+   "faces": [
+    true,
+    true,
+    false
+   ],
+   "e": "A soma é 8."
+  },
+  {
+   "id": "p18",
+   "q": "Uma linha obteve o valor 7. Que linha é essa?",
+   "o": [
+    "Yin fixa",
+    "Valor inválido",
+    "Yang fixa",
+    "Yin mutável",
+    "Yang mutável"
+   ],
+   "a": 2,
+   "kind": "line",
+   "value": 7,
+   "e": "O valor 7 é yang fixa."
+  },
+  {
+   "id": "p19",
+   "q": "Uma linha obteve o valor 8. Que linha é essa?",
+   "o": [
+    "Yin fixa",
+    "Yang mutável",
+    "Valor inválido",
+    "Yin mutável",
+    "Yang fixa"
+   ],
+   "a": 0,
+   "kind": "line",
+   "value": 8,
+   "e": "O valor 8 é yin fixa."
+  },
+  {
+   "id": "p20",
+   "q": "Valores, da base ao topo: 6, 7, 6, 8, 7, 8. Qual é o hexagrama original?",
+   "o": [
+    "Comunidade com os Homens",
+    "O Exército",
+    "O Abismal",
+    "Preponderância do Pequeno",
+    "Revolução"
+   ],
+   "a": 2,
+   "kind": "build",
+   "values": [
+    6,
+    7,
+    6,
+    8,
+    7,
+    8
+   ],
+   "e": "É o hexagrama 29."
+  },
+  {
+   "id": "p21",
+   "q": "Valores, da base ao topo: 8, 6, 6, 7, 8, 9. Qual é o hexagrama resultante?",
+   "o": [
+    "Duração",
+    "A Estagnação",
+    "Influência",
+    "Retorno",
+    "A Família"
+   ],
+   "a": 0,
+   "kind": "resulting",
+   "values": [
+    8,
+    6,
+    6,
+    7,
+    8,
+    9
+   ],
+   "e": "É o hexagrama 32."
+  },
+  {
+   "id": "p22",
+   "q": "Valores, da base ao topo: 8, 6, 6, 9, 9, 8. Qual é o hexagrama original?",
+   "o": [
+    "A Família",
+    "Verdade Interior",
+    "O Poder de Domar do Pequeno",
+    "O Conflito",
+    "Reunião"
+   ],
+   "a": 4,
+   "kind": "build",
+   "values": [
+    8,
+    6,
+    6,
+    9,
+    9,
+    8
+   ],
+   "e": "É o hexagrama 45."
+  },
+  {
+   "id": "p23",
+   "q": "Uma linha obteve o valor 8. Que linha é essa?",
+   "o": [
+    "Yin mutável",
+    "Yin fixa",
+    "Yang fixa",
+    "Yang mutável",
+    "Valor inválido"
+   ],
+   "a": 1,
+   "kind": "line",
+   "value": 8,
+   "e": "O valor 8 é yin fixa."
+  },
+  {
+   "id": "p24",
+   "q": "Três moedas: cara, cara, cara. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "5"
+   ],
+   "a": 3,
+   "kind": "sum",
+   "faces": [
+    true,
+    true,
+    true
+   ],
+   "e": "A soma é 9."
+  },
+  {
+   "id": "p25",
+   "q": "Valores, da base ao topo: 7, 8, 8, 7, 9, 6. Qual é o hexagrama original?",
+   "o": [
+    "O Conflito",
+    "Oposição",
+    "Verdade Interior",
+    "Seguir",
+    "Opressão"
+   ],
+   "a": 3,
+   "kind": "build",
+   "values": [
+    7,
+    8,
+    8,
+    7,
+    9,
+    6
+   ],
+   "e": "É o hexagrama 17."
+  },
+  {
+   "id": "p26",
+   "q": "Valores, da base ao topo: 6, 6, 9, 6, 7, 9. Qual é o hexagrama original?",
+   "o": [
+    "Dificuldade Inicial",
+    "O Poder de Domar do Pequeno",
+    "O Incitar",
+    "Desenvolvimento Gradual",
+    "Limitação"
+   ],
+   "a": 3,
+   "kind": "build",
+   "values": [
+    6,
+    6,
+    9,
+    6,
+    7,
+    9
+   ],
+   "e": "É o hexagrama 53."
+  },
+  {
+   "id": "p27",
+   "q": "Três moedas: coroa, coroa, cara. Cara vale 3 e coroa vale 2. Qual é a soma?",
+   "o": [
+    "9",
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "a": 4,
+   "kind": "sum",
+   "faces": [
+    false,
+    false,
+    true
+   ],
+   "e": "A soma é 7."
+  },
+  {
+   "id": "p28",
+   "q": "Uma linha obteve o valor 8. Que linha é essa?",
+   "o": [
+    "Yin fixa",
+    "Yang mutável",
+    "Yang fixa",
+    "Valor inválido",
+    "Yin mutável"
+   ],
+   "a": 0,
+   "kind": "line",
+   "value": 8,
+   "e": "O valor 8 é yin fixa."
+  },
+  {
+   "id": "p29",
+   "q": "Uma linha obteve o valor 7. Que linha é essa?",
+   "o": [
+    "Yin mutável",
+    "Yin fixa",
+    "Yang mutável",
+    "Valor inválido",
+    "Yang fixa"
+   ],
+   "a": 4,
+   "kind": "line",
+   "value": 7,
+   "e": "O valor 7 é yang fixa."
+  },
+  {
+   "id": "p30",
+   "q": "Valores, da base ao topo: 8, 6, 6, 7, 8, 6. Qual é o hexagrama original?",
+   "o": [
+    "Entusiasmo",
+    "Dificuldade Inicial",
+    "Modéstia",
+    "A Jovem que se Casa",
+    "O Poço"
+   ],
+   "a": 0,
+   "kind": "build",
+   "values": [
+    8,
+    6,
+    6,
+    7,
+    8,
+    6
+   ],
+   "e": "É o hexagrama 16."
+  },
+  {
+   "id": "p31",
+   "q": "Valores, da base ao topo: 9, 6, 8, 6, 8, 8. Qual é o hexagrama resultante?",
+   "o": [
+    "Morder e Unir",
+    "Irromper",
+    "Preponderância do Pequeno",
+    "Libertação",
+    "O Exército"
+   ],
+   "a": 3,
+   "kind": "resulting",
+   "values": [
+    9,
+    6,
+    8,
+    6,
+    8,
+    8
+   ],
+   "e": "É o hexagrama 40."
+  },
+  {
+   "id": "p32",
+   "q": "Valores, da base ao topo: 6, 9, 8, 8, 9, 8. Qual é o hexagrama resultante?",
+   "o": [
+    "Nutrição",
+    "Retorno",
+    "Aproximação",
+    "O Suave",
+    "Retirada"
+   ],
+   "a": 1,
+   "kind": "resulting",
+   "values": [
+    6,
+    9,
+    8,
+    8,
+    9,
+    8
+   ],
+   "e": "É o hexagrama 24."
+  }
+ ]
+}

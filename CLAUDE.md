@@ -30,7 +30,7 @@ HTML5, CSS3, JavaScript ES Modules, JSON de conteúdo, LocalStorage. Sem backend
 README.md · Business_rules.md · UI_specs.md · Architecture.md · Content_standards.md · Acceptance_tests.md · Features.md · Implementation_plan.md · Log.md
 
 ## Estado
-M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–4 completos + 78 cartas; Cap. 5–12 `planned`. I Ching: Cap. 1–7 `ready`, 8–14 `planned`. 171 testes passando. Fichas dos Maiores: 22 de 22 (completas, dados validados) em content/data/tarot-major-arcana.json.
+M0–M4 concluídos; M5 em andamento: Tarot Cap. 1–4 completos + 78 cartas; Cap. 5–12 `planned`. I Ching: Cap. 1–8 `ready`, 9–14 `planned`. 185 testes passando. Fichas dos Maiores: 22 de 22 (completas, dados validados) em content/data/tarot-major-arcana.json.
 
 ## Última ação
-2026-12-25: I Ching Cap. 7 completo (Dez Asas, ficha por segmento, bloco wingsheet); branch feat/iching-fundacao. Próximo: Cap. 8 (métodos de consulta e lançamento). Geomancia está na memória (vem depois).
+2026-12-25: I Ching Cap. 8 completo (moedas, varetas, outros métodos; simulador em #/cast); branch feat/iching-fundacao. Próximo: Cap. 9 (hexagramas mutáveis e transformação). Geomancia está na memória (vem depois).

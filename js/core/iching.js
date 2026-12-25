@@ -128,3 +128,30 @@ export function changedHexagram(n, positions) {
   const h = hexagram(n);
   return hexagramFromLines(h.lines.map((b, i) => (positions.includes(i + 1) ? 1 - b : b))).number;
 }
+
+// ---- Simulação de consulta (Cap. 8) ----
+export function castCoins(rng) {
+  const faces = [rng() < 0.5, rng() < 0.5, rng() < 0.5];
+  const sum = coinSum(faces);
+  return { faces, sum, line: lineFromSum(sum) };
+}
+// Probabilidade teórica de cada valor de linha em cada método.
+export function lineProbabilities(method) {
+  if (method === 'coins') return { 6: 1 / 8, 7: 3 / 8, 8: 3 / 8, 9: 1 / 8 };
+  if (method === 'yarrow') return { 6: 1 / 16, 7: 5 / 16, 8: 7 / 16, 9: 3 / 16 };
+  throw new Error('método desconhecido: ' + method);
+}
+// Seis linhas, da base ao topo, pelo método 'coins' ou 'yarrow'.
+export function castHexagram(rng, method) {
+  if (method !== 'coins' && method !== 'yarrow') throw new Error('método desconhecido: ' + method);
+  const lines = Array.from({ length: 6 }, (_, i) => {
+    if (method === 'coins') { const c = castCoins(rng); return { pos: i + 1, line: c.line, faces: c.faces, sum: c.sum }; }
+    const t = yarrowTrace(rng); return { pos: i + 1, line: lineFromSum(t.value), trace: t };
+  });
+  return { method, lines, reading: reading(lines.map(l => l.line)) };
+}
+// Confere um registro de valores de linha: quantidade (6) e faixa (6 a 9).
+export function checkCastRecord(values) {
+  if (!Array.isArray(values) || values.length !== 6) return [{ problem: 'count', count: Array.isArray(values) ? values.length : 0 }];
+  return values.map((v, i) => ([6, 7, 8, 9].includes(v) ? null : { pos: i + 1, problem: 'range', value: v })).filter(Boolean);
+}

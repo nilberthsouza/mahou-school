@@ -172,3 +172,13 @@
 - Verificado no navegador: 6 aulas com 24 exercícios resolvidos e 10 fichas de asas exibidas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
 - Pendências de conteúdo: conferir em fonte impressa o relato de Sima Qian sobre Confúcio e o Yi, a tradução das quatro virtudes de Qian, os detalhes do Mawangdui e a divisão em capítulos do Xici.
 - Próximo: Cap. 8 (métodos de consulta e lançamento).
+
+## 2026-12-25 (20) — I Ching Cap. 8: Métodos de consulta e lançamento
+- TDD: `tests/iching-cast.test.mjs` (5), `tests/iching-castview.test.mjs` (3) e `tests/iching-ch08.test.mjs` (6) antes do conteúdo; 185 testes passando.
+- Motor: `castCoins`, `castHexagram(rng, 'coins'|'yarrow')` (seis linhas da base ao topo com o rastro de cada lançamento e a leitura), `lineProbabilities` (moedas 1/8, 3/8, 3/8, 1/8; varetas 1/16, 5/16, 7/16, 3/16, conferidas por enumeração e por simulação) e `checkCastRecord` (contagem e faixa de 6 a 9).
+- UI: `js/ui/castview.js` e rota `#/cast` (Simulador de consulta): escolha do método, lançamento linha a linha ou das seis, resultado com hexagrama original, linhas mutáveis e resultante, e aviso de que é uma simulação sem valor de previsão. Nada é gravado; o diário de consultas fica para as ferramentas do I Ching.
+- Conteúdo: 6 aulas (preparação; três moedas; varetas; outros métodos; construção de hexagramas e simulador; erros e comparação), 40 questões (8 por posição; 22 com campo `check` conferido com o motor) e prática de 32 itens (soma, tipo de linha, original e resultante).
+- Rigor: método das varetas apresentado em linhas gerais no Xici, com detalhes de reconstruções posteriores que variam; moedas apresentadas como documentadas em fontes posteriores, com datação variável e convenção de faces que varia; dados e geradores digitais como adaptações modernas; Meihua Yishu com atribuição a Shao Yong debatida; alegações de previsão rotuladas como sem comprovação.
+- Verificado no navegador: simulador com os dois métodos (passo a passo, as seis de uma vez, reiniciar), 6 aulas com 24 exercícios, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros no console.
+- Pendências de conteúdo: conferir em fonte impressa a reconstrução das varetas (passos e a vareta de lado), a datação das moedas e as convenções de faces.
+- Próximo: Cap. 9 (hexagramas mutáveis e transformação).

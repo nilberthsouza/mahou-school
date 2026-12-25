@@ -1,0 +1,945 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Formular uma pergunta aberta e delimitar o contexto.",
+      "Registrar uma consulta de modo completo.",
+      "Escolher um método e entender os cuidados interpretativos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Antes de lançar"
+    },
+    {
+     "type": "p",
+     "text": "A preparação ocupa lugar importante nos relatos tradicionais e nos manuais modernos. Ela organiza a leitura: define o que se quer examinar, em que contexto e por qual método."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "O que fazer"
+     ],
+     "rows": [
+      [
+       "Pergunta",
+       "formular de modo aberto, sobre a própria conduta ou situação (por exemplo, 'que atitude convém nesta decisão?')"
+      ],
+      [
+       "Contexto",
+       "anotar a situação, o prazo e quem está envolvido"
+      ],
+      [
+       "Método",
+       "escolher moedas, varetas ou outro, antes de lançar"
+      ],
+      [
+       "Registro",
+       "anotar data, hora, pergunta, método, os seis valores e os hexagramas"
+      ],
+      [
+       "Leitura",
+       "ler o hexagrama original, as linhas mutáveis e o resultante, separando texto e interpretação"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Um registro completo permite reconstruir a consulta depois: pergunta, método, valores de cada linha, hexagrama original, linhas mutáveis e hexagrama resultante."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Muitos manuais tradicionais recomendam sinceridade e concentração, e evitar repetir a mesma pergunta até obter uma resposta desejada. Os procedimentos variam entre escolas e autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Perguntas abertas, que pedem uma atitude ou perspectiva, costumam ser lidas como mais adequadas ao texto do Yi do que perguntas de resposta fechada. É uma orientação de prática, e não uma regra do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Antes de cada lançamento, escreva a pergunta em uma frase e o contexto em duas ou três. Depois do lançamento, anote tudo no registro, antes de ler qualquer texto."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que uma consulta bem preparada garante uma resposta correta é uma alegação sem comprovação. A preparação melhora a clareza da leitura, e não a precisão de uma previsão."
+    },
+    {
+     "type": "h",
+     "text": "Cuidados interpretativos"
+    },
+    {
+     "type": "p",
+     "text": "Questões médicas, jurídicas e financeiras exigem profissionais habilitados. O hexagrama pode servir de espelho para reflexão, mas não substitui esses profissionais, tema que o Cap. 14 retoma."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a etapa ao que ela envolve:",
+     "pairs": [
+      [
+       "Pergunta",
+       "formular de modo aberto"
+      ],
+      [
+       "Contexto",
+       "situação, prazo e pessoas envolvidas"
+      ],
+      [
+       "Registro",
+       "data, método, valores e hexagramas"
+      ],
+      [
+       "Método",
+       "escolha de moedas ou varetas antes do lançamento"
+      ]
+     ],
+     "e": "A preparação organiza a leitura."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o tipo de pergunta mais adequado, segundo a orientação do curso?",
+     "o": [
+      "Aberta, sobre a própria conduta ou situação",
+      "Fechada, de sim ou não, sobre terceiros",
+      "Sobre a data exata de um evento",
+      "Repetida até dar a resposta desejada",
+      "Sobre diagnóstico médico"
+     ],
+     "a": 0,
+     "e": "Perguntas abertas favorecem a reflexão."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que o curso diz sobre repetir a mesma pergunta até obter a resposta desejada?",
+     "o": [
+      "É uma prática recomendada",
+      "É obrigatória",
+      "É exigida pelo Xici",
+      "É desaconselhado por muitos manuais tradicionais",
+      "Aumenta a precisão"
+     ],
+     "a": 3,
+     "e": "Os procedimentos variam, mas esta recomendação é frequente."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas de uma consulta:",
+     "items": [
+      "Formular a pergunta",
+      "Delimitar o contexto",
+      "Escolher o método",
+      "Lançar e registrar as seis linhas"
+     ],
+     "e": "A preparação vem antes do lançamento."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar o método das três moedas passo a passo.",
+      "Converter faces em soma e a soma em tipo de linha.",
+      "Explicar a convenção de 6, 7, 8 e 9."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O método das três moedas"
+    },
+    {
+     "type": "p",
+     "text": "Lançam-se três moedas iguais por linha, seis vezes, começando pela linha inferior. Na convenção usada neste curso, cara vale 3 e coroa vale 2. A soma das três moedas é 6, 7, 8 ou 9."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Soma",
+      "Linha",
+      "Estado",
+      "Combinações possíveis"
+     ],
+     "rows": [
+      [
+       "6",
+       "yin interrompida",
+       "mutável",
+       "1 de 8 (três coroas)"
+      ],
+      [
+       "7",
+       "yang contínua",
+       "fixa",
+       "3 de 8 (uma cara)"
+      ],
+      [
+       "8",
+       "yin interrompida",
+       "fixa",
+       "3 de 8 (duas caras)"
+      ],
+      [
+       "9",
+       "yang contínua",
+       "mutável",
+       "1 de 8 (três caras)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Com três moedas justas, há 8 combinações igualmente prováveis. Os valores 6 e 9 têm 1/8 de probabilidade cada, e os valores 7 e 8 têm 3/8 cada. Logo, a chance de uma linha ser mutável é 2/8, ou seja, 1/4."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O método das moedas é historicamente documentado em fontes posteriores às das varetas, e as datações variam. A convenção de qual face vale 3 também varia entre autores; moedas chinesas antigas, por exemplo, são lidas de modos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos praticantes veem o método das moedas como uma versão acessível do ritual das varetas, com os mesmos quatro valores, mas com probabilidades diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Exemplo de seis lançamentos, da base ao topo, com somas 7, 8, 7, 7, 8, 9: o hexagrama original é o 30 (O Aderir); a linha 6 é mutável, e o resultante é o 55 (Abundância)."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a escolha da moeda ou da mão muda o resultado da consulta é uma alegação sem comprovação. Moedas justas produzem as probabilidades indicadas na tabela."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a soma ao tipo de linha:",
+     "pairs": [
+      [
+       "6",
+       "yin mutável"
+      ],
+      [
+       "7",
+       "yang fixo"
+      ],
+      [
+       "8",
+       "yin fixo"
+      ],
+      [
+       "9",
+       "yang mutável"
+      ]
+     ],
+     "e": "6 e 9 mudam."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que direção se lançam as seis linhas?",
+     "o": [
+      "Do topo à base",
+      "Da base (linha 1) ao topo (linha 6)",
+      "Do centro para fora",
+      "Em ordem aleatória",
+      "Das laterais para o centro"
+     ],
+     "a": 1,
+     "e": "A linha 1 é a primeira."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a probabilidade de cada linha ser mutável com três moedas justas?",
+     "o": [
+      "1/8",
+      "1/2",
+      "1/4",
+      "3/8",
+      "1/16"
+     ],
+     "a": 2,
+     "e": "6 e 9 somam 1/8 + 1/8."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o procedimento de cada linha:",
+     "items": [
+      "Lançar as três moedas",
+      "Atribuir 3 à cara e 2 à coroa",
+      "Somar os valores",
+      "Desenhar a linha (yin ou yang, fixa ou mutável)"
+     ],
+     "e": "Lançar, valorar, somar e desenhar."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as etapas do método das varetas de milefólio.",
+      "Calcular o valor de uma linha a partir das varetas restantes.",
+      "Reconhecer que há reconstruções diferentes do procedimento."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As varetas de milefólio"
+    },
+    {
+     "type": "p",
+     "text": "O método usa cinquenta varetas. Uma fica de lado e não entra na conta, e as quarenta e nove restantes são divididas em dois montes. A partir de contagens de quatro em quatro, retira-se uma quantidade de varetas. Repete-se o processo três vezes para cada linha."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mudança",
+      "Varetas antes",
+      "Retira",
+      "Restam"
+     ],
+     "rows": [
+      [
+       "1ª",
+       "49",
+       "5 ou 9",
+       "44 ou 40"
+      ],
+      [
+       "2ª",
+       "44 ou 40",
+       "4 ou 8",
+       "40, 36 ou 32"
+      ],
+      [
+       "3ª",
+       "40, 36 ou 32",
+       "4 ou 8",
+       "36, 32, 28 ou 24"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As varetas restantes depois das três mudanças são 24, 28, 32 ou 36. Dividindo por 4, obtêm-se 6, 7, 8 ou 9, os mesmos valores do método das moedas."
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Pelo método das varetas, as probabilidades são 1/16 para 6, 5/16 para 7, 7/16 para 8 e 3/16 para 9. Logo, o yang mutável (9) é mais provável do que o yin mutável (6), e o yin fixo (8) é o mais provável de todos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O Xici descreve o procedimento em linhas gerais: cinquenta varetas, uma posta de lado, divisão em dois montes, uma vareta separada e contagem de quatro em quatro. Os detalhes completos vêm de reconstruções posteriores, e elas variam entre autores; o curso usa a mais difundida."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alguns leitores veem na diferença de probabilidades (9 mais provável do que 6) uma assimetria do método das varetas, e atribuem a ela um sentido simbólico. É uma leitura, e não um resultado do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Pratique com um maço de palitos: separe um, divida os 49 em dois montes, tire uma vareta do monte direito, conte cada monte de quatro em quatro e confira a soma retirada (5 ou 9)."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A alegação de que o método das varetas é mais 'verdadeiro' do que o das moedas não tem comprovação. Eles diferem em probabilidades e em ritual, e não em acerto."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a etapa ao que acontece:",
+     "pairs": [
+      [
+       "Vareta de lado",
+       "uma das cinquenta fica fora da conta"
+      ],
+      [
+       "Divisão",
+       "as 49 restantes viram dois montes"
+      ],
+      [
+       "Contagem",
+       "de quatro em quatro"
+      ],
+      [
+       "Valor",
+       "varetas restantes divididas por 4"
+      ]
+     ],
+     "e": "O método é uma sequência de contagens."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas varetas restam, ao final das três mudanças, para uma linha 8?",
+     "o": [
+      "24",
+      "28",
+      "36",
+      "40",
+      "32"
+     ],
+     "a": 4,
+     "e": "32 ÷ 4 = 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a probabilidade do valor 9 no método das varetas?",
+     "o": [
+      "3/16",
+      "1/16",
+      "5/16",
+      "7/16",
+      "1/8"
+     ],
+     "a": 0,
+     "e": "O 9 tem 3/16."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as varetas restantes, do valor 6 ao 9:",
+     "items": [
+      "24",
+      "28",
+      "32",
+      "36"
+     ],
+     "e": "24 ÷ 4 = 6, e assim por diante."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir métodos historicamente documentados de adaptações modernas.",
+      "Explicar o papel de dados, sistemas numéricos e geradores digitais.",
+      "Avaliar o que muda, e o que não muda, quando se troca o método."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Outros métodos"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Método",
+      "Natureza",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Varetas de milefólio",
+       "documentado na tradição antiga",
+       "descrito em linhas gerais no Xici"
+      ],
+      [
+       "Três moedas",
+       "documentado em fontes posteriores",
+       "datação varia"
+      ],
+      [
+       "Dados",
+       "adaptação moderna",
+       "valores e conversões variam"
+      ],
+      [
+       "Sistemas numéricos (como o Meihua Yishu)",
+       "tradição posterior",
+       "atribuição a Shao Yong é debatida"
+      ],
+      [
+       "Geradores digitais",
+       "adaptação contemporânea",
+       "números pseudoaleatórios, como o simulador do curso"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Qualquer método que produza um dos valores 6, 7, 8 ou 9 para cada linha, seis vezes, constrói um hexagrama. As diferenças entre métodos estão nas probabilidades e no procedimento."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Sistemas numéricos, como o atribuído ao Meihua Yishu, derivam trigramas e linhas mutáveis de números do momento, como data, hora ou observações. Atribuições históricas a autores específicos, como Shao Yong, são debatidas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos praticantes contemporâneos aceitam métodos novos como válidos para reflexão, desde que o resultado seja interpretado como símbolo, e não como previsão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Ao usar um gerador digital ou dados, registre o método no diário da consulta e confira se ele produz os quatro valores 6, 7, 8 e 9 com probabilidades conhecidas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Alegar que um método moderno tem a mesma autoridade histórica do método das varetas, ou que uma 'energia' do gerador altera o resultado, é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o método à sua natureza:",
+     "pairs": [
+      [
+       "Varetas de milefólio",
+       "documentado na tradição antiga"
+      ],
+      [
+       "Dados",
+       "adaptação moderna"
+      ],
+      [
+       "Gerador digital",
+       "adaptação contemporânea"
+      ],
+      [
+       "Sistemas numéricos",
+       "tradição posterior com atribuição debatida"
+      ]
+     ],
+     "e": "Nem todo método tem a mesma origem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que todo método válido precisa produzir para construir um hexagrama?",
+     "o": [
+      "Um número entre 1 e 64 apenas",
+      "Seis valores de linha entre 6 e 9",
+      "Três trigramas",
+      "Oito valores",
+      "Duas linhas mutáveis"
+     ],
+     "a": 1,
+     "e": "O resultado é uma linha por valor."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a atribuição do Meihua Yishu a Shao Yong?",
+     "o": [
+      "Como fato comprovado",
+      "Como erro moderno",
+      "Como atribuição debatida",
+      "Como regra do Xici",
+      "Como lenda de Fu Xi"
+     ],
+     "a": 2,
+     "e": "A atribuição é discutida."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do mais antigo ao mais recente, em geral:",
+     "items": [
+      "Varetas de milefólio",
+      "Três moedas",
+      "Dados",
+      "Gerador digital"
+     ],
+     "e": "A ordem é aproximada, e as datações variam."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir um hexagrama a partir de seis valores.",
+      "Identificar linhas mutáveis e calcular o hexagrama resultante.",
+      "Usar o Simulador de consulta para praticar."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do valor ao hexagrama"
+    },
+    {
+     "type": "p",
+     "text": "Cada valor produz uma linha: 7 e 9 são yang, 6 e 8 são yin. As linhas 6 e 9 são mutáveis. Marcam-se as seis linhas da base ao topo, lê-se o hexagrama original pelos trigramas e troca-se yang por yin nas linhas mutáveis para obter o resultante."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Valores (base ao topo)",
+      "Original",
+      "Mutáveis",
+      "Resultante"
+     ],
+     "rows": [
+      [
+       "7, 8, 7, 7, 8, 9",
+       "30 — O Aderir",
+       "linha 6",
+       "55 — Abundância"
+      ],
+      [
+       "6, 7, 8, 9, 7, 8",
+       "47 — Opressão",
+       "linhas 1 e 4",
+       "60 — Limitação"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O hexagrama original e o resultante são calculados mecanicamente a partir dos seis valores. Se não há linhas mutáveis, não há hexagrama resultante."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição de leitura, o hexagrama original descreve a situação atual, e o resultante, uma tendência ou desenvolvimento possível. A forma de ler as linhas mutáveis varia entre escolas, e o Cap. 9 as aprofunda."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem as linhas mutáveis como os pontos de tensão da situação, e o resultante como o seu movimento. É uma leitura simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Abra o Simulador de consulta no menu, escolha o método, lance as linhas uma a uma e, antes de ver o resultado, escreva o hexagrama que você espera. Depois confira."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "O simulador usa números pseudoaleatórios. Atribuir a ele qualquer poder de previsão é uma alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o valor ao desenho da linha:",
+     "pairs": [
+      [
+       "6",
+       "yin mutável"
+      ],
+      [
+       "7",
+       "yang fixo"
+      ],
+      [
+       "8",
+       "yin fixo"
+      ],
+      [
+       "9",
+       "yang mutável"
+      ]
+     ],
+     "e": "Valores ímpares são yang."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Valores 7, 8, 7, 7, 8, 9: qual é o hexagrama original?",
+     "o": [
+      "O Criativo",
+      "O Receptivo",
+      "A Paz",
+      "O Aderir",
+      "A Estagnação"
+     ],
+     "a": 3,
+     "e": "É o hexagrama 30."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Valores 7, 8, 7, 7, 8, 9: qual é o hexagrama resultante?",
+     "o": [
+      "Abundância",
+      "O Criativo",
+      "O Receptivo",
+      "A Paz",
+      "A Estagnação"
+     ],
+     "a": 0,
+     "e": "A linha 6 muda e resulta no 55."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a construção do hexagrama:",
+     "items": [
+      "Anotar os seis valores",
+      "Desenhar as linhas da base ao topo",
+      "Marcar as linhas mutáveis",
+      "Calcular o hexagrama resultante"
+     ],
+     "e": "Dos valores ao resultante."
+    }
+   ]
+  },
+  "l6": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Identificar erros comuns de lançamento e de registro.",
+      "Comparar o método das moedas com o das varetas.",
+      "Manter um registro que permita conferir a consulta."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Erros e comparações"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Erro comum",
+      "Como perceber"
+     ],
+     "rows": [
+      [
+       "Registro com menos ou mais de seis valores",
+       "contar os valores; devem ser seis"
+      ],
+      [
+       "Valor fora de 6 a 9 (como 5 ou 10)",
+       "a soma de três moedas só vai de 6 a 9"
+      ],
+      [
+       "Ler as linhas de cima para baixo",
+       "o primeiro lançamento é a linha 1, a inferior"
+      ],
+      [
+       "Trocar yin e yang no registro",
+       "7 e 9 são yang, 6 e 8 são yin"
+      ],
+      [
+       "Esquecer linhas mutáveis",
+       "6 e 9 mudam; 7 e 8 permanecem"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Valor",
+      "Moedas",
+      "Varetas"
+     ],
+     "rows": [
+      [
+       "6 (yin mutável)",
+       "1/8",
+       "1/16"
+      ],
+      [
+       "7 (yang fixo)",
+       "3/8",
+       "5/16"
+      ],
+      [
+       "8 (yin fixo)",
+       "3/8",
+       "7/16"
+      ],
+      [
+       "9 (yang mutável)",
+       "1/8",
+       "3/16"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os dois métodos podem gerar os mesmos hexagramas, mas com frequências diferentes. Com moedas, 6 e 9 têm a mesma probabilidade; com varetas, o 9 é três vezes mais provável do que o 6."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais tradicionais valorizam o cuidado com o procedimento, e muitos recomendam o registro por escrito. Os rigores exigidos variam entre autores e escolas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando o método produz um valor inesperado, muitos leitores o tratam como parte da consulta, e não como erro. Se o erro é de registro ou de soma, a correção é objetiva."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Revise o registro: conte seis valores, confira que todos estão entre 6 e 9, e releia a ordem (base ao topo) antes de calcular o hexagrama."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que um erro de contagem 'muda o destino' da consulta é uma alegação sem comprovação. Erros se corrigem refazendo o cálculo."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o erro ao sintoma:",
+     "pairs": [
+      [
+       "Cinco valores no registro",
+       "contagem diferente de seis"
+      ],
+      [
+       "Valor 10 anotado",
+       "fora da faixa de 6 a 9"
+      ],
+      [
+       "Linhas lidas de cima para baixo",
+       "ordem invertida"
+      ],
+      [
+       "9 desenhado como yin",
+       "troca de yin e yang"
+      ]
+     ],
+     "e": "Cada erro tem um sintoma objetivo."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual método torna o valor 9 mais provável do que o 6?",
+     "o": [
+      "Três moedas",
+      "Ambos igualmente",
+      "Nenhum",
+      "Dados de seis faces",
+      "Varetas de milefólio"
+     ],
+     "a": 4,
+     "e": "Com varetas, 9 tem 3/16 e 6 tem 1/16."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Com três moedas, o valor 7 e o valor 8 têm qual relação de probabilidade?",
+     "o": [
+      "O 7 é mais provável",
+      "São iguais, 3/8 cada",
+      "O 8 é mais provável",
+      "O 7 não existe",
+      "São 1/8 cada"
+     ],
+     "a": 1,
+     "e": "Ambos têm 3 combinações de 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a revisão de um registro:",
+     "items": [
+      "Contar os seis valores",
+      "Conferir a faixa de 6 a 9",
+      "Conferir a ordem (base ao topo)",
+      "Calcular os hexagramas"
+     ],
+     "e": "Revisar antes de calcular."
+    }
+   ]
+  }
+ }
+}

@@ -149,3 +149,6 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .lines-analysis-body{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;align-items:start}
 .lines-analysis tr[data-proper="false"] td:nth-child(4){color:var(--text-2)}
 @media (max-width:640px){.lines-analysis-body{grid-template-columns:minmax(0,1fr)}}
+.cast-steps{margin:1rem 0;padding-left:1.25rem}.cast-steps li{margin:.35rem 0}
+.cast-lines{margin:1rem 0}.cast-lines .ln.changing{outline:2px dashed var(--primary);outline-offset:2px}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
