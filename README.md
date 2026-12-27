@@ -1,7 +1,9 @@
 # Mahou School — Institute of Occult Studies
 
 Escola digital de ocultismo e esoterismo: trilhas, disciplinas, capítulos, aulas, exercícios e avaliações.
-Site estático (GitHub Pages), sem backend, sem login e sem serviços pagos; todo o progresso fica no navegador (LocalStorage).
+
+**Site: https://nilberthsouza.github.io/mahou-school/**
+Site estático publicado no GitHub Pages, sem backend, sem login e sem serviços pagos; todo o progresso fica no navegador (LocalStorage).
 
 Cada tema distingue **fato histórico documentado**, **doutrina de uma tradição**, **interpretação esotérica**, **prática contemporânea** e **alegação sem comprovação científica**. Crenças sobrenaturais não são tratadas como fato demonstrado, e nenhuma leitura substitui orientação médica, jurídica, financeira ou psicológica.
 
@@ -10,20 +12,49 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 | Disciplina | Situação |
 |---|---|
 | **Tarot — Fundamentos e Prática Interpretativa** | Capítulos 1 a 4 completos (aulas, 40 questões e prática em cada um) + 78 cartas + fichas dos 22 Arcanos Maiores. Capítulos 5 a 12 em desenvolvimento. |
-| **I Ching — O Livro das Mutações** | Em construção: Cap. 1–14 de 14 disponíveis (história, filosofia, matemática, os oito trigramas, os 64 hexagramas com uma página para cada, as seis linhas, as Dez Asas e os métodos de consulta, com um simulador de moedas e varetas, a transformação de hexagramas mutáveis, as relações e sequências entre hexagramas, os métodos de interpretação de consultas completas, as escolas e tradições interpretativas, a prática avançada com estudos de caso e diário de consultas, e a ética, os limites da consulta e as avaliações finais, com o Laboratório de Consulta e Interpretação); ferramentas próprias: enciclopédia dos 64 hexagramas com filtros, construtor, comparador, simuladores de moedas e varetas e diário de consultas (salvo só no navegador); motor de trigramas, hexagramas, moedas e varetas testado. Demais capítulos em planejamento. |
-| Geomancia e demais disciplinas | Planejadas (aparecem como "Em breve"). |
+| **I Ching — O Livro das Mutações** | **Curso completo, 14 capítulos**: história, filosofia, matemática, trigramas, os 64 hexagramas, linhas, Dez Asas, métodos de consulta, transformação, relações, interpretação, escolas, prática avançada e ética, com o Laboratório de Consulta e Interpretação como prova final. Ferramentas: enciclopédia com filtros, construtor, comparador, simuladores de moedas e varetas e diário de consultas. |
+| **Geomancia — A Ciência das Figuras** | Capítulos 1 a 9 de 13 disponíveis: história, matemática, as 16 figuras, correspondências astrológicas, métodos de geração, escudo geomântico, operações (XOR), as doze casas e o mapa das casas. Ferramentas: enciclopédia das 16 figuras, gerador das quatro Mães, escudo interativo, laboratório de combinação, guia das doze casas e mapa das casas. Capítulos 10 a 13 em desenvolvimento. |
+| Demais disciplinas | Planejadas (aparecem como "Em breve"). |
 
 ## Capturas de tela
 
+### Visão geral
+
+| Dashboard com o progresso | Biblioteca: trilha de Sistemas Divinatórios |
+|---|---|
+| ![Dashboard com trilhas, capítulos concluídos, avaliações aprovadas e a próxima etapa](docs/img/dashboard-progresso.jpg) | ![Trilha de Sistemas Divinatórios](docs/img/biblioteca-trilha-divinatoria.jpg) |
+
+### Geomancia
+
+| Capítulos com aulas, provas e progresso | Aula com o escudo geomântico |
+|---|---|
+| ![Capítulos da Geomancia concluídos, com provas teórica e prática e quiz de revisão](docs/img/geomancia-disciplina.jpg) | ![Aula sobre a estrutura do escudo, com tabela de grupos e origens](docs/img/geomancia-aula-escudo.jpg) |
+
+| As 16 figuras | Ficha de figura (Puer) |
+|---|---|
+| ![Enciclopédia com as 16 figuras geomânticas, desenhadas em pontos, com planeta](docs/img/geomancia-figuras.jpg) | ![Ficha da figura Puer com estrutura, palavras-chave e correspondências rotuladas como doutrina](docs/img/geomancia-ficha-puer.jpg) |
+
+| Gerador das quatro Mães | Laboratório de combinação (XOR) |
+|---|---|
+| ![As quatro Mães geradas por pontos em papel, com a contagem de cada linha](docs/img/geomancia-maes.jpg) | ![Combinação de Puer com Via linha a linha, dando Albus](docs/img/geomancia-combinacao.jpg) |
+
+| Escudo geomântico (16 posições) | As doze casas |
+|---|---|
+| ![Escudo com Mães, Filhas, Sobrinhas, Testemunhas, Juiz e Reconciliador, com uma posição selecionada](docs/img/geomancia-escudo.jpg) | ![Cartas das casas e síntese de estudo de uma figura em uma casa](docs/img/geomancia-casas.jpg) |
+
+| Mapa das casas com significadores |
+|---|
+| ![Mapa das doze casas, com casas angulares, sucedentes e cadentes e a leitura da Casa X](docs/img/geomancia-mapa-casas.jpg) |
+
 ### Tarot
 
-| Dashboard | Biblioteca |
+| Dashboard | Página da disciplina |
 |---|---|
-| ![Dashboard com progresso do Tarot](docs/img/tarot-dashboard.jpg) | ![Trilha de Sistemas Divinatórios](docs/img/biblioteca-trilha-divinatoria.jpg) |
+| ![Dashboard com progresso do Tarot](docs/img/tarot-dashboard.jpg) | ![Capítulos do Tarot com provas e progresso](docs/img/tarot-disciplina.jpg) |
 
-| Página da disciplina | Ficha de carta (A Estrela) |
-|---|---|
-| ![Capítulos do Tarot com provas e progresso](docs/img/tarot-disciplina.jpg) | ![Ficha da carta A Estrela com selos de interpretação](docs/img/tarot-ficha-estrela.jpg) |
+| Ficha de carta (A Estrela) |
+|---|
+| ![Ficha da carta A Estrela com selos de interpretação](docs/img/tarot-ficha-estrela.jpg) |
 
 ### I Ching
 
@@ -34,8 +65,6 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 | Comparador de hexagramas | Diário de consultas |
 |---|---|
 | ![Comparador do hexagrama 11 com o resultante, o nuclear, o invertido e o complementar](docs/img/iching-comparador.jpg) | ![Diário de consultas com uma entrada salva no navegador](docs/img/iching-diario.jpg) |
-
-Fora dos prints: os 14 capítulos do curso, com o Laboratório de Consulta e Interpretação como prova prática final, e as páginas dos oito trigramas e do construtor de hexagramas.
 
 ## Como rodar
 
@@ -53,7 +82,7 @@ npm test
 
 ## Estrutura
 
-- `js/core/`: regras puras, sem DOM (progressão, notas, armazenamento, sorteio, validação de conteúdo e motor do I Ching).
+- `js/core/`: regras puras, sem DOM (progressão, notas, armazenamento, sorteio, validação de conteúdo e motores do I Ching e da Geomancia).
 - `js/app.js` e `js/ui/`: interface, sem regras de negócio.
 - `content/`: trilhas, disciplinas, aulas, questões, provas práticas e dados em JSON.
 - `tests/`: testes automatizados (`node --test`).
