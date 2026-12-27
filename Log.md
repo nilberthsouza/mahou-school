@@ -367,3 +367,13 @@
 - Pendente: conferir em Skinner/Greer a distribuição das figuras nas casas e o uso do Reconciliador.
 - Verificado no navegador: mapa interativo, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
 - Próximo: Cap. 10 (interpretação).
+
+## 2026-12-27 (39) — Geomancia Cap. 10: Métodos de interpretação
+- TDD: `tests/geomancy-reading.test.mjs` (7) e `tests/geomancy-ch10.test.mjs` (7); 400 testes passando.
+- `js/core/geomancy-reading.js`: `READING_METHODS` (estrutural, simbólica, astrológica, contextual, temporal), `COMMON_ERRORS` (6 erros com correção), `readMothers`, `readWitnesses`, `readJudge` (coerência: reaparece nas casas ou se relaciona com consulente/assunto; critério de estudo do curso), `interpretConsultation` (pontos de observação, sem previsão; exige pergunta de 8+ caracteres e casa do assunto) e `auditReading` (aponta os seis erros, inclusive linguagem de certeza).
+- Nova rota `#/reading` (Leitura da consulta, com conferência da própria leitura), `js/ui/readingview.js` e bloco de aula `reading`. A rota antiga `viewReading` do Tarot foi preservada; a nova função se chama `viewGeoReading`.
+- 5 aulas (Mães; Testemunhas; Juiz; casas e cinco métodos; erros comuns), 20 exercícios, 40 questões, prática de 27 itens em 6 formatos, conferidos com o motor.
+- Decisões: o "resultado tradicional" do Juiz (resposta global) é apresentado como doutrina, não como previsão; a leitura temporal indica só direção (entrando/saindo/ambos), sem datas; toda leitura gerada traz cuidados (não é previsão, citar tradição, nada de diagnóstico).
+- Pendente: conferir em Skinner/Greer o papel tradicional do Juiz e a leitura das Testemunhas (Direita = consulente).
+- Verificado no navegador: leitura interativa, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
+- Próximo: Cap. 11 (técnicas avançadas).

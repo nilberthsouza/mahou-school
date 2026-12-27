@@ -219,6 +219,8 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 .hcell .figdots{gap:.3rem;margin:.1rem 0}.hcell .figdots .pt{width:.5rem;height:.5rem}.hcell .figdots .fl{gap:.4rem;min-height:.5rem}
 .hextra{display:flex;flex-wrap:wrap;gap:.3rem .9rem;justify-content:center;font-size:.85rem}
 @media (max-width:480px){.hcell .hn,.hcell .hk{font-size:.58rem}.hcell .fn{font-size:.7rem}.hrow{gap:.25rem}}
+/* Leitura da consulta */
+.reading .sheet-sec{margin:.8rem 0}.reading ul{margin:.3rem 0 .3rem 1.1rem;padding:0}
 
 /* atributo hidden sempre vence */
 [hidden]{display:none !important}

@@ -311,9 +311,38 @@
     {
       "id": "ch10",
       "title": "Métodos de interpretação",
-      "status": "planned",
+      "status": "ready",
       "summary": "Leitura das Mães, das Testemunhas, do Juiz e das casas; erros comuns de interpretação.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Leitura das Mães",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Leitura das Testemunhas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Leitura do Juiz",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Leitura das casas e os cinco métodos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Erros comuns de interpretação",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-10.json",
+      "questionsFile": "content/questions/geomancy-chapter-10.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-10-classify.json"
     },
     {
       "id": "ch11",

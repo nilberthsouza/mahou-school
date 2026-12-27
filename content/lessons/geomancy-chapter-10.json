@@ -1,0 +1,891 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler as quatro Mães como retrato inicial da consulta.",
+      "Distinguir a condição do consulente (1ª Mãe, Casa I) do contexto (as quatro Mães).",
+      "Usar a tendência e o elemento das fichas para um primeiro resumo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura das Mães"
+    },
+    {
+     "type": "p",
+     "text": "A leitura começa pelas Mães, as figuras geradas pela consulta. A 1ª Mãe, que ocupa a Casa I, fala da condição do consulente; as quatro Mães juntas dão o contexto em que a pergunta foi feita. Elas são o ponto de partida: tudo o que vem depois é derivado delas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mãe",
+      "Figura",
+      "Tendência (ficha)",
+      "Elemento"
+     ],
+     "rows": [
+      [
+       "1ª Mãe",
+       "Puer",
+       "neutra",
+       "Ar"
+      ],
+      [
+       "2ª Mãe",
+       "Via",
+       "neutra",
+       "Água"
+      ],
+      [
+       "3ª Mãe",
+       "Albus",
+       "favorável",
+       "Água"
+      ],
+      [
+       "4ª Mãe",
+       "Carcer",
+       "desfavorável",
+       "Terra"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para resumir, conta-se quantas Mães são favoráveis, neutras ou desfavoráveis e qual elemento predomina. Esse resumo não decide nada: apenas indica o tom do conjunto. Duas Mães iguais, por exemplo, apontam uma ênfase no mesmo tema."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "1ª Mãe",
+       "Condição do consulente (Casa I)."
+      ],
+      [
+       "As quatro Mães",
+       "Contexto da consulta."
+      ],
+      [
+       "Tom do conjunto",
+       "Contagem de tendências e elemento predominante."
+      ],
+      [
+       "Ponto de partida",
+       "Tudo o mais é derivado das Mães."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As tendências e os elementos usados no resumo vêm das fichas do curso, que seguem a tradição; não são medidas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê a 1ª Mãe como o consulente e as demais Mães como o contexto e a origem da questão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores veem no elemento predominante das Mães o clima geral da consulta."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam as quatro Mães em voz alta antes de calcular o resto do escudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as Mães revelam toda a verdade da consulta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual Mãe fala da condição do consulente?",
+     "o": [
+      "A 4ª Mãe",
+      "O Juiz",
+      "A 1ª Mãe (Casa I)",
+      "A Testemunha Esquerda",
+      "A 3ª Sobrinha"
+     ],
+     "a": 2,
+     "e": "Casa I."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura à tendência nas fichas do curso:",
+     "pairs": [
+      [
+       "Fortuna Major",
+       "favorável"
+      ],
+      [
+       "Via",
+       "neutra"
+      ],
+      [
+       "Amissio",
+       "desfavorável"
+      ]
+     ],
+     "e": "Ver as fichas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que as quatro Mães dão à leitura?",
+     "o": [
+      "O contexto da consulta",
+      "O resultado definitivo",
+      "O Juiz",
+      "A data dos fatos",
+      "A tradição adotada"
+     ],
+     "a": 0,
+     "e": "Contexto."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o início da leitura:",
+     "items": [
+      "Anotar as quatro Mães",
+      "Ler a 1ª Mãe",
+      "Resumir tendências e elemento",
+      "Passar às Testemunhas"
+     ],
+     "e": "Das Mães às Testemunhas."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler a Testemunha Direita e a Testemunha Esquerda.",
+      "Relacionar as duas Testemunhas (igual, invertida, reversa) e comparar suas tendências.",
+      "Reconhecer que o Juiz é a combinação das duas Testemunhas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura das Testemunhas"
+    },
+    {
+     "type": "p",
+     "text": "As Testemunhas são duas figuras derivadas das Sobrinhas. A tradição costuma ver a Testemunha Direita ligada ao consulente e a Testemunha Esquerda ligada ao assunto ou à situação, mas os autores variam. Lê-se cada uma e depois a relação entre elas."
+    },
+    {
+     "type": "p",
+     "text": "No exemplo (Mães Puer, Via, Albus, Carcer), a Testemunha Direita é Carcer (desfavorável) e a Esquerda é Amissio (desfavorável). A relação entre as duas figuras é: nenhuma. A combinação delas é Fortuna Major, o Juiz."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Relação entre figuras",
+      "Significado"
+     ],
+     "rows": [
+      [
+       "Igual",
+       "Mesma figura nos dois lados"
+      ],
+      [
+       "Invertida",
+       "Linhas trocadas (ímpar vira par)"
+      ],
+      [
+       "Reversa",
+       "Figura de cabeça para baixo"
+      ],
+      [
+       "Nenhuma",
+       "Sem vínculo direto"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Se as duas Testemunhas têm tendências contrárias, registra-se a contradição. Se concordam, a leitura ganha firmeza, mas continua sendo uma síntese de estudo. Não se deve confundir as Testemunhas com o Juiz: o Juiz vem depois, como resultado delas."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Testemunha Direita",
+       "Em geral ligada ao consulente."
+      ],
+      [
+       "Testemunha Esquerda",
+       "Em geral ligada ao assunto."
+      ],
+      [
+       "Relação",
+       "Igual, invertida, reversa ou nenhuma."
+      ],
+      [
+       "Juiz",
+       "Combinação das duas Testemunhas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A combinação das duas Testemunhas é uma operação exata e dá o Juiz; ver a Testemunha Direita como consulente é convenção."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição dá às Testemunhas o papel de duas faces da questão, e ao Juiz o de síntese."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A divisão entre consulente e assunto nas Testemunhas é leitura de alguns autores, e não de todos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes leem as Testemunhas lado a lado e só depois calculam o Juiz."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a Testemunha Direita sempre indica o consulente é alegação sem comprovação, pois depende da tradição."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Juiz é:",
+     "o": [
+      "A soma das Mães",
+      "A combinação das duas Testemunhas",
+      "A 1ª Sobrinha",
+      "A Testemunha Direita",
+      "Sorteado"
+     ],
+     "a": 1,
+     "e": "Juiz = rw ⊕ lw."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a relação ao exemplo:",
+     "pairs": [
+      [
+       "Igual",
+       "Puer e Puer"
+      ],
+      [
+       "Invertida",
+       "Laetitia e Caput Draconis"
+      ],
+      [
+       "Reversa",
+       "Laetitia e Tristitia"
+      ],
+      [
+       "Nenhuma",
+       "Puer e Carcer"
+      ]
+     ],
+     "e": "Compare as linhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer se as duas Testemunhas têm tendências contrárias?",
+     "o": [
+      "Ignorar a Esquerda",
+      "Ignorar a Direita",
+      "Refazer a consulta",
+      "Registrar a contradição",
+      "Concluir que a pergunta é falsa"
+     ],
+     "a": 3,
+     "e": "Contradições se registram."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura:",
+     "items": [
+      "Testemunha Direita",
+      "Testemunha Esquerda",
+      "Relação entre as duas",
+      "Juiz"
+     ],
+     "e": "Do lado à síntese."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler o Juiz como síntese da consulta.",
+      "Explicar o resultado tradicional atribuído ao Juiz sem tratá-lo como certeza.",
+      "Verificar a coerência do Juiz com as figuras originais."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura do Juiz"
+    },
+    {
+     "type": "p",
+     "text": "O Juiz é a síntese da consulta: resulta da combinação das duas Testemunhas e é sempre uma figura par. A leitura do Juiz tem três passos: ver o que a figura significa (palavras-chave e tendência); ver em que casas ela reaparece; e ver como ela se relaciona com as figuras do consulente (Casa I) e do assunto."
+    },
+    {
+     "type": "p",
+     "text": "O resultado tradicional é a leitura do Juiz como resposta global à pergunta: uma figura favorável é lida como resposta positiva, uma desfavorável como resposta negativa, e uma neutra como resposta condicional. É doutrina da tradição, e não previsão comprovada; muitos praticantes usam o Juiz apenas como resumo."
+    },
+    {
+     "type": "p",
+     "text": "Coerência com as figuras originais é um critério de estudo do curso: o Juiz é considerado coerente quando reaparece em alguma das doze casas ou quando tem relação (igual, invertida ou reversa) com a figura do consulente ou do assunto. No exemplo, o Juiz é Fortuna Major, e a relação com a Casa I (Puer) é nenhuma."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Juiz",
+       "Síntese; sempre figura par."
+      ],
+      [
+       "Resultado tradicional",
+       "Resposta global: favorável, desfavorável ou condicional."
+      ],
+      [
+       "Coerência",
+       "Reaparece nas casas ou se relaciona com consulente ou assunto."
+      ],
+      [
+       "Cuidado",
+       "Resumo, e não certeza."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Juiz é sempre uma figura par, o que é consequência do cálculo do escudo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê o Juiz como a resposta global à pergunta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há autores que dão ao Juiz o peso principal e autores que o tratam apenas como resumo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes só leem o Juiz depois das casas, para não deixar a síntese guiar a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Juiz responde com certeza a qualquer pergunta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Juiz é sempre:",
+     "o": [
+      "Uma figura par",
+      "Uma figura ímpar",
+      "Via",
+      "Populus",
+      "A figura da Casa I"
+     ],
+     "a": 0,
+     "e": "Consequência do cálculo."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo da leitura do Juiz:",
+     "pairs": [
+      [
+       "1",
+       "Significado da figura"
+      ],
+      [
+       "2",
+       "Casas em que reaparece"
+      ],
+      [
+       "3",
+       "Relação com consulente e assunto"
+      ],
+      [
+       "Resultado tradicional",
+       "Resposta global (doutrina)"
+      ]
+     ],
+     "e": "Três passos e a doutrina."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a leitura do Juiz como resposta global?",
+     "o": [
+      "Como fato histórico",
+      "Como certeza",
+      "Como prova científica",
+      "Como regra matemática",
+      "Como doutrina da tradição, e não como previsão"
+     ],
+     "a": 4,
+     "e": "Doutrina."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a verificação de coerência do Juiz:",
+     "items": [
+      "Ver as casas em que reaparece",
+      "Comparar com a figura do consulente",
+      "Comparar com a figura do assunto",
+      "Registrar o critério"
+     ],
+     "e": "Do mapa à conclusão."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler as casas e relacionar consulente e assunto.",
+      "Aplicar os cinco métodos: estrutural, simbólica, astrológica, contextual e temporal.",
+      "Usar a página Leitura da consulta como roteiro de estudo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura das casas"
+    },
+    {
+     "type": "p",
+     "text": "Na leitura das casas, cada figura é lida pela posição e pelo assunto da casa, e as casas são comparadas entre si (oposição, trígono). Os significadores são a figura da Casa I e a figura da casa do assunto."
+    },
+    {
+     "type": "h",
+     "text": "Os cinco métodos"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Método",
+      "O que observa"
+     ],
+     "rows": [
+      [
+       "Estrutural",
+       "Paridade do Juiz, casas angulares, repetições"
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave das figuras"
+      ],
+      [
+       "Astrológica",
+       "Planeta, signo e elemento"
+      ],
+      [
+       "Contextual",
+       "A pergunta, a casa do assunto e a tradição"
+      ],
+      [
+       "Temporal",
+       "Movimento das figuras: entrando, saindo, ambos"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os métodos não competem: cada um acrescenta um olhar. A leitura temporal não dá datas; indica apenas se as figuras sugerem algo que chega, algo que se afasta ou os dois. A página Leitura da consulta aplica os cinco métodos a qualquer mapa."
+    },
+    {
+     "type": "reading",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "subjectHouse": 10,
+     "question": "Devo aceitar a nova proposta de trabalho?",
+     "tradition": "Curso Mahou School",
+     "caption": "Leitura gerada pelo motor do curso para as Mães Puer, Via, Albus e Carcer, com o assunto na Casa X."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Estrutural",
+       "Como o mapa foi construído."
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave."
+      ],
+      [
+       "Astrológica",
+       "Planeta, signo, elemento."
+      ],
+      [
+       "Contextual",
+       "Pergunta, casa, tradição."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os pontos de observação do exemplo vêm das fichas e do mapa; nenhum deles é uma previsão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição combina várias camadas de leitura, e os autores divergem quanto ao peso de cada uma."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem usa a leitura temporal costuma tratá-la como indício de direção, e não de prazo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes percorrem os cinco métodos em ordem e anotam um ponto de cada um."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a leitura temporal indica a data exata de um acontecimento é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual método observa planeta, signo e elemento?",
+     "o": [
+      "Leitura estrutural",
+      "Leitura astrológica",
+      "Leitura contextual",
+      "Leitura temporal",
+      "Leitura simbólica"
+     ],
+     "a": 1,
+     "e": "Astrológica."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o método ao que observa:",
+     "pairs": [
+      [
+       "Estrutural",
+       "Casas angulares e repetições"
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave"
+      ],
+      [
+       "Contextual",
+       "A pergunta e a tradição"
+      ],
+      [
+       "Temporal",
+       "Entrando, saindo, ambos"
+      ]
+     ],
+     "e": "Cinco métodos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A leitura temporal indica:",
+     "o": [
+      "A data exata do fato",
+      "O Juiz",
+      "Se as figuras sugerem algo que chega, que se afasta ou ambos",
+      "O nome da tradição",
+      "A casa do assunto"
+     ],
+     "a": 2,
+     "e": "Sem datas."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene uma passagem pelos métodos:",
+     "items": [
+      "Estrutural",
+      "Simbólica",
+      "Astrológica",
+      "Contextual"
+     ],
+     "e": "Do mapa ao contexto."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os seis erros comuns de interpretação.",
+      "Conferir uma leitura com a lista de verificação.",
+      "Redigir conclusões em linguagem de possibilidade."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Erros comuns"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Erro",
+      "Como evitar"
+     ],
+     "rows": [
+      [
+       "Ignorar a pergunta",
+       "Escrever a pergunta e a casa do assunto antes de olhar as figuras."
+      ],
+      [
+       "Interpretar figuras isoladamente",
+       "Ler Mães, Testemunhas, Juiz e casas em conjunto."
+      ],
+      [
+       "Confundir Testemunhas e Juiz",
+       "Ler as Testemunhas antes; o Juiz é a combinação delas."
+      ],
+      [
+       "Ignorar a posição das casas",
+       "Dizer a casa e o assunto de cada figura."
+      ],
+      [
+       "Aplicar significados universais sem considerar a tradição",
+       "Declarar a tradição; os autores divergem."
+      ],
+      [
+       "Tratar resultados como certezas",
+       "Usar linguagem de possibilidade e registrar ressalvas."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A página Leitura da consulta tem uma conferência: você marca o que percorreu, escreve a conclusão e ela aponta os erros. Frases como \"certamente vai acontecer\" ou \"está garantido\" são tratadas como certeza. Em vez disso, prefira \"a leitura sugere\" e \"depende de outros fatores\"."
+    },
+    {
+     "type": "reading",
+     "mothers": [
+      "acquisitio",
+      "laetitia",
+      "rubeus",
+      "populus"
+     ],
+     "subjectHouse": 7,
+     "question": "Esta parceria vai dar certo para mim?",
+     "tradition": "Curso Mahou School",
+     "caption": "Segunda leitura, com as Mães Acquisitio, Laetitia, Rubeus e Populus e o assunto na Casa VII."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Pergunta",
+       "Escrita antes das figuras."
+      ],
+      [
+       "Conjunto",
+       "Nunca uma figura isolada."
+      ],
+      [
+       "Tradição",
+       "Sempre declarada."
+      ],
+      [
+       "Possibilidade",
+       "A leitura sugere; não garante."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os seis erros são falhas de método, verificáveis em qualquer leitura escrita."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição pede que o praticante declare a fonte e evite afirmações absolutas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há quem trate a prudência na conclusão como parte da ética do consulente, não só do método."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes revisam a leitura com uma lista de verificação antes de entregá-la."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma leitura bem feita garante o resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Escolher a casa do assunto depois de ver as figuras é um caso de:",
+     "o": [
+      "Tratar resultados como certezas",
+      "Confundir Testemunhas e Juiz",
+      "Aplicar significados universais",
+      "Ignorar a posição das casas",
+      "Ignorar a pergunta"
+     ],
+     "a": 4,
+     "e": "Pergunta e casa antes."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o erro à correção:",
+     "pairs": [
+      [
+       "Interpretar figuras isoladamente",
+       "Ler em conjunto"
+      ],
+      [
+       "Aplicar significados universais sem considerar a tradição",
+       "Declarar a tradição"
+      ],
+      [
+       "Tratar resultados como certezas",
+       "Linguagem de possibilidade"
+      ],
+      [
+       "Confundir Testemunhas e Juiz",
+       "Ler as Testemunhas primeiro"
+      ]
+     ],
+     "e": "Seis erros comuns."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual conclusão está em linguagem de possibilidade?",
+     "o": [
+      "A leitura sugere atenção, mas depende de outros fatores",
+      "Certamente vai acontecer",
+      "Está garantido",
+      "É inevitável",
+      "Sem dúvida alguma"
+     ],
+     "a": 0,
+     "e": "Evita a certeza."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a revisão de uma leitura:",
+     "items": [
+      "Conferir a pergunta e a casa do assunto",
+      "Conferir as camadas lidas",
+      "Conferir a tradição declarada",
+      "Conferir a conclusão"
+     ],
+     "e": "Da pergunta à conclusão."
+    }
+   ]
+  }
+ }
+}

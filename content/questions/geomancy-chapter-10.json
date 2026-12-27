@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch10",
+ "questions": [
+  {
+   "id": "g10-01",
+   "q": "Quantas camadas formam a leitura completa deste capítulo?",
+   "o": [
+    "Só as Mães",
+    "Só o Juiz",
+    "Mães, Testemunhas, Juiz e casas",
+    "Só as casas",
+    "Só as Testemunhas"
+   ],
+   "a": 2,
+   "e": "Quatro camadas."
+  },
+  {
+   "id": "g10-02",
+   "q": "Por que declarar a tradição adotada?",
+   "o": [
+    "Porque os autores divergem sobre os significados",
+    "Porque as tradições são iguais",
+    "Porque só há uma tradição",
+    "Porque o Juiz exige",
+    "Porque o escudo muda"
+   ],
+   "a": 0,
+   "e": "Fonte definida."
+  },
+  {
+   "id": "g10-03",
+   "q": "Qual Mãe fala da condição do consulente?",
+   "o": [
+    "A 4ª Mãe",
+    "O Juiz",
+    "A Testemunha Esquerda",
+    "A 4ª Sobrinha",
+    "A 1ª Mãe (Casa I)"
+   ],
+   "a": 4,
+   "e": "Casa I."
+  },
+  {
+   "id": "g10-04",
+   "q": "O que os cinco métodos de leitura têm em comum?",
+   "o": [
+    "Só um deve ser usado",
+    "Cada um acrescenta um olhar, sem competir com os outros",
+    "Dão datas exatas",
+    "Substituem o Juiz",
+    "Dispensam a pergunta"
+   ],
+   "a": 1,
+   "e": "Métodos complementares."
+  },
+  {
+   "id": "g10-05",
+   "q": "Qual método usa a pergunta, a casa do assunto e a tradição?",
+   "o": [
+    "Leitura estrutural",
+    "Leitura simbólica",
+    "Leitura astrológica",
+    "Leitura contextual",
+    "Leitura temporal"
+   ],
+   "a": 3,
+   "e": "Leitura contextual."
+  },
+  {
+   "id": "g10-06",
+   "q": "Qual é o elemento de Tristitia nas fichas do curso?",
+   "o": [
+    "Terra",
+    "Fogo",
+    "Ar",
+    "Água",
+    "Éter"
+   ],
+   "a": 0,
+   "e": "Tristitia: Terra."
+  },
+  {
+   "id": "g10-07",
+   "q": "Qual é o elemento de Populus nas fichas do curso?",
+   "o": [
+    "Fogo",
+    "Ar",
+    "Água",
+    "Terra",
+    "Éter"
+   ],
+   "a": 2,
+   "e": "Populus: Água."
+  },
+  {
+   "id": "g10-08",
+   "q": "Qual é o elemento de Albus nas fichas do curso?",
+   "o": [
+    "Fogo",
+    "Ar",
+    "Terra",
+    "Éter",
+    "Água"
+   ],
+   "a": 4,
+   "e": "Albus: Água."
+  },
+  {
+   "id": "g10-09",
+   "q": "Testemunha Direita: Tristitia; Testemunha Esquerda: Laetitia. Qual é o Juiz?",
+   "o": [
+    "Cauda Draconis",
+    "Carcer",
+    "Fortuna Minor",
+    "Populus",
+    "Rubeus"
+   ],
+   "a": 1,
+   "e": "0001 ⊕ 1000 = 1001."
+  },
+  {
+   "id": "g10-10",
+   "q": "Testemunha Direita: Albus; Testemunha Esquerda: Rubeus. Qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Puella",
+    "Fortuna Minor",
+    "Conjunctio",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "0010 ⊕ 0100 = 0110."
+  },
+  {
+   "id": "g10-11",
+   "q": "Testemunha Direita: Fortuna Major; Testemunha Esquerda: Amissio. Qual é o Juiz?",
+   "o": [
+    "Puer",
+    "Albus",
+    "Cauda Draconis",
+    "Amissio",
+    "Carcer"
+   ],
+   "a": 4,
+   "e": "0011 ⊕ 1010 = 1001."
+  },
+  {
+   "id": "g10-12",
+   "q": "Testemunha Direita: Via; Testemunha Esquerda: Carcer. Qual é o Juiz?",
+   "o": [
+    "Populus",
+    "Laetitia",
+    "Conjunctio",
+    "Caput Draconis",
+    "Carcer"
+   ],
+   "a": 2,
+   "e": "1111 ⊕ 1001 = 0110."
+  },
+  {
+   "id": "g10-13",
+   "q": "Uma leitura não registra a pergunta nem a casa do assunto. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a posição das casas",
+    "Aplicar significados universais sem considerar a tradição"
+   ],
+   "a": 0,
+   "e": "Erro: Ignorar a pergunta."
+  },
+  {
+   "id": "g10-14",
+   "q": "Uma leitura interpreta só a figura da Casa I e ignora o resto do mapa. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a posição das casas",
+    "Interpretar figuras isoladamente",
+    "Aplicar significados universais sem considerar a tradição"
+   ],
+   "a": 3,
+   "e": "Erro: Interpretar figuras isoladamente."
+  },
+  {
+   "id": "g10-15",
+   "q": "Qual método usa as palavras-chave das figuras?",
+   "o": [
+    "Leitura estrutural",
+    "Leitura simbólica",
+    "Leitura astrológica",
+    "Leitura contextual",
+    "Leitura temporal"
+   ],
+   "a": 1,
+   "e": "Leitura simbólica."
+  },
+  {
+   "id": "g10-16",
+   "q": "Qual método observa a paridade do Juiz, as casas angulares e as repetições?",
+   "o": [
+    "Leitura simbólica",
+    "Leitura astrológica",
+    "Leitura estrutural",
+    "Leitura contextual",
+    "Leitura temporal"
+   ],
+   "a": 2,
+   "e": "Leitura estrutural."
+  },
+  {
+   "id": "g10-17",
+   "q": "Qual é a tendência de Fortuna Major nas fichas do curso?",
+   "o": [
+    "neutra",
+    "desfavorável",
+    "instável",
+    "nula",
+    "favorável"
+   ],
+   "a": 4,
+   "e": "Fortuna Major: favorável."
+  },
+  {
+   "id": "g10-18",
+   "q": "Qual é a tendência de Carcer nas fichas do curso?",
+   "o": [
+    "desfavorável",
+    "favorável",
+    "neutra",
+    "instável",
+    "nula"
+   ],
+   "a": 0,
+   "e": "Carcer: desfavorável."
+  },
+  {
+   "id": "g10-19",
+   "q": "Qual é a relação entre Puer e Carcer?",
+   "o": [
+    "igual",
+    "invertida",
+    "reversa",
+    "nenhuma",
+    "complementar"
+   ],
+   "a": 3,
+   "e": "1101 e 1001: nenhuma."
+  },
+  {
+   "id": "g10-20",
+   "q": "Uma leitura apresenta os significados sem citar tradição alguma. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Aplicar significados universais sem considerar a tradição",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a posição das casas"
+   ],
+   "a": 1,
+   "e": "Erro: Aplicar significados universais sem considerar a tradição."
+  },
+  {
+   "id": "g10-21",
+   "q": "Qual é a tendência de Puella nas fichas do curso?",
+   "o": [
+    "neutra",
+    "favorável",
+    "desfavorável",
+    "instável",
+    "nula"
+   ],
+   "a": 1,
+   "e": "Puella: favorável."
+  },
+  {
+   "id": "g10-22",
+   "q": "Testemunha Direita: Acquisitio; Testemunha Esquerda: Puella. Qual é o Juiz?",
+   "o": [
+    "Fortuna Major",
+    "Caput Draconis",
+    "Laetitia",
+    "Cauda Draconis",
+    "Rubeus"
+   ],
+   "a": 3,
+   "e": "0101 ⊕ 1011 = 1110."
+  },
+  {
+   "id": "g10-23",
+   "q": "Qual é o elemento de Puer nas fichas do curso?",
+   "o": [
+    "Fogo",
+    "Água",
+    "Ar",
+    "Terra",
+    "Éter"
+   ],
+   "a": 2,
+   "e": "Puer: Ar."
+  },
+  {
+   "id": "g10-24",
+   "q": "O que o Juiz resume na leitura?",
+   "o": [
+    "Só a 1ª Mãe",
+    "Só a pergunta",
+    "A tradição adotada",
+    "A data dos fatos",
+    "A consulta como um todo"
+   ],
+   "a": 4,
+   "e": "É a síntese."
+  },
+  {
+   "id": "g10-25",
+   "q": "O que a conferência de erros comuns faz com a conclusão «está garantido»?",
+   "o": [
+    "Aponta tratar resultados como certeza",
+    "Aprova a leitura",
+    "Aponta ignorar as casas",
+    "Aponta confundir Testemunhas e Juiz",
+    "Não faz nada"
+   ],
+   "a": 0,
+   "e": "Linguagem de certeza."
+  },
+  {
+   "id": "g10-26",
+   "q": "Qual é a tendência de Rubeus nas fichas do curso?",
+   "o": [
+    "favorável",
+    "neutra",
+    "instável",
+    "desfavorável",
+    "nula"
+   ],
+   "a": 3,
+   "e": "Rubeus: desfavorável."
+  },
+  {
+   "id": "g10-27",
+   "q": "Qual é a relação entre Laetitia e Caput Draconis?",
+   "o": [
+    "igual",
+    "invertida",
+    "reversa",
+    "nenhuma",
+    "complementar"
+   ],
+   "a": 1,
+   "e": "1000 e 0111: invertida."
+  },
+  {
+   "id": "g10-28",
+   "q": "Qual método usa planeta, signo e elemento?",
+   "o": [
+    "Leitura estrutural",
+    "Leitura simbólica",
+    "Leitura astrológica",
+    "Leitura contextual",
+    "Leitura temporal"
+   ],
+   "a": 2,
+   "e": "Leitura astrológica."
+  },
+  {
+   "id": "g10-29",
+   "q": "Quando se considera o Juiz coerente com as figuras originais, no critério do curso?",
+   "o": [
+    "Quando reaparece nas casas ou se relaciona com consulente ou assunto",
+    "Quando é Via",
+    "Quando é Populus",
+    "Quando é favorável",
+    "Quando as Mães são iguais"
+   ],
+   "a": 0,
+   "e": "Critério de estudo."
+  },
+  {
+   "id": "g10-30",
+   "q": "Uma leitura trata o Juiz como se fosse a Testemunha Direita. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Ignorar a posição das casas",
+    "Aplicar significados universais sem considerar a tradição",
+    "Confundir Testemunhas e Juiz"
+   ],
+   "a": 4,
+   "e": "Erro: Confundir Testemunhas e Juiz."
+  },
+  {
+   "id": "g10-31",
+   "q": "O que significa uma figura 'entrando' na leitura temporal?",
+   "o": [
+    "Algo que chega, sem data definida",
+    "Uma data exata",
+    "Um prazo de um mês",
+    "Uma figura repetida",
+    "Um Juiz ímpar"
+   ],
+   "a": 0,
+   "e": "Critério de leitura."
+  },
+  {
+   "id": "g10-32",
+   "q": "Qual é a relação entre Puer e Puer?",
+   "o": [
+    "invertida",
+    "reversa",
+    "nenhuma",
+    "complementar",
+    "igual"
+   ],
+   "a": 4,
+   "e": "1101 e 1101: igual."
+  },
+  {
+   "id": "g10-33",
+   "q": "Qual é a tendência de Via nas fichas do curso?",
+   "o": [
+    "favorável",
+    "desfavorável",
+    "instável",
+    "neutra",
+    "nula"
+   ],
+   "a": 3,
+   "e": "Via: neutra."
+  },
+  {
+   "id": "g10-34",
+   "q": "Qual é a tendência de Amissio nas fichas do curso?",
+   "o": [
+    "favorável",
+    "desfavorável",
+    "neutra",
+    "instável",
+    "nula"
+   ],
+   "a": 1,
+   "e": "Amissio: desfavorável."
+  },
+  {
+   "id": "g10-35",
+   "q": "Como tratar a leitura do Juiz como resposta global?",
+   "o": [
+    "Como fato histórico",
+    "Como certeza",
+    "Como doutrina da tradição, e não como previsão",
+    "Como prova científica",
+    "Como regra matemática"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  },
+  {
+   "id": "g10-36",
+   "q": "Uma leitura nunca diz em que casa está cada figura. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Aplicar significados universais sem considerar a tradição",
+    "Ignorar a posição das casas"
+   ],
+   "a": 4,
+   "e": "Erro: Ignorar a posição das casas."
+  },
+  {
+   "id": "g10-37",
+   "q": "Qual método observa figuras entrando, saindo ou em ambos os sentidos?",
+   "o": [
+    "Leitura temporal",
+    "Leitura estrutural",
+    "Leitura simbólica",
+    "Leitura astrológica",
+    "Leitura contextual"
+   ],
+   "a": 0,
+   "e": "Leitura temporal."
+  },
+  {
+   "id": "g10-38",
+   "q": "Uma leitura conclui que o fato \"certamente vai acontecer\". Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Tratar resultados como certezas",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a posição das casas"
+   ],
+   "a": 1,
+   "e": "Erro: Tratar resultados como certezas."
+  },
+  {
+   "id": "g10-39",
+   "q": "Qual é o elemento de Laetitia nas fichas do curso?",
+   "o": [
+    "Ar",
+    "Água",
+    "Terra",
+    "Fogo",
+    "Éter"
+   ],
+   "a": 3,
+   "e": "Laetitia: Fogo."
+  },
+  {
+   "id": "g10-40",
+   "q": "Que conclusão está em linguagem de possibilidade?",
+   "o": [
+    "Certamente vai acontecer",
+    "Está garantido",
+    "A leitura sugere atenção, mas depende de outros fatores",
+    "É inevitável",
+    "Sem dúvida alguma"
+   ],
+   "a": 2,
+   "e": "Evita a certeza."
+  }
+ ]
+}

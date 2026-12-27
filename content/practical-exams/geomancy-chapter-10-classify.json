@@ -1,0 +1,359 @@
+{
+ "kind": "classify",
+ "title": "Prática: interpretar uma consulta",
+ "instructions": "Leia Testemunhas, Juiz e fichas, relacione figuras e identifique erros comuns de interpretação.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual é a tendência de Tristitia segundo as fichas?",
+   "o": [
+    "favorável",
+    "neutra",
+    "desfavorável",
+    "instável",
+    "nula"
+   ],
+   "a": 2,
+   "e": "Tristitia: desfavorável."
+  },
+  {
+   "id": "p02",
+   "q": "Qual é a tendência de Fortuna Minor segundo as fichas?",
+   "o": [
+    "favorável",
+    "neutra",
+    "desfavorável",
+    "instável",
+    "nula"
+   ],
+   "a": 1,
+   "e": "Fortuna Minor: neutra."
+  },
+  {
+   "id": "p03",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é a relação entre o Juiz e a figura da Casa I?",
+   "o": [
+    "igual",
+    "invertida",
+    "nenhuma",
+    "reversa",
+    "complementar"
+   ],
+   "a": 2,
+   "e": "Juiz Fortuna Major e Puella: nenhuma."
+  },
+  {
+   "id": "p04",
+   "q": "Cenário: Uma leitura trata o Juiz como se fosse a Testemunha Direita. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Ignorar a posição das casas",
+    "Confundir Testemunhas e Juiz",
+    "Aplicar significados universais sem considerar a tradição"
+   ],
+   "a": 3,
+   "e": "Erro: Confundir Testemunhas e Juiz."
+  },
+  {
+   "id": "p05",
+   "q": "Testemunha Direita: Carcer; Testemunha Esquerda: Rubeus. Qual é o Juiz?",
+   "o": [
+    "Puer",
+    "Tristitia",
+    "Laetitia",
+    "Via",
+    "Amissio"
+   ],
+   "a": 0,
+   "e": "1001 ⊕ 0100 = 1101."
+  },
+  {
+   "id": "p06",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é a relação entre o Juiz e a figura da Casa I?",
+   "o": [
+    "invertida",
+    "reversa",
+    "igual",
+    "nenhuma",
+    "complementar"
+   ],
+   "a": 2,
+   "e": "Juiz Conjunctio e Conjunctio: igual."
+  },
+  {
+   "id": "p07",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual é a relação entre o Juiz e a figura da Casa I?",
+   "o": [
+    "igual",
+    "invertida",
+    "reversa",
+    "nenhuma",
+    "complementar"
+   ],
+   "a": 3,
+   "e": "Juiz Fortuna Major e Caput Draconis: nenhuma."
+  },
+  {
+   "id": "p08",
+   "q": "Cenário: Uma leitura apresenta os significados sem citar tradição alguma. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Aplicar significados universais sem considerar a tradição",
+    "Ignorar a posição das casas"
+   ],
+   "a": 3,
+   "e": "Erro: Aplicar significados universais sem considerar a tradição."
+  },
+  {
+   "id": "p09",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a relação entre o Juiz e a figura da Casa I?",
+   "o": [
+    "nenhuma",
+    "igual",
+    "invertida",
+    "reversa",
+    "complementar"
+   ],
+   "a": 0,
+   "e": "Juiz Conjunctio e Fortuna Minor: nenhuma."
+  },
+  {
+   "id": "p10",
+   "q": "Testemunha Direita: Cauda Draconis; Testemunha Esquerda: Amissio. Qual é o Juiz?",
+   "o": [
+    "Via",
+    "Populus",
+    "Rubeus",
+    "Cauda Draconis",
+    "Laetitia"
+   ],
+   "a": 2,
+   "e": "1110 ⊕ 1010 = 0100."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é a tendência de Conjunctio segundo as fichas?",
+   "o": [
+    "neutra",
+    "favorável",
+    "desfavorável",
+    "instável",
+    "nula"
+   ],
+   "a": 0,
+   "e": "Conjunctio: neutra."
+  },
+  {
+   "id": "p12",
+   "q": "Qual é o elemento de Caput Draconis segundo as fichas?",
+   "o": [
+    "Fogo",
+    "Terra",
+    "Ar",
+    "Água",
+    "Éter"
+   ],
+   "a": 1,
+   "e": "Caput Draconis: Terra."
+  },
+  {
+   "id": "p13",
+   "q": "Qual é a tendência de Cauda Draconis segundo as fichas?",
+   "o": [
+    "desfavorável",
+    "favorável",
+    "neutra",
+    "instável",
+    "nula"
+   ],
+   "a": 0,
+   "e": "Cauda Draconis: desfavorável."
+  },
+  {
+   "id": "p14",
+   "q": "Cenário: Uma leitura não registra a pergunta nem a casa do assunto. Qual é o erro comum?",
+   "o": [
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a pergunta",
+    "Ignorar a posição das casas",
+    "Aplicar significados universais sem considerar a tradição"
+   ],
+   "a": 2,
+   "e": "Erro: Ignorar a pergunta."
+  },
+  {
+   "id": "p15",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual é a Testemunha Esquerda?",
+   "o": [
+    "Via",
+    "Populus",
+    "Puer",
+    "Carcer",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Testemunha Esquerda: 1010, Amissio."
+  },
+  {
+   "id": "p16",
+   "q": "Qual é o elemento de Amissio segundo as fichas?",
+   "o": [
+    "Fogo",
+    "Ar",
+    "Água",
+    "Terra",
+    "Éter"
+   ],
+   "a": 0,
+   "e": "Amissio: Fogo."
+  },
+  {
+   "id": "p17",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual é o Juiz?",
+   "o": [
+    "Cauda Draconis",
+    "Conjunctio",
+    "Amissio",
+    "Via",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "Juiz: 0110, Conjunctio."
+  },
+  {
+   "id": "p18",
+   "q": "Qual é o elemento de Rubeus segundo as fichas?",
+   "o": [
+    "Fogo",
+    "Água",
+    "Ar",
+    "Terra",
+    "Éter"
+   ],
+   "a": 2,
+   "e": "Rubeus: Ar."
+  },
+  {
+   "id": "p19",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual é a Testemunha Direita?",
+   "o": [
+    "Carcer",
+    "Acquisitio",
+    "Caput Draconis",
+    "Fortuna Minor",
+    "Cauda Draconis"
+   ],
+   "a": 1,
+   "e": "Testemunha Direita: 0101, Acquisitio."
+  },
+  {
+   "id": "p20",
+   "q": "Cenário: Uma leitura interpreta só a figura da Casa I e ignora o resto do mapa. Qual é o erro comum?",
+   "o": [
+    "Interpretar figuras isoladamente",
+    "Ignorar a pergunta",
+    "Confundir Testemunhas e Juiz",
+    "Ignorar a posição das casas",
+    "Aplicar significados universais sem considerar a tradição"
+   ],
+   "a": 0,
+   "e": "Erro: Interpretar figuras isoladamente."
+  },
+  {
+   "id": "p21",
+   "q": "Testemunha Direita: Laetitia; Testemunha Esquerda: Albus. Qual é o Juiz?",
+   "o": [
+    "Fortuna Major",
+    "Amissio",
+    "Populus",
+    "Albus",
+    "Fortuna Minor"
+   ],
+   "a": 1,
+   "e": "1000 ⊕ 0010 = 1010."
+  },
+  {
+   "id": "p22",
+   "q": "Cenário: Uma leitura nunca diz em que casa está cada figura. Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Aplicar significados universais sem considerar a tradição",
+    "Ignorar a posição das casas"
+   ],
+   "a": 4,
+   "e": "Erro: Ignorar a posição das casas."
+  },
+  {
+   "id": "p23",
+   "q": "Testemunha Direita: Populus; Testemunha Esquerda: Tristitia. Qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Tristitia",
+    "Puella",
+    "Populus",
+    "Amissio"
+   ],
+   "a": 1,
+   "e": "0000 ⊕ 0001 = 0001."
+  },
+  {
+   "id": "p24",
+   "q": "Testemunha Direita: Puella; Testemunha Esquerda: Via. Qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Populus",
+    "Cauda Draconis",
+    "Tristitia",
+    "Rubeus"
+   ],
+   "a": 4,
+   "e": "1011 ⊕ 1111 = 0100."
+  },
+  {
+   "id": "p25",
+   "q": "Qual é o elemento de Fortuna Major segundo as fichas?",
+   "o": [
+    "Fogo",
+    "Ar",
+    "Água",
+    "Terra",
+    "Éter"
+   ],
+   "a": 3,
+   "e": "Fortuna Major: Terra."
+  },
+  {
+   "id": "p26",
+   "q": "Testemunha Direita: Fortuna Minor; Testemunha Esquerda: Conjunctio. Qual é o Juiz?",
+   "o": [
+    "Conjunctio",
+    "Rubeus",
+    "Puer",
+    "Acquisitio",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "1100 ⊕ 0110 = 1010."
+  },
+  {
+   "id": "p27",
+   "q": "Cenário: Uma leitura conclui que o fato \"certamente vai acontecer\". Qual é o erro comum?",
+   "o": [
+    "Ignorar a pergunta",
+    "Interpretar figuras isoladamente",
+    "Confundir Testemunhas e Juiz",
+    "Tratar resultados como certezas",
+    "Ignorar a posição das casas"
+   ],
+   "a": 3,
+   "e": "Erro: Tratar resultados como certezas."
+  }
+ ]
+}
