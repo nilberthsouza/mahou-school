@@ -401,3 +401,10 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Decisão: a ética é apresentada como recomendação contemporânea de cuidado, não como regra da tradição medieval; reforço de que a leitura não substitui orientação médica, jurídica ou financeira.
 - Verificado no navegador: teórica 100%, laboratório entregue pelo modal (94%), disciplina Geomancia com os 13 capítulos, 375 px sem rolagem horizontal, sem erros.
 - Disciplina concluída: Geomancia — A Ciência das Figuras. Próximo: Runas (spec em `Downloads/estrutura_curricular_runas.md`).
+
+## 2026-12-27 (43) — Galeria de referência: imagens do Tarot e do I Ching
+- Pedido do usuário: buscar no DuckDuckGo imagens da Wikipédia dos baralhos citados no Tarot e de itens do I Ching. As páginas foram localizadas pelo DuckDuckGo e as licenças conferidas na API do Wikimedia Commons antes de baixar.
+- 13 imagens em `docs/img/ref/` (3,7 MB): Rider-Waite-Smith (3), Visconti-Sforza (2), Marselha/Conver, Etteilla, tarocchi "de Mantegna", Fuxi, ordem de Fuxi (Legge, 1882), diagrama de Leibniz (1701), seda de Mawangdui e Bagua do Céu Anterior. Todas em domínio público ou CC BY 4.0; metadados (autoria, licença, fonte) em `content/data/reference-images.json`. Nova rota `#/gallery`.
+- Decisão: o baralho Thoth (Crowley/Harris, 1969) tem direitos autorais e não foi incluído. A imagem de iaculação de milefólio (CC BY-SA) foi evitada por exigir a mesma licença.
+- Pendente: o Commons limitou (429) o download do Bagua do Céu Posterior e da sequência do Rei Wen; tentar de novo depois.
+- Testes: `tests/reference-images.test.mjs` (2). Verificado no navegador: 13 de 13 imagens carregam.
