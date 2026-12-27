@@ -24,7 +24,7 @@ HTML5, CSS3, JavaScript ES Modules, JSON de conteúdo, LocalStorage. Sem backend
 8. Atualizar Log.md e Implementation_plan.md a cada etapa; manter este arquivo ≤ 60 linhas.
 9. Fora do escopo? Registrar a decisão no Log.md.
 10. Nova disciplina: criar JSON em content/ e marcar `ready` na trilha; `npm test` valida o contrato.
-11. Git: repositório local privado, sem remoto e sem CI por ora. NUNCA incluir Claude como autor ou coautor (sem `Co-Authored-By`, sem "Generated with"); commits em nome do usuário.
+11. Git: repositório PÚBLICO (github.com/nilberthsouza/mahou-school), site no GitHub Pages pela branch `main`, sem CI/Actions. NUNCA incluir Claude como autor ou coautor (sem `Co-Authored-By`, sem "Generated with"); commits em nome do usuário.
 
 ## Documentos
 README.md · Business_rules.md · UI_specs.md · Architecture.md · Content_standards.md · Acceptance_tests.md · Features.md · Implementation_plan.md · Log.md

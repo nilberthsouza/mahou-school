@@ -377,3 +377,6 @@
 - Pendente: conferir em Skinner/Greer o papel tradicional do Juiz e a leitura das Testemunhas (Direita = consulente).
 - Verificado no navegador: leitura interativa, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
 - Próximo: Cap. 11 (técnicas avançadas).
+
+## Decisão: repositório público e GitHub Pages (2026-12-27)
+O usuário pediu repositório público e publicação no GitHub Pages. Criado github.com/nilberthsouza/mahou-school; Pages servido da branch `main` (raiz, `.nojekyll`), sem CI nem workflow de Actions. Commits sempre no nome do usuário, sem Claude como autor ou coautor. O e-mail do autor aparece no histórico público. Corrigido o atributo `hidden` (regra CSS global).
