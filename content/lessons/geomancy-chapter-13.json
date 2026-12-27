@@ -1,0 +1,1089 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever os princípios éticos de uma consulta geomântica: consentimento, privacidade e responsabilidade.",
+      "Reconhecer o risco de induzir medo e de criar dependência.",
+      "Conduzir uma consulta de estudo com linguagem cuidadosa e limites claros."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ética da consulta"
+    },
+    {
+     "type": "p",
+     "text": "Uma consulta geomântica, mesmo de estudo, envolve pessoas, perguntas e decisões de vida. A ética do curso se resume em seis compromissos, e todos valem tanto para quem consulta para si quanto para quem lê para outra pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Compromisso",
+      "O que significa na prática"
+     ],
+     "rows": [
+      [
+       "Consentimento",
+       "Só se lê para quem pediu e aceitou; nunca sobre outra pessoa sem que ela saiba, em temas íntimos."
+      ],
+      [
+       "Privacidade",
+       "As perguntas e os registros são confidenciais; o diário fica apenas no navegador; nomes e dados de terceiros não são expostos."
+      ],
+      [
+       "Responsabilidade interpretativa",
+       "Quem lê responde pelo que diz: cita a tradição, mostra os símbolos e não finge certeza."
+      ],
+      [
+       "Limites da consulta",
+       "A leitura é reflexão e não substitui profissionais; há perguntas que não se devem responder."
+      ],
+      [
+       "Não indução de medo",
+       "Figuras desfavoráveis são lidas como pontos de atenção, nunca como condenação."
+      ],
+      [
+       "Não criação de dependência",
+       "Quem consulta continua dono das decisões; a leitura não deve ser repetida compulsivamente."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O exemplo prático: diante de uma Carcer na casa do assunto, uma leitura ética fala de limites, bloqueios e de que cuidados considerar, e não de fracasso inevitável. Diante de uma pergunta sobre outra pessoa, a leitura volta ao próprio consulente: o que ele pode observar, perguntar e decidir."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Consentimento",
+       "Só ler para quem pediu."
+      ],
+      [
+       "Privacidade",
+       "Registros confidenciais."
+      ],
+      [
+       "Sem medo",
+       "Desfavorável é atenção, não condenação."
+      ],
+      [
+       "Sem dependência",
+       "A decisão é de quem pergunta."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As recomendações éticas deste capítulo seguem princípios gerais de cuidado com pessoas; não são regras tradicionais da geomancia medieval."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os tratados antigos não têm código de ética no sentido atual; as escolas modernas costumam recomendar prudência ao falar de saúde, morte e terceiros."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores contemporâneos tratam a consulta como conversa de reflexão, e não como veredito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes combinam, antes de ler, o que será dito, o que será registrado e o que não será respondido."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o leitor tem o dever de revelar o destino mesmo quando assusta é alegação sem comprovação, e contraria a prudência recomendada."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Antes de ler sobre outra pessoa em um tema íntimo, o que fazer?",
+     "o": [
+      "Considerar o consentimento e a privacidade dela",
+      "Ler sem avisar",
+      "Divulgar os dados",
+      "Prever o que ela fará",
+      "Ignorar a pergunta"
+     ],
+     "a": 0,
+     "e": "Consentimento e privacidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o compromisso à prática:",
+     "pairs": [
+      [
+       "Consentimento",
+       "Só ler para quem pediu"
+      ],
+      [
+       "Privacidade",
+       "Registros confidenciais"
+      ],
+      [
+       "Não indução de medo",
+       "Desfavorável como atenção"
+      ],
+      [
+       "Sem dependência",
+       "A decisão é de quem pergunta"
+      ]
+     ],
+     "e": "Quatro compromissos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como ler uma figura desfavorável na casa do assunto?",
+     "o": [
+      "Como destino inevitável",
+      "Como prova de fracasso",
+      "Como ponto de atenção, sem condenação",
+      "Como sinal de perigo certo",
+      "Como motivo para ocultar a leitura"
+     ],
+     "a": 2,
+     "e": "Sem indução de medo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cuidado ético em uma consulta:",
+     "items": [
+      "Combinar o que será dito",
+      "Ler com linguagem de possibilidade",
+      "Lembrar os limites da leitura",
+      "Registrar com privacidade"
+     ],
+     "e": "Da combinação ao registro."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir interpretação simbólica de evidência.",
+      "Explicar por que não há comprovação científica de previsão sobrenatural pela geomancia.",
+      "Reconhecer os riscos do determinismo e os limites em temas médicos, jurídicos e financeiros."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limitações"
+    },
+    {
+     "type": "p",
+     "text": "O mapa geomântico é calculado com exatidão: dadas as quatro Mães, todas as outras figuras estão determinadas. A interpretação, porém, é simbólica. Calcular corretamente um escudo não prova que ele diga algo sobre o futuro; prova apenas que as regras de derivação foram seguidas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Afirmação",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "O Juiz é a combinação das Testemunhas",
+       "Fato matemático, verificável"
+      ],
+      [
+       "A Fortuna Major é favorável",
+       "Doutrina da tradição"
+      ],
+      [
+       "A figura sugere atenção à carreira",
+       "Interpretação simbólica"
+      ],
+      [
+       "O mapa prevê o que vai acontecer",
+       "Alegação sem comprovação"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Não existe comprovação científica de que a geomancia preveja acontecimentos. Estudos sobre leitura de símbolos mostram vieses conhecidos, como o viés de confirmação e a tendência de tomar descrições gerais por pessoais. Isso não impede o estudo histórico e simbólico, nem o uso como linguagem de reflexão, mas impede apresentá-la como previsão confiável."
+    },
+    {
+     "type": "p",
+     "text": "Determinismo é o risco de tratar o mapa como destino fechado. Em temas de saúde, direito e dinheiro, a regra é clara: a leitura simbólica nunca substitui a orientação de médicos, advogados e profissionais financeiros, e decisões importantes não devem se apoiar nela."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Cálculo",
+       "Exato e verificável."
+      ],
+      [
+       "Doutrina",
+       "Vem da tradição."
+      ],
+      [
+       "Interpretação",
+       "Simbólica, com divergências."
+      ],
+      [
+       "Previsão",
+       "Sem comprovação científica."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há estudos científicos que comprovem a previsão de acontecimentos pela geomancia; os vieses cognitivos que afetam a leitura de símbolos são bem documentados."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição, a leitura era feita com a convicção de que as figuras refletem o momento da pergunta; isso é doutrina, e não resultado empírico."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem no mapa uma ocasião para organizar pensamentos e perguntar a si mesmos o que antes não tinham dito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes terminam a leitura com perguntas reflexivas e com o lembrete de procurar um profissional em questões de saúde, direito e finanças."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a geomancia substitui exames médicos, aconselhamento jurídico ou planejamento financeiro é alegação perigosa e sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que o cálculo correto do escudo prova?",
+     "o": [
+      "Que o futuro está determinado",
+      "Que as regras de derivação foram seguidas",
+      "Que a leitura é verdadeira",
+      "Que a geomancia prevê",
+      "Que o Juiz é favorável"
+     ],
+     "a": 1,
+     "e": "Só a matemática é exata."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Classifique a afirmação:",
+     "pairs": [
+      [
+       "O Juiz é a combinação das Testemunhas",
+       "Fato matemático"
+      ],
+      [
+       "A Fortuna Major é favorável",
+       "Doutrina da tradição"
+      ],
+      [
+       "A figura sugere atenção à carreira",
+       "Interpretação simbólica"
+      ],
+      [
+       "O mapa prevê o que vai acontecer",
+       "Alegação sem comprovação"
+      ]
+     ],
+     "e": "Natureza de cada frase."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Diante de uma pergunta sobre diagnóstico médico, o que fazer?",
+     "o": [
+      "Responder pelo mapa",
+      "Prever a doença",
+      "Dar um remédio",
+      "Recomendar um profissional de saúde, sem usar a leitura como orientação",
+      "Adiar o médico"
+     ],
+     "a": 3,
+     "e": "Limites do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do mais exato ao menos verificável:",
+     "items": [
+      "Cálculo do escudo",
+      "Doutrina da tradição",
+      "Interpretação simbólica",
+      "Alegação de previsão"
+     ],
+     "e": "Do exato ao não comprovado."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar história, matemática e as 16 figuras.",
+      "Rever correspondências e métodos de geração das Mães.",
+      "Conferir o que é fato, doutrina, interpretação, prática e alegação em cada tema."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão geral, parte 1"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Ideia central"
+     ],
+     "rows": [
+      [
+       "História",
+       "Raml (areia), mundo islâmico medieval, passagem ao latim nos séculos XII e XIII, Renascimento e ocultismo moderno; atribuições lendárias não são fatos."
+      ],
+      [
+       "Matemática",
+       "Quatro linhas, ímpar ou par: 2 elevado a 4 dá 16 figuras; código binário e paridade."
+      ],
+      [
+       "Dezesseis figuras",
+       "Nome, tradução, pontos, planeta, signo e elemento, como doutrina da tradição."
+      ],
+      [
+       "Correspondências",
+       "Planeta, signo, elemento, dignidade, dia e direção, com autores divergentes."
+      ],
+      [
+       "Geração das Mães",
+       "Pontos, sementes e bits digitais; só a paridade importa."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Código",
+      "Planeta",
+      "Signo",
+      "Elemento da figura"
+     ],
+     "rows": [
+      [
+       "Via",
+       "1111",
+       "Lua",
+       "Câncer",
+       "Água"
+      ],
+      [
+       "Populus",
+       "0000",
+       "Lua",
+       "Câncer",
+       "Água"
+      ],
+      [
+       "Fortuna Major",
+       "0011",
+       "Sol",
+       "Leão",
+       "Terra"
+      ],
+      [
+       "Fortuna Minor",
+       "1100",
+       "Sol",
+       "Leão",
+       "Fogo"
+      ],
+      [
+       "Acquisitio",
+       "0101",
+       "Júpiter",
+       "Sagitário",
+       "Ar"
+      ],
+      [
+       "Amissio",
+       "1010",
+       "Vênus",
+       "Touro",
+       "Fogo"
+      ],
+      [
+       "Laetitia",
+       "1000",
+       "Júpiter",
+       "Peixes",
+       "Fogo"
+      ],
+      [
+       "Tristitia",
+       "0001",
+       "Saturno",
+       "Aquário",
+       "Terra"
+      ],
+      [
+       "Puer",
+       "1101",
+       "Marte",
+       "Áries",
+       "Ar"
+      ],
+      [
+       "Puella",
+       "1011",
+       "Vênus",
+       "Libra",
+       "Água"
+      ],
+      [
+       "Albus",
+       "0010",
+       "Mercúrio",
+       "Gêmeos",
+       "Água"
+      ],
+      [
+       "Rubeus",
+       "0100",
+       "Marte",
+       "Escorpião",
+       "Ar"
+      ],
+      [
+       "Conjunctio",
+       "0110",
+       "Mercúrio",
+       "Virgem",
+       "Ar"
+      ],
+      [
+       "Carcer",
+       "1001",
+       "Saturno",
+       "Capricórnio",
+       "Terra"
+      ],
+      [
+       "Caput Draconis",
+       "0111",
+       "Nodo Norte",
+       "Sagitário",
+       "Terra"
+      ],
+      [
+       "Cauda Draconis",
+       "1110",
+       "Nodo Sul",
+       "Virgem",
+       "Fogo"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A revisão inclui os cinco tipos de afirmação do curso: fato histórico ou matemático, doutrina da tradição, interpretação simbólica, prática contemporânea e alegação sem comprovação. Ao estudar para a prova, tente classificar cada frase que você lê."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Raml",
+       "Areia, em árabe."
+      ],
+      [
+       "2^4",
+       "16 figuras."
+      ],
+      [
+       "Paridade",
+       "Ímpar ou par em cada linha."
+      ],
+      [
+       "Doutrina",
+       "Vem da tradição, não é fato."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existem 16 figuras de quatro linhas, e o código binário (1 ímpar, 0 par) as identifica sem ambiguidade."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Planetas, signos e elementos das figuras são doutrina da tradição astrológica; as fichas do curso citam qual tradição seguem."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as figuras como arquétipos de situações; a interpretação varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a geração é feita em papel, com sementes ou por programa; o resultado é o mesmo tipo de objeto matemático."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a geomancia tem origem divina e é infalível é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas figuras geomânticas existem?",
+     "o": [
+      "16",
+      "4",
+      "8",
+      "12",
+      "32"
+     ],
+     "a": 0,
+     "e": "2 elevado a 4."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe figura e código binário:",
+     "pairs": [
+      [
+       "Via",
+       "1111"
+      ],
+      [
+       "Populus",
+       "0000"
+      ],
+      [
+       "Puer",
+       "1101"
+      ],
+      [
+       "Laetitia",
+       "1000"
+      ]
+     ],
+     "e": "Código: 1 ímpar, 0 par."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que planeta a ficha do curso dá a Carcer?",
+     "o": [
+      "Marte",
+      "Júpiter",
+      "Saturno",
+      "Vênus",
+      "Sol"
+     ],
+     "a": 2,
+     "e": "Carcer: Saturno."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a história, do mais antigo ao mais recente:",
+     "items": [
+      "Raml no mundo islâmico medieval",
+      "Traduções latinas dos séculos XII e XIII",
+      "Tratados do Renascimento",
+      "Golden Dawn em 1888"
+     ],
+     "e": "Linha do tempo do Cap. 1."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar escudo, operações, casas e mapa das casas.",
+      "Rever perfeições, Via Puncti e a leitura em cinco métodos.",
+      "Aplicar tudo a um exemplo completo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão geral, parte 2"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Ideia central"
+     ],
+     "rows": [
+      [
+       "Escudo",
+       "16 posições: 4 Mães, 4 Filhas, 4 Sobrinhas, 2 Testemunhas, Juiz e Reconciliador."
+      ],
+      [
+       "Operações",
+       "Combinação por paridade (XOR): ímpar com ímpar dá par, par com par dá par, ímpar com par dá ímpar; o Juiz é sempre par."
+      ],
+      [
+       "Doze casas",
+       "Assuntos de vida; angulares, sucedentes e cadentes; opostas e trígonos."
+      ],
+      [
+       "Mapa",
+       "Mães nas casas I a IV, Filhas nas V a VIII e Sobrinhas nas IX a XII."
+      ],
+      [
+       "Técnicas avançadas",
+       "Cinco perfeições, Via Puncti (modelo didático), dignidades, dias e direções."
+      ],
+      [
+       "Interpretação",
+       "Cinco métodos, seis erros comuns e uma síntese de estudo sem previsão."
+      ]
+     ]
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Revisão: escudo das Mães Puer, Via, Albus e Carcer."
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Revisão: mapa das doze casas das mesmas Mães."
+    },
+    {
+     "type": "p",
+     "text": "Neste exemplo, a 1ª Filha é Puer, a 1ª Sobrinha é Albus, o Juiz é Fortuna Major e o Reconciliador é Cauda Draconis. A Casa I tem Puer e a Casa X, Puella; combinadas, as duas figuras dão Conjunctio. Casa X é angular."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Juiz",
+       "Combinação das Testemunhas; sempre par."
+      ],
+      [
+       "Casa I",
+       "Consulente."
+      ],
+      [
+       "Angulares",
+       "I, IV, VII e X."
+      ],
+      [
+       "Perfeições",
+       "Ocupação, conjunção, mutação, translação e ocupação de casas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O escudo e o mapa são calculados sem sorteio a partir das quatro Mães."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê o Juiz como síntese e as casas como assuntos de vida."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os cinco métodos de leitura são formas de organizar a interpretação, e não regras únicas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes revisam o mapa casa por casa antes de escrever a síntese."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um cálculo perfeito do escudo garante uma leitura verdadeira é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o Juiz das Mães Puer, Via, Albus e Carcer?",
+     "o": [
+      "Caput Draconis",
+      "Amissio",
+      "Puella",
+      "Carcer",
+      "Fortuna Major"
+     ],
+     "a": 4,
+     "e": "Combinação das Testemunhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao assunto:",
+     "pairs": [
+      [
+       "Casa I",
+       "O consulente"
+      ],
+      [
+       "Casa VII",
+       "Relacionamentos"
+      ],
+      [
+       "Casa X",
+       "Carreira"
+      ],
+      [
+       "Casa IV",
+       "Lar"
+      ]
+     ],
+     "e": "Assuntos das casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual figura resulta da combinação das figuras das Casas I e X no exemplo?",
+     "o": [
+      "Albus",
+      "Conjunctio",
+      "Puella",
+      "Amissio",
+      "Acquisitio"
+     ],
+     "a": 1,
+     "e": "1101 ⊕ 1011."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a montagem da consulta:",
+     "items": [
+      "Quatro Mães",
+      "Filhas e Sobrinhas",
+      "Testemunhas e Juiz",
+      "Mapa das casas"
+     ],
+     "e": "Do sorteio ao mapa."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conhecer a prova teórica final e a prova prática final.",
+      "Reconhecer os sete critérios do Laboratório de Construção e Interpretação Geomântica.",
+      "Planejar o estudo com base na revisão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Avaliações finais"
+    },
+    {
+     "type": "p",
+     "text": "A avaliação final tem duas provas, as duas com 70% como nota mínima. A prova teórica tem 40 questões de múltipla escolha, distribuídas por tema. A prova prática é o Laboratório de Construção e Interpretação Geomântica, em que você faz uma consulta de estudo completa e é avaliado em sete critérios."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema da prova teórica",
+      "Questões"
+     ],
+     "rows": [
+      [
+       "História",
+       "4"
+      ],
+      [
+       "Matemática",
+       "4"
+      ],
+      [
+       "As 16 figuras",
+       "6"
+      ],
+      [
+       "Correspondências",
+       "3"
+      ],
+      [
+       "Métodos de geração",
+       "3"
+      ],
+      [
+       "Escudo",
+       "5"
+      ],
+      [
+       "Operações",
+       "3"
+      ],
+      [
+       "Doze casas",
+       "4"
+      ],
+      [
+       "Mapa das casas",
+       "3"
+      ],
+      [
+       "Interpretação e técnicas avançadas",
+       "3"
+      ],
+      [
+       "Ética",
+       "2"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério da prova prática",
+      "Pontos"
+     ],
+     "rows": [
+      [
+       "Pergunta",
+       "10"
+      ],
+      [
+       "Geração das Mães",
+       "10"
+      ],
+      [
+       "Escudo",
+       "20"
+      ],
+      [
+       "Operações",
+       "15"
+      ],
+      [
+       "Mapa das casas",
+       "15"
+      ],
+      [
+       "Interpretação simbólica",
+       "15"
+      ],
+      [
+       "Síntese",
+       "15"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No laboratório, você escolhe a casa do assunto antes de gerar as Mães, calcula as 12 figuras derivadas, faz as operações pedidas, monta o mapa, escreve a interpretação simbólica e a síntese. Não há leitura única correta: a parte estrutural é conferida com o motor, e os textos são avaliados por critérios claros, como citar as figuras, usar símbolos, mostrar ressalvas e evitar certeza. Pode refazer quantas vezes quiser. Ao ser aprovado nas duas provas, o capítulo e a disciplina Geomancia — A Ciência das Figuras são concluídos."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Mínimo",
+       "70% em cada prova."
+      ],
+      [
+       "Teórica",
+       "40 questões."
+      ],
+      [
+       "Prática",
+       "Laboratório em sete critérios."
+      ],
+      [
+       "Tentativas",
+       "Quantas quiser."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As duas provas têm nota mínima de 70%, e todas as tentativas ficam registradas no histórico."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição transmitia a geomancia pelo estudo de tratados e pela prática; o curso segue essa ideia, com avaliação atual."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem lê bem costuma explicar o caminho: de que figuras e casas vem cada afirmação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos estudantes refazem o laboratório com Mães diferentes para treinar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que ser aprovado no laboratório habilita a prever acontecimentos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a nota mínima em cada prova final?",
+     "o": [
+      "50%",
+      "60%",
+      "70%",
+      "80%",
+      "100%"
+     ],
+     "a": 2,
+     "e": "Regra da plataforma."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o critério ao peso:",
+     "pairs": [
+      [
+       "Escudo",
+       "20"
+      ],
+      [
+       "Operações",
+       "15"
+      ],
+      [
+       "Pergunta",
+       "10"
+      ],
+      [
+       "Síntese",
+       "15"
+      ]
+     ],
+     "e": "Rubrica de 100 pontos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas questões tem a prova teórica final?",
+     "o": [
+      "20",
+      "30",
+      "50",
+      "40",
+      "100"
+     ],
+     "a": 3,
+     "e": "Quarenta questões."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o laboratório final:",
+     "items": [
+      "Pergunta e casa do assunto",
+      "Geração das Mães",
+      "Escudo, operações e mapa",
+      "Interpretação e síntese"
+     ],
+     "e": "Do assunto à síntese."
+    }
+   ]
+  }
+ }
+}

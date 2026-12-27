@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch11",
+ "questions": [
+  {
+   "id": "g11-01",
+   "q": "O que é perfeição na geomancia?",
+   "o": [
+    "Uma figura sem defeito",
+    "O resultado final de uma previsão",
+    "Uma ligação verificável entre as figuras do consulente e do assunto",
+    "A soma das Mães",
+    "O nome do Juiz"
+   ],
+   "a": 2,
+   "e": "É um critério de leitura entre os dois lados da pergunta."
+  },
+  {
+   "id": "g11-02",
+   "q": "Quem resume as Testemunhas?",
+   "o": [
+    "O Juiz",
+    "O Reconciliador",
+    "A 1ª Mãe",
+    "A 4ª Filha",
+    "A Casa XII"
+   ],
+   "a": 0,
+   "e": "É a combinação delas."
+  },
+  {
+   "id": "g11-03",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "a": 4,
+   "e": "Ocorrem 3."
+  },
+  {
+   "id": "g11-04",
+   "q": "A Cabala hermética, no curso, é tratada como:",
+   "o": [
+    "Uma ciência exata",
+    "Um sistema de correspondências do ocultismo ocidental, com divergências",
+    "Um fato histórico sobre a geomancia árabe",
+    "A origem da matemática das figuras",
+    "Uma regra do escudo"
+   ],
+   "a": 1,
+   "e": "É doutrina, com variações."
+  },
+  {
+   "id": "g11-05",
+   "q": "A atribuição de um tratado de geomancia ao nome de Agrippa é:",
+   "o": [
+    "Comprovada sem dúvida",
+    "Impossível",
+    "Resolvida por testes",
+    "Discutida pelos historiadores",
+    "Irrelevante para a história"
+   ],
+   "a": 3,
+   "e": "Autoria discutida."
+  },
+  {
+   "id": "g11-06",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Cauda Draconis",
+    "Tristitia",
+    "Puer",
+    "Via",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "Cadeia: Acquisitio → Puella → Laetitia → Cauda Draconis."
+  },
+  {
+   "id": "g11-07",
+   "q": "Qual formulação descreve a conjunção?",
+   "o": [
+    "A mesma figura em casas opostas",
+    "O Juiz igual à Mãe",
+    "A figura de um significador aparece em casa contígua à do outro",
+    "Figuras invertidas",
+    "Duas Sobrinhas iguais"
+   ],
+   "a": 2,
+   "e": "Contiguidade de casas."
+  },
+  {
+   "id": "g11-08",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa VII?",
+   "o": [
+    "Fortuna Minor",
+    "Puer",
+    "Conjunctio",
+    "Albus",
+    "Acquisitio"
+   ],
+   "a": 4,
+   "e": "Cadeia: Acquisitio → Populus → Fortuna Major → Acquisitio."
+  },
+  {
+   "id": "g11-09",
+   "q": "Qual formulação descreve a ocupação?",
+   "o": [
+    "O Juiz par",
+    "A mesma figura nas casas do consulente e do assunto",
+    "Duas Testemunhas diferentes",
+    "A Casa I angular",
+    "A combinação em terceira casa"
+   ],
+   "a": 1,
+   "e": "Ocupação = mesma figura."
+  },
+  {
+   "id": "g11-10",
+   "q": "Que dia a tradição associa ao planeta Vênus?",
+   "o": [
+    "domingo",
+    "segunda-feira",
+    "terça-feira",
+    "sexta-feira",
+    "quarta-feira"
+   ],
+   "a": 3,
+   "e": "Vênus: sexta-feira."
+  },
+  {
+   "id": "g11-11",
+   "q": "Que dia a tradição associa ao planeta Lua?",
+   "o": [
+    "domingo",
+    "terça-feira",
+    "quarta-feira",
+    "quinta-feira",
+    "segunda-feira"
+   ],
+   "a": 4,
+   "e": "Lua: segunda-feira."
+  },
+  {
+   "id": "g11-12",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Qual perfeição ocorre entre a Casa I e a Casa X?",
+   "o": [
+    "Ocupação",
+    "Conjunção",
+    "Mutação",
+    "Translação",
+    "Ocupação de casas"
+   ],
+   "a": 2,
+   "e": "Só mutação ocorre."
+  },
+  {
+   "id": "g11-13",
+   "q": "Qual é a diferença entre exceção e erro no cálculo do Juiz?",
+   "o": [
+    "Testemunhas iguais ou invertidas dão Populus ou Via: é regra do cálculo, e não erro",
+    "As Testemunhas nunca podem ser iguais",
+    "O Juiz nunca é Populus",
+    "O Juiz ímpar é normal",
+    "Via só aparece como Mãe"
+   ],
+   "a": 0,
+   "e": "São casos extremos."
+  },
+  {
+   "id": "g11-14",
+   "q": "Qual estação do hemisfério norte é associada ao signo de Escorpião?",
+   "o": [
+    "Primavera",
+    "Verão",
+    "Inverno",
+    "Outono",
+    "Não tem estação"
+   ],
+   "a": 3,
+   "e": "Libra, Escorpião e Sagitário."
+  },
+  {
+   "id": "g11-15",
+   "q": "Qual formulação descreve a mutação?",
+   "o": [
+    "A mesma figura nas duas casas",
+    "Figuras invertidas ou reversas uma da outra",
+    "O Juiz repete uma figura",
+    "Casas contíguas",
+    "Mães repetidas"
+   ],
+   "a": 1,
+   "e": "Mutação = invertida ou reversa."
+  },
+  {
+   "id": "g11-16",
+   "q": "Que paridade tem o Juiz em um escudo montado pelas regras?",
+   "o": [
+    "Ímpar",
+    "Sempre ímpar",
+    "Par",
+    "Varia conforme as Mães",
+    "Não tem paridade"
+   ],
+   "a": 2,
+   "e": "Total par de pontos."
+  },
+  {
+   "id": "g11-17",
+   "q": "Qual é a dignidade de Sol em Peixes?",
+   "o": [
+    "domicílio",
+    "exaltação",
+    "detrimento",
+    "queda",
+    "peregrino"
+   ],
+   "a": 4,
+   "e": "Sol em Peixes: peregrino."
+  },
+  {
+   "id": "g11-18",
+   "q": "Qual direção a Golden Dawn associa ao elemento Fogo?",
+   "o": [
+    "Sul",
+    "Leste",
+    "Oeste",
+    "Norte",
+    "Centro"
+   ],
+   "a": 0,
+   "e": "Fogo ao Sul, em uma das tabelas usadas."
+  },
+  {
+   "id": "g11-19",
+   "q": "Qual é a dignidade de Júpiter em Câncer?",
+   "o": [
+    "domicílio",
+    "detrimento",
+    "queda",
+    "exaltação",
+    "peregrino"
+   ],
+   "a": 3,
+   "e": "Júpiter em Câncer: exaltação."
+  },
+  {
+   "id": "g11-20",
+   "q": "Se as Testemunhas são iguais, qual é o Juiz?",
+   "o": [
+    "Via",
+    "Populus",
+    "Fortuna Major",
+    "Carcer",
+    "Albus"
+   ],
+   "a": 1,
+   "e": "Figura combinada consigo é Populus."
+  },
+  {
+   "id": "g11-21",
+   "q": "Quando a Golden Dawn foi fundada?",
+   "o": [
+    "No século XII",
+    "Em 1888",
+    "No século XV",
+    "Em 1700",
+    "Em 1950"
+   ],
+   "a": 1,
+   "e": "Ordem inglesa do século XIX."
+  },
+  {
+   "id": "g11-22",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa V?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "e": "Ocorrem 3."
+  },
+  {
+   "id": "g11-23",
+   "q": "Como tratar a afirmação de que um sigilo geomântico produz efeitos mágicos?",
+   "o": [
+    "Como fato histórico",
+    "Como regra matemática",
+    "Como alegação sem comprovação",
+    "Como evidência científica",
+    "Como lei física"
+   ],
+   "a": 2,
+   "e": "É doutrina, e não evidência."
+  },
+  {
+   "id": "g11-24",
+   "q": "Qual é a dignidade de Lua em Escorpião?",
+   "o": [
+    "domicílio",
+    "exaltação",
+    "detrimento",
+    "peregrino",
+    "queda"
+   ],
+   "a": 4,
+   "e": "Lua em Escorpião: queda."
+  },
+  {
+   "id": "g11-25",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Qual perfeição ocorre entre a Casa I e a Casa III?",
+   "o": [
+    "Conjunção",
+    "Ocupação",
+    "Mutação",
+    "Translação",
+    "Ocupação de casas"
+   ],
+   "a": 0,
+   "e": "Só conjunção ocorre."
+  },
+  {
+   "id": "g11-26",
+   "q": "Por que o curso apresenta formulações didáticas das perfeições?",
+   "o": [
+    "Porque as perfeições foram provadas",
+    "Porque só há uma definição",
+    "Porque são regras do XOR",
+    "Porque os autores divergem na terminologia e nas definições",
+    "Porque o Juiz as define"
+   ],
+   "a": 3,
+   "e": "Divergência entre autores."
+  },
+  {
+   "id": "g11-27",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Qual é a figura final da cadeia do curso, com o assunto na Casa II?",
+   "o": [
+    "Amissio",
+    "Puer",
+    "Fortuna Major",
+    "Rubeus",
+    "Albus"
+   ],
+   "a": 1,
+   "e": "Cadeia: Fortuna Minor → Tristitia → Puella → Puer."
+  },
+  {
+   "id": "g11-28",
+   "q": "Qual direção a tabela do curso associa ao elemento Ar?",
+   "o": [
+    "Sul",
+    "Oeste",
+    "Leste",
+    "Norte",
+    "Centro"
+   ],
+   "a": 2,
+   "e": "Ar ao Leste."
+  },
+  {
+   "id": "g11-29",
+   "q": "O que fazer ao dizer que uma perfeição ocorre?",
+   "o": [
+    "Citar a figura, a casa e a definição usada",
+    "Afirmar que o desejo se realizará",
+    "Omitir as demais casas",
+    "Esconder a tradição",
+    "Repetir a consulta"
+   ],
+   "a": 0,
+   "e": "Evidência e fonte."
+  },
+  {
+   "id": "g11-30",
+   "q": "Qual é a dignidade dos Nodos na astrologia tradicional clássica?",
+   "o": [
+    "Domicílio em Áries",
+    "Exaltação em Touro",
+    "Queda em Câncer",
+    "Detrimento em Libra",
+    "Não têm dignidade clássica"
+   ],
+   "a": 4,
+   "e": "Os Nodos não entram na tabela clássica."
+  },
+  {
+   "id": "g11-31",
+   "q": "Qual é a dignidade de Vênus em Peixes?",
+   "o": [
+    "exaltação",
+    "domicílio",
+    "detrimento",
+    "queda",
+    "peregrino"
+   ],
+   "a": 0,
+   "e": "Vênus em Peixes: exaltação."
+  },
+  {
+   "id": "g11-32",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Puer, Populus, Via. Qual perfeição ocorre entre a Casa I e a Casa VII?",
+   "o": [
+    "Ocupação",
+    "Conjunção",
+    "Mutação",
+    "Translação",
+    "Ocupação de casas"
+   ],
+   "a": 4,
+   "e": "Só ocupação-de-casas ocorre."
+  },
+  {
+   "id": "g11-33",
+   "q": "Quem a tradição lê como os dois lados da questão?",
+   "o": [
+    "O Juiz",
+    "O Reconciliador",
+    "As Sobrinhas",
+    "As duas Testemunhas",
+    "As Filhas"
+   ],
+   "a": 3,
+   "e": "Direita e Esquerda."
+  },
+  {
+   "id": "g11-34",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual perfeição ocorre entre a Casa I e a Casa VII?",
+   "o": [
+    "Conjunção",
+    "Ocupação",
+    "Mutação",
+    "Translação",
+    "Ocupação de casas"
+   ],
+   "a": 1,
+   "e": "Só ocupação ocorre."
+  },
+  {
+   "id": "g11-35",
+   "q": "Se as Testemunhas são invertidas, qual é o Juiz?",
+   "o": [
+    "Populus",
+    "Fortuna Major",
+    "Via",
+    "Carcer",
+    "Albus"
+   ],
+   "a": 2,
+   "e": "Linhas todas trocadas."
+  },
+  {
+   "id": "g11-36",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VIII?",
+   "o": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 4,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "g11-37",
+   "q": "Qual é a dignidade de Marte em Libra?",
+   "o": [
+    "detrimento",
+    "domicílio",
+    "exaltação",
+    "queda",
+    "peregrino"
+   ],
+   "a": 0,
+   "e": "Marte em Libra: detrimento."
+  },
+  {
+   "id": "g11-38",
+   "q": "Qual formulação descreve a ocupação de casas?",
+   "o": [
+    "As Mães são todas iguais",
+    "O Juiz repete uma das duas figuras significadoras",
+    "A Casa I é a oposta da VII",
+    "Há duas Testemunhas",
+    "O Reconciliador é par"
+   ],
+   "a": 1,
+   "e": "Juiz igual à figura de uma das casas."
+  },
+  {
+   "id": "g11-39",
+   "q": "Qual é a dignidade de Marte em Áries?",
+   "o": [
+    "exaltação",
+    "detrimento",
+    "queda",
+    "domicílio",
+    "peregrino"
+   ],
+   "a": 3,
+   "e": "Marte em Áries: domicílio."
+  },
+  {
+   "id": "g11-40",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Qual é a figura final da cadeia do curso, com o assunto na Casa X?",
+   "o": [
+    "Albus",
+    "Fortuna Major",
+    "Puella",
+    "Conjunctio",
+    "Fortuna Minor"
+   ],
+   "a": 2,
+   "e": "Cadeia: Puer → Conjunctio → Acquisitio → Puella."
+  }
+ ]
+}

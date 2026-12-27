@@ -8,7 +8,7 @@ export function defaultState() {
     schemaVersion: RULES.SCHEMA_VERSION,
     profile: { name: '', createdAt: new Date().toISOString() },
     prefs: { theme: 'dark' },
-    lessons: {}, exercises: {}, attempts: [], activity: [], diary: [],
+    lessons: {}, exercises: {}, attempts: [], activity: [], diary: [], geoDiary: [],
     lastVisited: null,
   };
 }
@@ -34,6 +34,7 @@ export function validateState(s) {
   if (!Array.isArray(s.attempts)) e.push('attempts deve ser lista');
   if (!Array.isArray(s.activity)) e.push('activity deve ser lista');
   if (s.diary !== undefined && !Array.isArray(s.diary)) e.push('diary deve ser lista');
+  if (s.geoDiary !== undefined && !Array.isArray(s.geoDiary)) e.push('geoDiary deve ser lista');
   for (const k of ['lessons', 'exercises', 'profile', 'prefs']) {
     if (!s[k] || typeof s[k] !== 'object' || Array.isArray(s[k])) e.push(k + ' deve ser objeto');
   }
@@ -46,6 +47,7 @@ export function migrate(raw) {
   if (v > RULES.SCHEMA_VERSION) return { ok: false, error: 'future', errors: ['versão de dados mais nova que a suportada'] };
   let s = raw;
   if (s.diary === undefined && v >= RULES.SCHEMA_VERSION && typeof s === 'object') s = { ...s, diary: [] };
+  if (s.geoDiary === undefined && v >= RULES.SCHEMA_VERSION && typeof s === 'object') s = { ...s, geoDiary: [] };
   while (v < RULES.SCHEMA_VERSION) { s = migrations[v](s); v = s.schemaVersion; }
   const errors = validateState(s);
   return errors.length ? { ok: false, error: 'invalid', errors } : { ok: true, state: s };

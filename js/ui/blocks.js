@@ -17,6 +17,8 @@ import { renderCombine } from './xorview.js';
 import { renderHouseCards } from './housesheet.js';
 import { renderChart } from './chartview.js';
 import { renderReading } from './readingview.js';
+import { renderCase, renderLenses } from './casesview.js';
+import { buildCase, compareLenses } from '../core/geomancy-cases.js';
 import { interpretConsultation } from '../core/geomancy-reading.js';
 import { shieldFromIds, houseChart, figure as geoFigure } from '../core/geomancy.js';
 
@@ -66,6 +68,7 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'combine': return `<figure class="shieldfig">${renderCombine(geoFigure(b.a), geoFigure(b.b))}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
       case 'housesheet': return renderHouseCards(((data.houses || [])).filter(h => !b.houses || b.houses.includes(h.n)));
       case 'housechart': return `<figure class="shieldfig">${renderChart(houseChart(shieldFromIds(b.mothers)), data.houses || [])}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
+      case 'geocase': { const c = (data.geoCases || []).find(x => x.id === b.caseId); return c ? `<figure class="shieldfig">${renderCase(buildCase(c, data.figures || {}, data.houses || [], data.adv), data.houses || [])}${b.lenses ? renderLenses(compareLenses(houseChart(shieldFromIds(c.mothers)), data.figures || {}, data.houses || [], data.adv, { subjectHouse: c.subjectHouse })) : ''}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>` : ''; }
       case 'reading': return `<figure class="shieldfig">${renderReading(interpretConsultation(houseChart(shieldFromIds(b.mothers)), data.figures || {}, data.houses || [], { question: b.question, subjectHouse: b.subjectHouse, tradition: b.tradition || '' }))}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
       case 'consultation': return renderConsultation(b.cases, data);
       case 'relations': return renderRelations(b.hexagrams, data);

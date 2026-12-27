@@ -1,0 +1,13 @@
+{
+  "warning": "Estudos de caso fictícios, criados para treino de leitura. As Mães foram fixadas de antemão; nenhuma consulta real está registrada aqui, e nenhum caso é previsão.",
+  "cases": [
+    { "id": "relacionamentos", "theme": "Relacionamentos", "question": "O relacionamento atual tem condições de se aprofundar?", "subjectHouse": 7, "method": "pontos", "mothers": ["laetitia", "puella", "conjunctio", "albus"] },
+    { "id": "carreira", "theme": "Carreira", "question": "Devo aceitar a proposta de mudar de área profissional?", "subjectHouse": 10, "method": "sementes", "mothers": ["fortuna-major", "acquisitio", "puer", "tristitia"] },
+    { "id": "financas", "theme": "Finanças", "question": "Como organizar melhor os meus recursos neste semestre?", "subjectHouse": 2, "method": "digital", "mothers": ["amissio", "populus", "rubeus", "via"] },
+    { "id": "viagens", "theme": "Viagens", "question": "Que cuidados observar em uma viagem longa que estou planejando?", "subjectHouse": 9, "method": "pontos", "mothers": ["via", "via", "puer", "albus"] },
+    { "id": "projetos", "theme": "Projetos", "question": "O projeto em grupo tem condições de avançar neste ano?", "subjectHouse": 11, "method": "sementes", "mothers": ["conjunctio", "laetitia", "acquisitio", "fortuna-minor"] },
+    { "id": "estudos", "theme": "Estudos", "question": "Vale a pena me inscrever em um curso de pós-graduação neste ano?", "subjectHouse": 9, "method": "digital", "mothers": ["albus", "carcer", "populus", "puella"] },
+    { "id": "mudancas", "theme": "Mudanças", "question": "Que aspectos considerar antes de mudar de cidade?", "subjectHouse": 4, "method": "pontos", "mothers": ["cauda-draconis", "caput-draconis", "puer", "via"] },
+    { "id": "conflitos", "theme": "Conflitos", "question": "Como lidar com o conflito em curso com um sócio?", "subjectHouse": 7, "method": "sementes", "mothers": ["rubeus", "tristitia", "carcer", "amissio"] }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nomear as cinco perfeições geomânticas e dizer o que cada uma verifica.",
+      "Testar as perfeições em um mapa, entre a Casa I e a casa do assunto.",
+      "Reconhecer que os autores divergem na terminologia e que a perfeição é um critério de leitura, não uma garantia."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Perfeições geomânticas"
+    },
+    {
+     "type": "p",
+     "text": "Na tradição geomântica, perfeição é um nome para a ligação entre os dois lados da pergunta: o consulente (Casa I) e o assunto (a casa do tema). Quando há perfeição, muitos autores leem que a questão se resolve de algum modo a favor do que a figura indica; quando não há, leem dificuldade ou ausência de ligação. As formulações variam bastante de autor para autor, e o curso adota versões didáticas, claras e verificáveis."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Perfeição",
+      "Formulação didática do curso"
+     ],
+     "rows": [
+      [
+       "Ocupação",
+       "A mesma figura está na casa do consulente e na casa do assunto."
+      ],
+      [
+       "Conjunção",
+       "A figura de um significador aparece numa casa contígua à casa do outro."
+      ],
+      [
+       "Mutação",
+       "As figuras dos significadores são invertidas ou reversas uma da outra."
+      ],
+      [
+       "Translação",
+       "A combinação das duas figuras aparece em uma terceira casa."
+      ],
+      [
+       "Ocupação de casas",
+       "O Juiz repete a figura de uma das duas casas."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Exemplo de ocupação: com as Mães Acquisitio, Fortuna Major, Laetitia, Cauda Draconis, a Casa I e a Casa VII têm a mesma figura, Acquisitio. Os cinco testes são feitos sempre da mesma forma: escolhe-se a casa do assunto antes de olhar o mapa, aplica-se cada teste e anota-se o resultado."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "acquisitio",
+      "fortuna-major",
+      "laetitia",
+      "cauda-draconis"
+     ],
+     "caption": "Escudo com a mesma figura na Casa I e na Casa VII (ocupação)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Perfeição",
+      "Resultado entre a Casa I e a Casa VII"
+     ],
+     "rows": [
+      [
+       "ocupação",
+       "ocorre"
+      ],
+      [
+       "conjunção",
+       "não ocorre"
+      ],
+      [
+       "mutação",
+       "não ocorre"
+      ],
+      [
+       "translação",
+       "não ocorre"
+      ],
+      [
+       "ocupação-de-casas",
+       "não ocorre"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Ocupação",
+       "A mesma figura nas duas casas."
+      ],
+      [
+       "Conjunção",
+       "Figura do outro significador em casa contígua."
+      ],
+      [
+       "Mutação",
+       "Figuras invertidas ou reversas."
+      ],
+      [
+       "Translação",
+       "A combinação aparece em terceira casa."
+      ],
+      [
+       "Ocupação de casas",
+       "O Juiz repete uma das figuras."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada teste é uma verificação sobre o mapa: dado o escudo e as casas escolhidas, o resultado é sempre o mesmo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que a perfeição liga o consulente ao assunto; os nomes e as definições variam entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a perfeição como sinal de que a questão encontra um caminho; a ausência, como obstáculo ou desligamento."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes registram todas as perfeições encontradas, em vez de parar na primeira."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a perfeição garante o resultado desejado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando há perfeição por ocupação?",
+     "o": [
+      "A mesma figura está na casa do consulente e na do assunto",
+      "O Juiz é par",
+      "As Testemunhas são iguais",
+      "A Casa I é angular",
+      "As figuras são invertidas"
+     ],
+     "a": 0,
+     "e": "Mesma figura nas duas casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a perfeição à formulação do curso:",
+     "pairs": [
+      [
+       "Ocupação",
+       "A mesma figura nas duas casas"
+      ],
+      [
+       "Mutação",
+       "Figuras invertidas ou reversas"
+      ],
+      [
+       "Translação",
+       "A combinação aparece em terceira casa"
+      ],
+      [
+       "Ocupação de casas",
+       "O Juiz repete uma das figuras"
+      ]
+     ],
+     "e": "Cinco perfeições, cinco verificações."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas perfeições o curso verifica?",
+     "o": [
+      "Três",
+      "Quatro",
+      "Seis",
+      "Cinco",
+      "Doze"
+     ],
+     "a": 3,
+     "e": "Ocupação, conjunção, mutação, translação e ocupação de casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o uso das perfeições:",
+     "items": [
+      "Escolher a casa do assunto",
+      "Aplicar as cinco verificações",
+      "Contar as que ocorrem",
+      "Escrever a interpretação com ressalvas"
+     ],
+     "e": "Do assunto às ressalvas."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Testar mutação, translação, conjunção e ocupação de casas em mapas concretos.",
+      "Contar quantas perfeições ocorrem e registrar cada uma com sua evidência.",
+      "Distinguir um teste exato de uma interpretação sobre ele."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Aplicando as perfeições"
+    },
+    {
+     "type": "p",
+     "text": "Mutação: as figuras da Casa I e da Casa X são invertidas ou reversas uma da outra? Com as Mães Populus, Acquisitio, Cauda Draconis, Tristitia, a resposta é sim; é a única perfeição que ocorre entre essas casas. Translação: a combinação das duas figuras aparece numa terceira casa? Com as Mães Acquisitio, Fortuna Major, Laetitia, Cauda Draconis, sim, e é a única que ocorre."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "populus",
+      "acquisitio",
+      "cauda-draconis",
+      "tristitia"
+     ],
+     "caption": "Mapa com mutação entre as Casas I e X."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Perfeição",
+      "Casa I e Casa X (Mães Populus, Acquisitio, Cauda Draconis, Tristitia)"
+     ],
+     "rows": [
+      [
+       "ocupação",
+       "não ocorre"
+      ],
+      [
+       "conjunção",
+       "não ocorre"
+      ],
+      [
+       "mutação",
+       "ocorre"
+      ],
+      [
+       "translação",
+       "não ocorre"
+      ],
+      [
+       "ocupação-de-casas",
+       "não ocorre"
+      ]
+     ]
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "acquisitio",
+      "fortuna-major",
+      "laetitia",
+      "cauda-draconis"
+     ],
+     "caption": "Mapa com translação entre as Casas I e X."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Perfeição",
+      "Casa I e Casa X (Mães Acquisitio, Fortuna Major, Laetitia, Cauda Draconis)"
+     ],
+     "rows": [
+      [
+       "ocupação",
+       "não ocorre"
+      ],
+      [
+       "conjunção",
+       "não ocorre"
+      ],
+      [
+       "mutação",
+       "não ocorre"
+      ],
+      [
+       "translação",
+       "ocorre"
+      ],
+      [
+       "ocupação-de-casas",
+       "não ocorre"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Conjunção: com as Mães Fortuna Minor, Puer, Conjunctio, Laetitia, a figura de um significador aparece numa casa contígua à do outro (entre a Casa I e a Casa III); é a única perfeição ali. Ocupação de casas: com as Mães Caput Draconis, Puer, Populus, Via, o Juiz repete uma das figuras (Casa I e Casa VII), e só ela ocorre."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Escolha a casa do assunto antes de olhar o mapa.",
+      "Aplique as cinco verificações, uma a uma.",
+      "Conte quantas ocorrem e registre a evidência de cada uma.",
+      "Escreva uma interpretação que cite as perfeições encontradas e as que faltam.",
+      "Acrescente a ressalva de que os autores divergem."
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Contar",
+       "Quantas das cinco ocorrem."
+      ],
+      [
+       "Evidência",
+       "A figura e a casa de cada teste."
+      ],
+      [
+       "Ausência",
+       "Também se registra."
+      ],
+      [
+       "Ressalva",
+       "Os autores divergem."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mutação, translação, conjunção, ocupação e ocupação de casas são verificações sobre o mapa; duas pessoas que usem as mesmas definições chegam ao mesmo resultado."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição dá peso às perfeições na resposta à pergunta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando nenhuma perfeição ocorre, muitos leitores concluem que a questão está sem ligação direta; outros ainda leem o conjunto das casas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes combinam as perfeições com a leitura das casas, e não as usam isoladamente."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que cinco perfeições garantem sucesso é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Com as Mães Populus, Acquisitio, Cauda Draconis, Tristitia, que perfeição ocorre entre as Casas I e X?",
+     "o": [
+      "Ocupação",
+      "Conjunção",
+      "Mutação",
+      "Translação",
+      "Ocupação de casas"
+     ],
+     "a": 2,
+     "e": "Figuras invertidas ou reversas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o exemplo à perfeição:",
+     "pairs": [
+      [
+       "Mães Acquisitio, Fortuna Major, Laetitia, Cauda Draconis (Casas I e VII)",
+       "Ocupação"
+      ],
+      [
+       "Mães Populus, Acquisitio, Cauda Draconis, Tristitia (Casas I e X)",
+       "Mutação"
+      ],
+      [
+       "Mães Acquisitio, Fortuna Major, Laetitia, Cauda Draconis (Casas I e X)",
+       "Translação"
+      ],
+      [
+       "Mães Fortuna Minor, Puer, Conjunctio, Laetitia (Casas I e III)",
+       "Conjunção"
+      ]
+     ],
+     "e": "Cada exemplo ocorre apenas uma perfeição."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer quando nenhuma perfeição ocorre?",
+     "o": [
+      "Refazer a consulta",
+      "Concluir que o resultado é negativo",
+      "Ignorar a pergunta",
+      "Trocar a casa do assunto",
+      "Registrar a ausência e ler o conjunto das casas"
+     ],
+     "a": 4,
+     "e": "A ausência também é registrada."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o registro de uma leitura por perfeições:",
+     "items": [
+      "Casa do assunto",
+      "Resultado dos cinco testes",
+      "Contagem",
+      "Ressalvas"
+     ],
+     "e": "Da casa às ressalvas."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir a cadeia da Via Puncti do consulente ao Reconciliador.",
+      "Dizer que o resultado depende só do mapa e das casas escolhidas.",
+      "Declarar que a Via Puncti, no curso, é um modelo didático e que as fontes divergem."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Via Puncti"
+    },
+    {
+     "type": "p",
+     "text": "Via Puncti, o \"caminho do ponto\", é um nome da tradição para técnicas que percorrem as figuras do mapa em sequência. A documentação disponível é limitada e as descrições variam. Por isso, o curso apresenta um modelo didático, claramente identificado como tal: parte-se da figura do consulente e combina-se, em ordem, com a figura do assunto, com o Juiz e com o Reconciliador."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Combina com",
+      "Figura resultante (Mães Puer, Via, Albus e Carcer; assunto na Casa X)"
+     ],
+     "rows": [
+      [
+       "Início",
+       "Casa I",
+       "Puer"
+      ],
+      [
+       "1",
+       "Casa X",
+       "Conjunctio"
+      ],
+      [
+       "2",
+       "Juiz",
+       "Acquisitio"
+      ],
+      [
+       "3",
+       "Reconciliador",
+       "Puella"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cada combinação usa a regra de paridade do Capítulo 7. Com o assunto na Casa X, a cadeia termina em Puella. Mude a casa do assunto e o resultado pode mudar; mude as Mães e o mapa inteiro muda. Você pode testar na página Técnicas avançadas."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Escudo das Mães Puer, Via, Albus e Carcer, usado na cadeia."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Via Puncti",
+       "Caminho do ponto: técnica de percorrer figuras."
+      ],
+      [
+       "Modelo do curso",
+       "Consulente, assunto, Juiz, Reconciliador."
+      ],
+      [
+       "Combinação",
+       "Regra de paridade (XOR)."
+      ],
+      [
+       "Fontes",
+       "Divergem na construção exata."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A cadeia do curso é uma sequência de combinações exatas: o resultado final é único para um escudo e um par de casas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição conhece técnicas de caminho entre figuras; os nomes e as construções variam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem o resultado final como uma síntese do percurso entre consulente e assunto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes usam cadeias como a do curso apenas como apoio de estudo, e não como regra tradicional."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a figura final da cadeia prevê o desfecho é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a figura final da cadeia do curso nas Mães Puer, Via, Albus e Carcer, com assunto na Casa X?",
+     "o": [
+      "Amissio",
+      "Puer",
+      "Conjunctio",
+      "Puella",
+      "Albus"
+     ],
+     "a": 3,
+     "e": "Cadeia: Puer → Conjunctio → Acquisitio → Puella."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a etapa da cadeia ao que ela combina:",
+     "pairs": [
+      [
+       "Etapa 1",
+       "Figura do assunto"
+      ],
+      [
+       "Etapa 2",
+       "Juiz"
+      ],
+      [
+       "Etapa 3",
+       "Reconciliador"
+      ],
+      [
+       "Início",
+       "Figura da Casa I"
+      ]
+     ],
+     "e": "Quatro posições."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Via Puncti do curso é:",
+     "o": [
+      "Um modelo didático, com fontes que divergem",
+      "Uma regra única da tradição",
+      "Um fato histórico comprovado",
+      "Uma lei da matemática",
+      "Um método sem etapas"
+     ],
+     "a": 0,
+     "e": "Declarada como modelo."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a cadeia:",
+     "items": [
+      "Figura do consulente",
+      "Combinar com o assunto",
+      "Combinar com o Juiz",
+      "Combinar com o Reconciliador"
+     ],
+     "e": "Do consulente ao Reconciliador."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as regras tradicionais das Testemunhas e do Juiz e seus casos extremos.",
+      "Calcular o Juiz quando as Testemunhas são iguais ou invertidas.",
+      "Registrar a exceção como regra do cálculo, e não como sinal de erro."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Testemunhas e Juiz, com exceções"
+    },
+    {
+     "type": "p",
+     "text": "A Testemunha Direita e a Testemunha Esquerda resumem os dois lados da pergunta, e o Juiz é a combinação das duas. Dois casos extremos têm resultado fixo, e por isso valem como exceções que o estudante precisa reconhecer. Se as Testemunhas são a mesma figura, o Juiz é sempre Populus. Se são invertidas (cada linha trocada), o Juiz é sempre Via."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Caso",
+      "Testemunhas",
+      "Juiz"
+     ],
+     "rows": [
+      [
+       "Iguais",
+       "Puella e Puella",
+       "Populus"
+      ],
+      [
+       "Invertidas",
+       "Rubeus e Puella",
+       "Via"
+      ],
+      [
+       "Outras relações",
+       "Variável",
+       "Qualquer figura par"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No primeiro exemplo (Mães Tristitia, Carcer, Albus, Tristitia), as Testemunhas são iguais e o Juiz é Populus. No segundo (Mães Rubeus, Fortuna Minor, Rubeus, Laetitia), as Testemunhas são invertidas e o Juiz é Via. O Juiz de um escudo montado corretamente é sempre uma figura par."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "tristitia",
+      "carcer",
+      "albus",
+      "tristitia"
+     ],
+     "caption": "Escudo com Testemunhas iguais: o Juiz é Populus."
+    },
+    {
+     "type": "shield",
+     "mothers": [
+      "rubeus",
+      "fortuna-minor",
+      "rubeus",
+      "laetitia"
+     ],
+     "caption": "Escudo com Testemunhas invertidas: o Juiz é Via."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Testemunhas iguais",
+       "Juiz: Populus."
+      ],
+      [
+       "Testemunhas invertidas",
+       "Juiz: Via."
+      ],
+      [
+       "Juiz",
+       "Sempre par em um escudo correto."
+      ],
+      [
+       "Leitura",
+       "Primeiro as Testemunhas, depois o Juiz."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Testemunhas iguais dão Populus e invertidas dão Via, por consequência direta da regra de combinação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê o Juiz como resposta global à pergunta e as Testemunhas como os dois lados da questão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos leitores veem em Populus uma resposta de continuidade e em Via uma resposta de movimento; o cálculo não indica nada além disso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam o caso das Testemunhas antes de interpretar o Juiz."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um Juiz Via ou Populus indica um desfecho certo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Se as duas Testemunhas são a mesma figura, o Juiz é:",
+     "o": [
+      "Populus",
+      "Via",
+      "Puer",
+      "Carcer",
+      "Albus"
+     ],
+     "a": 0,
+     "e": "X combinada consigo é sempre 0000."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "mcq",
+     "required": true,
+     "q": "Se as Testemunhas são invertidas, o Juiz é:",
+     "o": [
+      "Populus",
+      "Via",
+      "Puer",
+      "Carcer",
+      "Albus"
+     ],
+     "a": 1,
+     "e": "Linhas trocadas dão 1111."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o caso das Testemunhas ao Juiz:",
+     "pairs": [
+      [
+       "Iguais",
+       "Populus"
+      ],
+      [
+       "Invertidas",
+       "Via"
+      ],
+      [
+       "Mesma figura",
+       "Resultado fixo"
+      ],
+      [
+       "Outras relações",
+       "Figura par variável"
+      ]
+     ],
+     "e": "Casos extremos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura:",
+     "items": [
+      "Testemunha Direita",
+      "Testemunha Esquerda",
+      "Caso das Testemunhas",
+      "Juiz"
+     ],
+     "e": "Primeiro os dois lados, depois a síntese."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler a dignidade de uma figura pelo planeta e pelo signo da ficha.",
+      "Associar planeta a dia, elemento a direção e signo a estação, sempre citando a tradição.",
+      "Situar a geomancia na magia cerimonial: Golden Dawn, sigilos e Cabala hermética, como história e doutrina."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Correspondências avançadas e magia cerimonial"
+    },
+    {
+     "type": "p",
+     "text": "Dignidade é o grau de afinidade entre um planeta e um signo, na astrologia tradicional: o planeta está em domicílio no signo que rege, em exaltação no signo de honra, em detrimento no oposto ao domicílio, em queda no oposto à exaltação e é peregrino nos demais. Aplicada às fichas, a dignidade diz se o planeta de uma figura está em boa ou má posição no seu signo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Planeta",
+      "Signo",
+      "Dignidade",
+      "Dia",
+      "Elemento e direção"
+     ],
+     "rows": [
+      [
+       "Via",
+       "Lua",
+       "Câncer",
+       "domicílio",
+       "segunda-feira",
+       "Água: Oeste"
+      ],
+      [
+       "Populus",
+       "Lua",
+       "Câncer",
+       "domicílio",
+       "segunda-feira",
+       "Água: Oeste"
+      ],
+      [
+       "Fortuna Major",
+       "Sol",
+       "Leão",
+       "domicílio",
+       "domingo",
+       "Terra: Norte"
+      ],
+      [
+       "Fortuna Minor",
+       "Sol",
+       "Leão",
+       "domicílio",
+       "domingo",
+       "Fogo: Sul"
+      ],
+      [
+       "Acquisitio",
+       "Júpiter",
+       "Sagitário",
+       "domicílio",
+       "quinta-feira",
+       "Ar: Leste"
+      ],
+      [
+       "Amissio",
+       "Vênus",
+       "Touro",
+       "domicílio",
+       "sexta-feira",
+       "Fogo: Sul"
+      ],
+      [
+       "Laetitia",
+       "Júpiter",
+       "Peixes",
+       "domicílio",
+       "quinta-feira",
+       "Fogo: Sul"
+      ],
+      [
+       "Tristitia",
+       "Saturno",
+       "Aquário",
+       "domicílio",
+       "sábado",
+       "Terra: Norte"
+      ],
+      [
+       "Puer",
+       "Marte",
+       "Áries",
+       "domicílio",
+       "terça-feira",
+       "Ar: Leste"
+      ],
+      [
+       "Puella",
+       "Vênus",
+       "Libra",
+       "domicílio",
+       "sexta-feira",
+       "Água: Oeste"
+      ],
+      [
+       "Albus",
+       "Mercúrio",
+       "Gêmeos",
+       "domicílio",
+       "quarta-feira",
+       "Água: Oeste"
+      ],
+      [
+       "Rubeus",
+       "Marte",
+       "Escorpião",
+       "domicílio",
+       "terça-feira",
+       "Ar: Leste"
+      ],
+      [
+       "Conjunctio",
+       "Mercúrio",
+       "Virgem",
+       "domicílio",
+       "quarta-feira",
+       "Ar: Leste"
+      ],
+      [
+       "Carcer",
+       "Saturno",
+       "Capricórnio",
+       "domicílio",
+       "sábado",
+       "Terra: Norte"
+      ],
+      [
+       "Caput Draconis",
+       "Nodo Norte",
+       "Sagitário",
+       "sem dignidade clássica",
+       "—",
+       "Terra: Norte"
+      ],
+      [
+       "Cauda Draconis",
+       "Nodo Sul",
+       "Virgem",
+       "sem dignidade clássica",
+       "—",
+       "Fogo: Sul"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Associação usada pela Golden Dawn e por muitas escolas modernas; outras tradições atribuem direções diferentes aos elementos. Os dias da semana seguem os planetas (Sol, domingo; Lua, segunda-feira; Marte, terça-feira; Mercúrio, quarta-feira; Júpiter, quinta-feira; Vênus, sexta-feira; Saturno, sábado). Estações do hemisfério norte, pelo zodíaco tropical; no hemisfério sul a estação é a oposta."
+    },
+    {
+     "type": "p",
+     "text": "A Golden Dawn, ordem iniciática inglesa fundada em 1888, incluiu a geomancia em seu currículo e a associou ao sistema de correspondências herméticas e à Cabala hermética do século XIX. Textos de magia cerimonial atribuem sigilos às figuras; a atribuição ao tratado de geomancia do pseudo-Agrippa é discutida pelos historiadores. Nada disso é prova de eficácia: é história das ideias e doutrina de escolas diferentes."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Domicílio",
+       "Planeta no signo que rege."
+      ],
+      [
+       "Exaltação",
+       "Planeta no signo de honra."
+      ],
+      [
+       "Detrimento",
+       "Oposto ao domicílio."
+      ],
+      [
+       "Queda",
+       "Oposta à exaltação."
+      ],
+      [
+       "Peregrino",
+       "Sem dignidade essencial no signo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Golden Dawn foi fundada em 1888, na Inglaterra, e tratou a geomancia como parte do seu currículo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Dignidades, dias e direções são doutrina da astrologia tradicional e da magia cerimonial."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem uma figura com planeta em domicílio como forte, e em queda ou detrimento como fraca."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes usam essas correspondências para escolher o dia do estudo, e não como previsão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o sigilo de uma figura produz efeito mágico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Marte em Áries (Puer) está em:",
+     "o": [
+      "Exaltação",
+      "Domicílio",
+      "Detrimento",
+      "Queda",
+      "Peregrino"
+     ],
+     "a": 1,
+     "e": "Áries é domicílio de Marte."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe planeta e dia:",
+     "pairs": [
+      [
+       "Sol",
+       "domingo"
+      ],
+      [
+       "Marte",
+       "terça-feira"
+      ],
+      [
+       "Júpiter",
+       "quinta-feira"
+      ],
+      [
+       "Saturno",
+       "sábado"
+      ]
+     ],
+     "e": "Planetas e dias."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ano foi fundada a Golden Dawn?",
+     "o": [
+      "1488",
+      "1688",
+      "1888",
+      "1788",
+      "1988"
+     ],
+     "a": 2,
+     "e": "Ordem inglesa, 1888."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as dignidades, do domicílio à queda:",
+     "items": [
+      "Domicílio",
+      "Exaltação",
+      "Detrimento",
+      "Queda"
+     ],
+     "e": "Ordem usada pelo curso."
+    }
+   ]
+  }
+ }
+}

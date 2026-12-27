@@ -1,0 +1,917 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Associar oito temas de consulta às casas do assunto.",
+      "Escolher a casa do assunto antes de olhar o mapa.",
+      "Reconhecer que os casos do curso são fictícios e de treino."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos temáticos"
+    },
+    {
+     "type": "p",
+     "text": "Cada consulta de estudo tem um tema, e o tema decide a casa do assunto. O consulente está sempre na Casa I; o assunto está na casa do tema. O curso apresenta oito temas, cada um com uma pergunta, uma casa e Mães já definidas de antemão: os casos são fictícios, servem de treino e não preveem nada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Casa do assunto",
+      "Pergunta do caso"
+     ],
+     "rows": [
+      [
+       "Relacionamentos",
+       "Casa VII — Relacionamentos",
+       "O relacionamento atual tem condições de se aprofundar?"
+      ],
+      [
+       "Carreira",
+       "Casa X — Carreira",
+       "Devo aceitar a proposta de mudar de área profissional?"
+      ],
+      [
+       "Finanças",
+       "Casa II — Recursos",
+       "Como organizar melhor os meus recursos neste semestre?"
+      ],
+      [
+       "Viagens",
+       "Casa IX — Conhecimento superior",
+       "Que cuidados observar em uma viagem longa que estou planejando?"
+      ],
+      [
+       "Projetos",
+       "Casa XI — Amigos e projetos",
+       "O projeto em grupo tem condições de avançar neste ano?"
+      ],
+      [
+       "Estudos",
+       "Casa IX — Conhecimento superior",
+       "Vale a pena me inscrever em um curso de pós-graduação neste ano?"
+      ],
+      [
+       "Mudanças",
+       "Casa IV — Lar",
+       "Que aspectos considerar antes de mudar de cidade?"
+      ],
+      [
+       "Conflitos",
+       "Casa VII — Relacionamentos",
+       "Como lidar com o conflito em curso com um sócio?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Alguns temas admitem mais de uma casa: Viagens pode ir para a Casa III (deslocamentos curtos) ou para a Casa IX (viagens longas); Estudos, para a Casa III (estudos básicos) ou a IX (ensino superior). Quem lê declara a casa escolhida e a razão antes de ver o mapa."
+    },
+    {
+     "type": "geocase",
+     "caseId": "relacionamentos",
+     "lenses": false,
+     "caption": "Caso fictício: Relacionamentos (Casa VII)."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Consulente",
+       "Sempre a Casa I."
+      ],
+      [
+       "Assunto",
+       "A casa do tema."
+      ],
+      [
+       "Caso fictício",
+       "Treino, sem previsão."
+      ],
+      [
+       "Escolha da casa",
+       "Antes de olhar o mapa."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os oito casos do curso têm Mães fixas: o mesmo caso dá sempre o mesmo mapa, e isso permite conferir a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga cada tema de vida a uma casa; a escolha da casa varia um pouco entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando o tema cabe em duas casas, muitos leitores declaram a casa principal e citam a outra como apoio."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes escrevem a pergunta e a casa do assunto antes de gerar as Mães."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que escolher uma casa diferente muda o resultado real da vida do consulente é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que casa o curso usa como casa do assunto no tema Carreira?",
+     "o": [
+      "Casa X — Carreira",
+      "Casa II — Recursos",
+      "Casa VII — Relacionamentos",
+      "Casa IV — Lar",
+      "Casa V — Prazer"
+     ],
+     "a": 0,
+     "e": "Carreira ocupa a Casa X."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o tema à casa do assunto:",
+     "pairs": [
+      [
+       "Relacionamentos",
+       "Casa VII — Relacionamentos"
+      ],
+      [
+       "Finanças",
+       "Casa II — Recursos"
+      ],
+      [
+       "Mudanças",
+       "Casa IV — Lar"
+      ],
+      [
+       "Projetos",
+       "Casa XI — Amigos e projetos"
+      ]
+     ],
+     "e": "Quatro temas do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde está sempre o consulente?",
+     "o": [
+      "Na Casa VII",
+      "Na Casa X",
+      "Na Casa I",
+      "Na casa do tema",
+      "No Juiz"
+     ],
+     "a": 2,
+     "e": "Casa I."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o início de uma consulta de estudo:",
+     "items": [
+      "Escrever a pergunta",
+      "Escolher a casa do assunto",
+      "Gerar as Mães",
+      "Montar o mapa"
+     ],
+     "e": "Pergunta e casa vêm antes das figuras."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Percorrer as dez etapas de uma consulta completa.",
+      "Conferir cada figura do escudo e do mapa antes de interpretar.",
+      "Escrever uma síntese de estudo que cite as perfeições e as ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A consulta completa, em dez etapas"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Pergunta",
+      "Método de geração",
+      "Quatro Mães",
+      "Quatro Filhas",
+      "Quatro Sobrinhas",
+      "Testemunhas",
+      "Juiz",
+      "Mapa das casas",
+      "Interpretação",
+      "Síntese"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cada estudo percorre essas dez etapas, sempre na mesma ordem. As oito primeiras são mecânicas e conferíveis: qualquer pessoa que repita o procedimento chega ao mesmo mapa. A interpretação e a síntese são o trabalho de leitura, e é nelas que entram a tradição, as ressalvas e a possibilidade de outra leitura."
+    },
+    {
+     "type": "geocase",
+     "caseId": "carreira",
+     "lenses": false,
+     "caption": "Caso fictício completo: Carreira (Casa X)."
+    },
+    {
+     "type": "p",
+     "text": "No caso de Carreira, as Mães são Fortuna Major, Acquisitio, Puer, Tristitia, e o Juiz é Carcer. Entre a Casa I e a Casa X ocorrem 2 das cinco perfeições."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Etapas 1 e 2",
+       "Pergunta e método."
+      ],
+      [
+       "Etapas 3 a 5",
+       "Mães, Filhas e Sobrinhas."
+      ],
+      [
+       "Etapas 6 e 7",
+       "Testemunhas e Juiz."
+      ],
+      [
+       "Etapas 8 a 10",
+       "Mapa, interpretação e síntese."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As oito primeiras etapas são cálculos exatos; as duas últimas são leitura."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição pede que a leitura percorra Mães, Testemunhas, Juiz e casas, e não pare em uma figura."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese de estudo resume as tendências, as perfeições e as ressalvas, sem tom de sentença."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes numeram as etapas para não pular nenhuma."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que seguir as dez etapas torna a resposta infalível é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas etapas tem a consulta completa do curso?",
+     "o": [
+      "Cinco",
+      "Dez",
+      "Sete",
+      "Doze",
+      "Dezesseis"
+     ],
+     "a": 1,
+     "e": "Dez etapas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a etapa ao conteúdo:",
+     "pairs": [
+      [
+       "Etapa 3",
+       "Quatro Mães"
+      ],
+      [
+       "Etapa 6",
+       "Testemunhas"
+      ],
+      [
+       "Etapa 8",
+       "Mapa das casas"
+      ],
+      [
+       "Etapa 10",
+       "Síntese"
+      ]
+     ],
+     "e": "Ordem fixa."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "No caso de Carreira, qual é o Juiz?",
+     "o": [
+      "Conjunctio",
+      "Cauda Draconis",
+      "Acquisitio",
+      "Caput Draconis",
+      "Carcer"
+     ],
+     "a": 4,
+     "e": "Juiz do caso Carreira."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas finais:",
+     "items": [
+      "Mapa das casas",
+      "Interpretação",
+      "Síntese de estudo",
+      "Registro no diário"
+     ],
+     "e": "Da leitura ao registro."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar a leitura tradicional, a astrológica e a simbólica do mesmo escudo.",
+      "Perceber que as leituras podem destacar pontos diferentes.",
+      "Declarar a tradição e a divergência entre autores ao apresentar uma leitura."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparação de interpretações"
+    },
+    {
+     "type": "p",
+     "text": "O mesmo escudo pode ser lido de três modos. A leitura tradicional usa as perfeições, a casa do assunto e o Juiz. A leitura astrológica usa o planeta, o signo e a dignidade das figuras principais. A leitura simbólica usa as palavras-chave das figuras. Cada lente destaca algo, e nenhuma é a única correta."
+    },
+    {
+     "type": "geocase",
+     "caseId": "financas",
+     "lenses": true,
+     "caption": "Caso fictício: Finanças (Casa II), com as três leituras."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Lente",
+      "Base"
+     ],
+     "rows": [
+      [
+       "Tradicional",
+       "Perfeições, casa do assunto, Juiz"
+      ],
+      [
+       "Astrológica",
+       "Planeta, signo e dignidade"
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave das figuras"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Comparar entre autores é outro exercício: Os autores divergem em vários pontos (Skinner, Greer e outros), como as definições das perfeições e o significado de cada figura em cada casa. Quem estuda cita a fonte e evita apresentar uma escola como se fosse a regra única."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Tradicional",
+       "Perfeições, assunto, Juiz."
+      ],
+      [
+       "Astrológica",
+       "Planeta, signo, dignidade."
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave."
+      ],
+      [
+       "Autores",
+       "Divergem; cite a fonte."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As três lentes partem do mesmo escudo; o que muda é o critério de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada lente corresponde a uma vertente da tradição geomântica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando as lentes concordam, muitos leitores veem reforço; quando divergem, registram a tensão e descrevem as duas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam a leitura de cada lente em colunas separadas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a concordância entre as lentes prova o resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que lente usa planeta, signo e dignidade?",
+     "o": [
+      "A leitura tradicional",
+      "A leitura simbólica",
+      "Nenhuma",
+      "A leitura astrológica",
+      "A leitura literal"
+     ],
+     "a": 3,
+     "e": "Astrológica."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a lente à base:",
+     "pairs": [
+      [
+       "Tradicional",
+       "Perfeições e Juiz"
+      ],
+      [
+       "Astrológica",
+       "Planeta e dignidade"
+      ],
+      [
+       "Simbólica",
+       "Palavras-chave"
+      ],
+      [
+       "Comparar autores",
+       "Citar a fonte"
+      ]
+     ],
+     "e": "Três lentes e uma regra."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando as lentes divergem, o que fazer?",
+     "o": [
+      "Registrar as duas e a tensão entre elas",
+      "Escolher a mais favorável",
+      "Refazer a consulta",
+      "Concluir que o resultado é falso",
+      "Ignorar a pergunta"
+     ],
+     "a": 0,
+     "e": "Divergência registrada."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a comparação:",
+     "items": [
+      "Montar o escudo",
+      "Ler pela lente tradicional",
+      "Ler pelas lentes astrológica e simbólica",
+      "Registrar concordâncias e divergências"
+     ],
+     "e": "Do escudo ao registro."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Preencher um registro de diário geomântico completo.",
+      "Escrever a interpretação inicial antes do acontecimento e a reflexão depois.",
+      "Evitar tratar coincidência como prova de previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Diário geomântico"
+    },
+    {
+     "type": "p",
+     "text": "O diário é a memória do estudo. Cada entrada guarda a data, a pergunta, o método, o escudo, o mapa, a interpretação e as observações posteriores. A regra de ouro: a interpretação inicial é escrita antes do acontecimento e não é reescrita depois; o que acontece depois entra em outro campo, com uma reflexão crítica sobre coincidências e vieses."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "Data",
+       "Situar a consulta"
+      ],
+      [
+       "Pergunta",
+       "Fixar o tema, sem reescrever"
+      ],
+      [
+       "Método",
+       "Dizer como as Mães foram geradas"
+      ],
+      [
+       "Escudo e mapa",
+       "Guardar as figuras"
+      ],
+      [
+       "Interpretação inicial",
+       "Registrar a leitura antes do fato"
+      ],
+      [
+       "Observações posteriores",
+       "Anotar o que aconteceu"
+      ],
+      [
+       "Reflexão crítica",
+       "Examinar coincidência e viés"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A página Diário geomântico guarda tudo apenas neste navegador e avisa quando falta a interpretação inicial, quando há acontecimento sem reflexão e quando a entrada trata a coincidência como prova de previsão."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Antes",
+       "Interpretação inicial."
+      ],
+      [
+       "Depois",
+       "Observações e reflexão."
+      ],
+      [
+       "Aviso",
+       "Coincidência não prova previsão."
+      ],
+      [
+       "Local",
+       "Os registros ficam no navegador."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os registros do diário ficam no armazenamento local do navegador e entram no backup do curso."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição valoriza o registro da consulta e a revisão posterior."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Rever consultas antigas ajuda a notar o quanto a interpretação depende da pergunta e do estado de quem lê."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes arquivam o mapa e a leitura para comparar com o que de fato ocorreu."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que acertos passados provam um dom de prever é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando se escreve a interpretação inicial?",
+     "o": [
+      "Depois do acontecimento",
+      "Antes do acontecimento",
+      "Só no fim do ano",
+      "Nunca",
+      "Junto à reflexão"
+     ],
+     "a": 1,
+     "e": "Antes."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o campo ao uso:",
+     "pairs": [
+      [
+       "Interpretação inicial",
+       "Leitura antes do fato"
+      ],
+      [
+       "Observações posteriores",
+       "O que aconteceu"
+      ],
+      [
+       "Reflexão crítica",
+       "Coincidência e viés"
+      ],
+      [
+       "Método",
+       "Como as Mães foram geradas"
+      ]
+     ],
+     "e": "Campos do diário."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde ficam os registros do diário?",
+     "o": [
+      "Em um servidor do curso",
+      "Na nuvem pública",
+      "Em um banco de dados central",
+      "Apenas neste navegador",
+      "Em um e-mail"
+     ],
+     "a": 3,
+     "e": "Dados locais."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o uso do diário:",
+     "items": [
+      "Registrar a pergunta e o método",
+      "Escrever a interpretação inicial",
+      "Anotar o que aconteceu depois",
+      "Escrever a reflexão crítica"
+     ],
+     "e": "Da pergunta à reflexão."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir um mapa a partir das Mães e conferir cada casa.",
+      "Identificar erros em uma leitura e em uma entrada de diário.",
+      "Defender uma interpretação com base nos símbolos, sem certeza."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Construir, interpretar e defender"
+    },
+    {
+     "type": "p",
+     "text": "Os quatro exercícios finais do capítulo retomam tudo: construir o mapa, interpretar o resultado, identificar erros e defender uma leitura com base nos símbolos. A defesa cita a figura, a casa, a perfeição ou o planeta em que se apoia, e termina com uma ressalva."
+    },
+    {
+     "type": "geocase",
+     "caseId": "conflitos",
+     "lenses": false,
+     "caption": "Caso fictício: Conflitos (Casa VII)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Pergunta de controle"
+     ],
+     "rows": [
+      [
+       "Construir",
+       "Cada figura está na casa certa?"
+      ],
+      [
+       "Interpretar",
+       "A leitura cita a casa do assunto?"
+      ],
+      [
+       "Identificar erros",
+       "A pergunta mudou depois do mapa? Há linguagem de certeza?"
+      ],
+      [
+       "Defender",
+       "Cada afirmação aponta um símbolo?"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Confira a paridade do Juiz.",
+      "Releia a pergunta original.",
+      "Procure linguagem de certeza e troque por possibilidade.",
+      "Cite a tradição e as divergências.",
+      "Registre no diário."
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Construir",
+       "Mapa conferido casa por casa."
+      ],
+      [
+       "Interpretar",
+       "Com pergunta, casa e símbolos."
+      ],
+      [
+       "Erros",
+       "Pergunta alterada, certeza, casa ignorada."
+      ],
+      [
+       "Defender",
+       "Símbolo, casa, ressalva."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Conferir o Juiz par e a posição de cada figura detecta quase todos os erros de cálculo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição pede fidelidade à pergunta e à posição das casas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Defender uma leitura é mostrar de que símbolos ela decorre, e aceitar que outra leitura também seja possível."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes pedem uma segunda leitura de outra pessoa antes de concluir."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma leitura bem defendida é, por isso, verdadeira é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a figura da Casa X no caso de Conflitos?",
+     "o": [
+      "Fortuna Major",
+      "Albus",
+      "Tristitia",
+      "Fortuna Minor",
+      "Conjunctio"
+     ],
+     "a": 0,
+     "e": "Figura da Casa X."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o erro ao ajuste:",
+     "pairs": [
+      [
+       "Pergunta alterada",
+       "Voltar à pergunta original"
+      ],
+      [
+       "Linguagem de certeza",
+       "Trocar por possibilidade"
+      ],
+      [
+       "Casa ignorada",
+       "Citar a casa do assunto"
+      ],
+      [
+       "Fonte omitida",
+       "Declarar a tradição"
+      ]
+     ],
+     "e": "Erros e ajustes."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que uma boa defesa de interpretação cita?",
+     "o": [
+      "Apenas o desejo do consulente",
+      "A certeza do resultado",
+      "Símbolos, casas e uma ressalva",
+      "A autoridade de quem lê",
+      "Nada além do Juiz"
+     ],
+     "a": 2,
+     "e": "Fundamentação."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a defesa de uma leitura:",
+     "items": [
+      "Citar a figura e a casa",
+      "Apontar a perfeição ou o planeta",
+      "Propor uma leitura alternativa",
+      "Fechar com a ressalva"
+     ],
+     "e": "Da evidência à ressalva."
+    }
+   ]
+  }
+ }
+}

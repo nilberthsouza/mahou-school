@@ -108,5 +108,16 @@ export function validatePractical(p) {
     if (!p.referenceNotes) e.push('sem referenceNotes');
     return e;
   }
+  if (p.kind === 'geomancy-lab') {
+    const e = []; const W = { question: 10, generation: 10, shield: 20, operations: 15, map: 15, symbolic: 15, synthesis: 15 };
+    const r = p.rubric || [];
+    if (r.reduce((a, x) => a + x.weight, 0) !== 100) e.push('rubrica não soma 100');
+    for (const [id, w] of Object.entries(W)) if (!r.some(x => x.id === id && x.weight === w)) e.push(`rubrica sem o critério ${id} com peso ${w}`);
+    if (!p.scenario) e.push('sem cenário');
+    if (!Number.isInteger(p.subjectHouse) || p.subjectHouse < 2 || p.subjectHouse > 12) e.push('casa do assunto inválida');
+    for (const k of ['contextTerms', 'symbolTerms', 'cautionTerms', 'hedgeTerms']) if (!Array.isArray(p[k]) || !p[k].length) e.push(`sem ${k}`);
+    if (!p.referenceNotes) e.push('sem referenceNotes');
+    return e;
+  }
   return ['kind de prática desconhecido'];
 }

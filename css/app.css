@@ -224,3 +224,5 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 
 /* atributo hidden sempre vence */
 [hidden]{display:none !important}
+.perf,.via{margin:.3rem 0 .6rem 1.1rem;padding:0}.tbl{overflow-x:auto;display:block}
+.geocase .steps{margin:.3rem 0 .6rem 1.1rem}.diarylist{list-style:none;padding:0}.diarylist pre{white-space:pre-wrap;margin:.3rem 0 .8rem}

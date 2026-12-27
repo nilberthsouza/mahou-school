@@ -347,23 +347,110 @@
     {
       "id": "ch11",
       "title": "Técnicas avançadas e correspondências",
-      "status": "planned",
+      "status": "ready",
       "summary": "Perfeições por ocupação, conjunção, mutação e translação; Via Puncti, dignidades, Golden Dawn e sigilos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Perfeições geomânticas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Aplicando as perfeições",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Via Puncti",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Testemunhas e Juiz, com exceções",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Correspondências avançadas e magia cerimonial",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-11.json",
+      "questionsFile": "content/questions/geomancy-chapter-11.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-11-classify.json"
     },
     {
       "id": "ch12",
       "title": "Prática supervisionada e estudos de caso",
-      "status": "planned",
+      "status": "ready",
       "summary": "Consultas completas de exemplo, estudos de caso e diário geomântico, com prática supervisionada.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Estudos temáticos",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "A consulta completa, em dez etapas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Comparação de interpretações",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Diário geomântico",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Construir, interpretar e defender",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-12.json",
+      "questionsFile": "content/questions/geomancy-chapter-12.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-12-classify.json"
     },
     {
       "id": "ch13",
       "title": "Ética, limites e avaliação final",
-      "status": "planned",
+      "status": "ready",
       "summary": "Consentimento, privacidade, limites da consulta, revisão geral e avaliações finais.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Ética da consulta",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Limitações",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Revisão geral, parte 1",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Revisão geral, parte 2",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Avaliações finais",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-13.json",
+      "questionsFile": "content/questions/geomancy-chapter-13.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-13-lab.json"
     }
   ]
 }

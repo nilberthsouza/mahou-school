@@ -1,0 +1,541 @@
+{
+ "kind": "classify",
+ "title": "Prática: perfeições, cadeia e dignidades",
+ "instructions": "Teste as perfeições, construa a cadeia da Via Puncti e consulte dignidades, dias e direções.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p02",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p03",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p04",
+   "q": "Que dia a tradição associa ao planeta Mercúrio?",
+   "o": [
+    "domingo",
+    "segunda-feira",
+    "terça-feira",
+    "quarta-feira",
+    "quinta-feira"
+   ],
+   "a": 3,
+   "e": "Mercúrio: quarta-feira."
+  },
+  {
+   "id": "p05",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "3",
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 3."
+  },
+  {
+   "id": "p06",
+   "q": "Qual direção a tabela do curso associa ao elemento Água?",
+   "o": [
+    "Norte",
+    "Sul",
+    "Oeste",
+    "Leste",
+    "Centro"
+   ],
+   "a": 2,
+   "e": "Água: Oeste."
+  },
+  {
+   "id": "p07",
+   "q": "Que dia a tradição associa ao planeta Sol?",
+   "o": [
+    "segunda-feira",
+    "terça-feira",
+    "quarta-feira",
+    "domingo",
+    "quinta-feira"
+   ],
+   "a": 3,
+   "e": "Sol: domingo."
+  },
+  {
+   "id": "p08",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p09",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p10",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é a dignidade de Vênus em Virgem?",
+   "o": [
+    "queda",
+    "domicílio",
+    "exaltação",
+    "detrimento",
+    "peregrino"
+   ],
+   "a": 0,
+   "e": "Vênus em Virgem: queda."
+  },
+  {
+   "id": "p12",
+   "q": "Qual é a dignidade de Saturno em Libra?",
+   "o": [
+    "domicílio",
+    "exaltação",
+    "detrimento",
+    "queda",
+    "peregrino"
+   ],
+   "a": 1,
+   "e": "Saturno em Libra: exaltação."
+  },
+  {
+   "id": "p13",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Conjunctio",
+    "Acquisitio",
+    "Puella",
+    "Cauda Draconis",
+    "Populus"
+   ],
+   "a": 0,
+   "e": "Cadeia: Acquisitio → Fortuna Major → Populus → Conjunctio."
+  },
+  {
+   "id": "p14",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Conjunctio",
+    "Populus",
+    "Albus",
+    "Caput Draconis",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "Cadeia: Puer → Via → Fortuna Minor → Albus."
+  },
+  {
+   "id": "p15",
+   "q": "Que dia a tradição associa ao planeta Júpiter?",
+   "o": [
+    "domingo",
+    "segunda-feira",
+    "terça-feira",
+    "quarta-feira",
+    "quinta-feira"
+   ],
+   "a": 4,
+   "e": "Júpiter: quinta-feira."
+  },
+  {
+   "id": "p16",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Puer, Populus, Via. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p17",
+   "q": "Qual é a dignidade de Sol em Aquário?",
+   "o": [
+    "domicílio",
+    "detrimento",
+    "exaltação",
+    "queda",
+    "peregrino"
+   ],
+   "a": 1,
+   "e": "Sol em Aquário: detrimento."
+  },
+  {
+   "id": "p18",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Rubeus",
+    "Conjunctio",
+    "Carcer",
+    "Fortuna Minor",
+    "Laetitia"
+   ],
+   "a": 2,
+   "e": "Cadeia: Puer → Rubeus → Caput Draconis → Carcer."
+  },
+  {
+   "id": "p19",
+   "q": "Qual é a dignidade de Mercúrio em Sagitário?",
+   "o": [
+    "domicílio",
+    "detrimento",
+    "exaltação",
+    "queda",
+    "peregrino"
+   ],
+   "a": 1,
+   "e": "Mercúrio em Sagitário: detrimento."
+  },
+  {
+   "id": "p20",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Acquisitio",
+    "Carcer",
+    "Via",
+    "Tristitia",
+    "Populus"
+   ],
+   "a": 0,
+   "e": "Cadeia: Populus → Acquisitio → Fortuna Minor → Acquisitio."
+  },
+  {
+   "id": "p21",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p22",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 4,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p23",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p24",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 4,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p25",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Puella",
+    "Populus",
+    "Fortuna Major",
+    "Cauda Draconis",
+    "Amissio"
+   ],
+   "a": 3,
+   "e": "Cadeia: Acquisitio → Puella → Laetitia → Cauda Draconis."
+  },
+  {
+   "id": "p26",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Puer, Populus, Via. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Cauda Draconis",
+    "Fortuna Minor",
+    "Caput Draconis",
+    "Rubeus",
+    "Via"
+   ],
+   "a": 4,
+   "e": "Cadeia: Caput Draconis → Laetitia → Tristitia → Via."
+  },
+  {
+   "id": "p27",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Laetitia",
+    "Puer",
+    "Albus",
+    "Conjunctio",
+    "Carcer"
+   ],
+   "a": 3,
+   "e": "Cadeia: Acquisitio → Fortuna Major → Populus → Conjunctio."
+  },
+  {
+   "id": "p28",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Cauda Draconis",
+    "Fortuna Major",
+    "Populus",
+    "Rubeus",
+    "Carcer"
+   ],
+   "a": 0,
+   "e": "Cadeia: Acquisitio → Puella → Laetitia → Cauda Draconis."
+  },
+  {
+   "id": "p29",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "a": 3,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p30",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Puer, Populus, Via. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Via",
+    "Laetitia",
+    "Puella",
+    "Conjunctio",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Cadeia: Caput Draconis → Puer → Rubeus → Amissio."
+  },
+  {
+   "id": "p31",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 4,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p32",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Qual é a figura final da cadeia do curso, com o assunto na Casa IX?",
+   "o": [
+    "Puella",
+    "Laetitia",
+    "Conjunctio",
+    "Tristitia",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "Cadeia: Fortuna Minor → Puer → Caput Draconis → Tristitia."
+  },
+  {
+   "id": "p33",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 4,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p34",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Puer, Conjunctio, Laetitia. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Puella",
+    "Laetitia",
+    "Amissio",
+    "Carcer",
+    "Fortuna Minor"
+   ],
+   "a": 1,
+   "e": "Cadeia: Fortuna Minor → Rubeus → Cauda Draconis → Laetitia."
+  },
+  {
+   "id": "p35",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p36",
+   "q": "Qual direção a tabela do curso associa ao elemento Terra?",
+   "o": [
+    "Sul",
+    "Leste",
+    "Oeste",
+    "Norte",
+    "Centro"
+   ],
+   "a": 3,
+   "e": "Terra: Norte."
+  },
+  {
+   "id": "p37",
+   "q": "Mães, da 1ª à 4ª: Populus, Acquisitio, Cauda Draconis, Tristitia. Qual é a figura final da cadeia do curso, com o assunto na Casa IV?",
+   "o": [
+    "Tristitia",
+    "Populus",
+    "Caput Draconis",
+    "Laetitia",
+    "Puella"
+   ],
+   "a": 0,
+   "e": "Cadeia: Populus → Tristitia → Laetitia → Tristitia."
+  },
+  {
+   "id": "p38",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Fortuna Major, Laetitia, Cauda Draconis. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa VII?",
+   "o": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 4,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p39",
+   "q": "Qual é a dignidade de Lua em Touro?",
+   "o": [
+    "domicílio",
+    "detrimento",
+    "exaltação",
+    "queda",
+    "peregrino"
+   ],
+   "a": 2,
+   "e": "Lua em Touro: exaltação."
+  },
+  {
+   "id": "p40",
+   "q": "Qual é a dignidade de Marte em Escorpião?",
+   "o": [
+    "exaltação",
+    "domicílio",
+    "detrimento",
+    "queda",
+    "peregrino"
+   ],
+   "a": 1,
+   "e": "Marte em Escorpião: domicílio."
+  },
+  {
+   "id": "p41",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Puer, Populus, Via. Quantas das cinco perfeições ocorrem entre a Casa I e a Casa X?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Ocorrem 1."
+  }
+ ]
+}

@@ -380,3 +380,24 @@
 
 ## Decisão: repositório público e GitHub Pages (2026-12-27)
 O usuário pediu repositório público e publicação no GitHub Pages. Criado github.com/nilberthsouza/mahou-school; Pages servido da branch `main` (raiz, `.nojekyll`), sem CI nem workflow de Actions. Commits sempre no nome do usuário, sem Claude como autor ou coautor. O e-mail do autor aparece no histórico público. Corrigido o atributo `hidden` (regra CSS global).
+
+## 2026-12-27 (40) — Geomancia Cap. 11: técnicas avançadas e correspondências
+- TDD: `tests/geomancy-advanced.test.mjs` (9) e `tests/geomancy-ch11.test.mjs` (7).
+- `js/core/geomancy-advanced.js`: cinco perfeições, Via Puncti, testemunhas e Juiz (caso iguais/invertidas), dignidades planetárias, dias, direções, estações. Dados em `content/data/geomancy-advanced.json`. Rota `#/advanced`.
+- Decisão: perfeições e Via Puncti são apresentadas como **formulações didáticas do curso**; as fontes divergem. Direções seguem a tabela adotada (Fogo Sul, Água Oeste, Terra Norte, Ar Leste).
+- Pendente: conferir em Skinner/Greer as definições de perfeição, a cadeia da Via Puncti, a regra do Reconciliador e as tabelas de dignidades e direções.
+- 5 aulas, 20 exercícios, 40 questões, prática de 41 itens. Verificado no navegador (100% nas duas provas).
+
+## 2026-12-27 (41) — Geomancia Cap. 12: estudos de caso e diário geomântico
+- TDD: `tests/geomancy-cases.test.mjs` (6) e `tests/geomancy-ch12.test.mjs` (6).
+- 8 casos fictícios temáticos (`content/data/geomancy-cases.json`), com as 10 etapas da consulta e comparação de lentes (tradicional, astrológica, simbólica). Bloco de aula `geocase`; rotas `#/cases` e `#/geodiary`; diário persistente em `state.geoDiary` (migração do estado incluída).
+- Decisão: os casos são exemplos didáticos fictícios, sem pretensão de previsão; o diário exige reflexão crítica depois do acontecimento (coincidência não prova previsão).
+- 5 aulas, 40 questões, prática de 30 itens. Verificado no navegador (diário salvo, lentes, provas 100%).
+
+## 2026-12-27 (42) — Geomancia Cap. 13: ética, limitações, revisão e avaliações finais
+- TDD: `tests/geomancy-lab.test.mjs` (10) e `tests/geomancy-ch13.test.mjs` (6); 444 testes passando.
+- `js/core/geomancy-lab.js` (`expectedLab`, `gradeGeoLab`) e `js/ui/geolabview.js`: prática = Laboratório de Construção e Interpretação Geomântica (rubrica de 100 pontos: pergunta 10, geração 10, escudo 20, operações 15, mapa 15, interpretação simbólica 15, síntese 15). A parte estrutural é conferida pelo motor; os textos, por critérios de palavras (sem IA). `validatePractical` aceita `kind: 'geomancy-lab'`.
+- 5 aulas (ética; limitações; revisão em duas partes; avaliações finais) e 40 questões distribuídas pelos 11 temas da especificação.
+- Decisão: a ética é apresentada como recomendação contemporânea de cuidado, não como regra da tradição medieval; reforço de que a leitura não substitui orientação médica, jurídica ou financeira.
+- Verificado no navegador: teórica 100%, laboratório entregue pelo modal (94%), disciplina Geomancia com os 13 capítulos, 375 px sem rolagem horizontal, sem erros.
+- Disciplina concluída: Geomancia — A Ciência das Figuras. Próximo: Runas (spec em `Downloads/estrutura_curricular_runas.md`).

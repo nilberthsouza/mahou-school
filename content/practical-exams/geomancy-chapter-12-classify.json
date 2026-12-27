@@ -1,0 +1,398 @@
+{
+ "kind": "classify",
+ "title": "Prática: estudos de caso e diário",
+ "instructions": "Confira os mapas dos estudos de caso, as casas dos temas e os avisos do diário geomântico.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Estudo de caso «Carreira»: qual figura está na Casa XI?",
+   "o": [
+    "Puella",
+    "Albus",
+    "Rubeus",
+    "Via",
+    "Fortuna Major"
+   ],
+   "a": 2,
+   "e": "Casa XI: Rubeus."
+  },
+  {
+   "id": "p02",
+   "q": "Estudo de caso «Estudos»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p03",
+   "q": "Em uma entrada de diário, o estudante deixou a data em branco. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "Falta a data (AAAA-MM-DD)",
+    "As quatro Mães estão incompletas ou inválidas",
+    "A casa do assunto é inválida"
+   ],
+   "a": 2,
+   "e": "Aviso do diário: Falta a data (AAAA-MM-DD)."
+  },
+  {
+   "id": "p04",
+   "q": "Qual casa do assunto o curso adota para o tema «Viagens»?",
+   "o": [
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa IV — Lar",
+    "Casa VII — Relacionamentos",
+    "Casa IX — Conhecimento superior",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 3,
+   "e": "Casa IX — Conhecimento superior."
+  },
+  {
+   "id": "p05",
+   "q": "Qual casa do assunto o curso adota para o tema «Projetos»?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa VII — Relacionamentos",
+    "Casa X — Carreira",
+    "Casa IV — Lar",
+    "Casa IX — Conhecimento superior"
+   ],
+   "a": 0,
+   "e": "Casa XI — Amigos e projetos."
+  },
+  {
+   "id": "p06",
+   "q": "Estudo de caso «Relacionamentos»: qual figura está na Casa X?",
+   "o": [
+    "Tristitia",
+    "Albus",
+    "Rubeus",
+    "Via",
+    "Cauda Draconis"
+   ],
+   "a": 2,
+   "e": "Casa X: Rubeus."
+  },
+  {
+   "id": "p07",
+   "q": "Estudo de caso «Relacionamentos»: qual é o Juiz?",
+   "o": [
+    "Cauda Draconis",
+    "Caput Draconis",
+    "Populus",
+    "Amissio",
+    "Albus"
+   ],
+   "a": 3,
+   "e": "Juiz: Amissio."
+  },
+  {
+   "id": "p08",
+   "q": "Qual casa do assunto o curso adota para o tema «Relacionamentos»?",
+   "o": [
+    "Casa V — Prazer",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa X — Carreira",
+    "Casa VII — Relacionamentos",
+    "Casa III — Comunicação"
+   ],
+   "a": 3,
+   "e": "Casa VII — Relacionamentos."
+  },
+  {
+   "id": "p09",
+   "q": "Estudo de caso «Projetos»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "p10",
+   "q": "Estudo de caso «Viagens»: qual é o Juiz?",
+   "o": [
+    "Populus",
+    "Puella",
+    "Fortuna Minor",
+    "Rubeus",
+    "Caput Draconis"
+   ],
+   "a": 2,
+   "e": "Juiz: Fortuna Minor."
+  },
+  {
+   "id": "p11",
+   "q": "Estudo de caso «Viagens»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "3",
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 3."
+  },
+  {
+   "id": "p12",
+   "q": "Qual casa do assunto o curso adota para o tema «Carreira»?",
+   "o": [
+    "Casa II — Recursos",
+    "Casa X — Carreira",
+    "Casa VII — Relacionamentos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa XI — Amigos e projetos"
+   ],
+   "a": 1,
+   "e": "Casa X — Carreira."
+  },
+  {
+   "id": "p13",
+   "q": "Em uma entrada de diário, o estudante não escreveu a interpretação inicial. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 0,
+   "e": "Aviso do diário: Falta a interpretação inicial, escrita antes do acontecimento."
+  },
+  {
+   "id": "p14",
+   "q": "Estudo de caso «Finanças»: qual é o Juiz?",
+   "o": [
+    "Caput Draconis",
+    "Tristitia",
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Via"
+   ],
+   "a": 2,
+   "e": "Juiz: Fortuna Major."
+  },
+  {
+   "id": "p15",
+   "q": "Em uma entrada de diário, o estudante esqueceu de registrar a pergunta. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas",
+    "A casa do assunto é inválida",
+    "Falta a pergunta"
+   ],
+   "a": 4,
+   "e": "Aviso do diário: Falta a pergunta."
+  },
+  {
+   "id": "p16",
+   "q": "Em uma entrada de diário, o estudante registrou um acontecimento posterior, mas não escreveu reflexão. Qual problema deve ser apontado?",
+   "o": [
+    "Há acontecimento posterior sem reflexão crítica",
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 0,
+   "e": "Aviso do diário: Há acontecimento posterior sem reflexão crítica."
+  },
+  {
+   "id": "p17",
+   "q": "Estudo de caso «Mudanças»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 0."
+  },
+  {
+   "id": "p18",
+   "q": "Estudo de caso «Viagens»: qual figura está na Casa VI?",
+   "o": [
+    "Puella",
+    "Populus",
+    "Cauda Draconis",
+    "Amissio",
+    "Laetitia"
+   ],
+   "a": 2,
+   "e": "Casa VI: Cauda Draconis."
+  },
+  {
+   "id": "p19",
+   "q": "Estudo de caso «Projetos»: qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Fortuna Major",
+    "Cauda Draconis",
+    "Amissio",
+    "Conjunctio"
+   ],
+   "a": 1,
+   "e": "Juiz: Fortuna Major."
+  },
+  {
+   "id": "p20",
+   "q": "Em uma entrada de diário, o estudante escreveu que o mapa previu o resultado com certeza. Qual problema deve ser apontado?",
+   "o": [
+    "A entrada trata uma coincidência como prova de capacidade preditiva",
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 0,
+   "e": "Aviso do diário: A entrada trata uma coincidência como prova de capacidade preditiva."
+  },
+  {
+   "id": "p21",
+   "q": "Estudo de caso «Finanças»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p22",
+   "q": "Estudo de caso «Conflitos»: qual figura está na Casa IV?",
+   "o": [
+    "Puella",
+    "Tristitia",
+    "Laetitia",
+    "Populus",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Casa IV: Amissio."
+  },
+  {
+   "id": "p23",
+   "q": "Estudo de caso «Estudos»: qual figura está na Casa V?",
+   "o": [
+    "Albus",
+    "Acquisitio",
+    "Populus",
+    "Tristitia",
+    "Carcer"
+   ],
+   "a": 1,
+   "e": "Casa V: Acquisitio."
+  },
+  {
+   "id": "p24",
+   "q": "Estudo de caso «Conflitos»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 4,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "p25",
+   "q": "Estudo de caso «Finanças»: qual figura está na Casa X?",
+   "o": [
+    "Populus",
+    "Via",
+    "Rubeus",
+    "Puella",
+    "Fortuna Major"
+   ],
+   "a": 3,
+   "e": "Casa X: Puella."
+  },
+  {
+   "id": "p26",
+   "q": "Estudo de caso «Mudanças»: qual figura está na Casa III?",
+   "o": [
+    "Caput Draconis",
+    "Tristitia",
+    "Carcer",
+    "Via",
+    "Puer"
+   ],
+   "a": 4,
+   "e": "Casa III: Puer."
+  },
+  {
+   "id": "p27",
+   "q": "Estudo de caso «Carreira»: qual é o Juiz?",
+   "o": [
+    "Tristitia",
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Carcer",
+    "Conjunctio"
+   ],
+   "a": 3,
+   "e": "Juiz: Carcer."
+  },
+  {
+   "id": "p28",
+   "q": "Estudo de caso «Estudos»: qual é o Juiz?",
+   "o": [
+    "Carcer",
+    "Cauda Draconis",
+    "Via",
+    "Caput Draconis",
+    "Albus"
+   ],
+   "a": 0,
+   "e": "Juiz: Carcer."
+  },
+  {
+   "id": "p29",
+   "q": "Estudo de caso «Projetos»: qual figura está na Casa XI?",
+   "o": [
+    "Rubeus",
+    "Acquisitio",
+    "Amissio",
+    "Cauda Draconis",
+    "Laetitia"
+   ],
+   "a": 3,
+   "e": "Casa XI: Cauda Draconis."
+  },
+  {
+   "id": "p30",
+   "q": "Qual casa do assunto o curso adota para o tema «Finanças»?",
+   "o": [
+    "Casa III — Comunicação",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa IV — Lar",
+    "Casa VII — Relacionamentos",
+    "Casa II — Recursos"
+   ],
+   "a": 4,
+   "e": "Casa II — Recursos."
+  }
+ ]
+}

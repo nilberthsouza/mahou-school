@@ -13,7 +13,7 @@ Cada tema distingue **fato histórico documentado**, **doutrina de uma tradiçã
 |---|---|
 | **Tarot — Fundamentos e Prática Interpretativa** | Capítulos 1 a 4 completos (aulas, 40 questões e prática em cada um) + 78 cartas + fichas dos 22 Arcanos Maiores. Capítulos 5 a 12 em desenvolvimento. |
 | **I Ching — O Livro das Mutações** | **Curso completo, 14 capítulos**: história, filosofia, matemática, trigramas, os 64 hexagramas, linhas, Dez Asas, métodos de consulta, transformação, relações, interpretação, escolas, prática avançada e ética, com o Laboratório de Consulta e Interpretação como prova final. Ferramentas: enciclopédia com filtros, construtor, comparador, simuladores de moedas e varetas e diário de consultas. |
-| **Geomancia — A Ciência das Figuras** | Capítulos 1 a 9 de 13 disponíveis: história, matemática, as 16 figuras, correspondências astrológicas, métodos de geração, escudo geomântico, operações (XOR), as doze casas e o mapa das casas. Ferramentas: enciclopédia das 16 figuras, gerador das quatro Mães, escudo interativo, laboratório de combinação, guia das doze casas e mapa das casas. Capítulos 10 a 13 em desenvolvimento. |
+| **Geomancia — A Ciência das Figuras** | Curso completo, 13 capítulos: história, matemática, as 16 figuras, correspondências astrológicas, métodos de geração, escudo geomântico, operações (XOR), as doze casas e o mapa das casas, interpretação, técnicas avançadas, estudos de caso, ética e laboratório final. Ferramentas: enciclopédia das 16 figuras, gerador das quatro Mães, escudo interativo, laboratório de combinação, guia das doze casas e mapa das casas. Capítulos 10 a 13 em desenvolvimento. |
 | Demais disciplinas | Planejadas (aparecem como "Em breve"). |
 
 ## Capturas de tela

@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch13",
+ "questions": [
+  {
+   "id": "g13-01",
+   "q": "Como são derivadas as Filhas?",
+   "o": [
+    "Por sorteio",
+    "Pela combinação das Testemunhas",
+    "Por transposição das linhas das Mães",
+    "Pelo Reconciliador",
+    "Pelas casas opostas"
+   ],
+   "a": 2,
+   "e": "Cada Filha reúne a mesma linha das quatro Mães."
+  },
+  {
+   "id": "g13-02",
+   "q": "Qual figura é a invertida de Laetitia?",
+   "o": [
+    "Caput Draconis",
+    "Tristitia",
+    "Albus",
+    "Rubeus",
+    "Via"
+   ],
+   "a": 0,
+   "e": "1000 invertida dá 0111."
+  },
+  {
+   "id": "g13-03",
+   "q": "Qual figura é a reversa de Laetitia?",
+   "o": [
+    "Caput Draconis",
+    "Albus",
+    "Rubeus",
+    "Via",
+    "Tristitia"
+   ],
+   "a": 4,
+   "e": "1000 de cabeça para baixo dá 0001."
+  },
+  {
+   "id": "g13-04",
+   "q": "Quantas figuras geomânticas diferentes existem?",
+   "o": [
+    "4",
+    "16",
+    "8",
+    "12",
+    "32"
+   ],
+   "a": 1,
+   "e": "2^4."
+  },
+  {
+   "id": "g13-05",
+   "q": "Se as duas Testemunhas são a mesma figura, qual é o Juiz?",
+   "o": [
+    "Via",
+    "Carcer",
+    "Albus",
+    "Populus",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "X combinada consigo é Populus."
+  },
+  {
+   "id": "g13-06",
+   "q": "No método de pontos em papel, o que importa em cada linha?",
+   "o": [
+    "A paridade da contagem",
+    "A cor do ponto",
+    "O número exato de pontos",
+    "A distância entre pontos",
+    "A ordem de marcação"
+   ],
+   "a": 0,
+   "e": "Ímpar ou par."
+  },
+  {
+   "id": "g13-07",
+   "q": "Quantas posições tem o escudo geomântico?",
+   "o": [
+    "12",
+    "8",
+    "16",
+    "14",
+    "20"
+   ],
+   "a": 2,
+   "e": "4 Mães, 4 Filhas, 4 Sobrinhas, 2 Testemunhas, Juiz e Reconciliador."
+  },
+  {
+   "id": "g13-08",
+   "q": "Qual é o código binário de Puer?",
+   "o": [
+    "1111",
+    "0000",
+    "1010",
+    "0010",
+    "1101"
+   ],
+   "a": 4,
+   "e": "Puer: 1101."
+  },
+  {
+   "id": "g13-09",
+   "q": "Qual é o assunto da Casa VII?",
+   "o": [
+    "Carreira",
+    "Relacionamentos",
+    "Lar",
+    "Recursos",
+    "Comunicação"
+   ],
+   "a": 1,
+   "e": "Casa VII."
+  },
+  {
+   "id": "g13-10",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Qual é a 1ª Filha?",
+   "o": [
+    "Caput Draconis",
+    "Tristitia",
+    "Fortuna Minor",
+    "Puer",
+    "Populus"
+   ],
+   "a": 3,
+   "e": "1ª Filha: Puer."
+  },
+  {
+   "id": "g13-11",
+   "q": "Antes de consultar sobre outra pessoa em tema íntimo, o que o curso recomenda?",
+   "o": [
+    "Divulgar os dados",
+    "Prever o que ela fará",
+    "Ignorar a pergunta",
+    "Ler às escondidas",
+    "Considerar o consentimento e a privacidade dela"
+   ],
+   "a": 4,
+   "e": "Consentimento e privacidade."
+  },
+  {
+   "id": "g13-12",
+   "q": "Qual método gera diretamente bits aleatórios?",
+   "o": [
+    "Pontos em papel",
+    "Sementes ou objetos",
+    "Digital",
+    "Dados de seis faces",
+    "Cartas"
+   ],
+   "a": 2,
+   "e": "Método digital."
+  },
+  {
+   "id": "g13-13",
+   "q": "O que se obtém ao combinar uma figura com ela mesma?",
+   "o": [
+    "Populus",
+    "Via",
+    "A própria figura",
+    "Carcer",
+    "Albus"
+   ],
+   "a": 0,
+   "e": "Todas as linhas pares."
+  },
+  {
+   "id": "g13-14",
+   "q": "Qual é o resultado de combinar uma linha par com uma ímpar?",
+   "o": [
+    "Par",
+    "Linha tripla",
+    "Linha mutável",
+    "Ímpar",
+    "Inválido"
+   ],
+   "a": 3,
+   "e": "Par + ímpar = ímpar."
+  },
+  {
+   "id": "g13-15",
+   "q": "Em que períodos a geomancia passou do árabe ao latim?",
+   "o": [
+    "Nos séculos V e VI",
+    "Nos séculos XII e XIII",
+    "No século XVIII",
+    "No século XX",
+    "Em 1888"
+   ],
+   "a": 1,
+   "e": "Traduções na Península Ibérica, entre outros lugares."
+  },
+  {
+   "id": "g13-16",
+   "q": "Quais são as casas angulares?",
+   "o": [
+    "II, V, VIII e XI",
+    "III, VI, IX e XII",
+    "I, IV, VII e X",
+    "I, V e IX",
+    "VII a X"
+   ],
+   "a": 2,
+   "e": "Angulares: 1, 4, 7, 10."
+  },
+  {
+   "id": "g13-17",
+   "q": "Qual é a dignidade de Marte em Câncer?",
+   "o": [
+    "Domicílio",
+    "Exaltação",
+    "Detrimento",
+    "Peregrino",
+    "Queda"
+   ],
+   "a": 4,
+   "e": "Câncer é a queda de Marte."
+  },
+  {
+   "id": "g13-18",
+   "q": "Qual é o resultado de combinar uma linha ímpar com outra ímpar?",
+   "o": [
+    "Par",
+    "Ímpar",
+    "Linha tripla",
+    "Linha mutável",
+    "Inválido"
+   ],
+   "a": 0,
+   "e": "Ímpar + ímpar = par."
+  },
+  {
+   "id": "g13-19",
+   "q": "Diante de uma pergunta sobre diagnóstico médico, o que o curso recomenda?",
+   "o": [
+    "Responder pelo mapa",
+    "Prever a doença",
+    "Indicar um remédio",
+    "Orientar a procurar um profissional de saúde, sem usar o mapa como resposta",
+    "Adiar a ida ao médico"
+   ],
+   "a": 3,
+   "e": "Limites médicos."
+  },
+  {
+   "id": "g13-20",
+   "q": "Qual é a tendência de Amissio nas fichas do curso?",
+   "o": [
+    "Favorável",
+    "Desfavorável",
+    "Neutra",
+    "Mutável",
+    "Estável"
+   ],
+   "a": 1,
+   "e": "Amissio: desfavorável."
+  },
+  {
+   "id": "g13-21",
+   "q": "Qual é a casa oposta à Casa IV?",
+   "o": [
+    "Casa I",
+    "Casa X",
+    "Casa VII",
+    "Casa II",
+    "Casa XII"
+   ],
+   "a": 1,
+   "e": "IV e X."
+  },
+  {
+   "id": "g13-22",
+   "q": "Quando ocorre a perfeição por ocupação, no curso?",
+   "o": [
+    "Quando o Juiz é par",
+    "Quando as Mães são quatro",
+    "Quando a casa é angular",
+    "Quando a mesma figura está na casa do consulente e na do assunto",
+    "Quando há duas Testemunhas"
+   ],
+   "a": 3,
+   "e": "Mesma figura nas duas casas."
+  },
+  {
+   "id": "g13-23",
+   "q": "De onde vem o termo geomancia?",
+   "o": [
+    "Do latim figura e pontos",
+    "Do árabe raml e jabr",
+    "Do grego gê (terra) e manteia (adivinhação)",
+    "Do hebraico eretz",
+    "Do persa khatt"
+   ],
+   "a": 2,
+   "e": "Etimologia grega."
+  },
+  {
+   "id": "g13-24",
+   "q": "Como tratar a atribuição da invenção da geomancia ao profeta Idris?",
+   "o": [
+    "Como fato documentado",
+    "Como prova de eficácia",
+    "Como consenso acadêmico",
+    "Como regra matemática",
+    "Como atribuição lendária, sem evidência histórica"
+   ],
+   "a": 4,
+   "e": "Lenda, e não história."
+  },
+  {
+   "id": "g13-25",
+   "q": "Que planeta a ficha do curso dá a Fortuna Major?",
+   "o": [
+    "Sol",
+    "Lua",
+    "Marte",
+    "Saturno",
+    "Vênus"
+   ],
+   "a": 0,
+   "e": "Fortuna Major: Sol."
+  },
+  {
+   "id": "g13-26",
+   "q": "Que dia a tradição associa ao planeta Júpiter?",
+   "o": [
+    "Segunda-feira",
+    "Terça-feira",
+    "Sexta-feira",
+    "Quinta-feira",
+    "Sábado"
+   ],
+   "a": 3,
+   "e": "Júpiter: quinta-feira."
+  },
+  {
+   "id": "g13-27",
+   "q": "Mães, da 1ª à 4ª: Puer, Via, Albus, Carcer. Qual figura fica na Casa X?",
+   "o": [
+    "Cauda Draconis",
+    "Puella",
+    "Rubeus",
+    "Acquisitio",
+    "Carcer"
+   ],
+   "a": 1,
+   "e": "Casa X: Puella."
+  },
+  {
+   "id": "g13-28",
+   "q": "Qual é o signo da ficha do curso para Puer?",
+   "o": [
+    "Touro",
+    "Gêmeos",
+    "Áries",
+    "Câncer",
+    "Leão"
+   ],
+   "a": 2,
+   "e": "Puer: Áries."
+  },
+  {
+   "id": "g13-29",
+   "q": "Que figura tem o código 0000?",
+   "o": [
+    "Populus",
+    "Via",
+    "Puer",
+    "Albus",
+    "Carcer"
+   ],
+   "a": 0,
+   "e": "Quatro linhas pares."
+  },
+  {
+   "id": "g13-30",
+   "q": "O que significa raml em árabe?",
+   "o": [
+    "Terra",
+    "Pedra",
+    "Fogo",
+    "Livro",
+    "Areia"
+   ],
+   "a": 4,
+   "e": "Raml é areia; ʿilm al-raml é a ciência da areia."
+  },
+  {
+   "id": "g13-31",
+   "q": "Qual direção a tabela do curso associa ao elemento Fogo?",
+   "o": [
+    "Sul",
+    "Leste",
+    "Oeste",
+    "Norte",
+    "Centro"
+   ],
+   "a": 0,
+   "e": "Fogo: Sul, na tabela adotada."
+  },
+  {
+   "id": "g13-32",
+   "q": "Qual figura resulta de combinar Puer e Via?",
+   "o": [
+    "Amissio",
+    "Cauda Draconis",
+    "Fortuna Major",
+    "Carcer",
+    "Albus"
+   ],
+   "a": 4,
+   "e": "1101 ⊕ 1111 = 0010."
+  },
+  {
+   "id": "g13-33",
+   "q": "Quem é o significador do consulente no mapa?",
+   "o": [
+    "A figura da Casa VII",
+    "O Juiz",
+    "A figura da Casa X",
+    "A figura da Casa I",
+    "A Testemunha Esquerda"
+   ],
+   "a": 3,
+   "e": "Casa I."
+  },
+  {
+   "id": "g13-34",
+   "q": "Que planeta a ficha do curso dá a Carcer?",
+   "o": [
+    "Marte",
+    "Saturno",
+    "Júpiter",
+    "Vênus",
+    "Sol"
+   ],
+   "a": 1,
+   "e": "Carcer: Saturno."
+  },
+  {
+   "id": "g13-35",
+   "q": "Em que casas ficam as quatro Filhas no mapa?",
+   "o": [
+    "Casas I a IV",
+    "Casas IX a XII",
+    "Casas V a VIII",
+    "Casas II, V, VIII e XI",
+    "Em nenhuma casa"
+   ],
+   "a": 2,
+   "e": "Filhas nas casas 5 a 8."
+  },
+  {
+   "id": "g13-36",
+   "q": "Por que a mesma semente repete o resultado no gerador do curso?",
+   "o": [
+    "Porque a geomancia é determinista",
+    "Porque a sorte decide",
+    "Porque o consulente decide",
+    "Porque o Juiz é par",
+    "Porque o gerador pseudoaleatório é determinístico a partir da semente"
+   ],
+   "a": 4,
+   "e": "Pseudoaleatoriedade."
+  },
+  {
+   "id": "g13-37",
+   "q": "Que erro comum é tratar resultados como certezas?",
+   "o": [
+    "Usar linguagem de certeza em vez de possibilidade",
+    "Citar a tradição",
+    "Registrar ressalvas",
+    "Ler as casas",
+    "Ler as Testemunhas"
+   ],
+   "a": 0,
+   "e": "Um dos seis erros comuns."
+  },
+  {
+   "id": "g13-38",
+   "q": "Qual é o assunto da Casa X?",
+   "o": [
+    "Lar",
+    "Carreira",
+    "Prazer",
+    "Amigos e projetos",
+    "Questões ocultas"
+   ],
+   "a": 1,
+   "e": "Casa X."
+  },
+  {
+   "id": "g13-39",
+   "q": "O que o Juiz resume?",
+   "o": [
+    "As quatro Mães",
+    "As quatro Filhas",
+    "O Reconciliador",
+    "As duas Testemunhas",
+    "A pergunta"
+   ],
+   "a": 3,
+   "e": "Combinação das Testemunhas."
+  },
+  {
+   "id": "g13-40",
+   "q": "Como são formadas as Sobrinhas?",
+   "o": [
+    "Por sorteio",
+    "Por transposição",
+    "Por combinação de duas figuras",
+    "Pela soma dos pontos",
+    "Pela casa oposta"
+   ],
+   "a": 2,
+   "e": "Combinação por paridade."
+  }
+ ]
+}

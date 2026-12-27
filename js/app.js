@@ -17,12 +17,18 @@ import { renderCombine } from './ui/xorview.js';
 import { renderHouseCards, renderHouseReading } from './ui/housesheet.js';
 import { renderChart, renderSignificators } from './ui/chartview.js';
 import { renderReading } from './ui/readingview.js';
+import { renderCase, renderLenses, renderGeoDiaryList, issueText } from './ui/casesview.js';
+import { buildCase, compareLenses, saveGeoDiaryEntry, deleteGeoDiaryEntry, geoDiaryList, GEO_DIARY_ISSUE_TEXT } from './core/geomancy-cases.js';
+import { renderPerfections, renderViaPuncti, renderProfiles } from './ui/advancedview.js';
+import { perfections, viaPuncti, witnessCase, advancedProfile } from './core/geomancy-advanced.js';
 import { interpretConsultation, auditReading, COMMON_ERRORS } from './core/geomancy-reading.js';
 import { figure as geoFigure } from './core/geomancy.js';
 import { renderCastResult, renderCastSteps } from './ui/castview.js';
 import { castHexagram } from './core/iching.js';
 import { gradeLab } from './core/iching-lab.js';
 import { renderLabForm, renderLabResult } from './ui/labview.js';
+import { gradeGeoLab } from './core/geomancy-lab.js';
+import { renderGeoLabForm, renderGeoLabResult } from './ui/geolabview.js';
 import { filterHexagramList, buildHexagram, comparisonSet } from './core/iching-tools.js';
 import { saveDiaryEntry, deleteDiaryEntry, diaryList, DIARY_ISSUE_TEXT } from './core/diary.js';
 import { renderBuilder, renderComparison, renderDiaryForm, renderDiaryList } from './ui/toolsview.js';
@@ -105,7 +111,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['#/xor', 'Laboratório de combinação'], ['#/houses', 'As doze casas'], ['#/chart', 'Mapa das casas'], ['#/reading', 'Leitura da consulta'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['#/xor', 'Laboratório de combinação'], ['#/houses', 'As doze casas'], ['#/chart', 'Mapa das casas'], ['#/reading', 'Leitura da consulta'], ['#/advanced', 'Técnicas avançadas'], ['#/cases', 'Estudos de caso'], ['#/geodiary', 'Diário geomântico'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -241,7 +247,7 @@ async function viewStudy(cid, chid, lid) {
   const lesson = ch.lessons[li];
   const file = await getJSON(ch.lessonsFile);
   const blocks = file.lessons[lid].blocks;
-  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'figuresheet' || b.type === 'reading') ? { figures: (await figureData()).figures } : {}), ...(blocks.some(b => b.type === 'housesheet' || b.type === 'housechart' || b.type === 'reading') ? { houses: (await houseData()).houses } : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'schoolsheet' || b.type === 'casestudy') ? await schoolData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'casestudy' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
+  const data = { ...(blocks.some(b => b.type === 'cardsheet') ? await cardData() : {}), ...(blocks.some(b => b.type === 'figuresheet' || b.type === 'reading' || b.type === 'geocase') ? { figures: (await figureData()).figures } : {}), ...(blocks.some(b => b.type === 'housesheet' || b.type === 'housechart' || b.type === 'reading' || b.type === 'geocase') ? { houses: (await houseData()).houses } : {}), ...(blocks.some(b => b.type === 'geocase') ? { geoCases: (await getJSON('content/data/geomancy-cases.json')).cases, adv: await getJSON('content/data/geomancy-advanced.json') } : {}), ...(blocks.some(b => b.type === 'trigramsheet') ? { trigrams: (await trigramData()).trigrams } : {}), ...(blocks.some(b => b.type === 'wingsheet') ? await wingData() : {}), ...(blocks.some(b => b.type === 'schoolsheet' || b.type === 'casestudy') ? await schoolData() : {}), ...(blocks.some(b => b.type === 'hexagramlist' || b.type === 'linesanalysis' || b.type === 'transformation' || b.type === 'casestudy' || b.type === 'consultation' || b.type === 'relations' || b.type === 'sequence') ? await hexagramData() : {}) };
   commit(s => { s.lastVisited = { courseId: cid, chapterId: chid, lessonId: lid }; });
   const reqEx = blocks.filter(b => b.type === 'exercise' && b.required !== false).map(b => b.id);
   const solved = id => !!S().exercises[P.exerciseKey(cid, chid, lid, id)];
@@ -337,6 +343,77 @@ async function viewMothers() {
     const r = castMothersBy(makeRng(seed ? hashSeed(seed) : Date.now()), $('mm').value);
     const errs = validateMothers(r.mothers);
     $('mout').innerHTML = renderMothers(r) + `<p class="meta">${errs.length ? esc(errs.join(' ')) : 'Verificação: as quatro Mães são figuras válidas.'}</p>`;
+  };
+}
+async function viewCases() {
+  const { houses } = await houseData(); const { figures } = await figureData();
+  const adv = await getJSON('content/data/geomancy-advanced.json'); const cd = await getJSON('content/data/geomancy-cases.json');
+  crumbs([['Estudos de caso']]);
+  show(`<h1>Estudos de caso</h1><p class="lead">${esc(cd.warning)}</p>
+   <div class="filters"><label for="kc" class="meta">Tema</label><select id="kc">${cd.cases.map(c => `<option value="${esc(c.id)}">${esc(c.theme)}</option>`).join('')}</select><label><input type="checkbox" id="kl"> Comparar três leituras (tradicional, astrológica e simbólica)</label></div>
+   <div id="kout" aria-live="polite"></div>`);
+  const paint = () => {
+    const c = cd.cases.find(x => x.id === $('kc').value);
+    $('kout').innerHTML = renderCase(buildCase(c, figures, houses, adv), houses) + ($('kl').checked ? renderLenses(compareLenses(houseChart(shieldFromIds(c.mothers)), figures, houses, adv, { subjectHouse: c.subjectHouse })) : '');
+  };
+  $('kc').onchange = paint; $('kl').onchange = paint; paint();
+}
+async function viewGeoDiary() {
+  const { houses } = await houseData(); crumbs([['Diário geomântico']]);
+  let editing = null;
+  const sel = i => `<label for="gm${i}" class="meta">${i}ª Mãe</label><select id="gm${i}">${FIGURES.map(f => `<option value="${esc(f.id)}">${esc(f.la)}</option>`).join('')}</select>`;
+  const paint = () => {
+    const e = editing || { date: new Date().toISOString().slice(0, 10), method: 'pontos', mothers: ['puer', 'via', 'albus', 'carcer'], subjectHouse: 10 };
+    show(`<h1>Diário geomântico</h1><p class="lead">Registre consultas de estudo. Os registros ficam apenas neste navegador (entram no backup em Configurações). Escreva a interpretação inicial antes do acontecimento e registre depois uma reflexão crítica: coincidência não prova previsão.</p>
+     <form id="gf" class="filters" data-id="${esc(e.id || '')}"><label for="g-date" class="meta">Data</label><input id="g-date" type="date" value="${esc(e.date)}">
+     <label for="g-q" class="meta">Pergunta</label><input id="g-q" type="text" maxlength="200" value="${esc(e.question || '')}">
+     <label for="g-m" class="meta">Método de geração</label><select id="g-m">${METHODS.map(m => `<option value="${esc(m.id)}"${m.id === e.method ? ' selected' : ''}>${esc(m.label)}</option>`).join('')}</select>
+     ${[1, 2, 3, 4].map(sel).join('')}
+     <label for="g-h" class="meta">Casa do assunto</label><select id="g-h">${houses.map(h => `<option value="${h.n}"${h.n === e.subjectHouse ? ' selected' : ''}>Casa ${esc(h.roman)} — ${esc(h.name)}</option>`).join('')}</select>
+     <label for="g-i" class="meta">Interpretação inicial</label><textarea id="g-i" rows="3">${esc(e.initial || '')}</textarea>
+     <label for="g-l" class="meta">Observações posteriores</label><textarea id="g-l" rows="2">${esc(e.later || '')}</textarea>
+     <label for="g-r" class="meta">Reflexão crítica</label><textarea id="g-r" rows="2">${esc(e.reflection || '')}</textarea>
+     <button class="btn" type="submit">Salvar consulta</button> ${editing ? '<button class="btn secondary" type="button" id="g-cancel">Cancelar</button>' : ''}</form>
+     <p class="feedback" id="g-msg" role="alert"></p><h2>Histórico</h2>${renderGeoDiaryList(geoDiaryList(S()))}`);
+    e.mothers.forEach((m, i) => { $('gm' + (i + 1)).value = m; });
+    $('gf').onsubmit = ev => {
+      ev.preventDefault();
+      const entry = { id: $('gf').dataset.id || undefined, date: $('g-date').value, question: $('g-q').value, method: $('g-m').value, mothers: [1, 2, 3, 4].map(i => $('gm' + i).value), subjectHouse: +$('g-h').value, tradition: 'Curso Mahou School', initial: $('g-i').value, later: $('g-l').value, reflection: $('g-r').value };
+      let r; commit(st => { r = saveGeoDiaryEntry(st, entry); });
+      if (!r.ok) { $('g-msg').textContent = 'Não foi possível salvar: ' + r.errors.map(issueText).join('; ') + '.'; return; }
+      editing = null; toast(r.warnings.length ? 'Consulta salva, com avisos.' : 'Consulta salva.'); paint();
+      if (r.warnings.length) $('g-msg').textContent = 'Avisos: ' + r.warnings.map(issueText).join('; ') + '.';
+    };
+    if ($('g-cancel')) $('g-cancel').onclick = () => { editing = null; paint(); };
+    main.onclick = async ev => {
+      const ed = ev.target.closest('[data-gedit]'), del = ev.target.closest('[data-gdel]');
+      if (ed) { editing = S().geoDiary.find(x => x.id === ed.dataset.gedit); paint(); $('gf').scrollIntoView(); }
+      if (del) { const ok = await confirmModal({ title: 'Excluir consulta?', body: '<p>O registro será apagado deste navegador e não poderá ser recuperado, a menos que exista um backup.</p>', confirmLabel: 'Excluir' }); if (ok) { commit(st => { deleteGeoDiaryEntry(st, del.dataset.gdel); }); paint(); } }
+    };
+  };
+  paint();
+}
+async function viewAdvanced() {
+  const { houses } = await houseData(); const { list, figures } = await figureData();
+  const adv = await getJSON('content/data/geomancy-advanced.json');
+  crumbs([['Técnicas avançadas']]);
+  const sel = i => `<label for="am${i}" class="meta">${i}ª Mãe</label><select id="am${i}">${FIGURES.map(f => `<option value="${esc(f.id)}">${esc(f.la)} (${esc(f.pt)})</option>`).join('')}</select>`;
+  const hopt = houses.map(h => `<option value="${h.n}"${h.n === 10 ? ' selected' : ''}>Casa ${esc(h.roman)} — ${esc(h.name)}</option>`).join('');
+  const rows = list.map(f => { const p = advancedProfile(f, adv); return { la: f.la, planet: f.planet, sign: f.sign, dignity: p.dignity.kind, day: p.day, element: f.element, direction: p.direction }; });
+  show(`<h1>Técnicas avançadas</h1><p class="lead">Perfeições, Via Puncti, Testemunhas e Juiz, dignidades, dias e direções. ${esc(adv.warning)}</p>
+   <div class="filters">${[1, 2, 3, 4].map(sel).join('')}<label for="ah" class="meta">Casa do assunto (o consulente está na Casa I)</label><select id="ah">${hopt}</select><button id="ac" class="btn" type="button">Analisar</button></div>
+   <p class="feedback" id="aerr" role="alert"></p><div id="aout" aria-live="polite"></div>
+   <h2>Dignidades, dias e direções das 16 figuras</h2>${renderProfiles(rows)}<p class="meta">${esc(adv.directionsNote)} ${esc(adv.seasonsNote)}</p>`);
+  ['puer', 'via', 'albus', 'carcer'].forEach((m, i) => { $('am' + (i + 1)).value = m; });
+  $('ac').onclick = () => {
+    try {
+      const chart = houseChart(shieldFromIds([1, 2, 3, 4].map(i => $('am' + i).value))); const s = +$('ah').value;
+      const w = witnessCase(chart.rw, chart.lw);
+      $('aout').innerHTML = `<h2>Perfeições entre a Casa I e a Casa ${esc(houses[s - 1].roman)}</h2>${s === 1 ? '<p class="meta">Escolha uma casa de assunto diferente da Casa I.</p>' : renderPerfections(perfections(chart, 1, s))}
+        <h2>Via Puncti (modelo didático)</h2>${renderViaPuncti(viaPuncti(chart, 1, s), figures)}
+        <h2>Testemunhas e Juiz</h2><p>Testemunha Direita: ${esc(chart.rw.la)}. Testemunha Esquerda: ${esc(chart.lw.la)}. Caso: testemunhas ${esc(w.kind)}. Juiz: ${esc(figures[w.judge].la)}.</p>`;
+      $('aerr').textContent = '';
+    } catch (e) { $('aout').innerHTML = ''; $('aerr').textContent = e.message; }
   };
 }
 async function viewGeoReading() {
@@ -579,6 +656,7 @@ async function viewExam(cid, chid, kind) {
     const pr = await getJSON(ch.practicalFile);
     if (pr.kind === 'reading') return viewReading(pr, { official: true, course, ch });
     if (pr.kind === 'iching-lab') return viewIChingLab(pr, { official: true, course, ch });
+    if (pr.kind === 'geomancy-lab') return viewGeoLab(pr, { official: true, course, ch });
     bank = pr.items; count = pr.count; title = pr.title; instr = pr.instructions;
   } else {
     bank = (await getJSON(ch.questionsFile)).questions;
@@ -715,6 +793,38 @@ async function viewIChingLab(task, ctx) {
     $('lab-result').scrollIntoView({ behavior: 'smooth' });
   };
 }
+// Laboratório de Construção e Interpretação Geomântica (prova prática final do Cap. 13).
+async function viewGeoLab(task, ctx) {
+  const { houses } = await houseData(); const { figures } = await figureData();
+  const lctx = { sheets: figures, houses };
+  crumbs([['Biblioteca', '#/library'], [ctx.course.title, '#/course/' + ctx.course.id], ['Prova prática']]);
+  show(`<div class="exam"><div class="exam-head"><p class="eyebrow">Prova prática</p><h1 style="margin:0">${esc(task.title)}</h1><p>${esc(task.instructions || '')}</p></div>${renderGeoLabForm(task, lctx)}</div>`);
+  let mothers = [];
+  $('glab-cast').onclick = () => {
+    const m = $('glab-method').value; if (!m) { toast('Escolha o método antes de gerar.', 'bad'); return; }
+    mothers = castMothersBy(makeRng(Date.now() ^ Math.floor(Math.random() * 1e9)), m).mothers.map(f => f.id);
+    $('glab-mothers').innerHTML = `<ol style="list-style:none;padding-left:0">${mothers.map((id, i) => `<li>${i + 1}ª Mãe: <strong>${esc(figures[id].la)}</strong></li>`).join('')}</ol>`;
+  };
+  $('glabf').onsubmit = async ev => {
+    ev.preventDefault();
+    const v = id => $(id).value;
+    const sub = {
+      question: v('glab-question'), subjectHouse: v('glab-house') ? Number(v('glab-house')) : null, method: v('glab-method') || null, mothers,
+      shield: Object.fromEntries(['d1', 'd2', 'd3', 'd4', 'n1', 'n2', 'n3', 'n4', 'rw', 'lw', 'judge', 'reconciler'].map(k => [k, v('glab-sh-' + k)])),
+      ops: { combine: v('glab-op-combine'), judgeParity: v('glab-op-parity'), witnessCase: v('glab-op-witness') },
+      map: { consultant: v('glab-map-consultant'), subject: v('glab-map-subject'), angularity: v('glab-map-angularity'), perfections: v('glab-map-perf') },
+      texts: { symbolic: v('glab-t-symbolic') }, synthesis: v('glab-syn'),
+    };
+    const r = gradeGeoLab(task, sub, lctx);
+    if (ctx.official) {
+      const ok = await confirmModal({ title: 'Entregar consulta?', body: '<p>A tentativa será registrada no histórico.</p>', confirmLabel: 'Entregar' });
+      if (!ok) return;
+      recordAttempt(ctx.course.id, ctx.ch.id, 'practical', r.score, r.status, { criteria: r.criteria.map(c => ({ id: c.id, earned: c.earned, max: c.max })) });
+    }
+    $('glab-result').innerHTML = `${renderGeoLabResult(r, task, lctx)}<div class="row"><a class="btn" href="#/course/${ctx.course.id}">Voltar à disciplina</a></div>`;
+    $('glab-result').scrollIntoView({ behavior: 'smooth' });
+  };
+}
 async function viewLab() { await viewReading(await getJSON('content/practical-exams/tarot-practical-01.json'), { official: false }); }
 
 // ---------- histórico, conquistas, config, sobre ----------
@@ -774,7 +884,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/xor$/, viewXor], [/^\/houses$/, viewHouses], [/^\/chart$/, viewChart], [/^\/reading$/, viewGeoReading], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/advanced$/, viewAdvanced], [/^\/cases$/, viewCases], [/^\/geodiary$/, viewGeoDiary], [/^\/cards$/, viewCards], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/xor$/, viewXor], [/^\/houses$/, viewHouses], [/^\/chart$/, viewChart], [/^\/reading$/, viewGeoReading], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

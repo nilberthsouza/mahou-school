@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch12",
+ "questions": [
+  {
+   "id": "g12-01",
+   "q": "Qual é a casa do assunto no tema Carreira?",
+   "o": [
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa X — Carreira",
+    "Casa II — Recursos",
+    "Casa IX — Conhecimento superior"
+   ],
+   "a": 2,
+   "e": "Carreira: Casa X — Carreira."
+  },
+  {
+   "id": "g12-02",
+   "q": "Qual é a casa do assunto no tema Relacionamentos?",
+   "o": [
+    "Casa VII — Relacionamentos",
+    "Casa XI — Amigos e projetos",
+    "Casa XII — Questões ocultas",
+    "Casa IV — Lar",
+    "Casa X — Carreira"
+   ],
+   "a": 0,
+   "e": "Relacionamentos: Casa VII — Relacionamentos."
+  },
+  {
+   "id": "g12-03",
+   "q": "Por que os casos do curso são fictícios?",
+   "o": [
+    "Para prever o futuro",
+    "Porque o mapa não pode ser calculado",
+    "Porque o Juiz é ímpar",
+    "Porque os temas são falsos",
+    "Para treinar a leitura sem tratar ninguém como consulente real"
+   ],
+   "a": 4,
+   "e": "Treino."
+  },
+  {
+   "id": "g12-04",
+   "q": "Em uma entrada de diário, o estudante escreveu que o mapa previu o resultado com certeza. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "A entrada trata uma coincidência como prova de capacidade preditiva",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 1,
+   "e": "Aviso do diário: A entrada trata uma coincidência como prova de capacidade preditiva."
+  },
+  {
+   "id": "g12-05",
+   "q": "Qual é o objetivo da reflexão crítica no diário?",
+   "o": [
+    "Provar que a leitura estava certa",
+    "Esconder as dúvidas",
+    "Reescrever a pergunta",
+    "Examinar coincidência, viés e expectativa",
+    "Mudar o mapa"
+   ],
+   "a": 3,
+   "e": "Reflexão crítica."
+  },
+  {
+   "id": "g12-06",
+   "q": "Qual é a casa do assunto no tema Viagens?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa XI — Amigos e projetos",
+    "Casa III — Comunicação",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa II — Recursos"
+   ],
+   "a": 0,
+   "e": "Viagens: Casa IX — Conhecimento superior."
+  },
+  {
+   "id": "g12-07",
+   "q": "Qual é a casa do assunto no tema Mudanças?",
+   "o": [
+    "Casa III — Comunicação",
+    "Casa X — Carreira",
+    "Casa IV — Lar",
+    "Casa IX — Conhecimento superior",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 2,
+   "e": "Mudanças: Casa IV — Lar."
+  },
+  {
+   "id": "g12-08",
+   "q": "Estudo de caso «Finanças»: qual figura está na Casa II?",
+   "o": [
+    "Via",
+    "Rubeus",
+    "Tristitia",
+    "Albus",
+    "Populus"
+   ],
+   "a": 4,
+   "e": "Casa II: Populus."
+  },
+  {
+   "id": "g12-09",
+   "q": "O que fazer quando as lentes divergem?",
+   "o": [
+    "Escolher a mais favorável",
+    "Registrar a divergência e descrever as duas leituras",
+    "Concluir que a consulta falhou",
+    "Ignorar a lente simbólica",
+    "Trocar a pergunta"
+   ],
+   "a": 1,
+   "e": "Divergência registrada."
+  },
+  {
+   "id": "g12-10",
+   "q": "Estudo de caso «Relacionamentos»: qual figura está na Casa VII?",
+   "o": [
+    "Puella",
+    "Laetitia",
+    "Carcer",
+    "Caput Draconis",
+    "Puer"
+   ],
+   "a": 3,
+   "e": "Casa VII: Caput Draconis."
+  },
+  {
+   "id": "g12-11",
+   "q": "Em uma entrada de diário, o estudante não indicou o método de geração. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a pergunta",
+    "As quatro Mães estão incompletas ou inválidas",
+    "A casa do assunto é inválida",
+    "O método de geração não foi registrado"
+   ],
+   "a": 4,
+   "e": "Aviso do diário: O método de geração não foi registrado."
+  },
+  {
+   "id": "g12-12",
+   "q": "Estudo de caso «Estudos»: qual é o Juiz?",
+   "o": [
+    "Rubeus",
+    "Via",
+    "Carcer",
+    "Albus",
+    "Fortuna Minor"
+   ],
+   "a": 2,
+   "e": "Juiz: Carcer."
+  },
+  {
+   "id": "g12-13",
+   "q": "Estudo de caso «Relacionamentos»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "Ocorrem 1."
+  },
+  {
+   "id": "g12-14",
+   "q": "Qual é a regra de ouro do diário?",
+   "o": [
+    "A interpretação é reescrita depois",
+    "O diário só guarda acertos",
+    "A pergunta pode mudar",
+    "A interpretação inicial é escrita antes do acontecimento",
+    "O mapa é descartado"
+   ],
+   "a": 3,
+   "e": "Escrever antes."
+  },
+  {
+   "id": "g12-15",
+   "q": "Em uma entrada de diário, o estudante não escreveu a interpretação inicial. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a interpretação inicial, escrita antes do acontecimento",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 1,
+   "e": "Aviso do diário: Falta a interpretação inicial, escrita antes do acontecimento."
+  },
+  {
+   "id": "g12-16",
+   "q": "Onde são guardados os registros do diário geomântico?",
+   "o": [
+    "No servidor do curso",
+    "Em um serviço pago",
+    "Apenas no navegador do estudante",
+    "Em um e-mail",
+    "Em um banco público"
+   ],
+   "a": 2,
+   "e": "Dados locais."
+  },
+  {
+   "id": "g12-17",
+   "q": "Estudo de caso «Conflitos»: qual é o Juiz?",
+   "o": [
+    "Laetitia",
+    "Via",
+    "Conjunctio",
+    "Cauda Draconis",
+    "Amissio"
+   ],
+   "a": 4,
+   "e": "Juiz: Amissio."
+  },
+  {
+   "id": "g12-18",
+   "q": "Qual é a casa do assunto no tema Finanças?",
+   "o": [
+    "Casa II — Recursos",
+    "Casa IX — Conhecimento superior",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa XII — Questões ocultas",
+    "Casa X — Carreira"
+   ],
+   "a": 0,
+   "e": "Finanças: Casa II — Recursos."
+  },
+  {
+   "id": "g12-19",
+   "q": "Em que etapa da consulta completa entram as Testemunhas?",
+   "o": [
+    "Na primeira etapa",
+    "Na terceira etapa",
+    "Na décima etapa",
+    "Na sexta etapa, antes do Juiz",
+    "Em nenhuma etapa"
+   ],
+   "a": 3,
+   "e": "Etapa 6."
+  },
+  {
+   "id": "g12-20",
+   "q": "Em uma entrada de diário, o estudante registrou um acontecimento posterior, mas não escreveu reflexão. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "Há acontecimento posterior sem reflexão crítica",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas"
+   ],
+   "a": 1,
+   "e": "Aviso do diário: Há acontecimento posterior sem reflexão crítica."
+  },
+  {
+   "id": "g12-21",
+   "q": "Estudo de caso «Carreira»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "g12-22",
+   "q": "Estudo de caso «Estudos»: qual figura está na Casa IX?",
+   "o": [
+    "Fortuna Minor",
+    "Fortuna Major",
+    "Laetitia",
+    "Puella",
+    "Acquisitio"
+   ],
+   "a": 3,
+   "e": "Casa IX: Puella."
+  },
+  {
+   "id": "g12-23",
+   "q": "Qual é a casa do assunto no tema Projetos?",
+   "o": [
+    "Casa VII — Relacionamentos",
+    "Casa XII — Questões ocultas",
+    "Casa XI — Amigos e projetos",
+    "Casa II — Recursos",
+    "Casa V — Prazer"
+   ],
+   "a": 2,
+   "e": "Projetos: Casa XI — Amigos e projetos."
+  },
+  {
+   "id": "g12-24",
+   "q": "Estudo de caso «Viagens»: qual é o Juiz?",
+   "o": [
+    "Albus",
+    "Cauda Draconis",
+    "Puella",
+    "Acquisitio",
+    "Fortuna Minor"
+   ],
+   "a": 4,
+   "e": "Juiz: Fortuna Minor."
+  },
+  {
+   "id": "g12-25",
+   "q": "Como tratar a afirmação de que acertos passados provam um dom de prever?",
+   "o": [
+    "Como alegação sem comprovação",
+    "Como fato histórico",
+    "Como regra matemática",
+    "Como lei científica",
+    "Como doutrina universal"
+   ],
+   "a": 0,
+   "e": "Coincidência não é prova."
+  },
+  {
+   "id": "g12-26",
+   "q": "Em uma entrada de diário, o estudante deixou a data em branco. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas",
+    "Falta a data (AAAA-MM-DD)",
+    "A casa do assunto é inválida"
+   ],
+   "a": 3,
+   "e": "Aviso do diário: Falta a data (AAAA-MM-DD)."
+  },
+  {
+   "id": "g12-27",
+   "q": "O que acontece com os mapas dos casos do curso?",
+   "o": [
+    "Mudam a cada acesso",
+    "Têm Mães fixas e dão o mesmo resultado a cada acesso",
+    "Dependem do horário",
+    "Usam sorteio secreto",
+    "São gerados por IA"
+   ],
+   "a": 1,
+   "e": "Mães fixas permitem conferir."
+  },
+  {
+   "id": "g12-28",
+   "q": "Estudo de caso «Mudanças»: qual figura está na Casa IV?",
+   "o": [
+    "Fortuna Major",
+    "Laetitia",
+    "Via",
+    "Tristitia",
+    "Populus"
+   ],
+   "a": 2,
+   "e": "Casa IV: Via."
+  },
+  {
+   "id": "g12-29",
+   "q": "Quando se escolhe a casa do assunto?",
+   "o": [
+    "Antes de olhar as figuras",
+    "Depois do Juiz",
+    "Depois do mapa",
+    "Só no fim",
+    "Depois de refazer a consulta"
+   ],
+   "a": 0,
+   "e": "Evita viés."
+  },
+  {
+   "id": "g12-30",
+   "q": "O que a leitura simbólica usa?",
+   "o": [
+    "O planeta e o signo",
+    "O dia da semana",
+    "A direção do elemento",
+    "O número de pontos",
+    "As palavras-chave das figuras"
+   ],
+   "a": 4,
+   "e": "Lente simbólica."
+  },
+  {
+   "id": "g12-31",
+   "q": "Qual é a casa do assunto no tema Estudos?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa V — Prazer",
+    "Casa III — Comunicação",
+    "Casa II — Recursos",
+    "Casa VI — Trabalho cotidiano e saúde"
+   ],
+   "a": 0,
+   "e": "Estudos: Casa IX — Conhecimento superior."
+  },
+  {
+   "id": "g12-32",
+   "q": "O que a leitura astrológica usa?",
+   "o": [
+    "Apenas as palavras-chave",
+    "Apenas as perfeições",
+    "Apenas o Juiz",
+    "Apenas a data",
+    "Planeta, signo e dignidade das figuras"
+   ],
+   "a": 4,
+   "e": "Lente astrológica."
+  },
+  {
+   "id": "g12-33",
+   "q": "Quantas etapas tem a consulta completa do curso?",
+   "o": [
+    "Cinco",
+    "Sete",
+    "Doze",
+    "Dez",
+    "Dezesseis"
+   ],
+   "a": 3,
+   "e": "Pergunta, método, Mães, Filhas, Sobrinhas, Testemunhas, Juiz, mapa, interpretação e síntese."
+  },
+  {
+   "id": "g12-34",
+   "q": "Estudo de caso «Finanças»: quantas das cinco perfeições ocorrem entre a Casa I e a casa do assunto?",
+   "o": [
+    "0",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Ocorrem 2."
+  },
+  {
+   "id": "g12-35",
+   "q": "Estudo de caso «Projetos»: qual figura está na Casa XI?",
+   "o": [
+    "Amissio",
+    "Fortuna Major",
+    "Cauda Draconis",
+    "Albus",
+    "Acquisitio"
+   ],
+   "a": 2,
+   "e": "Casa XI: Cauda Draconis."
+  },
+  {
+   "id": "g12-36",
+   "q": "Estudo de caso «Carreira»: qual figura está na Casa X?",
+   "o": [
+    "Populus",
+    "Fortuna Major",
+    "Conjunctio",
+    "Amissio",
+    "Fortuna Minor"
+   ],
+   "a": 4,
+   "e": "Casa X: Fortuna Minor."
+  },
+  {
+   "id": "g12-37",
+   "q": "Qual figura sempre ocupa a Casa I?",
+   "o": [
+    "A do consulente",
+    "A do assunto",
+    "A do Juiz",
+    "A do Reconciliador",
+    "A da Testemunha Direita"
+   ],
+   "a": 0,
+   "e": "Casa I = consulente."
+  },
+  {
+   "id": "g12-38",
+   "q": "Em uma entrada de diário, o estudante esqueceu de registrar a pergunta. Qual problema deve ser apontado?",
+   "o": [
+    "Falta a data (AAAA-MM-DD)",
+    "Falta a pergunta",
+    "O método de geração não foi registrado",
+    "As quatro Mães estão incompletas ou inválidas",
+    "A casa do assunto é inválida"
+   ],
+   "a": 1,
+   "e": "Aviso do diário: Falta a pergunta."
+  },
+  {
+   "id": "g12-39",
+   "q": "Qual é a casa do assunto no tema Conflitos?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa XI — Amigos e projetos",
+    "Casa II — Recursos",
+    "Casa VII — Relacionamentos",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 3,
+   "e": "Conflitos: Casa VII — Relacionamentos."
+  },
+  {
+   "id": "g12-40",
+   "q": "Estudo de caso «Mudanças»: qual é o Juiz?",
+   "o": [
+    "Laetitia",
+    "Caput Draconis",
+    "Acquisitio",
+    "Conjunctio",
+    "Albus"
+   ],
+   "a": 2,
+   "e": "Juiz: Acquisitio."
+  }
+ ]
+}

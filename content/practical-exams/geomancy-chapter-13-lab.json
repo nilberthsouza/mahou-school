@@ -1,0 +1,21 @@
+{
+  "kind": "geomancy-lab",
+  "title": "Laboratório de Construção e Interpretação Geomântica",
+  "instructions": "Realize uma consulta de estudo completa: formule a pergunta e escolha a casa do assunto, gere as quatro Mães pelo método escolhido, construa o escudo de 16 figuras, faça as operações pedidas, monte o mapa das casas, escreva a interpretação simbólica e a síntese. Escreva em linguagem de possibilidade, cite a tradição e registre as ressalvas.",
+  "scenario": "Uma pessoa está avaliando se deve aceitar uma proposta para mudar de área profissional. Ela quer entender melhor a situação atual, os pontos de atenção e os aspectos a considerar antes de decidir, sem esperar uma previsão.",
+  "subjectHouse": 10,
+  "rubric": [
+    { "id": "question", "label": "Pergunta", "weight": 10 },
+    { "id": "generation", "label": "Geração das Mães", "weight": 10 },
+    { "id": "shield", "label": "Escudo", "weight": 20 },
+    { "id": "operations", "label": "Operações", "weight": 15 },
+    { "id": "map", "label": "Mapa das casas", "weight": 15 },
+    { "id": "symbolic", "label": "Interpretação simbólica", "weight": 15 },
+    { "id": "synthesis", "label": "Síntese", "weight": 15 }
+  ],
+  "contextTerms": ["proposta", "profissional", "carreira", "área", "mudar", "mudança", "decidir", "decisão", "trabalho", "situação"],
+  "symbolTerms": ["palavra-chave", "palavras-chave", "casa", "planeta", "signo", "elemento", "perfeição", "juiz", "testemunha", "figura", "símbolo", "simbólic"],
+  "cautionTerms": ["ressalva", "autores divergem", "tradição", "alternativa", "outra leitura", "limite", "não é previsão", "síntese de estudo"],
+  "hedgeTerms": ["pode", "sugere", "possível", "talvez", "hipótese", "convida", "indica a possibilidade", "reflex"],
+  "referenceNotes": "Não existe uma leitura única: são aceitas interpretações fundamentadas, que respeitam o escudo calculado. Uma boa resposta formula uma pergunta aberta ligada à proposta profissional e escolhe a Casa X antes de ver as figuras; registra o método de geração; constrói as doze figuras derivadas e o Reconciliador sem erro, com o Juiz par; combina as figuras da Casa I e da Casa X, reconhece o caso das Testemunhas e a paridade do Juiz; identifica a figura do consulente, a do assunto, a angularidade da Casa X e as perfeições; interpreta as figuras citando casas, planetas e palavras-chave; e termina com uma síntese em linguagem de possibilidade, com ressalvas, a tradição adotada e a lembrança de que a decisão é da pessoa."
+}

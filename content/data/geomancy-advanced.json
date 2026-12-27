@@ -1,0 +1,18 @@
+{
+  "tradition": "Astrologia tradicional (regentes clássicos) aplicada às fichas das figuras do curso",
+  "warning": "Dignidades, dias e direções são doutrina da tradição astrológica e da magia cerimonial, e não fatos comprovados. Os autores divergem em vários pontos.",
+  "dignities": {
+    "Sol": { "domicile": ["Leão"], "exaltation": ["Áries"], "detriment": ["Aquário"], "fall": ["Libra"] },
+    "Lua": { "domicile": ["Câncer"], "exaltation": ["Touro"], "detriment": ["Capricórnio"], "fall": ["Escorpião"] },
+    "Mercúrio": { "domicile": ["Gêmeos", "Virgem"], "exaltation": ["Virgem"], "detriment": ["Sagitário", "Peixes"], "fall": ["Peixes"] },
+    "Vênus": { "domicile": ["Touro", "Libra"], "exaltation": ["Peixes"], "detriment": ["Escorpião", "Áries"], "fall": ["Virgem"] },
+    "Marte": { "domicile": ["Áries", "Escorpião"], "exaltation": ["Capricórnio"], "detriment": ["Libra", "Touro"], "fall": ["Câncer"] },
+    "Júpiter": { "domicile": ["Sagitário", "Peixes"], "exaltation": ["Câncer"], "detriment": ["Gêmeos", "Virgem"], "fall": ["Capricórnio"] },
+    "Saturno": { "domicile": ["Capricórnio", "Aquário"], "exaltation": ["Libra"], "detriment": ["Câncer", "Leão"], "fall": ["Áries"] }
+  },
+  "days": { "Sol": "domingo", "Lua": "segunda-feira", "Marte": "terça-feira", "Mercúrio": "quarta-feira", "Júpiter": "quinta-feira", "Vênus": "sexta-feira", "Saturno": "sábado" },
+  "directions": { "Ar": "Leste", "Fogo": "Sul", "Água": "Oeste", "Terra": "Norte" },
+  "directionsNote": "Associação usada pela Golden Dawn e por muitas escolas modernas; outras tradições atribuem direções diferentes aos elementos.",
+  "seasons": { "Áries": "primavera", "Touro": "primavera", "Gêmeos": "primavera", "Câncer": "verão", "Leão": "verão", "Virgem": "verão", "Libra": "outono", "Escorpião": "outono", "Sagitário": "outono", "Capricórnio": "inverno", "Aquário": "inverno", "Peixes": "inverno" },
+  "seasonsNote": "Estações do hemisfério norte, pelo zodíaco tropical; no hemisfério sul a estação é a oposta."
+}
