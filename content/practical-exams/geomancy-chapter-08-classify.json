@@ -1,0 +1,333 @@
+{
+ "kind": "classify",
+ "title": "Prática: as doze casas",
+ "instructions": "Identifique a casa de cada assunto, as casas opostas e em trígono e a relação entre casas.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Qual é a relação entre a Casa III e a Casa IV?",
+   "o": [
+    "oposição",
+    "trígono",
+    "contígua",
+    "quadratura",
+    "sextil"
+   ],
+   "a": 2,
+   "e": "contígua."
+  },
+  {
+   "id": "p02",
+   "q": "Assunto da pergunta: inimigos secretos. Qual casa trata dele?",
+   "o": [
+    "Casa II — Recursos",
+    "Casa XII — Questões ocultas",
+    "Casa V — Prazer",
+    "Casa X — Carreira",
+    "Casa IX — Conhecimento superior"
+   ],
+   "a": 1,
+   "e": "Inimigos secretos: Casa XII."
+  },
+  {
+   "id": "p03",
+   "q": "Assunto da pergunta: patrimônio. Qual casa trata dele?",
+   "o": [
+    "Casa IV — Lar",
+    "Casa IX — Conhecimento superior",
+    "Casa II — Recursos",
+    "Casa VII — Relacionamentos",
+    "Casa X — Carreira"
+   ],
+   "a": 2,
+   "e": "Patrimônio: Casa II."
+  },
+  {
+   "id": "p04",
+   "q": "Qual é a casa oposta à Casa V?",
+   "o": [
+    "Casa XII — Questões ocultas",
+    "Casa V — Prazer",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa XI — Amigos e projetos",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 3,
+   "e": "Seis casas adiante."
+  },
+  {
+   "id": "p05",
+   "q": "Qual é a casa oposta à Casa III?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa XI — Amigos e projetos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa VII — Relacionamentos",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 0,
+   "e": "Seis casas adiante."
+  },
+  {
+   "id": "p06",
+   "q": "Qual é a relação entre a Casa I e a Casa III?",
+   "o": [
+    "oposição",
+    "trígono",
+    "sextil",
+    "quadratura",
+    "contígua"
+   ],
+   "a": 2,
+   "e": "sextil."
+  },
+  {
+   "id": "p07",
+   "q": "Assunto da pergunta: estudos básicos. Qual casa trata dele?",
+   "o": [
+    "Casa IV — Lar",
+    "Casa XI — Amigos e projetos",
+    "Casa II — Recursos",
+    "Casa III — Comunicação",
+    "Casa I — O Consulente"
+   ],
+   "a": 3,
+   "e": "Estudos básicos: Casa III."
+  },
+  {
+   "id": "p08",
+   "q": "Assunto da pergunta: religião. Qual casa trata dele?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa III — Comunicação",
+    "Casa VII — Relacionamentos",
+    "Casa IX — Conhecimento superior",
+    "Casa VIII — Transformação e patrimônio compartilhado"
+   ],
+   "a": 3,
+   "e": "Religião: Casa IX."
+  },
+  {
+   "id": "p09",
+   "q": "Quais casas formam trígono com a Casa II?",
+   "o": [
+    "Casas VI e X",
+    "Casas I e V",
+    "Casas II e VI",
+    "Casas III e VII",
+    "Casas IV e VIII"
+   ],
+   "a": 0,
+   "e": "Trígonos de 2: 6 e 10."
+  },
+  {
+   "id": "p10",
+   "q": "Assunto da pergunta: recursos de terceiros. Qual casa trata dele?",
+   "o": [
+    "Casa VII — Relacionamentos",
+    "Casa IX — Conhecimento superior",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa I — O Consulente",
+    "Casa X — Carreira"
+   ],
+   "a": 2,
+   "e": "Recursos de terceiros: Casa VIII."
+  },
+  {
+   "id": "p11",
+   "q": "Qual é o signo natural da Casa X?",
+   "o": [
+    "Capricórnio",
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Libra"
+   ],
+   "a": 0,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "p12",
+   "q": "Assunto da pergunta: rotina. Qual casa trata dele?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa XII — Questões ocultas",
+    "Casa II — Recursos",
+    "Casa IV — Lar"
+   ],
+   "a": 1,
+   "e": "Rotina: Casa VI."
+  },
+  {
+   "id": "p13",
+   "q": "Qual é a relação entre a Casa I e a Casa IV?",
+   "o": [
+    "quadratura",
+    "oposição",
+    "trígono",
+    "sextil",
+    "contígua"
+   ],
+   "a": 0,
+   "e": "quadratura."
+  },
+  {
+   "id": "p14",
+   "q": "Assunto da pergunta: estado geral. Qual casa trata dele?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa I — O Consulente",
+    "Casa XII — Questões ocultas",
+    "Casa V — Prazer"
+   ],
+   "a": 2,
+   "e": "Estado geral: Casa I."
+  },
+  {
+   "id": "p15",
+   "q": "Qual é o signo natural da Casa IV?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Libra",
+    "Câncer"
+   ],
+   "a": 4,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "p16",
+   "q": "Assunto da pergunta: esperanças. Qual casa trata dele?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa I — O Consulente",
+    "Casa IV — Lar",
+    "Casa V — Prazer",
+    "Casa III — Comunicação"
+   ],
+   "a": 0,
+   "e": "Esperanças: Casa XI."
+  },
+  {
+   "id": "p17",
+   "q": "Qual é a casa oposta à Casa XI?",
+   "o": [
+    "Casa IV — Lar",
+    "Casa V — Prazer",
+    "Casa XII — Questões ocultas",
+    "Casa II — Recursos",
+    "Casa I — O Consulente"
+   ],
+   "a": 1,
+   "e": "Seis casas adiante."
+  },
+  {
+   "id": "p18",
+   "q": "Qual é a relação entre a Casa I e a Casa VII?",
+   "o": [
+    "trígono",
+    "quadratura",
+    "oposição",
+    "sextil",
+    "contígua"
+   ],
+   "a": 2,
+   "e": "oposição."
+  },
+  {
+   "id": "p19",
+   "q": "Assunto da pergunta: autoridade. Qual casa trata dele?",
+   "o": [
+    "Casa IV — Lar",
+    "Casa X — Carreira",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa V — Prazer",
+    "Casa I — O Consulente"
+   ],
+   "a": 1,
+   "e": "Autoridade: Casa X."
+  },
+  {
+   "id": "p20",
+   "q": "Quais casas formam trígono com a Casa III?",
+   "o": [
+    "Casas VII e XI",
+    "Casas I e V",
+    "Casas II e VI",
+    "Casas III e VII",
+    "Casas IV e VIII"
+   ],
+   "a": 0,
+   "e": "Trígonos de 3: 7 e 11."
+  },
+  {
+   "id": "p21",
+   "q": "Assunto da pergunta: casamento. Qual casa trata dele?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa VII — Relacionamentos",
+    "Casa IV — Lar",
+    "Casa XI — Amigos e projetos",
+    "Casa III — Comunicação"
+   ],
+   "a": 1,
+   "e": "Casamento: Casa VII."
+  },
+  {
+   "id": "p22",
+   "q": "Qual é a casa oposta à Casa VIII?",
+   "o": [
+    "Casa IV — Lar",
+    "Casa III — Comunicação",
+    "Casa VII — Relacionamentos",
+    "Casa X — Carreira",
+    "Casa II — Recursos"
+   ],
+   "a": 4,
+   "e": "Seis casas adiante."
+  },
+  {
+   "id": "p23",
+   "q": "Assunto da pergunta: família. Qual casa trata dele?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa IV — Lar",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 1,
+   "e": "Família: Casa IV."
+  },
+  {
+   "id": "p24",
+   "q": "Qual é a relação entre a Casa I e a Casa V?",
+   "o": [
+    "oposição",
+    "quadratura",
+    "sextil",
+    "contígua",
+    "trígono"
+   ],
+   "a": 4,
+   "e": "trígono."
+  },
+  {
+   "id": "p25",
+   "q": "Assunto da pergunta: romance. Qual casa trata dele?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa I — O Consulente",
+    "Casa V — Prazer",
+    "Casa XI — Amigos e projetos"
+   ],
+   "a": 3,
+   "e": "Romance: Casa V."
+  }
+ ]
+}

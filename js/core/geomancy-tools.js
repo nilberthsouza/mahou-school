@@ -33,3 +33,30 @@ export function compareTables(a, b) {
   for (const s of a) { const o = by[s.id]; const fields = ['planet', 'sign', 'element', 'quality', 'movement'].filter(k => o && o[k] !== s[k]); if (fields.length) out.push({ id: s.id, fields }); }
   return out;
 }
+
+// ---- As doze casas (Cap. 8) ----
+const checkHouse = n => { if (!Number.isInteger(n) || n < 1 || n > 12) throw new Error('casa inválida: ' + n); return n; };
+export const houseOpposite = n => ((checkHouse(n) + 5) % 12) + 1;
+export const houseTrines = n => [((checkHouse(n) + 3) % 12) + 1, ((n + 7) % 12) + 1];
+const ASPECTS = ['a mesma casa', 'contígua', 'sextil', 'quadratura', 'trígono', 'sem aspecto principal', 'oposição'];
+// Relação por distância no círculo de 12 casas (vocabulário emprestado da astrologia; doutrina, e não fato).
+export function houseRelation(a, b) {
+  checkHouse(a); checkHouse(b);
+  const d = Math.abs(a - b), dist = Math.min(d, 12 - d);
+  return { a, b, distance: dist, kind: ASPECTS[dist] };
+}
+export function findHousesBySubject(houses, query) {
+  const q = normalize(String(query || '')).trim();
+  if (!q) return [];
+  return houses.filter(h => normalize([h.name, h.summary, ...h.themes, ...(h.questions || [])].join(' ')).includes(q));
+}
+// Síntese de estudo: combina a figura (tendência, palavras-chave, contexto) com os assuntos da casa.
+// Não é uma tabela tradicional de "figura × casa": os autores divergem, e o texto declara isso.
+export function readFigureInHouse(sheet, house) {
+  if (!sheet || !sheet.id || !Array.isArray(sheet.keywords)) throw new Error('ficha de figura inválida');
+  if (!house || !house.n || !Array.isArray(house.themes)) throw new Error('casa inválida');
+  const tone = sheet.tendency;
+  const lean = { favorável: 'tende a ajudar', neutra: 'não pende para nenhum lado por si só', desfavorável: 'tende a dificultar' }[tone];
+  const text = `Síntese de estudo: ${sheet.la} na Casa ${house.roman} (${house.name}). A casa trata de ${house.themes.join(', ').toLowerCase()}. ${sheet.la} ${lean} e traz as ideias de ${sheet.keywords.join(', ')}. ${sheet.summary} Aplicada à casa, a leitura pergunta como essas ideias aparecem em ${house.themes[0].toLowerCase()} e nos demais assuntos da casa. ${sheet.context}`;
+  return { kind: 'síntese de estudo', figure: sheet.id, house: house.n, tone, text, caution: 'Os autores divergem sobre o significado de cada figura em cada casa; esta é uma síntese de estudo, e não uma regra da tradição.' };
+}

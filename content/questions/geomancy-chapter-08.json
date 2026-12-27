@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch08",
+ "questions": [
+  {
+   "id": "g08-01",
+   "q": "Em qual casa fica o assunto \"heranças\"?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa X — Carreira",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa III — Comunicação",
+    "Casa IV — Lar"
+   ],
+   "a": 2,
+   "e": "Heranças: Casa VIII."
+  },
+  {
+   "id": "g08-02",
+   "q": "Qual é a relação entre a Casa III e a Casa VI?",
+   "o": [
+    "quadratura",
+    "oposição",
+    "trígono",
+    "sextil",
+    "contígua"
+   ],
+   "a": 0,
+   "e": "Distância 3: quadratura."
+  },
+  {
+   "id": "g08-03",
+   "q": "Em qual casa fica o assunto \"grupos de apoio\"?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa IX — Conhecimento superior",
+    "Casa II — Recursos",
+    "Casa III — Comunicação",
+    "Casa XI — Amigos e projetos"
+   ],
+   "a": 4,
+   "e": "Grupos de apoio: Casa XI."
+  },
+  {
+   "id": "g08-04",
+   "q": "Qual casa é a do outro, o parceiro ou o adversário declarado?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa VII — Relacionamentos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 1,
+   "e": "Casa VII."
+  },
+  {
+   "id": "g08-05",
+   "q": "Qual é o signo natural da Casa XII?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Peixes",
+    "Câncer"
+   ],
+   "a": 3,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "g08-06",
+   "q": "Qual é o signo natural da Casa I?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Câncer",
+    "Leão"
+   ],
+   "a": 0,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "g08-07",
+   "q": "Em que casas ficam as Filhas no mapa das casas?",
+   "o": [
+    "Casas I a IV",
+    "Casas IX a XII",
+    "Casas V a VIII",
+    "Casas II a V",
+    "Casa VII apenas"
+   ],
+   "a": 2,
+   "e": "Mães I–IV, Filhas V–VIII, Sobrinhas IX–XII."
+  },
+  {
+   "id": "g08-08",
+   "q": "Qual é o signo natural da Casa IX?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Câncer",
+    "Sagitário"
+   ],
+   "a": 4,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "g08-09",
+   "q": "Em qual casa fica o assunto \"vizinhos\"?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa III — Comunicação",
+    "Casa V — Prazer",
+    "Casa VII — Relacionamentos",
+    "Casa VIII — Transformação e patrimônio compartilhado"
+   ],
+   "a": 1,
+   "e": "Vizinhos: Casa III."
+  },
+  {
+   "id": "g08-10",
+   "q": "Quantas casas tem o mapa geomântico?",
+   "o": [
+    "8",
+    "10",
+    "14",
+    "12",
+    "16"
+   ],
+   "a": 3,
+   "e": "Doze casas."
+  },
+  {
+   "id": "g08-11",
+   "q": "A que distância ficam duas casas opostas?",
+   "o": [
+    "Três casas",
+    "Quatro casas",
+    "Duas casas",
+    "Uma casa",
+    "Seis casas"
+   ],
+   "a": 4,
+   "e": "I e VII, por exemplo."
+  },
+  {
+   "id": "g08-12",
+   "q": "Qual é a casa do assunto?",
+   "o": [
+    "A casa com mais figuras iguais",
+    "A casa do Juiz",
+    "A casa que trata do tema da pergunta",
+    "Sempre a Casa X",
+    "A casa que dá a resposta desejada"
+   ],
+   "a": 2,
+   "e": "Define-se pelo tema."
+  },
+  {
+   "id": "g08-13",
+   "q": "Quando se deve escolher a casa do assunto?",
+   "o": [
+    "Antes de olhar as figuras",
+    "Depois de ver as figuras",
+    "Depois do Juiz",
+    "Só se houver dúvida",
+    "Nunca"
+   ],
+   "a": 0,
+   "e": "Evita viés de confirmação."
+  },
+  {
+   "id": "g08-14",
+   "q": "Em qual casa fica o assunto \"condição atual\"?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa II — Recursos",
+    "Casa X — Carreira",
+    "Casa I — O Consulente",
+    "Casa VIII — Transformação e patrimônio compartilhado"
+   ],
+   "a": 3,
+   "e": "Condição atual: Casa I."
+  },
+  {
+   "id": "g08-15",
+   "q": "Em qual casa fica o assunto \"isolamento\"?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa XII — Questões ocultas",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa VII — Relacionamentos",
+    "Casa II — Recursos"
+   ],
+   "a": 1,
+   "e": "Isolamento: Casa XII."
+  },
+  {
+   "id": "g08-16",
+   "q": "Em qual casa fica o assunto \"filhos\"?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa IV — Lar",
+    "Casa V — Prazer",
+    "Casa XII — Questões ocultas",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 2,
+   "e": "Filhos: Casa V."
+  },
+  {
+   "id": "g08-17",
+   "q": "Qual é o signo natural da Casa VI?",
+   "o": [
+    "Áries",
+    "Touro",
+    "Gêmeos",
+    "Câncer",
+    "Virgem"
+   ],
+   "a": 4,
+   "e": "Ordem do zodíaco."
+  },
+  {
+   "id": "g08-18",
+   "q": "Em qual casa fica o assunto \"contratos\"?",
+   "o": [
+    "Casa VII — Relacionamentos",
+    "Casa X — Carreira",
+    "Casa V — Prazer",
+    "Casa II — Recursos",
+    "Casa I — O Consulente"
+   ],
+   "a": 0,
+   "e": "Contratos: Casa VII."
+  },
+  {
+   "id": "g08-19",
+   "q": "Em qual casa fica o assunto \"trabalho subordinado\"?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa IX — Conhecimento superior",
+    "Casa II — Recursos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa XII — Questões ocultas"
+   ],
+   "a": 3,
+   "e": "Trabalho subordinado: Casa VI."
+  },
+  {
+   "id": "g08-20",
+   "q": "Qual é a relação entre a Casa IV e a Casa VII?",
+   "o": [
+    "oposição",
+    "quadratura",
+    "trígono",
+    "sextil",
+    "contígua"
+   ],
+   "a": 1,
+   "e": "Distância 3: quadratura."
+  },
+  {
+   "id": "g08-21",
+   "q": "Qual é a relação entre a Casa II e a Casa VIII?",
+   "o": [
+    "trígono",
+    "oposição",
+    "quadratura",
+    "sextil",
+    "contígua"
+   ],
+   "a": 1,
+   "e": "Distância 6: oposição."
+  },
+  {
+   "id": "g08-22",
+   "q": "Qual é a casa oposta à Casa I?",
+   "o": [
+    "Casa V — Prazer",
+    "Casa X — Carreira",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa VII — Relacionamentos",
+    "Casa IV — Lar"
+   ],
+   "a": 3,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-23",
+   "q": "Em qual casa fica o assunto \"origens\"?",
+   "o": [
+    "Casa IX — Conhecimento superior",
+    "Casa V — Prazer",
+    "Casa IV — Lar",
+    "Casa X — Carreira",
+    "Casa III — Comunicação"
+   ],
+   "a": 2,
+   "e": "Origens: Casa IV."
+  },
+  {
+   "id": "g08-24",
+   "q": "Qual é a casa oposta à Casa X?",
+   "o": [
+    "Casa III — Comunicação",
+    "Casa V — Prazer",
+    "Casa II — Recursos",
+    "Casa I — O Consulente",
+    "Casa IV — Lar"
+   ],
+   "a": 4,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-25",
+   "q": "Em qual casa fica o assunto \"criatividade\"?",
+   "o": [
+    "Casa V — Prazer",
+    "Casa I — O Consulente",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa II — Recursos",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 0,
+   "e": "Criatividade: Casa V."
+  },
+  {
+   "id": "g08-26",
+   "q": "Qual é a casa oposta à Casa VI?",
+   "o": [
+    "Casa III — Comunicação",
+    "Casa I — O Consulente",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa XII — Questões ocultas",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 3,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-27",
+   "q": "Qual é a origem das doze casas?",
+   "o": [
+    "O cálculo das Mães",
+    "A astrologia",
+    "A matemática dos bits",
+    "A alquimia",
+    "A numerologia"
+   ],
+   "a": 1,
+   "e": "Divisão astrológica."
+  },
+  {
+   "id": "g08-28",
+   "q": "Em qual casa fica o assunto \"filosofia\"?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa X — Carreira",
+    "Casa IX — Conhecimento superior",
+    "Casa III — Comunicação",
+    "Casa VIII — Transformação e patrimônio compartilhado"
+   ],
+   "a": 2,
+   "e": "Filosofia: Casa IX."
+  },
+  {
+   "id": "g08-29",
+   "q": "Qual é a casa oposta à Casa IV?",
+   "o": [
+    "Casa X — Carreira",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa XII — Questões ocultas",
+    "Casa V — Prazer",
+    "Casa XI — Amigos e projetos"
+   ],
+   "a": 0,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-30",
+   "q": "Em qual casa fica o assunto \"adversários declarados\"?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa III — Comunicação",
+    "Casa X — Carreira",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 4,
+   "e": "Adversários declarados: Casa VII."
+  },
+  {
+   "id": "g08-31",
+   "q": "Em qual casa fica o assunto \"dinheiro\"?",
+   "o": [
+    "Casa II — Recursos",
+    "Casa VII — Relacionamentos",
+    "Casa IX — Conhecimento superior",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa IV — Lar"
+   ],
+   "a": 0,
+   "e": "Dinheiro: Casa II."
+  },
+  {
+   "id": "g08-32",
+   "q": "Qual é a casa oposta à Casa XII?",
+   "o": [
+    "Casa V — Prazer",
+    "Casa II — Recursos",
+    "Casa III — Comunicação",
+    "Casa I — O Consulente",
+    "Casa VI — Trabalho cotidiano e saúde"
+   ],
+   "a": 4,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-33",
+   "q": "Em qual casa fica o assunto \"ensino superior\"?",
+   "o": [
+    "Casa III — Comunicação",
+    "Casa IV — Lar",
+    "Casa II — Recursos",
+    "Casa IX — Conhecimento superior",
+    "Casa XI — Amigos e projetos"
+   ],
+   "a": 3,
+   "e": "Ensino superior: Casa IX."
+  },
+  {
+   "id": "g08-34",
+   "q": "Em qual casa fica o assunto \"reputação\"?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa X — Carreira",
+    "Casa IV — Lar",
+    "Casa III — Comunicação",
+    "Casa VII — Relacionamentos"
+   ],
+   "a": 1,
+   "e": "Reputação: Casa X."
+  },
+  {
+   "id": "g08-35",
+   "q": "O que é a síntese de estudo do curso?",
+   "o": [
+    "A tabela oficial da tradição",
+    "Uma previsão",
+    "Um treino que combina figura e casa, sem ser regra única",
+    "Um fato histórico",
+    "Uma prova científica"
+   ],
+   "a": 2,
+   "e": "Os autores divergem."
+  },
+  {
+   "id": "g08-36",
+   "q": "Qual é a relação entre a Casa I e a Casa V?",
+   "o": [
+    "oposição",
+    "quadratura",
+    "sextil",
+    "contígua",
+    "trígono"
+   ],
+   "a": 4,
+   "e": "Distância 4: trígono."
+  },
+  {
+   "id": "g08-37",
+   "q": "Como tratar a afirmação de que as casas determinam o destino em cada área?",
+   "o": [
+    "Como alegação sem comprovação",
+    "Como fato histórico",
+    "Como regra matemática",
+    "Como doutrina universal",
+    "Como lei científica"
+   ],
+   "a": 0,
+   "e": "Não há comprovação."
+  },
+  {
+   "id": "g08-38",
+   "q": "Qual é a casa oposta à Casa II?",
+   "o": [
+    "Casa XI — Amigos e projetos",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa VII — Relacionamentos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa X — Carreira"
+   ],
+   "a": 1,
+   "e": "Oposta: seis casas adiante."
+  },
+  {
+   "id": "g08-39",
+   "q": "Qual casa representa o consulente?",
+   "o": [
+    "Casa II",
+    "Casa VII",
+    "Casa X",
+    "Casa I",
+    "Casa XII"
+   ],
+   "a": 3,
+   "e": "Casa I."
+  },
+  {
+   "id": "g08-40",
+   "q": "Em qual casa fica o assunto \"animais pequenos\"?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa XI — Amigos e projetos",
+    "Casa VI — Trabalho cotidiano e saúde",
+    "Casa II — Recursos",
+    "Casa IV — Lar"
+   ],
+   "a": 2,
+   "e": "Animais pequenos: Casa VI."
+  }
+ ]
+}

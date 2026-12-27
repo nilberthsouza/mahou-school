@@ -14,6 +14,7 @@ import { renderCaseStudy, renderDiaryEntry } from './casestudy.js';
 import { renderFigureSheet } from './figuresheet.js';
 import { renderShield } from './shieldview.js';
 import { renderCombine } from './xorview.js';
+import { renderHouseCards } from './housesheet.js';
 import { shieldFromIds, figure as geoFigure } from '../core/geomancy.js';
 
 const KINDS = { fact: 'Fato histórico documentado', doctrine: 'Doutrina da tradição', interpretation: 'Interpretação esotérica', practice: 'Prática contemporânea', claim: 'Alegação sem comprovação' };
@@ -60,6 +61,7 @@ export function renderBlocks(blocks, isSolved, data = {}) {
       case 'figuresheet': return renderFigureSheet((data.figures || {})[b.figure], data);
       case 'shield': return `<figure class="shieldfig">${renderShield(shieldFromIds(b.mothers))}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
       case 'combine': return `<figure class="shieldfig">${renderCombine(geoFigure(b.a), geoFigure(b.b))}<figcaption class="meta">${esc(b.caption || '')}</figcaption></figure>`;
+      case 'housesheet': return renderHouseCards(((data.houses || [])).filter(h => !b.houses || b.houses.includes(h.n)));
       case 'consultation': return renderConsultation(b.cases, data);
       case 'relations': return renderRelations(b.hexagrams, data);
       case 'sequence': return renderSequence(b.kind, b.from, b.to, data);

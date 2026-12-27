@@ -343,3 +343,16 @@
 - Correção: o CLAUDE.md tinha a linha do Tarot alterada por engano no Cap. 6; restaurada.
 - Verificado no navegador: laboratório, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
 - Próximo: Cap. 8 (as doze casas).
+
+## 2026-12-25 (37) — Geomancia Cap. 8: As doze casas
+- TDD: `tests/geomancy-houses.test.mjs` (5) e `tests/geomancy-ch08.test.mjs` (7); 371 testes passando.
+- Dados: `content/data/geomancy-houses.json` (12 casas: nome e assuntos da especificação, signo natural, resumo, 2 perguntas-exemplo).
+- `js/core/geomancy-tools.js`: `houseOpposite`, `houseTrines`, `houseRelation` (por distância: contígua, sextil, quadratura, trígono, oposição), `findHousesBySubject` (sem acento nem caixa), `readFigureInHouse`.
+- Novo `#/houses` (cartas das casas, busca por assunto, figura em casa) e `js/ui/housesheet.js`; bloco de aula `housesheet`.
+- 5 aulas (origem e estrutura; casas I–IV; V–VIII; IX–XII; interpretar pela localização), 20 exercícios, 40 questões, prática de 25 itens em 5 formatos conferidos com dados e motor.
+- Decisão de conteúdo: o significado de cada figura em cada casa NÃO é apresentado como tabela da tradição, pois os autores divergem; a ferramenta gera uma "síntese de estudo" rotulada, que combina tendência e palavras-chave da figura com os assuntos da casa. Aspectos (oposição, trígono etc.) são vocabulário astrológico emprestado; angulares, sucedentes e cadentes ficam para o Cap. 9.
+- Cuidado ético: Casas VI, VIII e XII têm notas contra diagnóstico, previsão de morte e leitura fatalista.
+- Casa do assunto deve ser escolhida antes de olhar as figuras (evita viés).
+- Pendente: conferir a lista de assuntos por casa em Skinner/Greer.
+- Verificado no navegador: `#/houses`, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
+- Próximo: Cap. 9 (o mapa das casas).

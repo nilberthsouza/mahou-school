@@ -1,0 +1,894 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a origem astrológica das doze casas.",
+      "Relacionar cada casa a um assunto da vida e a um signo natural.",
+      "Entender que a posição de uma figura (a casa) acrescenta um assunto à leitura."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "De onde vêm as casas"
+    },
+    {
+     "type": "p",
+     "text": "As doze casas vêm da astrologia: dividem o céu, ou o círculo da vida, em doze setores, cada um dedicado a um grupo de assuntos. A geomancia as adotou, e a Idade Média e o Renascimento ensinaram a distribuir as figuras de uma consulta pelas casas. A divisão das casas pode ser feita de modos diferentes em astrologia; na geomancia, as casas são apenas doze posições numeradas, sem cálculo de horário ou de local."
+    },
+    {
+     "type": "p",
+     "text": "Cada casa trata de um conjunto de assuntos, como dinheiro, família, trabalho ou parcerias. Na ordem natural, cada casa também corresponde a um dos signos do zodíaco, da Casa I (Áries) à Casa XII (Peixes). Essa correspondência é uma convenção da tradição, e não um fato comprovado."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Casa",
+      "Signo natural",
+      "Casa",
+      "Signo natural"
+     ],
+     "rows": [
+      [
+       "I",
+       "Áries",
+       "VII",
+       "Libra"
+      ],
+      [
+       "II",
+       "Touro",
+       "VIII",
+       "Escorpião"
+      ],
+      [
+       "III",
+       "Gêmeos",
+       "IX",
+       "Sagitário"
+      ],
+      [
+       "IV",
+       "Câncer",
+       "X",
+       "Capricórnio"
+      ],
+      [
+       "V",
+       "Leão",
+       "XI",
+       "Aquário"
+      ],
+      [
+       "VI",
+       "Virgem",
+       "XII",
+       "Peixes"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como as casas se ligam ao escudo"
+    },
+    {
+     "type": "p",
+     "text": "Na consulta, as figuras do escudo são distribuídas pelas casas: nas casas I a IV ficam as quatro Mães, nas casas V a VIII as quatro Filhas e nas casas IX a XII as quatro Sobrinhas. O Capítulo 9 ensina a construir esse mapa. Neste capítulo, o foco é o significado de cada casa. A pergunta que se faz a uma figura é dupla: o que a figura significa e em que assunto ela aparece."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Casa",
+       "Um dos 12 setores de assuntos da vida."
+      ],
+      [
+       "Casa I",
+       "O consulente."
+      ],
+      [
+       "Signo natural",
+       "O signo que corresponde à casa na ordem do zodíaco: I Áries … XII Peixes."
+      ],
+      [
+       "Posição da figura",
+       "A casa onde ela está indica o assunto em que se aplica."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A divisão em doze casas é uma convenção astrológica documentada; a geomancia a usa como um conjunto de doze posições numeradas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina que cada casa trata de um grupo de assuntos e que o signo natural de cada casa segue a ordem do zodíaco."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as casas como um mapa da vida do consulente, indo do eu (Casa I) ao que está oculto (Casa XII)."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes memorizam as casas por palavras-chave de um ou dois termos, para consultá-las sem recorrer a tabelas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as casas determinam o destino em cada área da vida é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "As doze casas têm origem em qual saber?",
+     "o": [
+      "Astrologia",
+      "Matemática dos bits",
+      "Cálculo das Mães",
+      "Alquimia medieval",
+      "Quiromancia"
+     ],
+     "a": 0,
+     "e": "Elas vêm da astrologia."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao signo natural:",
+     "pairs": [
+      [
+       "Casa I",
+       "Áries"
+      ],
+      [
+       "Casa IV",
+       "Câncer"
+      ],
+      [
+       "Casa VII",
+       "Libra"
+      ],
+      [
+       "Casa X",
+       "Capricórnio"
+      ]
+     ],
+     "e": "Ordem do zodíaco."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que casas ficam as quatro Mães no mapa das casas?",
+     "o": [
+      "Casas V a VIII",
+      "Casas I a IV",
+      "Casas IX a XII",
+      "Casas I, V, IX e XII",
+      "Apenas a Casa I"
+     ],
+     "a": 1,
+     "e": "Mães nas casas I–IV."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene os grupos de figuras nas casas, da I à XII:",
+     "items": [
+      "Mães",
+      "Filhas",
+      "Sobrinhas"
+     ],
+     "e": "I–IV, V–VIII, IX–XII."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as casas I, II, III e IV e seus assuntos.",
+      "Reconhecer a Casa I como a pessoa que consulta.",
+      "Escolher entre casas vizinhas pelo assunto da pergunta."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Casas I a IV"
+    },
+    {
+     "type": "p",
+     "text": "As quatro primeiras casas tratam do eu e do círculo mais próximo: a pessoa (I), o que ela tem (II), o que está à sua volta (III) e o lar (IV). Os assuntos abaixo seguem a lista do curso; os autores divergem nos detalhes."
+    },
+    {
+     "type": "housesheet",
+     "houses": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A Casa I é a casa do consulente: mostra a pessoa que consulta, sua condição atual e o estado geral. Em muitas leituras, olha-se primeiro para ela, porque tudo o mais é visto a partir da pessoa. A Casa II trata dos recursos: dinheiro, patrimônio e bens materiais. A Casa III trata da comunicação e do entorno próximo: irmãos, vizinhos, estudos básicos e deslocamentos curtos. A Casa IV trata do lar, da família, da residência, dos imóveis e das origens."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Casa I",
+       "Consulente: identidade, condição atual, estado geral."
+      ],
+      [
+       "Casa II",
+       "Recursos: dinheiro, patrimônio."
+      ],
+      [
+       "Casa III",
+       "Comunicação: irmãos, vizinhos, estudos básicos, deslocamentos curtos."
+      ],
+      [
+       "Casa IV",
+       "Lar: família, residência, imóveis, origens."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os assuntos listados para cada casa são uma convenção do curso, baseada na tradição astrológica; não resultam de medição ou experimento."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A Casa I representa o consulente em quase todas as tradições geomânticas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há quem leia a Casa II também como o que o consulente valoriza, e não só como dinheiro."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes começam pela Casa I para ver como está a pessoa antes de olhar o assunto."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a figura da Casa II prevê com exatidão o valor de uma renda futura é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual casa é a do consulente?",
+     "o": [
+      "Casa II",
+      "Casa VII",
+      "Casa I",
+      "Casa X",
+      "Casa XII"
+     ],
+     "a": 2,
+     "e": "Casa I."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao assunto:",
+     "pairs": [
+      [
+       "Casa II",
+       "Dinheiro"
+      ],
+      [
+       "Casa III",
+       "Irmãos"
+      ],
+      [
+       "Casa IV",
+       "Residência"
+      ],
+      [
+       "Casa I",
+       "Identidade"
+      ]
+     ],
+     "e": "Casas I a IV."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma pergunta sobre a compra de um imóvel toca qual casa?",
+     "o": [
+      "Casa II — Recursos",
+      "Casa VII — Relacionamentos",
+      "Casa X — Carreira",
+      "Casa IV — Lar",
+      "Casa XI — Amigos e projetos"
+     ],
+     "a": 3,
+     "e": "Imóveis: Casa IV (e Casa II pelos recursos)."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as casas I a IV:",
+     "items": [
+      "Casa I",
+      "Casa II",
+      "Casa III",
+      "Casa IV"
+     ],
+     "e": "Ordem numérica."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as casas V, VI, VII e VIII e seus assuntos.",
+      "Distinguir Casa VII (o outro declarado) e Casa XII (o oculto), que serão comparadas adiante.",
+      "Reconhecer a Casa VIII como o que vem dos outros ou termina."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Casas V a VIII"
+    },
+    {
+     "type": "p",
+     "text": "O segundo quarteto trata do que se faz, do que se cuida e do que se compartilha: o prazer e a criação (V), a rotina, o trabalho de execução e a saúde (VI), o parceiro e o contrato (VII) e o que passa pelas mãos dos outros ou termina (VIII)."
+    },
+    {
+     "type": "housesheet",
+     "houses": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A Casa V trata de romance, filhos, criatividade e diversão. A Casa VI trata de rotina, trabalho subordinado, animais pequenos, saúde e cuidados. A Casa VII trata de casamento, parceiros, contratos e adversários declarados: é a casa do outro, em oposição à Casa I. A Casa VIII trata de heranças, recursos de terceiros, perdas e mortalidade. Perdas, nessa casa, são principalmente perdas ligadas a bens e vínculos; o tema da morte deve ser tratado com respeito, e não como previsão."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Casa V",
+       "Prazer: romance, filhos, criatividade, diversão."
+      ],
+      [
+       "Casa VI",
+       "Rotina, trabalho subordinado, saúde e cuidados."
+      ],
+      [
+       "Casa VII",
+       "Relacionamentos: casamento, parceiros, contratos, adversários declarados."
+      ],
+      [
+       "Casa VIII",
+       "Heranças, recursos de terceiros, perdas, mortalidade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Casa VII é, no círculo das casas, a casa oposta à Casa I, o que explica seu papel de casa do outro."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga a Casa VI à saúde e à rotina, e a Casa VIII a heranças e a perdas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a Casa V como o que a pessoa cria por prazer, incluindo filhos e obras."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes usam a Casa VI para perguntas sobre rotina e trabalho de execução, e evitam diagnósticos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma figura na Casa VI diagnostica doenças ou prevê a morte é alegação sem comprovação, e não deve substituir cuidado médico."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Casa VII trata de:",
+     "o": [
+      "Casamento, parceiros, contratos e adversários declarados",
+      "Heranças e perdas",
+      "Filosofia e religião",
+      "Profissão e reputação",
+      "Inimigos secretos"
+     ],
+     "a": 0,
+     "e": "Casa do outro."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao assunto:",
+     "pairs": [
+      [
+       "Casa V",
+       "Filhos"
+      ],
+      [
+       "Casa VI",
+       "Saúde e cuidados"
+      ],
+      [
+       "Casa VII",
+       "Contratos"
+      ],
+      [
+       "Casa VIII",
+       "Heranças"
+      ]
+     ],
+     "e": "Casas V a VIII."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual casa é a oposta da Casa I?",
+     "o": [
+      "Casa II — Recursos",
+      "Casa VI — Trabalho cotidiano e saúde",
+      "Casa VIII — Transformação e patrimônio compartilhado",
+      "Casa X — Carreira",
+      "Casa VII — Relacionamentos"
+     ],
+     "a": 4,
+     "e": "I e VII são opostas."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as casas V a VIII:",
+     "items": [
+      "Casa V",
+      "Casa VI",
+      "Casa VII",
+      "Casa VIII"
+     ],
+     "e": "Ordem numérica."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as casas IX, X, XI e XII e seus assuntos.",
+      "Distinguir a Casa X (vida pública) da Casa VI (rotina).",
+      "Interpretar a Casa XII com cuidado, sem determinismo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Casas IX a XII"
+    },
+    {
+     "type": "p",
+     "text": "O último quarteto trata do horizonte e do que está além do círculo próximo: o conhecimento superior e as viagens longas (IX), a carreira e a reputação (X), os amigos, os grupos e as esperanças (XI) e o que está oculto (XII)."
+    },
+    {
+     "type": "housesheet",
+     "houses": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A Casa IX trata de filosofia, religião, viagens longas e ensino superior. A Casa X trata de profissão, reputação, autoridade e reconhecimento. A Casa XI trata de amizades, grupos, apoio e esperanças. A Casa XII trata de inimigos secretos, isolamento, restrições e dificuldades ocultas. Em todas as tradições, a Casa XII exige cautela: lê-la como destino fatal é um erro de método, e a leitura deve se limitar a apontar o que merece atenção."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Casa IX",
+       "Conhecimento superior: filosofia, religião, viagens longas, ensino superior."
+      ],
+      [
+       "Casa X",
+       "Carreira: profissão, reputação, autoridade, reconhecimento."
+      ],
+      [
+       "Casa XI",
+       "Amigos e projetos: amizades, grupos, apoio, esperanças."
+      ],
+      [
+       "Casa XII",
+       "Questões ocultas: inimigos secretos, isolamento, restrições, dificuldades ocultas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O curso lista quatro assuntos por casa a partir da Casa II; as tradições diferem na ênfase e nos nomes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga a Casa X à vida pública e a Casa XII ao que está oculto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a Casa XI como a rede de apoio de que a pessoa dispõe para realizar o que espera."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes tratam a Casa XII como convite à atenção e à investigação, e não como sentença."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a figura da Casa XII prova a existência de inimigos secretos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Casa X trata de:",
+     "o": [
+      "Heranças e perdas",
+      "Inimigos secretos",
+      "Irmãos e vizinhos",
+      "Profissão, reputação, autoridade e reconhecimento",
+      "Filhos"
+     ],
+     "a": 3,
+     "e": "Carreira."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao assunto:",
+     "pairs": [
+      [
+       "Casa IX",
+       "Viagens longas"
+      ],
+      [
+       "Casa X",
+       "Reputação"
+      ],
+      [
+       "Casa XI",
+       "Amizades"
+      ],
+      [
+       "Casa XII",
+       "Isolamento"
+      ]
+     ],
+     "e": "Casas IX a XII."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a atitude mais prudente diante de uma figura de aspecto difícil na Casa XII?",
+     "o": [
+      "Concluir que há inimigos secretos",
+      "Tratar como motivo de atenção, sem determinismo",
+      "Concluir que o consulente está condenado",
+      "Esconder o resultado",
+      "Repetir a consulta até mudar"
+     ],
+     "a": 1,
+     "e": "A Casa XII exige cautela."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as casas IX a XII:",
+     "items": [
+      "Casa IX",
+      "Casa X",
+      "Casa XI",
+      "Casa XII"
+     ],
+     "e": "Ordem numérica."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Escolher a casa do consulente e a casa do assunto de uma pergunta.",
+      "Relacionar casas por oposição e por trígono.",
+      "Fazer uma síntese de estudo de uma figura em uma casa, sem apresentá-la como regra única."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretar pela localização"
+    },
+    {
+     "type": "p",
+     "text": "Interpretar pela localização combina três perguntas: qual figura está ali, qual é o assunto da casa e como a figura se aplica a esse assunto. A Casa I (o consulente) mostra quem pergunta; a casa do assunto é a que trata do tema da pergunta. Em uma pergunta sobre um aumento de salário, por exemplo, a Casa I é o consulente e a Casa II (dinheiro) ou a Casa X (carreira) pode ser a casa do assunto."
+    },
+    {
+     "type": "p",
+     "text": "As casas também se relacionam entre si. Casas opostas (I e VII, II e VIII, III e IX, IV e X, V e XI, VI e XII) formam pares de contraste: o eu e o outro, o que se tem e o que vem de fora, e assim por diante. Casas em trígono (por exemplo, I, V e IX) compartilham um tom comum. Esses termos vêm da astrologia e serão aprofundados no Capítulo 9."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Casa",
+      "Oposta",
+      "Trígonos"
+     ],
+     "rows": [
+      [
+       "I",
+       "VII",
+       "V e IX"
+      ],
+      [
+       "II",
+       "VIII",
+       "VI e X"
+      ],
+      [
+       "III",
+       "IX",
+       "VII e XI"
+      ],
+      [
+       "IV",
+       "X",
+       "VIII e XII"
+      ],
+      [
+       "V",
+       "XI",
+       "IX e I"
+      ],
+      [
+       "VI",
+       "XII",
+       "X e II"
+      ],
+      [
+       "VII",
+       "I",
+       "XI e III"
+      ],
+      [
+       "VIII",
+       "II",
+       "XII e IV"
+      ],
+      [
+       "IX",
+       "III",
+       "I e V"
+      ],
+      [
+       "X",
+       "IV",
+       "II e VI"
+      ],
+      [
+       "XI",
+       "V",
+       "III e VII"
+      ],
+      [
+       "XII",
+       "VI",
+       "IV e VIII"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O curso oferece, na página As doze casas, uma síntese de estudo que combina a tendência e as palavras-chave de uma figura com os assuntos de uma casa. Ela é um treino de raciocínio, e não uma tabela da tradição: os autores divergem sobre o significado de cada figura em cada casa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Casa do consulente",
+       "Casa I."
+      ],
+      [
+       "Casa do assunto",
+       "A casa que trata do tema da pergunta."
+      ],
+      [
+       "Casas opostas",
+       "Distância de 6 casas: I–VII, II–VIII, III–IX, IV–X, V–XI, VI–XII."
+      ],
+      [
+       "Síntese de estudo",
+       "Treino de leitura que combina figura e casa; não é regra única."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Casas opostas estão sempre a seis casas de distância; cada casa tem exatamente uma oposta."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga a leitura à casa do consulente e à casa do assunto, e faz aparecer o mesmo tema por mais de uma casa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quando um assunto toca duas casas, muitos autores leem as duas e comparam as figuras."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes anotam a casa do consulente e a casa do assunto antes de olhar as figuras, para não escolher depois do resultado."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que escolher a casa do assunto depois de ver as figuras produz leituras mais exatas é alegação sem comprovação: o contrário é mais provável."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que se faz primeiro, antes de olhar as figuras?",
+     "o": [
+      "Escolher a figura favorável",
+      "Procurar a casa com mais figuras iguais",
+      "Decidir a casa do consulente e a casa do assunto",
+      "Calcular o Juiz",
+      "Repetir a consulta"
+     ],
+     "a": 2,
+     "e": "Escolha prévia evita viés."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa à sua oposta:",
+     "pairs": [
+      [
+       "Casa I",
+       "Casa VII"
+      ],
+      [
+       "Casa II",
+       "Casa VIII"
+      ],
+      [
+       "Casa IV",
+       "Casa X"
+      ],
+      [
+       "Casa VI",
+       "Casa XII"
+      ]
+     ],
+     "e": "Distância de seis casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais casas formam trígono com a Casa I?",
+     "o": [
+      "Casas II e VI",
+      "Casas III e VII",
+      "Casas IV e VIII",
+      "Casas VII e XI",
+      "Casas V e IX"
+     ],
+     "a": 4,
+     "e": "I, V e IX."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o raciocínio de uma síntese de estudo:",
+     "items": [
+      "Ver a figura",
+      "Ver o assunto da casa",
+      "Aplicar as ideias da figura a esse assunto",
+      "Registrar que é uma síntese de estudo"
+     ],
+     "e": "Da figura ao registro."
+    }
+   ]
+  }
+ }
+}

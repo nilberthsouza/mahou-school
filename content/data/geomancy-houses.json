@@ -1,0 +1,209 @@
+{
+ "tradition": "Os assuntos das casas vêm da astrologia e são doutrina da tradição; os autores divergem nos detalhes, e as correspondências não são fatos comprovados.",
+ "houses": [
+  {
+   "n": 1,
+   "roman": "I",
+   "name": "O Consulente",
+   "sign": "Áries",
+   "summary": "A pessoa que consulta, sua identidade e sua situação geral.",
+   "themes": [
+    "Identidade",
+    "Condição atual",
+    "Estado geral",
+    "Aparência e disposição"
+   ],
+   "questions": [
+    "Como estou atravessando este período?",
+    "Que postura devo adotar agora?"
+   ]
+  },
+  {
+   "n": 2,
+   "roman": "II",
+   "name": "Recursos",
+   "sign": "Touro",
+   "summary": "O que a pessoa possui e como administra seus meios.",
+   "themes": [
+    "Dinheiro",
+    "Patrimônio",
+    "Recursos materiais",
+    "Ganhos e posses"
+   ],
+   "questions": [
+    "Minha renda vai melhorar?",
+    "Devo guardar ou gastar este valor?"
+   ]
+  },
+  {
+   "n": 3,
+   "roman": "III",
+   "name": "Comunicação",
+   "sign": "Gêmeos",
+   "summary": "O entorno próximo, a troca de informações e os pequenos deslocamentos.",
+   "themes": [
+    "Irmãos",
+    "Vizinhos",
+    "Estudos básicos",
+    "Deslocamentos curtos"
+   ],
+   "questions": [
+    "Como vai o contato com meus irmãos?",
+    "Esta mensagem será bem recebida?"
+   ]
+  },
+  {
+   "n": 4,
+   "roman": "IV",
+   "name": "Lar",
+   "sign": "Câncer",
+   "summary": "A casa, a família e as origens.",
+   "themes": [
+    "Família",
+    "Residência",
+    "Imóveis",
+    "Origens"
+   ],
+   "questions": [
+    "Devo me mudar de casa?",
+    "Como está a situação do imóvel da família?"
+   ]
+  },
+  {
+   "n": 5,
+   "roman": "V",
+   "name": "Prazer",
+   "sign": "Leão",
+   "summary": "O que se faz por gosto: afetos, filhos e criação.",
+   "themes": [
+    "Romance",
+    "Filhos",
+    "Criatividade",
+    "Diversão"
+   ],
+   "questions": [
+    "Este projeto criativo vale a pena?",
+    "Como será o início deste namoro?"
+   ]
+  },
+  {
+   "n": 6,
+   "roman": "VI",
+   "name": "Trabalho cotidiano e saúde",
+   "sign": "Virgem",
+   "summary": "A rotina, o trabalho de execução e o cuidado do dia a dia.",
+   "themes": [
+    "Rotina",
+    "Trabalho subordinado",
+    "Animais pequenos",
+    "Saúde e cuidados"
+   ],
+   "questions": [
+    "Como será minha rotina no novo emprego?",
+    "Que cuidados devo ter com minha saúde?"
+   ]
+  },
+  {
+   "n": 7,
+   "roman": "VII",
+   "name": "Relacionamentos",
+   "sign": "Libra",
+   "summary": "O outro: parceiro, contrato e oponente declarado.",
+   "themes": [
+    "Casamento",
+    "Parceiros",
+    "Contratos",
+    "Adversários declarados"
+   ],
+   "questions": [
+    "Este contrato é vantajoso?",
+    "Como será a parceria com esta pessoa?"
+   ]
+  },
+  {
+   "n": 8,
+   "roman": "VIII",
+   "name": "Transformação e patrimônio compartilhado",
+   "sign": "Escorpião",
+   "summary": "O que vem dos outros ou termina: heranças, dívidas e fins de ciclo.",
+   "themes": [
+    "Heranças",
+    "Recursos de terceiros",
+    "Perdas",
+    "Mortalidade"
+   ],
+   "questions": [
+    "Haverá herança neste processo?",
+    "Como sair desta dívida?"
+   ]
+  },
+  {
+   "n": 9,
+   "roman": "IX",
+   "name": "Conhecimento superior",
+   "sign": "Sagitário",
+   "summary": "O que amplia o horizonte: estudo avançado, fé e viagens longas.",
+   "themes": [
+    "Filosofia",
+    "Religião",
+    "Viagens longas",
+    "Ensino superior"
+   ],
+   "questions": [
+    "Devo fazer este curso no exterior?",
+    "A viagem longa será proveitosa?"
+   ]
+  },
+  {
+   "n": 10,
+   "roman": "X",
+   "name": "Carreira",
+   "sign": "Capricórnio",
+   "summary": "A vida pública: ofício, reputação e autoridade.",
+   "themes": [
+    "Profissão",
+    "Reputação",
+    "Autoridade",
+    "Reconhecimento"
+   ],
+   "questions": [
+    "Serei promovido?",
+    "Devo mudar de carreira?"
+   ]
+  },
+  {
+   "n": 11,
+   "roman": "XI",
+   "name": "Amigos e projetos",
+   "sign": "Aquário",
+   "summary": "As redes de apoio, os grupos e as esperanças.",
+   "themes": [
+    "Amizades",
+    "Grupos",
+    "Apoio",
+    "Esperanças"
+   ],
+   "questions": [
+    "Posso contar com este grupo?",
+    "Este projeto coletivo vai avançar?"
+   ]
+  },
+  {
+   "n": 12,
+   "roman": "XII",
+   "name": "Questões ocultas",
+   "sign": "Peixes",
+   "summary": "O que está fora de vista: limites, retiro e dificuldades veladas.",
+   "themes": [
+    "Inimigos secretos",
+    "Isolamento",
+    "Restrições",
+    "Dificuldades ocultas"
+   ],
+   "questions": [
+    "O que me limita sem que eu perceba?",
+    "Preciso de um período de retiro?"
+   ]
+  }
+ ]
+}

@@ -239,9 +239,38 @@
     {
       "id": "ch08",
       "title": "As doze casas geomânticas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Os doze temas das casas, da casa do consulente às questões ocultas, e a ligação com as casas astrológicas.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Origem e estrutura das doze casas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Casas I a IV: o eu e o lar",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Casas V a VIII: prazer, rotina e o outro",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Casas IX a XII: horizonte, carreira e o oculto",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Interpretar pela localização",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-08.json",
+      "questionsFile": "content/questions/geomancy-chapter-08.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-08-classify.json"
     },
     {
       "id": "ch09",
