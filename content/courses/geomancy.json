@@ -275,9 +275,38 @@
     {
       "id": "ch09",
       "title": "O mapa das casas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Mapa das casas: casas angulares, sucedentes e cadentes, significadores e distribuição das figuras.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Do escudo ao mapa das casas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Lendo casa por casa",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Relações astrológicas entre as casas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Interpretação aprofundada",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Montar e comparar mapas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/geomancy-chapter-09.json",
+      "questionsFile": "content/questions/geomancy-chapter-09.json",
+      "practicalFile": "content/practical-exams/geomancy-chapter-09-classify.json"
     },
     {
       "id": "ch10",

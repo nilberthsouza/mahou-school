@@ -1,0 +1,526 @@
+{
+ "courseId": "geomancy",
+ "chapterId": "ch09",
+ "questions": [
+  {
+   "id": "g09-01",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual figura fica na Casa V?",
+   "o": [
+    "Via",
+    "Albus",
+    "Tristitia",
+    "Caput Draconis",
+    "Amissio"
+   ],
+   "a": 2,
+   "e": "Casa V: 0001, Tristitia."
+  },
+  {
+   "id": "g09-02",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual figura fica na Casa X?",
+   "o": [
+    "Puella",
+    "Carcer",
+    "Conjunctio",
+    "Puer",
+    "Populus"
+   ],
+   "a": 0,
+   "e": "Casa X: 1011, Puella."
+  },
+  {
+   "id": "g09-03",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual figura fica na Casa VIII?",
+   "o": [
+    "Caput Draconis",
+    "Fortuna Minor",
+    "Fortuna Major",
+    "Conjunctio",
+    "Carcer"
+   ],
+   "a": 4,
+   "e": "Casa VIII: 1001, Carcer."
+  },
+  {
+   "id": "g09-04",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual figura fica na Casa VII?",
+   "o": [
+    "Acquisitio",
+    "Carcer",
+    "Rubeus",
+    "Fortuna Minor",
+    "Populus"
+   ],
+   "a": 1,
+   "e": "Casa VII: 1001, Carcer."
+  },
+  {
+   "id": "g09-05",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual figura fica na Casa IX?",
+   "o": [
+    "Acquisitio",
+    "Puer",
+    "Albus",
+    "Fortuna Minor",
+    "Tristitia"
+   ],
+   "a": 3,
+   "e": "Casa IX: 1100, Fortuna Minor."
+  },
+  {
+   "id": "g09-06",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual figura resulta da combinação das figuras das Casas I e X?",
+   "o": [
+    "Populus",
+    "Tristitia",
+    "Via",
+    "Acquisitio",
+    "Puella"
+   ],
+   "a": 0,
+   "e": "1111 ⊕ 1111 = 0000, Populus."
+  },
+  {
+   "id": "g09-07",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual figura fica na Casa VIII?",
+   "o": [
+    "Rubeus",
+    "Tristitia",
+    "Via",
+    "Puella",
+    "Puer"
+   ],
+   "a": 2,
+   "e": "Casa VIII: 1111, Via."
+  },
+  {
+   "id": "g09-08",
+   "q": "A Casa VI é:",
+   "o": [
+    "angular",
+    "sucedente",
+    "intermediária",
+    "derivada",
+    "cadente"
+   ],
+   "a": 4,
+   "e": "Casa VI: cadente."
+  },
+  {
+   "id": "g09-09",
+   "q": "Em Laetitia e Tristitia, a relação entre as figuras é:",
+   "o": [
+    "igual",
+    "reversa",
+    "invertida",
+    "nenhuma",
+    "idêntica"
+   ],
+   "a": 1,
+   "e": "1000 virada de cabeça para baixo dá 0001."
+  },
+  {
+   "id": "g09-10",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual figura resulta da combinação das figuras das Casas I e VII?",
+   "o": [
+    "Puella",
+    "Rubeus",
+    "Fortuna Minor",
+    "Albus",
+    "Fortuna Major"
+   ],
+   "a": 3,
+   "e": "0101 ⊕ 0111 = 0010, Albus."
+  },
+  {
+   "id": "g09-11",
+   "q": "De onde vêm as casas angulares, sucedentes e cadentes?",
+   "o": [
+    "Do cálculo das Mães",
+    "Da matemática dos bits",
+    "Da numerologia",
+    "Da quiromancia",
+    "Da astrologia"
+   ],
+   "a": 4,
+   "e": "Doutrina herdada."
+  },
+  {
+   "id": "g09-12",
+   "q": "Mães, da 1ª à 4ª: Fortuna Major, Tristitia, Caput Draconis, Puer. Qual figura resulta da combinação das figuras das Casas II e VIII?",
+   "o": [
+    "Conjunctio",
+    "Puella",
+    "Cauda Draconis",
+    "Rubeus",
+    "Fortuna Major"
+   ],
+   "a": 2,
+   "e": "0001 ⊕ 1111 = 1110, Cauda Draconis."
+  },
+  {
+   "id": "g09-13",
+   "q": "A Casa I é:",
+   "o": [
+    "angular",
+    "sucedente",
+    "cadente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 0,
+   "e": "Casa I: angular."
+  },
+  {
+   "id": "g09-14",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual figura fica na Casa VII?",
+   "o": [
+    "Conjunctio",
+    "Puella",
+    "Acquisitio",
+    "Caput Draconis",
+    "Laetitia"
+   ],
+   "a": 3,
+   "e": "Casa VII: 0111, Caput Draconis."
+  },
+  {
+   "id": "g09-15",
+   "q": "Como tratar a ideia de que uma figura em casa angular vence qualquer outra?",
+   "o": [
+    "Como fato histórico",
+    "Como alegação sem comprovação",
+    "Como regra matemática",
+    "Como doutrina universal",
+    "Como lei científica"
+   ],
+   "a": 1,
+   "e": "Doutrina astrológica, e não fato."
+  },
+  {
+   "id": "g09-16",
+   "q": "Mães, da 1ª à 4ª: Via, Populus, Puer, Albus. Qual figura fica na Casa VI?",
+   "o": [
+    "Rubeus",
+    "Albus",
+    "Amissio",
+    "Conjunctio",
+    "Tristitia"
+   ],
+   "a": 2,
+   "e": "Casa VI: 1010, Amissio."
+  },
+  {
+   "id": "g09-17",
+   "q": "Por que o mapa é determinado pelas Mães?",
+   "o": [
+    "Porque as casas sorteiam as figuras",
+    "Porque o Juiz escolhe as casas",
+    "Por acaso",
+    "Porque o consulente decide",
+    "Porque as demais figuras são calculadas a partir delas"
+   ],
+   "a": 4,
+   "e": "Mesmas Mães, mesmo mapa."
+  },
+  {
+   "id": "g09-18",
+   "q": "Mães, da 1ª à 4ª: Cauda Draconis, Albus, Rubeus, Fortuna Minor. Qual figura fica na Casa VI?",
+   "o": [
+    "Puella",
+    "Rubeus",
+    "Fortuna Major",
+    "Via",
+    "Conjunctio"
+   ],
+   "a": 0,
+   "e": "Casa VI: 1011, Puella."
+  },
+  {
+   "id": "g09-19",
+   "q": "O que fazer quando os significadores têm tendências opostas?",
+   "o": [
+    "Ignorar o assunto",
+    "Refazer a consulta",
+    "Escolher a mais favorável",
+    "Registrar a contradição, sem decidir só por uma figura",
+    "Concluir que o resultado é falso"
+   ],
+   "a": 3,
+   "e": "Contradições são registradas."
+  },
+  {
+   "id": "g09-20",
+   "q": "O que é uma figura repetida no mapa?",
+   "o": [
+    "Um erro de cálculo",
+    "A mesma figura em mais de uma casa",
+    "Um Juiz par",
+    "Uma casa vazia",
+    "Uma Mãe sorteada duas vezes"
+   ],
+   "a": 1,
+   "e": "Merece atenção, sem prova de realização."
+  },
+  {
+   "id": "g09-21",
+   "q": "A Casa II é:",
+   "o": [
+    "angular",
+    "sucedente",
+    "cadente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 1,
+   "e": "Casa II: sucedente."
+  },
+  {
+   "id": "g09-22",
+   "q": "Em Laetitia e Caput Draconis, a relação entre as figuras é:",
+   "o": [
+    "igual",
+    "reversa",
+    "nenhuma",
+    "invertida",
+    "idêntica"
+   ],
+   "a": 3,
+   "e": "1000 e 0111 têm todas as linhas trocadas."
+  },
+  {
+   "id": "g09-23",
+   "q": "Mães, da 1ª à 4ª: Acquisitio, Amissio, Puella, Conjunctio. Qual figura fica na Casa XI?",
+   "o": [
+    "Amissio",
+    "Puer",
+    "Via",
+    "Carcer",
+    "Cauda Draconis"
+   ],
+   "a": 2,
+   "e": "Casa XI: 1111, Via."
+  },
+  {
+   "id": "g09-24",
+   "q": "Qual é a casa oposta à Casa IV?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa III — Comunicação",
+    "Casa VII — Relacionamentos",
+    "Casa VIII — Transformação e patrimônio compartilhado",
+    "Casa X — Carreira"
+   ],
+   "a": 4,
+   "e": "IV e X."
+  },
+  {
+   "id": "g09-25",
+   "q": "Quando se escolhe a casa do assunto?",
+   "o": [
+    "Antes de olhar as figuras",
+    "Depois de ver as figuras",
+    "Depois do Juiz",
+    "Só no fim",
+    "Depois de refazer a consulta"
+   ],
+   "a": 0,
+   "e": "Evita viés."
+  },
+  {
+   "id": "g09-26",
+   "q": "Quais são as casas sucedentes?",
+   "o": [
+    "I, IV, VII e X",
+    "III, VI, IX e XII",
+    "I, V e IX",
+    "II, V, VIII e XI",
+    "II, VI e X"
+   ],
+   "a": 3,
+   "e": "Sucedentes: 2, 5, 8, 11."
+  },
+  {
+   "id": "g09-27",
+   "q": "O Juiz ocupa uma das doze casas?",
+   "o": [
+    "Sim, a Casa XII",
+    "Não; acompanha o mapa como resumo",
+    "Sim, a Casa I",
+    "Sim, a Casa VII",
+    "Sim, qualquer casa"
+   ],
+   "a": 1,
+   "e": "As 12 casas são ocupadas por Mães, Filhas e Sobrinhas."
+  },
+  {
+   "id": "g09-28",
+   "q": "Qual é o significador do consulente?",
+   "o": [
+    "A figura da Casa VII",
+    "O Juiz",
+    "A figura da Casa I",
+    "A figura da Casa X",
+    "A figura da Casa XII"
+   ],
+   "a": 2,
+   "e": "Casa I."
+  },
+  {
+   "id": "g09-29",
+   "q": "Qual é a ordem de leitura recomendada do mapa?",
+   "o": [
+    "Da Casa I à Casa XII, sem pular casas",
+    "Só as casas angulares",
+    "Só as casas favoráveis",
+    "Do Juiz para as Mães",
+    "A casa do assunto apenas"
+   ],
+   "a": 0,
+   "e": "Leitura completa e em ordem."
+  },
+  {
+   "id": "g09-30",
+   "q": "Qual é a casa oposta à Casa II?",
+   "o": [
+    "Casa I — O Consulente",
+    "Casa IV — Lar",
+    "Casa IX — Conhecimento superior",
+    "Casa XII — Questões ocultas",
+    "Casa VIII — Transformação e patrimônio compartilhado"
+   ],
+   "a": 4,
+   "e": "II e VIII."
+  },
+  {
+   "id": "g09-31",
+   "q": "O que o mapa das casas acrescenta ao escudo?",
+   "o": [
+    "Um assunto de vida para cada figura",
+    "Mais figuras sorteadas",
+    "Um novo Juiz",
+    "Um novo método de geração",
+    "Novas Mães"
+   ],
+   "a": 0,
+   "e": "Distribui as 12 figuras pelas casas."
+  },
+  {
+   "id": "g09-32",
+   "q": "A Casa V é:",
+   "o": [
+    "angular",
+    "cadente",
+    "intermediária",
+    "derivada",
+    "sucedente"
+   ],
+   "a": 4,
+   "e": "Casa V: sucedente."
+  },
+  {
+   "id": "g09-33",
+   "q": "A Casa IV é:",
+   "o": [
+    "sucedente",
+    "cadente",
+    "intermediária",
+    "angular",
+    "derivada"
+   ],
+   "a": 3,
+   "e": "Casa IV: angular."
+  },
+  {
+   "id": "g09-34",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual figura fica na Casa VI?",
+   "o": [
+    "Caput Draconis",
+    "Acquisitio",
+    "Fortuna Minor",
+    "Cauda Draconis",
+    "Via"
+   ],
+   "a": 1,
+   "e": "Casa VI: 0101, Acquisitio."
+  },
+  {
+   "id": "g09-35",
+   "q": "Que figuras ocupam as casas V a VIII?",
+   "o": [
+    "As quatro Mães",
+    "As quatro Sobrinhas",
+    "As quatro Filhas",
+    "As Testemunhas",
+    "O Juiz e o Reconciliador"
+   ],
+   "a": 2,
+   "e": "Filhas nas casas V–VIII."
+  },
+  {
+   "id": "g09-36",
+   "q": "Que figuras ocupam as casas IX a XII?",
+   "o": [
+    "As quatro Mães",
+    "As quatro Filhas",
+    "As Testemunhas",
+    "O Juiz e o Reconciliador",
+    "As quatro Sobrinhas"
+   ],
+   "a": 4,
+   "e": "Sobrinhas nas casas IX–XII."
+  },
+  {
+   "id": "g09-37",
+   "q": "A Casa III é:",
+   "o": [
+    "cadente",
+    "angular",
+    "sucedente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 0,
+   "e": "Casa III: cadente."
+  },
+  {
+   "id": "g09-38",
+   "q": "Mães, da 1ª à 4ª: Carcer, Rubeus, Laetitia, Via. Qual figura fica na Casa IX?",
+   "o": [
+    "Rubeus",
+    "Puer",
+    "Fortuna Minor",
+    "Fortuna Major",
+    "Via"
+   ],
+   "a": 1,
+   "e": "Casa IX: 1101, Puer."
+  },
+  {
+   "id": "g09-39",
+   "q": "Quais são as casas cadentes?",
+   "o": [
+    "I, IV, VII e X",
+    "II, V, VIII e XI",
+    "I, III, V e VII",
+    "III, VI, IX e XII",
+    "IV, VIII e XII"
+   ],
+   "a": 3,
+   "e": "Cadentes: 3, 6, 9, 12."
+  },
+  {
+   "id": "g09-40",
+   "q": "Quantas figuras ocupam as casas do mapa?",
+   "o": [
+    "8",
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "a": 2,
+   "e": "Doze casas, doze figuras."
+  }
+ ]
+}

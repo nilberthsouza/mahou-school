@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: montar e ler o mapa das casas",
+ "instructions": "Distribua as figuras do escudo pelas doze casas e responda sobre figuras, casas, grupos e relações.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Mães, da 1ª à 4ª: Via, Via, Puer, Albus. Quantas vezes Cauda Draconis aparece nas doze casas?",
+   "o": [
+    "0",
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 2,
+   "e": "Cauda Draconis aparece 3 vezes."
+  },
+  {
+   "id": "p02",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Em qual casa está Fortuna Major?",
+   "o": [
+    "Casa V",
+    "Casa VI",
+    "Casa XI",
+    "Casa VIII",
+    "Casa I"
+   ],
+   "a": 1,
+   "e": "Fortuna Major está na Casa VI."
+  },
+  {
+   "id": "p03",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual figura fica na Casa XII?",
+   "o": [
+    "Acquisitio",
+    "Populus",
+    "Cauda Draconis",
+    "Tristitia",
+    "Puella"
+   ],
+   "a": 2,
+   "e": "Casa XII: Cauda Draconis."
+  },
+  {
+   "id": "p04",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual figura fica na Casa IX?",
+   "o": [
+    "Rubeus",
+    "Fortuna Minor",
+    "Fortuna Major",
+    "Albus",
+    "Carcer"
+   ],
+   "a": 3,
+   "e": "Casa IX: Albus."
+  },
+  {
+   "id": "p05",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual figura fica na Casa VII?",
+   "o": [
+    "Carcer",
+    "Caput Draconis",
+    "Populus",
+    "Albus",
+    "Via"
+   ],
+   "a": 0,
+   "e": "Casa VII: Carcer."
+  },
+  {
+   "id": "p06",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Em qual casa está Amissio?",
+   "o": [
+    "Casa VI",
+    "Casa XI",
+    "Casa VII",
+    "Casa II",
+    "Casa IX"
+   ],
+   "a": 2,
+   "e": "Amissio está na Casa VII."
+  },
+  {
+   "id": "p07",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Em qual casa está Amissio?",
+   "o": [
+    "Casa IX",
+    "Casa XI",
+    "Casa V",
+    "Casa VI",
+    "Casa X"
+   ],
+   "a": 3,
+   "e": "Amissio está na Casa VI."
+  },
+  {
+   "id": "p08",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual figura resulta da combinação das figuras das Casas I e VII?",
+   "o": [
+    "Caput Draconis",
+    "Acquisitio",
+    "Fortuna Minor",
+    "Albus",
+    "Cauda Draconis"
+   ],
+   "a": 3,
+   "e": "1011 ⊕ 1001 = 0010."
+  },
+  {
+   "id": "p09",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual figura resulta da combinação das figuras das Casas III e IX?",
+   "o": [
+    "Rubeus",
+    "Tristitia",
+    "Amissio",
+    "Caput Draconis",
+    "Carcer"
+   ],
+   "a": 0,
+   "e": "0010 ⊕ 0110 = 0100."
+  },
+  {
+   "id": "p10",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual figura fica na Casa VIII?",
+   "o": [
+    "Fortuna Major",
+    "Populus",
+    "Rubeus",
+    "Cauda Draconis",
+    "Puella"
+   ],
+   "a": 2,
+   "e": "Casa VIII: Rubeus."
+  },
+  {
+   "id": "p11",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Em qual casa está Laetitia?",
+   "o": [
+    "Casa VI",
+    "Casa XII",
+    "Casa V",
+    "Casa IX",
+    "Casa III"
+   ],
+   "a": 0,
+   "e": "Laetitia está na Casa VI."
+  },
+  {
+   "id": "p12",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual figura fica na Casa V?",
+   "o": [
+    "Amissio",
+    "Albus",
+    "Caput Draconis",
+    "Populus",
+    "Puella"
+   ],
+   "a": 1,
+   "e": "Casa V: Albus."
+  },
+  {
+   "id": "p13",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual figura fica na Casa VI?",
+   "o": [
+    "Laetitia",
+    "Fortuna Minor",
+    "Acquisitio",
+    "Via",
+    "Puer"
+   ],
+   "a": 0,
+   "e": "Casa VI: Laetitia."
+  },
+  {
+   "id": "p14",
+   "q": "Em qual grupo está a Casa II?",
+   "o": [
+    "angular",
+    "cadente",
+    "sucedente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 2,
+   "e": "Casa II: sucedente."
+  },
+  {
+   "id": "p15",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual figura está na casa oposta à Casa X?",
+   "o": [
+    "Amissio",
+    "Albus",
+    "Via",
+    "Populus",
+    "Fortuna Major"
+   ],
+   "a": 4,
+   "e": "Oposta: Casa IV, Fortuna Major."
+  },
+  {
+   "id": "p16",
+   "q": "Mães, da 1ª à 4ª: Caput Draconis, Populus, Puer, Fortuna Major. Qual figura resulta da combinação das figuras das Casas II e VIII?",
+   "o": [
+    "Puella",
+    "Cauda Draconis",
+    "Acquisitio",
+    "Caput Draconis",
+    "Laetitia"
+   ],
+   "a": 0,
+   "e": "0000 ⊕ 1011 = 1011."
+  },
+  {
+   "id": "p17",
+   "q": "Em qual grupo está a Casa VIII?",
+   "o": [
+    "angular",
+    "sucedente",
+    "cadente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 1,
+   "e": "Casa VIII: sucedente."
+  },
+  {
+   "id": "p18",
+   "q": "Mães, da 1ª à 4ª: Fortuna Minor, Amissio, Albus, Tristitia. Qual figura fica na Casa X?",
+   "o": [
+    "Tristitia",
+    "Caput Draconis",
+    "Fortuna Major",
+    "Puer",
+    "Conjunctio"
+   ],
+   "a": 2,
+   "e": "Casa X: Fortuna Major."
+  },
+  {
+   "id": "p19",
+   "q": "Em qual grupo está a Casa XII?",
+   "o": [
+    "angular",
+    "cadente",
+    "sucedente",
+    "intermediária",
+    "derivada"
+   ],
+   "a": 1,
+   "e": "Casa XII: cadente."
+  },
+  {
+   "id": "p20",
+   "q": "Mães, da 1ª à 4ª: Populus, Populus, Via, Carcer. Quantas vezes Populus aparece nas doze casas?",
+   "o": [
+    "3",
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "e": "Populus aparece 3 vezes."
+  },
+  {
+   "id": "p21",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual figura está na casa oposta à Casa III?",
+   "o": [
+    "Carcer",
+    "Fortuna Major",
+    "Puer",
+    "Populus",
+    "Acquisitio"
+   ],
+   "a": 1,
+   "e": "Oposta: Casa IX, Fortuna Major."
+  },
+  {
+   "id": "p22",
+   "q": "Mães, da 1ª à 4ª: Puella, Carcer, Rubeus, Via. Qual figura fica na Casa XI?",
+   "o": [
+    "Tristitia",
+    "Carcer",
+    "Laetitia",
+    "Fortuna Minor",
+    "Cauda Draconis"
+   ],
+   "a": 4,
+   "e": "Casa XI: Cauda Draconis."
+  },
+  {
+   "id": "p23",
+   "q": "Mães, da 1ª à 4ª: Conjunctio, Acquisitio, Cauda Draconis, Laetitia. Qual figura resulta da combinação das figuras das Casas IV e X?",
+   "o": [
+    "Carcer",
+    "Cauda Draconis",
+    "Populus",
+    "Acquisitio",
+    "Fortuna Minor"
+   ],
+   "a": 1,
+   "e": "1000 ⊕ 0110 = 1110."
+  },
+  {
+   "id": "p24",
+   "q": "Em qual grupo está a Casa V?",
+   "o": [
+    "angular",
+    "cadente",
+    "intermediária",
+    "derivada",
+    "sucedente"
+   ],
+   "a": 4,
+   "e": "Casa V: sucedente."
+  }
+ ]
+}

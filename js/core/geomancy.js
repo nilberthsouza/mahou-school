@@ -233,3 +233,35 @@ export function completeShield(partial) {
   void given;
   return { byId: out, filled, missing: ORIGIN_IDS.filter(id => !by[id]) };
 }
+
+// ---- Mapa das casas (Cap. 9) ----
+// Casas I–IV recebem as quatro Mães, V–VIII as quatro Filhas e IX–XII as quatro Sobrinhas, na ordem.
+export const HOUSE_POSITIONS = Object.freeze(['m1', 'm2', 'm3', 'm4', 'd1', 'd2', 'd3', 'd4', 'n1', 'n2', 'n3', 'n4']);
+export function houseChart(shield) {
+  if (!shield || !shield.byId || !HOUSE_POSITIONS.every(p => isFig(shield.byId[p]))) throw new Error('escudo inválido para o mapa das casas');
+  const houses = HOUSE_POSITIONS.map((pos, i) => ({ n: i + 1, pos, figure: shield.byId[pos] }));
+  return { houses, rw: shield.byId.rw, lw: shield.byId.lw, judge: shield.byId.judge, reconciler: shield.byId.reconciler };
+}
+export function houseAngularity(n) {
+  if (!Number.isInteger(n) || n < 1 || n > 12) throw new Error('casa inválida: ' + n);
+  return ['angular', 'sucedente', 'cadente'][(n - 1) % 3];
+}
+export function repeatedFigures(chart) {
+  const by = new Map();
+  for (const h of chart.houses) { if (!by.has(h.figure.id)) by.set(h.figure.id, []); by.get(h.figure.id).push(h.n); }
+  return [...by].filter(([, hs]) => hs.length > 1).map(([figure, hs]) => ({ figure, houses: hs }));
+}
+export function figureRelation(a, b) {
+  if (!isFig(a) || !isFig(b)) throw new Error('relação exige duas figuras');
+  if (a.id === b.id) return { kind: 'igual' };
+  if (invertFigure(a).id === b.id) return { kind: 'invertida' };
+  if (reverseFigure(a).id === b.id) return { kind: 'reversa' };
+  return { kind: 'nenhuma' };
+}
+export function significators(chart, consultantHouse, subjectHouse) {
+  for (const n of [consultantHouse, subjectHouse]) if (!Number.isInteger(n) || n < 1 || n > 12) throw new Error('casa inválida: ' + n);
+  const c = chart.houses[consultantHouse - 1], s = chart.houses[subjectHouse - 1];
+  const a = Math.abs(consultantHouse - subjectHouse), dist = Math.min(a, 12 - a);
+  const kind = ['a mesma casa', 'contígua', 'sextil', 'quadratura', 'trígono', 'sem aspecto principal', 'oposição'][dist];
+  return { consultant: c, subject: s, same: consultantHouse === subjectHouse, combined: combine(c.figure, s.figure), houseRelation: { a: consultantHouse, b: subjectHouse, distance: dist, kind }, figureRelation: figureRelation(c.figure, s.figure) };
+}

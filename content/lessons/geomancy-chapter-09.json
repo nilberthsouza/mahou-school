@@ -1,0 +1,1029 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Construir o mapa das doze casas a partir das quatro Mães.",
+      "Saber que casas recebem Mães, Filhas e Sobrinhas.",
+      "Distinguir o que fica nas casas e o que acompanha o mapa (Testemunhas, Juiz, Reconciliador)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do escudo ao mapa das casas"
+    },
+    {
+     "type": "p",
+     "text": "O mapa das casas é o segundo grande formato de apresentação da consulta. Ele reaproveita as figuras do escudo e as distribui por doze casas, de modo que cada figura passa a ter um assunto. Nada é sorteado de novo: o mapa é determinado pelas quatro Mães, como o escudo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Casas",
+      "Figuras",
+      "Origem"
+     ],
+     "rows": [
+      [
+       "I a IV",
+       "1ª a 4ª Mãe",
+       "Geradas pelo método de consulta"
+      ],
+      [
+       "V a VIII",
+       "1ª a 4ª Filha",
+       "Transposição das Mães"
+      ],
+      [
+       "IX a XII",
+       "1ª a 4ª Sobrinha",
+       "Combinação por paridade (XOR)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No exemplo, as Mães são Puer, Via, Albus, Carcer. A Casa I recebe Puer; a Casa II, Via; a Casa III, Albus; a Casa IV, Carcer. As Filhas, calculadas por transposição, vão para as Casas V a VIII: Puer, Fortuna Minor, Conjunctio, Puer. As Sobrinhas vão para as Casas IX a XII: Albus, Puella, Tristitia, Puella."
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Mapa das doze casas das Mães Puer, Via, Albus e Carcer (grade lida da direita para a esquerda)."
+    },
+    {
+     "type": "p",
+     "text": "As duas Testemunhas, o Juiz e o Reconciliador não ocupam casas: acompanham o mapa. A Testemunha Direita e a Esquerda resumem os dois lados da questão, o Juiz resume o conjunto e o Reconciliador, quando a tradição o usa, complementa o Juiz. Você pode montar mapas na página Mapa das casas e clicar em cada casa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Casas I a IV",
+       "As quatro Mães."
+      ],
+      [
+       "Casas V a VIII",
+       "As quatro Filhas."
+      ],
+      [
+       "Casas IX a XII",
+       "As quatro Sobrinhas."
+      ],
+      [
+       "Fora das casas",
+       "Testemunhas, Juiz e Reconciliador."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O mapa das casas é calculado inteiramente a partir das Mães; mesmas Mães, mesmo mapa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição distribui as 12 figuras (4 Mães, 4 Filhas, 4 Sobrinhas) pelas 12 casas, na ordem, e usa as Testemunhas e o Juiz como resumo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem as Mães como a raiz da questão, as Filhas como seu desdobramento e as Sobrinhas como o contexto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes desenham o mapa em um quadrado de 12 casas; a grade do curso mantém a mesma numeração."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a distribuição das figuras pelas casas revela fatos ocultos é alegação sem comprovação: é uma convenção de leitura."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que casas ficam as quatro Mães no mapa?",
+     "o": [
+      "Casas I a IV",
+      "Casas V a VIII",
+      "Casas IX a XII",
+      "Casas I, V, IX e XII",
+      "Em nenhuma casa"
+     ],
+     "a": 0,
+     "e": "Mães nas casas I–IV."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o grupo de figuras às casas:",
+     "pairs": [
+      [
+       "Mães",
+       "Casas I a IV"
+      ],
+      [
+       "Filhas",
+       "Casas V a VIII"
+      ],
+      [
+       "Sobrinhas",
+       "Casas IX a XII"
+      ],
+      [
+       "Juiz",
+       "Fora das casas"
+      ]
+     ],
+     "e": "Doze figuras, doze casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "No mapa de Mães Puer, Via, Albus e Carcer, qual figura fica na Casa III?",
+     "o": [
+      "Via",
+      "Albus",
+      "Puer",
+      "Carcer",
+      "Populus"
+     ],
+     "a": 1,
+     "e": "A 3ª Mãe ocupa a Casa III."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as etapas para montar o mapa:",
+     "items": [
+      "Escrever as quatro Mães",
+      "Calcular as Filhas e as Sobrinhas",
+      "Distribuir as 12 figuras nas casas",
+      "Conferir o Juiz"
+     ],
+     "e": "Das Mães ao mapa."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler uma casa combinando seu assunto com a figura que a ocupa.",
+      "Percorrer as doze casas de um mapa em ordem.",
+      "Registrar a leitura de cada casa sem pular as que parecem irrelevantes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Lendo casa por casa"
+    },
+    {
+     "type": "p",
+     "text": "A leitura começa pela Casa I e segue em ordem até a Casa XII. Em cada casa, faz-se uma pergunta simples: qual figura está aqui e o que ela significa para este assunto? As palavras-chave e a tendência da figura (Capítulo 3) e os assuntos da casa (Capítulo 8) dão a leitura base."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Casa",
+      "Assunto",
+      "Figura no exemplo"
+     ],
+     "rows": [
+      [
+       "Casa I",
+       "O Consulente",
+       "Puer"
+      ],
+      [
+       "Casa II",
+       "Recursos",
+       "Via"
+      ],
+      [
+       "Casa III",
+       "Comunicação",
+       "Albus"
+      ],
+      [
+       "Casa IV",
+       "Lar",
+       "Carcer"
+      ],
+      [
+       "Casa V",
+       "Prazer",
+       "Puer"
+      ],
+      [
+       "Casa VI",
+       "Trabalho cotidiano e saúde",
+       "Fortuna Minor"
+      ],
+      [
+       "Casa VII",
+       "Relacionamentos",
+       "Conjunctio"
+      ],
+      [
+       "Casa VIII",
+       "Transformação e patrimônio compartilhado",
+       "Puer"
+      ],
+      [
+       "Casa IX",
+       "Conhecimento superior",
+       "Albus"
+      ],
+      [
+       "Casa X",
+       "Carreira",
+       "Puella"
+      ],
+      [
+       "Casa XI",
+       "Amigos e projetos",
+       "Tristitia"
+      ],
+      [
+       "Casa XII",
+       "Questões ocultas",
+       "Puella"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No exemplo, a Casa II (Recursos) tem Via e a Casa X (Carreira) tem Puella. A leitura de cada uma combina a figura com o assunto da casa. A síntese de estudo da página As doze casas pode ajudar, mas é um treino de raciocínio, e não uma regra única da tradição."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Anote a casa e seu assunto.",
+      "Veja a figura da casa e suas palavras-chave.",
+      "Aplique as palavras ao assunto da casa.",
+      "Registre se a figura é favorável, neutra ou desfavorável.",
+      "Passe à casa seguinte, sem pular nenhuma."
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ordem",
+       "Casa I a XII, sem pular."
+      ],
+      [
+       "Leitura base",
+       "Figura + assunto da casa."
+      ],
+      [
+       "Tendência",
+       "Favorável, neutra ou desfavorável (ficha da figura)."
+      ],
+      [
+       "Síntese de estudo",
+       "Treino, e não regra única."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A tendência de uma figura (favorável, neutra, desfavorável) é um dado das fichas do curso, baseado na tradição, e não uma medida."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição ensina a ler cada casa pela figura nela presente e pelo assunto da casa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os autores divergem sobre o significado de cada figura em cada casa; por isso a leitura deve declarar a fonte."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes escrevem uma linha por casa antes de olhar o conjunto."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma figura desfavorável na Casa II garante prejuízo financeiro é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por onde começa a leitura do mapa?",
+     "o": [
+      "Pela casa com a figura mais favorável",
+      "Pelo Juiz",
+      "Pela Casa I, seguindo até a XII",
+      "Pela casa com figuras repetidas",
+      "Por qualquer casa"
+     ],
+     "a": 2,
+     "e": "Em ordem."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa ao assunto:",
+     "pairs": [
+      [
+       "Casa II",
+       "Recursos"
+      ],
+      [
+       "Casa VII",
+       "Relacionamentos"
+      ],
+      [
+       "Casa X",
+       "Carreira"
+      ],
+      [
+       "Casa XII",
+       "Questões ocultas"
+      ]
+     ],
+     "e": "Capítulo 8."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "No mapa de exemplo (Mães Puer, Via, Albus e Carcer), qual figura está na Casa X?",
+     "o": [
+      "Puer",
+      "Via",
+      "Albus",
+      "Puella",
+      "Carcer"
+     ],
+     "a": 3,
+     "e": "Casa X: 1011."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura de uma casa:",
+     "items": [
+      "Anotar a casa e seu assunto",
+      "Ver a figura e suas palavras-chave",
+      "Aplicar as palavras ao assunto",
+      "Registrar a tendência"
+     ],
+     "e": "Da casa à tendência."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Classificar as casas em angulares, sucedentes e cadentes.",
+      "Reconhecer casas opostas e casas relacionadas por trígono no mapa.",
+      "Definir significadores: a casa do consulente e a casa do assunto."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Relações astrológicas entre as casas"
+    },
+    {
+     "type": "p",
+     "text": "As casas se agrupam, na astrologia, em três grupos de quatro. As casas angulares (I, IV, VII e X) são os pontos de força do mapa; as sucedentes (II, V, VIII e XI) vêm depois delas; as cadentes (III, VI, IX e XII) são as de menor vigor. Em muitas leituras, uma figura em casa angular pesa mais do que uma figura igual em casa cadente. É doutrina astrológica que a geomancia herdou, e não um fato."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Grupo",
+      "Casas"
+     ],
+     "rows": [
+      [
+       "Angulares",
+       "I, IV, VII, X"
+      ],
+      [
+       "Sucedentes",
+       "II, V, VIII, XI"
+      ],
+      [
+       "Cadentes",
+       "III, VI, IX, XII"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Casas opostas (I e VII, II e VIII, III e IX, IV e X, V e XI, VI e XII) formam pares de contraste. Casas em trígono (I, V e IX; II, VI e X; III, VII e XI; IV, VIII e XII) compartilham um tom comum. Esses vínculos orientam a comparação entre figuras de casas relacionadas."
+    },
+    {
+     "type": "p",
+     "text": "Significadores são as figuras que representam as partes da pergunta: o significador do consulente está na Casa I, e o do assunto está na casa que trata do tema. Para uma pergunta sobre carreira, por exemplo, o consulente está na Casa I e o assunto, na Casa X (Carreira)."
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "acquisitio",
+      "laetitia",
+      "rubeus",
+      "populus"
+     ],
+     "caption": "Mapa das Mães Acquisitio, Laetitia, Rubeus e Populus; as casas angulares estão marcadas."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Angulares",
+       "I, IV, VII, X."
+      ],
+      [
+       "Sucedentes",
+       "II, V, VIII, XI."
+      ],
+      [
+       "Cadentes",
+       "III, VI, IX, XII."
+      ],
+      [
+       "Significadores",
+       "Consulente (Casa I) e assunto (casa do tema)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As casas se dividem em três grupos de quatro, pela posição no círculo: cada casa pertence a exatamente um grupo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição astrológica considera as casas angulares as mais fortes e as cadentes as mais fracas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há quem leia as angulares como o que é mais visível e as cadentes como o que está em segundo plano."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes marcam no mapa as casas angulares para saber por onde começar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma figura numa casa angular vence qualquer outra é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais são as casas angulares?",
+     "o": [
+      "II, V, VIII e XI",
+      "III, VI, IX e XII",
+      "I, V e IX",
+      "VII, VIII, IX e X",
+      "I, IV, VII e X"
+     ],
+     "a": 4,
+     "e": "Angulares: 1, 4, 7, 10."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o grupo às casas:",
+     "pairs": [
+      [
+       "Angulares",
+       "I, IV, VII, X"
+      ],
+      [
+       "Sucedentes",
+       "II, V, VIII, XI"
+      ],
+      [
+       "Cadentes",
+       "III, VI, IX, XII"
+      ],
+      [
+       "Opostas à Casa I",
+       "VII"
+      ]
+     ],
+     "e": "Três grupos de quatro."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem é o significador do consulente?",
+     "o": [
+      "A figura da Casa I",
+      "A figura da Casa VII",
+      "O Juiz",
+      "A figura da Casa X",
+      "A Testemunha Direita"
+     ],
+     "a": 0,
+     "e": "Casa I."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as casas angulares, de I a X:",
+     "items": [
+      "Casa I",
+      "Casa IV",
+      "Casa VII",
+      "Casa X"
+     ],
+     "e": "Ordem numérica."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar o significador do consulente e o do assunto.",
+      "Reconhecer repetições, contradições e tendências em um mapa.",
+      "Combinar duas figuras do mapa para uma leitura de síntese."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretação aprofundada"
+    },
+    {
+     "type": "p",
+     "text": "A leitura de síntese compara as figuras do consulente (Casa I) e do assunto. Observam-se, nesta ordem: se são a mesma figura; se são invertidas ou reversas uma da outra; o que resulta da combinação das duas; e se as tendências concordam ou se contradizem."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Relação entre figuras",
+      "O que é"
+     ],
+     "rows": [
+      [
+       "Igual",
+       "Mesma figura nas duas casas"
+      ],
+      [
+       "Invertida",
+       "Cada linha trocada: ímpar vira par e vice-versa (ex.: Laetitia e Caput Draconis)"
+      ],
+      [
+       "Reversa",
+       "Figura de cabeça para baixo (ex.: Laetitia e Tristitia)"
+      ],
+      [
+       "Nenhuma",
+       "Sem vínculo direto"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No segundo exemplo (Mães Acquisitio, Laetitia, Rubeus e Populus), o consulente tem Acquisitio e a Casa X tem Rubeus. Combinadas, as duas figuras dão Tristitia."
+    },
+    {
+     "type": "p",
+     "text": "Repetições são figuras que aparecem em mais de uma casa e merecem atenção. No terceiro exemplo (Mães Via, Via, Puer e Albus), a Via aparece em mais de uma casa: um tema se repete no mapa. Contradições são tendências opostas nos significadores, como uma figura favorável no consulente e uma desfavorável no assunto: em vez de escolher uma delas, registra-se a tensão. A contagem de tendências do mapa dá um retrato geral, mas não prova nada."
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "via",
+      "via",
+      "puer",
+      "albus"
+     ],
+     "caption": "Mapa com figuras repetidas: Via aparece em mais de uma casa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Repetição",
+       "Mesma figura em várias casas."
+      ],
+      [
+       "Contradição",
+       "Tendências opostas nos significadores."
+      ],
+      [
+       "Invertida",
+       "Linhas trocadas."
+      ],
+      [
+       "Reversa",
+       "Figura de cabeça para baixo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A combinação das figuras dos significadores é uma operação exata; o que ela significa é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição dá peso à relação entre os significadores e à repetição de figuras no mapa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Muitos autores leem a repetição de uma figura como ênfase em um tema, e a contradição como uma tensão não resolvida."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes listam repetições e contradições antes de escrever a conclusão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma figura repetida prova que o resultado se realizará é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é uma contradição entre significadores?",
+     "o": [
+      "Duas figuras iguais",
+      "Tendências opostas nas figuras do consulente e do assunto",
+      "Um Juiz par",
+      "Duas casas angulares",
+      "A mesma figura em casas opostas"
+     ],
+     "a": 1,
+     "e": "Favorável contra desfavorável."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a relação entre figuras ao exemplo:",
+     "pairs": [
+      [
+       "Igual",
+       "Puer e Puer"
+      ],
+      [
+       "Invertida",
+       "Laetitia e Caput Draconis"
+      ],
+      [
+       "Reversa",
+       "Laetitia e Tristitia"
+      ],
+      [
+       "Nenhuma",
+       "Puer e Carcer"
+      ]
+     ],
+     "e": "Compare as linhas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que representa uma figura repetida em várias casas?",
+     "o": [
+      "Prova de que o fato ocorrerá",
+      "Erro de cálculo",
+      "Um Juiz ímpar",
+      "Uma Mãe a menos",
+      "Um tema que merece atenção, sem prova de realização"
+     ],
+     "a": 4,
+     "e": "É interpretação."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a comparação de significadores:",
+     "items": [
+      "Ver se são a mesma figura",
+      "Ver se são invertidas ou reversas",
+      "Combinar as duas figuras",
+      "Comparar as tendências"
+     ],
+     "e": "Da relação à tendência."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Montar um mapa completo e conferir cada casa.",
+      "Comparar dois mapas de Mães diferentes.",
+      "Registrar uma leitura estruturada com consulente, assunto, relação e ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Montar e comparar mapas"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Escreva as quatro Mães, na ordem em que foram geradas.",
+      "Calcule as Filhas e as Sobrinhas (Capítulos 6 e 7) e confira o Juiz.",
+      "Distribua as 12 figuras pelas casas: Mães I–IV, Filhas V–VIII, Sobrinhas IX–XII.",
+      "Escolha a casa do assunto antes de olhar as figuras.",
+      "Compare o consulente e o assunto, anote repetições e contradições.",
+      "Registre a leitura e as ressalvas."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Primeiro mapa (Mães Puer, Via, Albus, Carcer): Casa I, Puer; Casa VII, Conjunctio; Casa X, Puella. Segundo mapa (Mães Acquisitio, Laetitia, Rubeus, Populus): Casa I, Acquisitio; Casa VII, Populus; Casa X, Rubeus. Mapas diferentes dão figuras diferentes para o mesmo assunto, e a leitura deve ser feita para cada um."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Casa",
+      "Mapa 1",
+      "Mapa 2"
+     ],
+     "rows": [
+      [
+       "Casa I",
+       "Puer",
+       "Acquisitio"
+      ],
+      [
+       "Casa II",
+       "Via",
+       "Laetitia"
+      ],
+      [
+       "Casa III",
+       "Albus",
+       "Rubeus"
+      ],
+      [
+       "Casa IV",
+       "Carcer",
+       "Populus"
+      ],
+      [
+       "Casa V",
+       "Puer",
+       "Rubeus"
+      ],
+      [
+       "Casa VI",
+       "Fortuna Minor",
+       "Amissio"
+      ],
+      [
+       "Casa VII",
+       "Conjunctio",
+       "Populus"
+      ],
+      [
+       "Casa VIII",
+       "Puer",
+       "Laetitia"
+      ],
+      [
+       "Casa IX",
+       "Albus",
+       "Puer"
+      ],
+      [
+       "Casa X",
+       "Puella",
+       "Rubeus"
+      ],
+      [
+       "Casa XI",
+       "Tristitia",
+       "Cauda Draconis"
+      ],
+      [
+       "Casa XII",
+       "Puella",
+       "Laetitia"
+      ]
+     ]
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "puer",
+      "via",
+      "albus",
+      "carcer"
+     ],
+     "caption": "Primeiro mapa."
+    },
+    {
+     "type": "housechart",
+     "mothers": [
+      "acquisitio",
+      "laetitia",
+      "rubeus",
+      "populus"
+     ],
+     "caption": "Segundo mapa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Montar",
+       "Mães, Filhas, Sobrinhas, casas."
+      ],
+      [
+       "Conferir",
+       "Juiz par; cada casa na posição certa."
+      ],
+      [
+       "Comparar",
+       "Mesmo assunto, mapas diferentes."
+      ],
+      [
+       "Ressalvas",
+       "Registrar o que a leitura não permite concluir."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dois mapas de Mães diferentes quase sempre colocam figuras diferentes no mesmo assunto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição pede que a interpretação cite o método e a tradição adotada."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura estruturada (consulente, assunto, relação, ressalvas) é um modo de reduzir a arbitrariedade da interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje muitos praticantes arquivam o mapa e a leitura num diário, para revisar depois."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o mapa mostra a única resposta possível à pergunta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando se escolhe a casa do assunto?",
+     "o": [
+      "Depois de ver o Juiz",
+      "Depois de ver as figuras",
+      "Antes de olhar as figuras",
+      "Só no fim",
+      "Nunca"
+     ],
+     "a": 2,
+     "e": "Evita viés."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a casa à figura do primeiro mapa (Mães Puer, Via, Albus e Carcer):",
+     "pairs": [
+      [
+       "Casa I",
+       "Puer"
+      ],
+      [
+       "Casa VII",
+       "Conjunctio"
+      ],
+      [
+       "Casa X",
+       "Puella"
+      ],
+      [
+       "Casa IV",
+       "Carcer"
+      ]
+     ],
+     "e": "Confira no mapa."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que dois mapas diferentes mostram para o mesmo assunto?",
+     "o": [
+      "Sempre a mesma figura",
+      "Em geral, figuras diferentes",
+      "Sempre o mesmo Juiz",
+      "Sempre Populus",
+      "Nada"
+     ],
+     "a": 1,
+     "e": "Mães diferentes, mapas diferentes."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura estruturada:",
+     "items": [
+      "Consulente e assunto",
+      "Relação entre os significadores",
+      "Repetições e contradições",
+      "Ressalvas finais"
+     ],
+     "e": "Da identificação às ressalvas."
+    }
+   ]
+  }
+ }
+}

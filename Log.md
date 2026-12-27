@@ -356,3 +356,14 @@
 - Pendente: conferir a lista de assuntos por casa em Skinner/Greer.
 - Verificado no navegador: `#/houses`, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
 - Próximo: Cap. 9 (o mapa das casas).
+
+## 2026-12-27 (38) — Geomancia Cap. 9: O mapa das casas
+- TDD: `tests/geomancy-chart.test.mjs` (8) e `tests/geomancy-ch09.test.mjs` (7); 386 testes passando.
+- `js/core/geomancy.js`: `HOUSE_POSITIONS`, `houseChart` (Mães nas casas I–IV, Filhas V–VIII, Sobrinhas IX–XII; Testemunhas, Juiz e Reconciliador acompanham o mapa), `houseAngularity`, `repeatedFigures`, `figureRelation` (igual, invertida, reversa, nenhuma), `significators`.
+- `js/core/geomancy-tools.js`: `chartTendencies` e `significatorAgreement` (concordam, contradizem, um é neutro).
+- Novo `#/chart` (montar ou gerar o mapa, clicar em casa para ler, painel de significadores, tendências e repetições), `js/ui/chartview.js` e bloco de aula `housechart`.
+- 5 aulas (construção; leitura casa a casa; relações astrológicas; interpretação aprofundada; montar e comparar), 20 exercícios, 40 questões, prática de 24 itens em 6 formatos, tudo conferido com o motor.
+- Decisões: a grade 3×4 é lida da direita para a esquerda, como o escudo, e a numeração é a do quadrado tradicional; angulares, sucedentes e cadentes são doutrina astrológica, não fato; a concordância entre significadores só aponta a tensão, sem decidir. Casa do assunto escolhida antes de olhar as figuras.
+- Pendente: conferir em Skinner/Greer a distribuição das figuras nas casas e o uso do Reconciliador.
+- Verificado no navegador: mapa interativo, 5 aulas, teórica 100%, prática 100%, capítulo concluído, 375 px sem rolagem horizontal, sem erros.
+- Próximo: Cap. 10 (interpretação).

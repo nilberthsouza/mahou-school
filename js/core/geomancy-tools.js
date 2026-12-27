@@ -60,3 +60,17 @@ export function readFigureInHouse(sheet, house) {
   const text = `Síntese de estudo: ${sheet.la} na Casa ${house.roman} (${house.name}). A casa trata de ${house.themes.join(', ').toLowerCase()}. ${sheet.la} ${lean} e traz as ideias de ${sheet.keywords.join(', ')}. ${sheet.summary} Aplicada à casa, a leitura pergunta como essas ideias aparecem em ${house.themes[0].toLowerCase()} e nos demais assuntos da casa. ${sheet.context}`;
   return { kind: 'síntese de estudo', figure: sheet.id, house: house.n, tone, text, caution: 'Os autores divergem sobre o significado de cada figura em cada casa; esta é uma síntese de estudo, e não uma regra da tradição.' };
 }
+
+// Tendência das figuras do mapa (usa as fichas) e concordância entre dois significadores.
+export function chartTendencies(chart, sheetsById) {
+  const out = { 'favorável': 0, neutra: 0, 'desfavorável': 0 };
+  for (const h of chart.houses) { const s = sheetsById[h.figure.id]; if (!s || !(s.tendency in out)) throw new Error('ficha ausente: ' + h.figure.id); out[s.tendency]++; }
+  return out;
+}
+export function significatorAgreement(a, b) {
+  if (!a || !b) throw new Error('duas fichas são necessárias');
+  const x = a.tendency, y = b.tendency;
+  if (x === 'neutra' || y === 'neutra') return { kind: 'um é neutro', text: 'Ao menos um dos significadores é neutro: a leitura depende do contexto e das demais casas.' };
+  if (x === y) return { kind: 'concordam', text: `Os dois significadores têm tendência ${x}: indicam o mesmo sentido.` };
+  return { kind: 'contradizem', text: 'Os significadores têm tendências contrárias: há contradição a examinar, sem decidir só por uma das duas figuras.' };
+}
