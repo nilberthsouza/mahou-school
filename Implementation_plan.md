@@ -59,3 +59,7 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 2. M10 — Quiromancia (`Downloads/estrutura_curricular_quiromancia.md`)
 3. M11 — Bibliomancia (`Downloads/estrutura_curricular_bibliomancia.md`)
 4. M12 — Goécia (`docs/goecia-spec.md`; 14 capítulos, 4 módulos, 72 espíritos da Ars Goetia; estudo histórico, textual e simbólico, sem instruções operacionais de evocação)
+
+## Kimbanda (branch feat/kimbanda) — **Em andamento (Cap. 1–2 prontos)**
+- [x] Curso `content/courses/kimbanda.json` e trilha IV; Cap. 1 (origens e fundamentos) e Cap. 2 (entidades, terreiro e rituais).
+- [ ] Cap. 3 (intolerância, direitos e respeito), Cap. 4 (cantos, pontos e cultura material), Cap. 5 (revisão e avaliação final).

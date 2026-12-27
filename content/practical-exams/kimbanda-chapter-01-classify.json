@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre a Kimbanda",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Pessoas procuram terreiros para aconselhamento e acolhimento.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso social contemporâneo."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: A incorporação é a manifestação de entidades em médiuns preparados.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Conceito central das casas."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: A Kimbanda não tem autoridade central nem cânone único.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Verificável na organização das casas."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: Zélio de Moraes é apontado como fundador da Umbanda em 1908, segundo a tradição umbandista.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Narrativa de fundação da Umbanda."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A palavra kimbanda existe em quimbundo, língua banta de Angola.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Fato linguístico verificável."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A Kimbanda nasceu pronta e sem influência de outras tradições.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Contradiz a documentação."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: O livro A morte branca do feiticeiro negro foi publicado em 1978.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Todas as casas de Kimbanda fazem exatamente os mesmos rituais.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Há grande diversidade."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A Kimbanda é magia negra do mal.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Estereótipo sem base."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: O ser supremo é chamado Nzambi nas tradições bantas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ensinamento tradicional."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Um trabalho de terreiro garante o resultado material.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Não há comprovação científica."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Kimbanda e Umbanda são dois lados de um mesmo campo religioso.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Posição de alguns pesquisadores, contestada por outros."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Calundus foram registrados no Brasil colonial em processos e visitações.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Há documentação."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A incorporação expressa questões de identidade e poder social.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura antropológica."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Muitas casas reservam fundamentos aos iniciados.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Regra de segredo."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: O Candomblé trabalha com orixás, inquices e voduns, e não com espíritos de mortos como entidades principais.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Descrição doutrinária geral."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: O sincretismo ainda é debatido entre praticantes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Há casas que o aceitam e casas que o rejeitam."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Visitantes são orientados pela casa sobre o que podem ver.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Etiqueta do terreiro."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O sincretismo foi, em parte, estratégia de sobrevivência cultural.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Hipótese de historiadores."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Entidades protegem e aconselham quem cumpre compromissos com elas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença das casas."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: O Código Penal de 1890 previa pena para curandeirismo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Art. 158."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Èṣù e o Exu de Kimbanda são idênticos em todos os sentidos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "As casas e a literatura os distinguem."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Em alguns terreiros, o visitante pode ser orientado a não fotografar sem permissão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Etiqueta comum."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Cada casa afirma a legitimidade de sua linhagem.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Posição das próprias casas."
+  }
+ ]
+}

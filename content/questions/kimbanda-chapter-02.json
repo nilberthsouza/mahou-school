@@ -1,0 +1,526 @@
+{
+ "courseId": "kimbanda",
+ "chapterId": "ch02",
+ "questions": [
+  {
+   "id": "k02-01",
+   "q": "María de Padilha foi:",
+   "o": [
+    "Uma orixá",
+    "Uma cidade",
+    "Figura histórica da Espanha do século XIV",
+    "Uma planta",
+    "Um instrumento"
+   ],
+   "a": 2,
+   "e": "Fato histórico documentado."
+  },
+  {
+   "id": "k02-02",
+   "q": "Nome de Pombagira muito citado:",
+   "o": [
+    "Maria Padilha",
+    "Maria Antonieta",
+    "Maria Quitéria",
+    "Maria Bonita",
+    "Maria da Penha"
+   ],
+   "a": 0,
+   "e": "Nome citado nas casas."
+  },
+  {
+   "id": "k02-03",
+   "q": "Qual Exu é associado ao cemitério?",
+   "o": [
+    "Tranca-Ruas",
+    "Tiriri",
+    "Mirim",
+    "Marabô",
+    "Caveira"
+   ],
+   "a": 4,
+   "e": "Domínio citado."
+  },
+  {
+   "id": "k02-04",
+   "q": "Onde se localizam lugares de força citados pelas casas?",
+   "o": [
+    "Apenas igrejas",
+    "Encruzilhada, cemitério, mata e praia",
+    "Apenas aeroportos",
+    "Apenas bancos",
+    "Apenas tribunais"
+   ],
+   "a": 1,
+   "e": "Conforme a entidade."
+  },
+  {
+   "id": "k02-05",
+   "q": "O que o curso não ensina?",
+   "o": [
+    "História da Kimbanda",
+    "Etimologia",
+    "Ética",
+    "Iniciação e trabalhos para prejudicar",
+    "Leis"
+   ],
+   "a": 3,
+   "e": "Limites do curso."
+  },
+  {
+   "id": "k02-06",
+   "q": "O que é ponto cantado?",
+   "o": [
+    "Canto ritual que saúda ou chama uma entidade",
+    "Receita",
+    "Imposto",
+    "Roupa",
+    "Planta"
+   ],
+   "a": 0,
+   "e": "Definição."
+  },
+  {
+   "id": "k02-07",
+   "q": "Como as casas veem Pombagiras?",
+   "o": [
+    "Entidades sem relevância",
+    "Entidades proibidas",
+    "Entidades fortes, que protegem e aconselham",
+    "Invenções recentes sem prática",
+    "Pessoas vivas"
+   ],
+   "a": 2,
+   "e": "Doutrina geral."
+  },
+  {
+   "id": "k02-08",
+   "q": "O que é gira?",
+   "o": [
+    "Tipo de moeda",
+    "Livro",
+    "Documento legal",
+    "Prato",
+    "Cerimônia pública com cantos, toques e incorporação"
+   ],
+   "a": 4,
+   "e": "Definição básica."
+  },
+  {
+   "id": "k02-09",
+   "q": "Quem é o Exu Mirim?",
+   "o": [
+    "Exu mais velho",
+    "Entidade de caráter infantil e brincalhão",
+    "Líder da casa",
+    "Tocador de atabaque",
+    "Visitante"
+   ],
+   "a": 1,
+   "e": "Descrição das casas."
+  },
+  {
+   "id": "k02-10",
+   "q": "Prometer cura garantida por ritual é:",
+   "o": [
+    "Fato científico",
+    "Direito absoluto",
+    "Prática médica",
+    "Alegação sem comprovação",
+    "Decisão judicial"
+   ],
+   "a": 3,
+   "e": "Possível fraude."
+  },
+  {
+   "id": "k02-11",
+   "q": "Quem pode oferecer iniciação?",
+   "o": [
+    "Um vídeo",
+    "Um livro de autoajuda",
+    "Um site de vendas",
+    "Um aplicativo",
+    "A própria casa, segundo seus fundamentos"
+   ],
+   "a": 4,
+   "e": "Orientação direta."
+  },
+  {
+   "id": "k02-12",
+   "q": "O que o STF decidiu em 2019 sobre o sacrifício ritual?",
+   "o": [
+    "É sempre proibido",
+    "Só é permitido em hospitais",
+    "É constitucional em religiões de matriz africana, com abate sem crueldade",
+    "Só em escolas",
+    "É obrigatório"
+   ],
+   "a": 2,
+   "e": "RE 494.601."
+  },
+  {
+   "id": "k02-13",
+   "q": "O que é ponto riscado?",
+   "o": [
+    "Sinal de identificação de uma entidade",
+    "Livro",
+    "Tambor",
+    "Prato",
+    "Roupa"
+   ],
+   "a": 0,
+   "e": "Desenho com pemba."
+  },
+  {
+   "id": "k02-14",
+   "q": "Pombagira é só de desgraça. Essa frase é:",
+   "o": [
+    "Doutrina das casas",
+    "Fato histórico",
+    "Decisão judicial",
+    "Estereótipo preconceituoso",
+    "Prática comum"
+   ],
+   "a": 3,
+   "e": "Preconceito."
+  },
+  {
+   "id": "k02-15",
+   "q": "Qual Exu é associado às ruas e caminhos?",
+   "o": [
+    "Mirim",
+    "Tranca-Ruas",
+    "Caveira",
+    "Marabô",
+    "Veludo"
+   ],
+   "a": 1,
+   "e": "Domínio citado."
+  },
+  {
+   "id": "k02-16",
+   "q": "Quem auxilia a entidade no atendimento?",
+   "o": [
+    "Ogã",
+    "Visitante",
+    "Cambono",
+    "Fotógrafo",
+    "Policial"
+   ],
+   "a": 2,
+   "e": "Auxiliar."
+  },
+  {
+   "id": "k02-17",
+   "q": "De que língua se diz vir pombagira?",
+   "o": [
+    "Tupi",
+    "Latim",
+    "Árabe",
+    "Hebraico",
+    "Quicongo, de Mpambu a Njila"
+   ],
+   "a": 4,
+   "e": "Etimologia comum."
+  },
+  {
+   "id": "k02-18",
+   "q": "O que é oferenda?",
+   "o": [
+    "Item entregue em sinal de respeito",
+    "Imposto",
+    "Multa",
+    "Dívida bancária",
+    "Tratado"
+   ],
+   "a": 0,
+   "e": "Troca simbólica."
+  },
+  {
+   "id": "k02-19",
+   "q": "Quem procura ajuda espiritual deve:",
+   "o": [
+    "Abandonar o médico",
+    "Parar remédios por conta própria",
+    "Ignorar a lei",
+    "Manter tratamento médico e orientação profissional",
+    "Evitar qualquer ajuda"
+   ],
+   "a": 3,
+   "e": "Cuidado básico."
+  },
+  {
+   "id": "k02-20",
+   "q": "Para que serve a defumação, na crença das casas?",
+   "o": [
+    "Cura comprovada",
+    "Limpeza simbólica",
+    "Remédio",
+    "Imposto",
+    "Purificação química da água"
+   ],
+   "a": 1,
+   "e": "Uso simbólico."
+  },
+  {
+   "id": "k02-21",
+   "q": "Quem associou Exu ao diabo cristão?",
+   "o": [
+    "As próprias casas",
+    "Visão externa, de missionários e outras religiões",
+    "A Constituição",
+    "Os historiadores como fato",
+    "O STF"
+   ],
+   "a": 1,
+   "e": "Estereótipo."
+  },
+  {
+   "id": "k02-22",
+   "q": "Por que se 'pede licença' a Exu no início?",
+   "o": [
+    "Por regra do código penal",
+    "Para fotografar",
+    "Por moda",
+    "Porque, na crença das casas, ele abre os caminhos",
+    "Por superstição de visitantes"
+   ],
+   "a": 3,
+   "e": "Doutrina das casas."
+  },
+  {
+   "id": "k02-23",
+   "q": "Que lei pune discriminação por religião?",
+   "o": [
+    "Lei Áurea",
+    "Lei do Boi",
+    "Lei 7.716/1989",
+    "Lei Seca",
+    "Lei de Falências"
+   ],
+   "a": 2,
+   "e": "Também alcança religião."
+  },
+  {
+   "id": "k02-24",
+   "q": "O que é pemba?",
+   "o": [
+    "Tambor",
+    "Roupa",
+    "Livro",
+    "Bebida",
+    "Giz ritual"
+   ],
+   "a": 4,
+   "e": "Material do ponto riscado."
+  },
+  {
+   "id": "k02-25",
+   "q": "O que são Pombagiras?",
+   "o": [
+    "Entidades femininas, contrapartes de Exus",
+    "Tambores",
+    "Rios",
+    "Livros",
+    "Cidades"
+   ],
+   "a": 0,
+   "e": "Descrição geral."
+  },
+  {
+   "id": "k02-26",
+   "q": "Na crença das casas, quem é Exu?",
+   "o": [
+    "Um tipo de tambor",
+    "Uma cidade",
+    "Um livro",
+    "Entidade guardiã e mensageira dos caminhos",
+    "Um feriado"
+   ],
+   "a": 3,
+   "e": "Papel geral de Exu."
+  },
+  {
+   "id": "k02-27",
+   "q": "Qual é a regra básica para consumir oferendas deixadas na casa?",
+   "o": [
+    "Consumir livremente",
+    "Não consumir, e seguir as orientações da casa",
+    "Levar para casa",
+    "Vender",
+    "Fotografar para divulgar"
+   ],
+   "a": 1,
+   "e": "Etiqueta de visitante."
+  },
+  {
+   "id": "k02-28",
+   "q": "Qual a atitude esperada de um visitante?",
+   "o": [
+    "Tocar nos objetos rituais",
+    "Filmar escondido",
+    "Respeitar as orientações da casa",
+    "Consumir oferendas",
+    "Interromper a gira"
+   ],
+   "a": 2,
+   "e": "Etiqueta."
+  },
+  {
+   "id": "k02-29",
+   "q": "Que tipo de afirmação é 'giras costumam acontecer à noite'?",
+   "o": [
+    "Prática contemporânea",
+    "Dogma",
+    "Fato legal",
+    "Alegação sem comprovação",
+    "Etimologia"
+   ],
+   "a": 0,
+   "e": "Costume de muitas casas."
+  },
+  {
+   "id": "k02-30",
+   "q": "O que é assentamento?",
+   "o": [
+    "Documento policial",
+    "Imposto",
+    "Salão de festas",
+    "Dicionário",
+    "Ponto em que se firma a força de uma entidade"
+   ],
+   "a": 4,
+   "e": "Conceito ritual."
+  },
+  {
+   "id": "k02-31",
+   "q": "O que é uma falange?",
+   "o": [
+    "Grupo de entidades com atribuições semelhantes",
+    "Tipo de tambor",
+    "Prato ritual",
+    "Livro sagrado",
+    "Feriado"
+   ],
+   "a": 0,
+   "e": "Organização espiritual."
+  },
+  {
+   "id": "k02-32",
+   "q": "Que tipo de afirmação é 'o assentamento mantém viva a ligação com as forças'?",
+   "o": [
+    "Fato histórico",
+    "Decisão do STF",
+    "Alegação científica",
+    "Estatística",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Crença das casas."
+  },
+  {
+   "id": "k02-33",
+   "q": "Que artigo da Constituição protege a crença e o culto?",
+   "o": [
+    "Art. 1º",
+    "Art. 20",
+    "Art. 100",
+    "Art. 5º, VI",
+    "Art. 150"
+   ],
+   "a": 3,
+   "e": "Liberdade de crença."
+  },
+  {
+   "id": "k02-34",
+   "q": "Quem dirige a casa?",
+   "o": [
+    "Visitante",
+    "Zelador ou zeladora",
+    "Fotógrafo",
+    "Vizinho",
+    "Jornalista"
+   ],
+   "a": 1,
+   "e": "Liderança local."
+  },
+  {
+   "id": "k02-35",
+   "q": "Qual a diferença entre Èṣù e Exu de Kimbanda?",
+   "o": [
+    "Não há diferença",
+    "Um é livro e o outro é rio",
+    "Orixá no Candomblé iorubá versus entidade de falange",
+    "Um é cidade e o outro país",
+    "Um é planta e o outro animal"
+   ],
+   "a": 2,
+   "e": "Figuras distintas."
+  },
+  {
+   "id": "k02-36",
+   "q": "Que tipo de afirmação é 'a gira é performance coletiva'?",
+   "o": [
+    "Fato legal",
+    "Doutrina",
+    "Alegação sem comprovação",
+    "Prática de visitante",
+    "Interpretação antropológica"
+   ],
+   "a": 4,
+   "e": "Leitura de pesquisadores."
+  },
+  {
+   "id": "k02-37",
+   "q": "O que é terreiro?",
+   "o": [
+    "Espaço físico e comunitário de uma casa religiosa",
+    "Língua africana",
+    "Livro",
+    "Ponte",
+    "Tecido"
+   ],
+   "a": 0,
+   "e": "Definição básica."
+  },
+  {
+   "id": "k02-38",
+   "q": "A ligação de Maria Padilha com a entidade é:",
+   "o": [
+    "Fato comprovado",
+    "Hipótese de estudiosos",
+    "Dogma universal",
+    "Lei",
+    "Decisão judicial"
+   ],
+   "a": 1,
+   "e": "Origem debatida."
+  },
+  {
+   "id": "k02-39",
+   "q": "Quem toca os atabaques?",
+   "o": [
+    "Cambono",
+    "Zelador apenas",
+    "Visitante",
+    "Ogã ou tocador",
+    "Médico"
+   ],
+   "a": 3,
+   "e": "Música ritual."
+  },
+  {
+   "id": "k02-40",
+   "q": "O que é tronqueira?",
+   "o": [
+    "Tambor",
+    "Roupa",
+    "Pequena construção para Exu na entrada",
+    "Prato",
+    "Prisão"
+   ],
+   "a": 2,
+   "e": "Uso comum em terreiros."
+  }
+ ]
+}

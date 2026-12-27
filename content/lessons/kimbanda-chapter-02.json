@@ -1,0 +1,880 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever, na perspectiva das casas, quem são os Exus.",
+      "Citar exemplos de nomes e domínios associados a Exus.",
+      "Distinguir doutrina, interpretação e estereótipo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os Exus"
+    },
+    {
+     "type": "p",
+     "text": "Na Kimbanda e na Umbanda, os Exus são entidades espirituais que atuam como guardiões, mensageiros e trabalhadores. Na crença das casas, eles protegem caminhos, abrem e fecham passagens e fazem a ligação entre o mundo dos humanos e o das entidades. Costuma-se dizer que sem 'pedir licença' a Exu nenhum trabalho começa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nome comum",
+      "Domínio associado, segundo as casas"
+     ],
+     "rows": [
+      [
+       "Exu Tranca-Ruas",
+       "Guardião das ruas e dos caminhos"
+      ],
+      [
+       "Exu Marabô",
+       "Trabalhos de transformação e proteção"
+      ],
+      [
+       "Exu Caveira",
+       "Cemitério e passagem entre vida e morte"
+      ],
+      [
+       "Exu Tiriri",
+       "Encruzilhadas e movimento"
+      ],
+      [
+       "Exu Sete Encruzilhadas",
+       "Muitos caminhos e escolhas"
+      ],
+      [
+       "Exu Mirim",
+       "Entidade de caráter infantil e brincalhão"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os nomes e atribuições variam de casa para casa, e uma mesma entidade pode ser descrita de modos diferentes. As falanges, grupos de entidades de natureza semelhante, ajudam a organizar o culto, mas não formam um catálogo único."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Exu",
+       "Entidade guardiã e mensageira, na crença das casas."
+      ],
+      [
+       "Falange",
+       "Grupo de entidades com atribuições parecidas."
+      ],
+      [
+       "Pedir licença",
+       "Saudação a Exu no início dos trabalhos."
+      ],
+      [
+       "Exu Mirim",
+       "Exu de caráter infantil."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os nomes Tranca-Ruas, Marabô e Caveira aparecem em muitos terreiros do Brasil, mas as atribuições mudam conforme a casa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As casas ensinam que Exu cuida dos caminhos, protege e executa trabalhos em troca de respeito e compromisso."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Pesquisadores associam Exu à ideia de limite, passagem e comunicação, e à valorização da rua, do corpo e do prazer."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em muitas casas, Exu é o primeiro a ser saudado nas giras."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A identificação de Exu com o diabo cristão nasceu do olhar de missionários e outras religiões, e não é aceita pelas tradições de origem."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Na crença das casas, qual o papel geral de Exu?",
+     "o": [
+      "Guardião e mensageiro dos caminhos",
+      "Escritor de livros",
+      "Governante da cidade",
+      "Médico oficial",
+      "Juiz do tribunal"
+     ],
+     "a": 0,
+     "e": "Guardião, mensageiro e trabalhador."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o Exu ao domínio:",
+     "pairs": [
+      [
+       "Tranca-Ruas",
+       "Ruas e caminhos"
+      ],
+      [
+       "Caveira",
+       "Cemitério e passagem"
+      ],
+      [
+       "Tiriri",
+       "Encruzilhadas e movimento"
+      ],
+      [
+       "Mirim",
+       "Caráter infantil"
+      ]
+     ],
+     "e": "Exemplos de nomes."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a identificação de Exu com o diabo cristão?",
+     "o": [
+      "Como doutrina da Kimbanda",
+      "Como visão externa e preconceituosa",
+      "Como fato histórico",
+      "Como lei",
+      "Como método"
+     ],
+     "a": 1,
+     "e": "Vem de missionários e outras religiões."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o início de uma gira:",
+     "items": [
+      "Abertura",
+      "Defumação",
+      "Saudação a Exu",
+      "Atendimento"
+     ],
+     "e": "Sequência geral."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Apresentar as Pombagiras e seus nomes mais conhecidos.",
+      "Explicar a etimologia comumente citada de pombagira.",
+      "Reconhecer o estigma e a ressignificação que cercam essas entidades."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As Pombagiras"
+    },
+    {
+     "type": "p",
+     "text": "Pombagiras são entidades femininas, tradicionalmente descritas como contrapartes dos Exus. Entre os nomes mais citados estão Maria Padilha, Pombagira Cigana, Rosa Caveira e Maria Mulambo. Associam-se a amor, desejo, autonomia, proteção e à defesa de mulheres, mas as atribuições variam entre as casas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "O que se diz"
+     ],
+     "rows": [
+      [
+       "Nome",
+       "Segundo uma etimologia muito citada, vem do quicongo Mpambu a Njila, nome ligado a caminhos."
+      ],
+      [
+       "Maria Padilha",
+       "Estudiosos discutem se o nome vem de María de Padilha, figura histórica da Espanha do século XIV, por meio do folclore ibérico."
+      ],
+      [
+       "Papel",
+       "Aconselhamento amoroso, proteção, trabalhos de abertura de caminhos."
+      ],
+      [
+       "Estigma",
+       "Associação preconceituosa com 'magia do mal' e com moral sexual."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A literatura recente mostra que muitas mulheres e pessoas LGBTQIA+ encontram nas Pombagiras uma figura de autonomia e respeito próprio. Isso é interpretação de pesquisadores e relato de praticantes, e não uma regra de todas as casas."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Pombagira",
+       "Entidade feminina, contraparte dos Exus."
+      ],
+      [
+       "Maria Padilha",
+       "Uma das Pombagiras mais citadas; origem do nome é debatida."
+      ],
+      [
+       "Mpambu a Njila",
+       "Etimologia citada para pombagira."
+      ],
+      [
+       "Ressignificação",
+       "Mudança de sentido de uma figura estigmatizada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A existência histórica de María de Padilha, na Espanha do século XIV, é documentada; a ligação com a entidade é hipótese de estudiosos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As casas descrevem Pombagiras como entidades fortes, que protegem, aconselham e abrem caminhos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há leituras que veem na Pombagira um símbolo de resistência feminina e de liberdade sexual."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Muitas casas têm giras específicas para Pombagiras, com cantos e saudações próprios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Pombagira 'é só de prostituição ou de desgraça' é estereótipo preconceituoso, rejeitado pelas casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a etimologia citada para pombagira?",
+     "o": [
+      "Do tupi",
+      "Do latim vulgar",
+      "Do grego antigo",
+      "Do hebraico",
+      "Do quicongo Mpambu a Njila"
+     ],
+     "a": 4,
+     "e": "Etimologia muito citada."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o aspecto à descrição:",
+     "pairs": [
+      [
+       "Maria Padilha",
+       "Nome de Pombagira muito citado"
+      ],
+      [
+       "María de Padilha",
+       "Figura histórica da Espanha do século XIV"
+      ],
+      [
+       "Estigma",
+       "Associação preconceituosa com 'magia do mal'"
+      ],
+      [
+       "Ressignificação",
+       "Leitura de autonomia e resistência"
+      ]
+     ],
+     "e": "Aspectos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como classificar 'Pombagira é só de desgraça'?",
+     "o": [
+      "Fato histórico",
+      "Doutrina",
+      "Estereótipo preconceituoso",
+      "Prática",
+      "Decisão judicial"
+     ],
+     "a": 2,
+     "e": "Rejeitado pelas casas."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da hipótese à interpretação:",
+     "items": [
+      "Etimologia do nome",
+      "Possível ligação com María de Padilha",
+      "Presença em giras",
+      "Leituras sobre autonomia feminina"
+     ],
+     "e": "Do dado à interpretação."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o terreiro e a hierarquia geral de uma casa.",
+      "Reconhecer os papéis de zelador, médium, cambono e tocador.",
+      "Citar regras básicas de etiqueta para quem visita."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O terreiro e sua organização"
+    },
+    {
+     "type": "p",
+     "text": "Terreiro é o espaço físico e comunitário de uma casa religiosa afro-brasileira. Em geral, há um salão para as giras, espaços para os assentamentos (pontos onde a força das entidades é firmada) e, em muitas casas, uma pequena construção na entrada ou no quintal para Exu, chamada tronqueira."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Papel",
+      "Função geral"
+     ],
+     "rows": [
+      [
+       "Zelador, zeladora, pai ou mãe de santo, tata",
+       "Dirige a casa e responde por ela"
+      ],
+      [
+       "Médium",
+       "Recebe entidades durante os rituais"
+      ],
+      [
+       "Cambono",
+       "Auxilia a entidade e organiza o atendimento"
+      ],
+      [
+       "Tocador (ogã)",
+       "Toca os atabaques e conduz os cantos"
+      ],
+      [
+       "Visitante ou consulente",
+       "Procura a casa para atendimento ou para assistir"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Etiqueta de quem visita, em termos gerais: chegar com respeito, perguntar antes de fotografar ou filmar, seguir as orientações da casa, não tocar em objetos rituais e não consumir oferendas. Cores, roupas e regras variam, e a casa é quem decide o que é permitido."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Tronqueira",
+       "Pequena construção para Exu na entrada da casa."
+      ],
+      [
+       "Assentamento",
+       "Ponto em que se firma a força de uma entidade."
+      ],
+      [
+       "Cambono",
+       "Auxiliar do atendimento."
+      ],
+      [
+       "Ogã",
+       "Tocador de atabaque."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Termos como tronqueira, cambono e ogã são usados nas religiões afro-brasileiras, com variações regionais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para as casas, o assentamento mantém viva a ligação entre o terreiro e as forças que ele cultua."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Pesquisadores veem o terreiro como espaço de comunidade, assistência e identidade, além de espaço religioso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A casa costuma orientar o visitante sobre roupas, silêncio e fotos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A ideia de que qualquer pessoa pode 'montar' um terreiro sem formação é contestada pelas casas tradicionais."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é a tronqueira?",
+     "o": [
+      "Um livro",
+      "Um atabaque",
+      "Um tipo de roupa",
+      "Pequena construção para Exu na entrada da casa",
+      "Um feriado"
+     ],
+     "a": 3,
+     "e": "Local para Exu."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o papel à função:",
+     "pairs": [
+      [
+       "Zelador",
+       "Dirige a casa"
+      ],
+      [
+       "Médium",
+       "Recebe entidades"
+      ],
+      [
+       "Cambono",
+       "Auxilia o atendimento"
+      ],
+      [
+       "Ogã",
+       "Toca os atabaques"
+      ]
+     ],
+     "e": "Papéis."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer antes de fotografar em um terreiro?",
+     "o": [
+      "Pedir permissão à casa",
+      "Fotografar sem avisar",
+      "Ligar o flash",
+      "Transmitir ao vivo",
+      "Entrar sem ser notado"
+     ],
+     "a": 0,
+     "e": "Etiqueta básica."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a visita respeitosa:",
+     "items": [
+      "Chegar com respeito",
+      "Seguir as orientações",
+      "Perguntar antes de registrar",
+      "Agradecer a acolhida"
+     ],
+     "e": "Boas práticas."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as etapas gerais de uma gira pública.",
+      "Explicar o papel dos pontos cantados e dos pontos riscados.",
+      "Reconhecer oferendas e locais de força de modo descritivo, sem receitas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A gira e os rituais públicos"
+    },
+    {
+     "type": "p",
+     "text": "Gira é a cerimônia pública em que há cantos, toques de atabaque, danças e a incorporação de entidades. Depois da abertura e da saudação a Exu, as entidades atendem pessoas que pedem conselho, orientação e ajuda. Muitas casas fazem giras de Exu e de Pombagira em dias e horários próprios, geralmente à noite."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Descrição geral"
+     ],
+     "rows": [
+      [
+       "Ponto cantado",
+       "Canto que saúda, chama ou descreve uma entidade, com toque de atabaque."
+      ],
+      [
+       "Ponto riscado",
+       "Desenho (sinal) de identificação de uma entidade, feito com pemba, um giz ritual."
+      ],
+      [
+       "Defumação",
+       "Fumaça de ervas ou resinas usada para limpeza simbólica."
+      ],
+      [
+       "Oferenda",
+       "Alimentos, bebidas, velas, flores e outros itens entregues em sinal de respeito."
+      ],
+      [
+       "Lugares de força",
+       "Encruzilhada, cemitério, mata, praia, conforme a entidade, na crença da casa."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O curso apresenta esses elementos de forma descritiva. Iniciação, preparação de assentamentos e trabalhos específicos pertencem à orientação direta de uma casa e não são ensinados aqui. Livros e vídeos não substituem o acompanhamento de um líder e podem levar a erros e a desrespeito."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Gira",
+       "Cerimônia pública com cantos e incorporação."
+      ],
+      [
+       "Ponto cantado",
+       "Canto ritual."
+      ],
+      [
+       "Ponto riscado",
+       "Sinal de identificação da entidade."
+      ],
+      [
+       "Pemba",
+       "Giz ritual."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cantos, atabaques, velas e defumações aparecem de forma documentada em terreiros de várias regiões."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para as casas, o ponto cantado abre caminho para a presença da entidade; o ponto riscado a identifica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Antropólogos analisam a gira como performance coletiva, em que música e corpo constroem comunidade."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "As oferendas variam: há casas que as entregam em locais públicos e casas que preferem espaços reservados."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que 'qualquer pessoa pode repetir um ritual a partir de um vídeo e obter o mesmo efeito' é alegação sem base; as casas ensinam o contrário."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é um ponto cantado?",
+     "o": [
+      "Um tipo de moeda",
+      "Canto ritual que saúda ou chama a entidade",
+      "Uma planta",
+      "Uma receita",
+      "Um decreto"
+     ],
+     "a": 1,
+     "e": "Canto com atabaque."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o elemento à descrição:",
+     "pairs": [
+      [
+       "Ponto riscado",
+       "Sinal de identificação da entidade"
+      ],
+      [
+       "Pemba",
+       "Giz ritual"
+      ],
+      [
+       "Defumação",
+       "Fumaça de limpeza simbólica"
+      ],
+      [
+       "Oferenda",
+       "Item entregue em sinal de respeito"
+      ]
+     ],
+     "e": "Elementos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O curso ensina trabalhos para prejudicar alguém?",
+     "o": [
+      "Sim, por vídeo",
+      "Sim, em detalhe",
+      "Sim, apenas receitas",
+      "Sim, com garantias",
+      "Não, e nem iniciação"
+     ],
+     "a": 4,
+     "e": "Limite do curso."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o ritual público de forma geral:",
+     "items": [
+      "Abertura e defumação",
+      "Saudação a Exu",
+      "Cantos e incorporação",
+      "Atendimento e encerramento"
+     ],
+     "e": "Sequência geral."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar os limites do curso e o que ele não ensina.",
+      "Reconhecer o debate sobre o sacrifício ritual e a decisão do STF.",
+      "Aplicar princípios de respeito e privacidade."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limites, ética e respeito"
+    },
+    {
+     "type": "p",
+     "text": "O curso apresenta a Kimbanda como tema de estudo histórico, antropológico e religioso. Não ensina trabalhos para prejudicar ninguém, não ensina iniciação e não promete resultados. O respeito se aplica a três planos: à religião e a seus praticantes, à privacidade de quem é fotografado ou citado e à segurança de quem procura ajuda."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Ponto de partida"
+     ],
+     "rows": [
+      [
+       "Liberdade religiosa",
+       "Direito garantido pelo art. 5º, VI, da Constituição de 1988."
+      ],
+      [
+       "Sacrifício ritual de animais",
+       "Em 2019, o STF (RE 494.601) decidiu que é constitucional a prática em religiões de matriz africana."
+      ],
+      [
+       "Discriminação",
+       "A Lei 7.716/1989 pune discriminação por religião."
+      ],
+      [
+       "Segurança",
+       "Quem procura ajuda não deve abandonar tratamento médico ou orientação jurídica."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Há também o debate público sobre o sacrifício de animais, em que se opõem defensores dos direitos dos animais e defensores da liberdade religiosa. O STF decidiu a favor da liberdade de culto, com regras de abate sem crueldade, e isso não encerra a discussão ética."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Art. 5º, VI",
+       "Liberdade de crença e de culto."
+      ],
+      [
+       "Lei 7.716",
+       "Pune discriminação religiosa."
+      ],
+      [
+       "RE 494.601",
+       "Decisão do STF de 2019 sobre sacrifício ritual."
+      ],
+      [
+       "Segurança",
+       "Não substituir tratamento médico por ritual."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Em 28 de março de 2019, o STF considerou constitucional a lei do Rio Grande do Sul que permite o sacrifício ritual em religiões de matriz africana."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As casas ensinam que o ritual segue regras próprias e responde a necessidades religiosas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O debate público combina argumentos jurídicos, éticos e culturais."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Casas de várias regiões trabalham com orientação sobre saúde e assistência social, além do atendimento espiritual."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Prometer cura, riqueza ou vingança por meio de ritual é alegação sem comprovação, e pode configurar crime se envolver fraude."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que decisão do STF tratou do sacrifício ritual?",
+     "o": [
+      "ADPF 1, de 1950",
+      "RE 1, de 1890",
+      "RE 494.601, de 2019",
+      "ADI 2, de 1999",
+      "HC 3, de 1940"
+     ],
+     "a": 2,
+     "e": "Foi julgado em 28 de março de 2019."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o tema ao ponto de partida:",
+     "pairs": [
+      [
+       "Liberdade religiosa",
+       "Art. 5º, VI, da Constituição"
+      ],
+      [
+       "Discriminação",
+       "Lei 7.716/1989"
+      ],
+      [
+       "Sacrifício ritual",
+       "Decisão do STF em 2019"
+      ],
+      [
+       "Saúde",
+       "Não abandonar tratamento médico"
+      ]
+     ],
+     "e": "Pontos de partida."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Prometer cura garantida por ritual é:",
+     "o": [
+      "Alegação sem comprovação, e possível fraude",
+      "Fato científico",
+      "Direito absoluto",
+      "Decisão judicial",
+      "Dado histórico"
+     ],
+     "a": 0,
+     "e": "Limite ético."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cuidado ético ao estudar:",
+     "items": [
+      "Informar-se em fontes confiáveis",
+      "Respeitar a casa visitada",
+      "Proteger a privacidade de pessoas",
+      "Citar a tradição ou o autor"
+     ],
+     "e": "Boas práticas de estudo."
+    }
+   ]
+  }
+ }
+}

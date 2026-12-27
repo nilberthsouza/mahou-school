@@ -1,0 +1,101 @@
+{
+  "id": "kimbanda",
+  "title": "Kimbanda — Fundamentos, Entidades e Rituais",
+  "description": "Introdução respeitosa e crítica à Kimbanda (Quimbanda), religião afro-brasileira de raízes bantas: origens, crenças centrais, Exus e Pombagiras, terreiro, rituais públicos, intolerância religiosa e ética do estudo.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Origens e fundamentos da Kimbanda",
+      "status": "ready",
+      "summary": "O termo kimbanda, as raízes bantas, o contexto histórico no Brasil, a relação com Umbanda e Candomblé, a diversidade de casas e as ideias centrais da crença.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O nome e as raízes bantas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Contexto histórico no Brasil",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Kimbanda, Umbanda e Candomblé",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Diversidade e transmissão",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Crenças centrais",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/kimbanda-chapter-01.json",
+      "questionsFile": "content/questions/kimbanda-chapter-01.json",
+      "practicalFile": "content/practical-exams/kimbanda-chapter-01-classify.json"
+    },
+    {
+      "id": "ch02",
+      "title": "Entidades, terreiro e rituais",
+      "status": "ready",
+      "summary": "Exus e Pombagiras, a organização do terreiro, a gira, os pontos cantados e riscados, as oferendas e a etiqueta de quem visita.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Os Exus",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "As Pombagiras",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "O terreiro e sua organização",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "A gira e os rituais públicos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Limites, ética e respeito",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/kimbanda-chapter-02.json",
+      "questionsFile": "content/questions/kimbanda-chapter-02.json",
+      "practicalFile": "content/practical-exams/kimbanda-chapter-02-classify.json"
+    },
+    {
+      "id": "ch03",
+      "title": "Intolerância religiosa, direitos e respeito",
+      "status": "planned",
+      "summary": "Demonização de Exu, perseguição histórica, proteção constitucional, decisão do STF sobre o sacrifício ritual e o respeito no estudo.",
+      "lessons": []
+    },
+    {
+      "id": "ch04",
+      "title": "Cantos, pontos e cultura material",
+      "status": "planned",
+      "summary": "Pontos cantados, instrumentos, vestimentas, cores, objetos rituais e linguagem das casas.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Revisão e avaliação final",
+      "status": "planned",
+      "summary": "Revisão geral e provas finais da disciplina.",
+      "lessons": []
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "kimbanda",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "k01-01",
+   "q": "Em que cidade a Umbanda situa sua fundação?",
+   "o": [
+    "Salvador",
+    "São Paulo",
+    "Niterói",
+    "Recife",
+    "Brasília"
+   ],
+   "a": 2,
+   "e": "Narrativa de 1908."
+  },
+  {
+   "id": "k01-02",
+   "q": "O que é sincretismo religioso?",
+   "o": [
+    "Aproximação entre símbolos de religiões diferentes",
+    "Proibição de cultos",
+    "Ritual secreto",
+    "Língua africana",
+    "Sistema de calendário"
+   ],
+   "a": 0,
+   "e": "Conceito básico."
+  },
+  {
+   "id": "k01-03",
+   "q": "A Kimbanda é uma religião:",
+   "o": [
+    "Europeia medieval",
+    "Asiática",
+    "Indígena exclusivamente",
+    "Cristã reformada",
+    "Afro-brasileira"
+   ],
+   "a": 4,
+   "e": "Formada no Brasil a partir de matrizes africanas."
+  },
+  {
+   "id": "k01-04",
+   "q": "O que é uma falange de Exus, na crença das casas?",
+   "o": [
+    "Um time esportivo",
+    "Grupo de entidades com atribuições semelhantes",
+    "Um tipo de tambor",
+    "Um dia de feriado",
+    "Uma nação africana"
+   ],
+   "a": 1,
+   "e": "Organização espiritual."
+  },
+  {
+   "id": "k01-05",
+   "q": "Que expressão da Umbanda ficou ligada a Exus e Pombagiras?",
+   "o": [
+    "Linha reta do trem",
+    "Linha do equador",
+    "Linha de produção",
+    "Linha da esquerda",
+    "Linha de frente militar"
+   ],
+   "a": 3,
+   "e": "Classificação umbandista."
+  },
+  {
+   "id": "k01-06",
+   "q": "O que é reciprocidade na relação com entidades?",
+   "o": [
+    "Troca de pedidos, oferendas e compromissos",
+    "Pagamento de impostos",
+    "Aposta",
+    "Competição",
+    "Isolamento"
+   ],
+   "a": 0,
+   "e": "Ideia de troca."
+  },
+  {
+   "id": "k01-07",
+   "q": "Que escola espiritualista influenciou a mediunidade umbandista?",
+   "o": [
+    "O budismo zen",
+    "O taoísmo",
+    "O espiritismo kardecista",
+    "O estoicismo",
+    "O zoroastrismo"
+   ],
+   "a": 2,
+   "e": "Influência reconhecida pela pesquisa."
+  },
+  {
+   "id": "k01-08",
+   "q": "Que prática é central na Kimbanda e na Umbanda?",
+   "o": [
+    "A peregrinação a Meca",
+    "O jejum quaresmal",
+    "A meditação silenciosa em mosteiro",
+    "A leitura da Torá",
+    "A mediunidade, com incorporação"
+   ],
+   "a": 4,
+   "e": "Incorporação de entidades."
+  },
+  {
+   "id": "k01-09",
+   "q": "Que povos formam o grupo linguístico banto?",
+   "o": [
+    "Povos do norte da Europa",
+    "Populações da África central e austral",
+    "Povos da Mesopotâmia",
+    "Povos da Polinésia",
+    "Povos andinos"
+   ],
+   "a": 1,
+   "e": "Grupo de línguas e povos africanos."
+  },
+  {
+   "id": "k01-10",
+   "q": "Qual afirmação é doutrina da tradição?",
+   "o": [
+    "A pena era de 3 anos de prisão",
+    "A palavra vem do quimbundo",
+    "A Umbanda é datada de 1908",
+    "Entidades protegem e aconselham quem se compromete com elas",
+    "O Código era de 1890"
+   ],
+   "a": 3,
+   "e": "Crença religiosa."
+  },
+  {
+   "id": "k01-11",
+   "q": "Qual afirmação é histórica e verificável?",
+   "o": [
+    "Exu garante riqueza",
+    "A Kimbanda existe desde a criação do mundo",
+    "Todos os Exus são iguais",
+    "Nzambi vive em Angola",
+    "O Código Penal de 1890 previa pena para curandeirismo"
+   ],
+   "a": 4,
+   "e": "Há texto legal."
+  },
+  {
+   "id": "k01-12",
+   "q": "A diferença entre fato e doutrina é que:",
+   "o": [
+    "São sinônimos",
+    "Doutrina é sempre falsa",
+    "Fato pode ser verificado por fontes; doutrina é ensinamento de uma tradição",
+    "Fato depende de fé",
+    "Doutrina é lei"
+   ],
+   "a": 2,
+   "e": "Distinção do curso."
+  },
+  {
+   "id": "k01-13",
+   "q": "Um trabalho de terreiro 'garante' resultado. Isso é:",
+   "o": [
+    "Alegação sem comprovação científica",
+    "Fato científico",
+    "Lei natural",
+    "Dado histórico",
+    "Método experimental"
+   ],
+   "a": 0,
+   "e": "Crença religiosa."
+  },
+  {
+   "id": "k01-14",
+   "q": "Como é a relação entre Kimbanda e Umbanda?",
+   "o": [
+    "Todos concordam que são idênticas",
+    "Todos concordam que não têm relação",
+    "A Umbanda é anterior ao Brasil",
+    "Há divergência: alguns veem religiões distintas, outros um mesmo campo",
+    "A Kimbanda é invenção recente sem registro"
+   ],
+   "a": 3,
+   "e": "Tema discutido."
+  },
+  {
+   "id": "k01-15",
+   "q": "O que significa kimbanda em quimbundo?",
+   "o": [
+    "Tambor",
+    "Especialista ritual e curandeiro",
+    "Cidade",
+    "Rio",
+    "Moeda"
+   ],
+   "a": 1,
+   "e": "Sentido original do termo."
+  },
+  {
+   "id": "k01-16",
+   "q": "Qual é a melhor forma de generalizar ao estudar a Kimbanda?",
+   "o": [
+    "Dizer 'toda a Kimbanda'",
+    "Dizer 'todos os africanos'",
+    "Dizer 'em muitas casas'",
+    "Dizer 'sempre foi assim'",
+    "Dizer 'a verdade única é'"
+   ],
+   "a": 2,
+   "e": "Reconhece a diversidade."
+  },
+  {
+   "id": "k01-17",
+   "q": "Quem teria recebido o Caboclo das Sete Encruzilhadas, segundo a Umbanda?",
+   "o": [
+    "Renato Ortiz",
+    "Pierre Verger",
+    "Mãe Menininha",
+    "Allan Kardec",
+    "Zélio Fernandino de Moraes"
+   ],
+   "a": 4,
+   "e": "Narrativa tradicional."
+  },
+  {
+   "id": "k01-18",
+   "q": "Quantos africanos desembarcaram no Brasil segundo as estimativas do tráfico?",
+   "o": [
+    "Algo entre 4 e 5 milhões",
+    "Cerca de 10 mil",
+    "Cerca de 100 mil",
+    "Mais de 50 milhões",
+    "Nenhum"
+   ],
+   "a": 0,
+   "e": "Estimativas do tráfico transatlântico."
+  },
+  {
+   "id": "k01-19",
+   "q": "A palavra Quimbanda é usada em português com grafias diferentes?",
+   "o": [
+    "Não, só há uma",
+    "Só em inglês",
+    "Só em latim",
+    "Sim, como Kimbanda e Quimbanda",
+    "Só em tupi"
+   ],
+   "a": 3,
+   "e": "Variação ortográfica."
+  },
+  {
+   "id": "k01-20",
+   "q": "O sincretismo com o catolicismo ajudou, em parte, a:",
+   "o": [
+    "Tornar o culto ilegal",
+    "Disfarçar e traduzir símbolos em contexto de repressão",
+    "Acabar com o tráfico",
+    "Criar a Umbanda em 1500",
+    "Impor o Candomblé"
+   ],
+   "a": 1,
+   "e": "Hipótese sobre sobrevivência cultural."
+  },
+  {
+   "id": "k01-21",
+   "q": "Em que século são documentados calundus em processos e visitações?",
+   "o": [
+    "No século XX",
+    "Nos séculos XVII e XVIII",
+    "No século XXI",
+    "No século V",
+    "No século XII"
+   ],
+   "a": 1,
+   "e": "Brasil colonial."
+  },
+  {
+   "id": "k01-22",
+   "q": "O que eram os calundus?",
+   "o": [
+    "Impostos coloniais",
+    "Embarcações",
+    "Festas militares",
+    "Rituais de cura e adivinhação de origem banta",
+    "Documentos jurídicos"
+   ],
+   "a": 3,
+   "e": "Documentados no Brasil colonial."
+  },
+  {
+   "id": "k01-23",
+   "q": "Como os estudiosos veem a variedade de casas?",
+   "o": [
+    "Como falta de seriedade",
+    "Como erro a corrigir pelo Estado",
+    "Como parte da natureza dessas religiões",
+    "Como fraude",
+    "Como ficção"
+   ],
+   "a": 2,
+   "e": "Perspectiva comum nas ciências sociais."
+  },
+  {
+   "id": "k01-24",
+   "q": "A frase 'Kimbanda é magia negra do mal' é:",
+   "o": [
+    "Fato historiográfico",
+    "Doutrina das casas",
+    "Conclusão científica",
+    "Prática ritual",
+    "Estereótipo sem base histórica"
+   ],
+   "a": 4,
+   "e": "Preconceito."
+  },
+  {
+   "id": "k01-25",
+   "q": "Que lei brasileira de 1988 protege o livre exercício dos cultos?",
+   "o": [
+    "A Constituição, art. 5º, VI",
+    "O Código Civil de 1916",
+    "A Lei Áurea",
+    "O Código Penal de 1890",
+    "A Constituição de 1824"
+   ],
+   "a": 0,
+   "e": "Inviolabilidade de crença e culto."
+  },
+  {
+   "id": "k01-26",
+   "q": "De que língua vem a palavra kimbanda?",
+   "o": [
+    "Iorubá",
+    "Tupi",
+    "Latim",
+    "Quimbundo",
+    "Árabe"
+   ],
+   "a": 3,
+   "e": "Língua banta de Angola."
+  },
+  {
+   "id": "k01-27",
+   "q": "O curso apresenta a Kimbanda como:",
+   "o": [
+    "Ciência que prova espíritos",
+    "Religião a ser estudada com respeito e crítica histórica",
+    "Entretenimento",
+    "Grimório",
+    "Assunto proibido"
+   ],
+   "a": 1,
+   "e": "Postura do curso."
+  },
+  {
+   "id": "k01-28",
+   "q": "O Exu da Kimbanda é, na crença das casas:",
+   "o": [
+    "Um livro",
+    "Um instrumento",
+    "Entidade espiritual de uma falange",
+    "Uma cidade",
+    "Um dia da semana"
+   ],
+   "a": 2,
+   "e": "Distinto do orixá Èṣù."
+  },
+  {
+   "id": "k01-29",
+   "q": "Quem pode falar com autoridade sobre uma casa específica?",
+   "o": [
+    "O líder da própria casa",
+    "Qualquer visitante",
+    "Um autor de outra religião",
+    "Um jornalista sem pesquisa",
+    "Um turista"
+   ],
+   "a": 0,
+   "e": "Autoridade local."
+  },
+  {
+   "id": "k01-30",
+   "q": "Como se transmite o conhecimento ritual?",
+   "o": [
+    "Apenas por prova escrita",
+    "Por vestibular",
+    "Por decreto",
+    "Por rádio",
+    "Oralmente e na prática"
+   ],
+   "a": 4,
+   "e": "Transmissão oral."
+  },
+  {
+   "id": "k01-31",
+   "q": "O que é Nzambi nas tradições bantas?",
+   "o": [
+    "Ser supremo",
+    "Instrumento musical",
+    "Cidade angolana",
+    "Alimento ritual",
+    "Tipo de oferenda"
+   ],
+   "a": 0,
+   "e": "Criador."
+  },
+  {
+   "id": "k01-32",
+   "q": "O que acontece com a documentação dos calundus?",
+   "o": [
+    "Prova a origem divina",
+    "Mostra que não existiam",
+    "Foi inventada",
+    "Só existe em Portugal",
+    "Mostra práticas banto no Brasil colonial"
+   ],
+   "a": 4,
+   "e": "Fontes inquisitoriais e civis."
+  },
+  {
+   "id": "k01-33",
+   "q": "O que significa afro-brasileira?",
+   "o": [
+    "Importada pronta da África",
+    "Criada na Europa",
+    "Nascida nos Estados Unidos",
+    "Formada no Brasil a partir de matrizes africanas",
+    "Inventada em 2000"
+   ],
+   "a": 3,
+   "e": "Origem híbrida."
+  },
+  {
+   "id": "k01-34",
+   "q": "Por que muitas casas guardam segredo sobre fundamentos?",
+   "o": [
+    "Porque a lei exige",
+    "Por tradição de reserva e história de perseguição",
+    "Porque não há fundamentos",
+    "Porque é moda",
+    "Porque são públicos"
+   ],
+   "a": 1,
+   "e": "Segredo faz parte do culto."
+  },
+  {
+   "id": "k01-35",
+   "q": "Qual o artigo do Código Penal de 1890 que tratava de curandeirismo?",
+   "o": [
+    "Artigo 5º",
+    "Artigo 1º",
+    "Artigo 158",
+    "Artigo 20",
+    "Artigo 300"
+   ],
+   "a": 2,
+   "e": "Arts. 157 e 158."
+  },
+  {
+   "id": "k01-36",
+   "q": "O que levou muitas religiões afro-brasileiras a reservar fundamentos?",
+   "o": [
+    "Falta de interesse",
+    "Excesso de livros",
+    "Obrigação legal",
+    "Moda",
+    "Perseguição e tradição de segredo"
+   ],
+   "a": 4,
+   "e": "Fatores históricos e religiosos."
+  },
+  {
+   "id": "k01-37",
+   "q": "Existe um livro sagrado único para a Kimbanda?",
+   "o": [
+    "Não",
+    "Sim, o Livro de Exu",
+    "Sim, a Bíblia",
+    "Sim, o Alcorão",
+    "Sim, o Kybalion"
+   ],
+   "a": 0,
+   "e": "Há obras de autores e casas."
+  },
+  {
+   "id": "k01-38",
+   "q": "Que livro analisou a separação entre Umbanda e Quimbanda no Rio?",
+   "o": [
+    "Casa-Grande & Senzala",
+    "A morte branca do feiticeiro negro",
+    "O Guarani",
+    "Dom Casmurro",
+    "Os Sertões"
+   ],
+   "a": 1,
+   "e": "Livro de Renato Ortiz."
+  },
+  {
+   "id": "k01-39",
+   "q": "O que é Èṣù?",
+   "o": [
+    "Língua banta",
+    "Cidade angolana",
+    "Livro sagrado",
+    "Orixá mensageiro do Candomblé iorubá",
+    "Ritual de cura"
+   ],
+   "a": 3,
+   "e": "Divindade dos caminhos."
+  },
+  {
+   "id": "k01-40",
+   "q": "Quem costuma ter a autoridade em uma casa?",
+   "o": [
+    "Um tribunal federal",
+    "Um bispo",
+    "O zelador ou a zeladora",
+    "Um conselho mundial",
+    "Um prefeito"
+   ],
+   "a": 2,
+   "e": "Autoridade local."
+  }
+ ]
+}

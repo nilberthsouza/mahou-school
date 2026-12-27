@@ -401,3 +401,10 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Decisão: a ética é apresentada como recomendação contemporânea de cuidado, não como regra da tradição medieval; reforço de que a leitura não substitui orientação médica, jurídica ou financeira.
 - Verificado no navegador: teórica 100%, laboratório entregue pelo modal (94%), disciplina Geomancia com os 13 capítulos, 375 px sem rolagem horizontal, sem erros.
 - Disciplina concluída: Geomancia — A Ciência das Figuras. Próximo: Runas (spec em `Downloads/estrutura_curricular_runas.md`).
+
+## 2026-12-27 (43) — Kimbanda: nova disciplina (branch feat/kimbanda)
+- Pedido do usuário: criar uma branch sobre Kimbanda explicando o básico da religião, rituais etc. Branch `feat/kimbanda`, criada a partir de `main`.
+- Curso `kimbanda` (Trilha IV — Sistemas Contemporâneos), 5 capítulos: Cap. 1 (origens e fundamentos) e Cap. 2 (entidades, terreiro e rituais) `ready`; Cap. 3 (intolerância religiosa, direitos e respeito), Cap. 4 (cantos, pontos e cultura material) e Cap. 5 (revisão e avaliação final) `planned`.
+- Cada capítulo pronto: 5 aulas com 4 exercícios, 40 questões e prática de classificação (24 itens) nas cinco naturezas do curso (fato histórico, doutrina, interpretação, prática contemporânea, alegação sem comprovação). Testes: `tests/kimbanda.test.mjs` (5).
+- Decisões de abordagem: religião tratada com respeito e rigor histórico, sem tratar crenças como fato científico; descrição de rituais públicos (gira, pontos, oferendas) sem receitas, iniciação ou trabalhos; fundamentos reservados das casas não são divulgados; combate explícito ao estereótipo de "magia do mal" e à identificação de Exu com o diabo cristão. Cita Constituição art. 5º, VI, Lei 7.716/1989 e RE 494.601 (STF, 2019).
+- Pendente: revisão por praticantes ou pesquisadores da área (Prandi, Ortiz, Birman e outros) das atribuições de Exus e Pombagiras, da etimologia de pombagira e dos termos de organização do terreiro, que variam entre casas; produzir Cap. 3 a 5.

@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre entidades, terreiro e rituais",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Em 2019, o STF decidiu sobre o sacrifício ritual em religiões de matriz africana.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Fato jurídico."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: A existência de María de Padilha na Espanha do século XIV é documentada.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Fato histórico."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: A gira é uma performance coletiva em que música e corpo constroem comunidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura antropológica."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A casa orienta o visitante sobre roupas e fotos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Etiqueta."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Os nomes Tranca-Ruas, Marabô e Caveira aparecem em muitos terreiros.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Registro etnográfico."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Pesquisadores veem o terreiro como espaço de comunidade e identidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura das ciências sociais."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Qualquer pessoa pode montar um terreiro sem formação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Contestado pelas casas tradicionais."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Há debate público sobre o sacrifício ritual de animais.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Debate documentado."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: O assentamento mantém viva a ligação com as forças que o terreiro cultua.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença das casas."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Em muitas casas, Exu é o primeiro a ser saudado nas giras.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Costume ritual."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: A Lei 7.716/1989 pune discriminação por religião.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Fato jurídico."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Muitas casas têm giras específicas para Pombagiras.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Costume ritual."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Exu protege os caminhos, na crença das casas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença religiosa."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A Pombagira é entidade feminina contraparte do Exu.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Descrição das casas."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Pombagira é só de desgraça.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Estereótipo preconceituoso."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Algumas casas oferecem assistência social além do atendimento espiritual.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Atividade comum."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Um vídeo ensina o mesmo ritual que uma iniciação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "As casas dizem o contrário."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: O Código Penal de 1890 previa pena para curandeirismo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado histórico."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: A ligação de Maria Padilha com a entidade é hipótese de estudiosos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Origem debatida."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Pesquisadores associam Exu a passagem e comunicação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura acadêmica."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Exu é o diabo cristão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Visão externa e preconceituosa."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: O ponto cantado abre caminho para a entidade, segundo as casas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença religiosa."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Prometer riqueza por ritual é alegação sem comprovação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Falta de base científica."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: As oferendas variam entre as casas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Diversidade de costumes."
+  }
+ ]
+}

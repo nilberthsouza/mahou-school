@@ -1,0 +1,873 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a origem da palavra kimbanda e sua ligação com as culturas bantas.",
+      "Distinguir o sentido do termo em Angola do sentido que ele tem hoje no Brasil.",
+      "Reconhecer que o nome Kimbanda aparece com grafias diferentes (Kimbanda, Quimbanda)."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O nome e as raízes bantas"
+    },
+    {
+     "type": "p",
+     "text": "Kimbanda (também escrita Quimbanda) é uma religião afro-brasileira, isto é, formada no Brasil a partir de tradições trazidas por africanos escravizados e reelaboradas ao longo de séculos. A palavra vem do quimbundo, língua banta falada em Angola, em que kimbanda designa um especialista ritual: curandeiro, adivinho, alguém que trata de doenças e conflitos com recursos espirituais e de ervas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Origem",
+      "Sentido básico"
+     ],
+     "rows": [
+      [
+       "Kimbanda / Quimbanda",
+       "Quimbundo (Angola)",
+       "Especialista ritual, curandeiro, adivinho"
+      ],
+      [
+       "Nzambi (Zambi)",
+       "Quimbundo e quicongo",
+       "Ser supremo, criador, nas tradições bantas"
+      ],
+      [
+       "Calundu",
+       "Banto, usado no Brasil colonial",
+       "Ritual de cura e adivinhação"
+      ],
+      [
+       "Cabula",
+       "Banto, Brasil do século XIX",
+       "Culto afro-brasileiro com elementos bantos"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Os povos bantos formam um grande conjunto de populações da África central e austral, com centenas de línguas aparentadas. Muitos africanos trazidos ao Brasil, sobretudo para o Sudeste, vinham de regiões que hoje correspondem a Angola e ao Congo. Por isso as religiões afro-brasileiras de matriz banta, como o Candomblé de Angola e do Congo, e parte da Umbanda e da Kimbanda, guardam palavras, cantos e ideias dessa origem."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Kimbanda",
+       "Do quimbundo: especialista ritual e curandeiro."
+      ],
+      [
+       "Banto",
+       "Conjunto de povos e línguas da África central e austral."
+      ],
+      [
+       "Nzambi",
+       "Ser supremo nas tradições bantas."
+      ],
+      [
+       "Afro-brasileira",
+       "Formada no Brasil a partir de matrizes africanas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A palavra kimbanda existe em quimbundo e passou ao português do Brasil. Dicionários registram o termo ligado a curandeiro e feiticeiro."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para os praticantes, a Kimbanda é uma religião com ancestralidade, entidades e fundamentos próprios, e não uma 'magia' solta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem na Kimbanda uma síntese de matrizes bantas, indígenas e ibéricas, com influências do catolicismo popular e do espiritismo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a palavra é usada tanto por casas que se declaram de Kimbanda quanto, de modo diferente, por grupos de Umbanda e de Candomblé."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A ideia de que 'Kimbanda é magia negra do mal' é um estereótipo sem base histórica, nascido do preconceito contra religiões de matriz africana."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De que língua vem a palavra kimbanda?",
+     "o": [
+      "Do quimbundo, língua banta de Angola",
+      "Do iorubá",
+      "Do tupi",
+      "Do latim",
+      "Do árabe"
+     ],
+     "a": 0,
+     "e": "O termo vem do quimbundo."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao significado:",
+     "pairs": [
+      [
+       "Kimbanda",
+       "Especialista ritual e curandeiro"
+      ],
+      [
+       "Nzambi",
+       "Ser supremo"
+      ],
+      [
+       "Calundu",
+       "Ritual de cura e adivinhação"
+      ],
+      [
+       "Cabula",
+       "Culto afro-brasileiro do século XIX"
+      ]
+     ],
+     "e": "Termos bantos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como classificar a frase 'Kimbanda é magia do mal'?",
+     "o": [
+      "Fato histórico",
+      "Doutrina da tradição",
+      "Estereótipo sem base histórica",
+      "Prática comum",
+      "Definição acadêmica"
+     ],
+     "a": 2,
+     "e": "É preconceito, e não descrição."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do mais amplo ao mais específico:",
+     "items": [
+      "Religiões afro-brasileiras",
+      "Matriz banta",
+      "Kimbanda",
+      "Uma casa de Kimbanda"
+     ],
+     "e": "Do conjunto ao particular."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Situar as religiões afro-brasileiras no contexto da escravidão e da repressão.",
+      "Reconhecer calundus e cabulas como antecedentes documentados.",
+      "Explicar como a legislação tratou essas práticas até o século XX."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Contexto histórico no Brasil"
+    },
+    {
+     "type": "p",
+     "text": "Entre os séculos XVI e XIX, milhões de africanos foram trazidos à força para o Brasil. As estimativas do tráfico transatlântico falam em algo entre 4 e 5 milhões de pessoas desembarcadas no país. Eles vinham de regiões e povos diferentes, e foram misturados e separados em condições de violência. Mesmo assim, preservaram e recriaram práticas religiosas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Período",
+      "O que os documentos registram"
+     ],
+     "rows": [
+      [
+       "Séculos XVII e XVIII",
+       "Calundus: rituais de cura e adivinhação de origem banta, citados em processos e visitações da Inquisição na Bahia e em Minas Gerais."
+      ],
+      [
+       "Século XIX",
+       "Cabulas e batuques; as religiões de matriz africana se organizam em torno de casas e de lideranças."
+      ],
+      [
+       "1890",
+       "O Código Penal da República pune o 'espiritismo' e a magia (art. 157) e o curandeirismo (art. 158)."
+      ],
+      [
+       "Século XX",
+       "Perseguição policial a terreiros, em muitos lugares, e luta gradual por reconhecimento."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A repressão ajuda a entender traços do culto: o segredo sobre fundamentos, a discrição das casas e a combinação com símbolos católicos, que permitia disfarçar ou traduzir ideias. Essa mistura é chamada de sincretismo, e é um tema de estudo e também de debate entre os próprios praticantes."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Calundu",
+       "Ritual banto documentado no Brasil colonial."
+      ],
+      [
+       "Cabula",
+       "Culto afro-brasileiro do século XIX."
+      ],
+      [
+       "Sincretismo",
+       "Aproximação entre símbolos de religiões diferentes."
+      ],
+      [
+       "Código Penal de 1890",
+       "Punia magia e curandeirismo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Inquisição e as autoridades civis registraram calundus no século XVIII, e o Código Penal de 1890 previa pena para curandeirismo e magia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Muitas casas contam sua história como resistência e preservação da ancestralidade africana."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Historiadores discutem até que ponto o sincretismo foi estratégia de sobrevivência ou criação cultural própria."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O segredo sobre certos fundamentos continua sendo regra em muitas casas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "A afirmação de que as religiões de matriz africana 'surgiram do nada' no Brasil ignora a documentação histórica sobre calundus e cabulas."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quando o Código Penal brasileiro puniu magia e curandeirismo?",
+     "o": [
+      "Em 1500",
+      "Em 1890",
+      "Em 1822",
+      "Em 1988",
+      "Em 2019"
+     ],
+     "a": 1,
+     "e": "Arts. 157 e 158 do Código Penal de 1890."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o período ao registro:",
+     "pairs": [
+      [
+       "Séculos XVII e XVIII",
+       "Calundus citados em processos"
+      ],
+      [
+       "Século XIX",
+       "Cabulas e batuques"
+      ],
+      [
+       "1890",
+       "Código Penal pune curandeirismo"
+      ],
+      [
+       "Século XX",
+       "Perseguição policial a terreiros"
+      ]
+     ],
+     "e": "Linha do tempo."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é sincretismo?",
+     "o": [
+      "Perseguição policial",
+      "Língua banta",
+      "Rito secreto",
+      "Aproximação entre símbolos de religiões diferentes",
+      "Documento colonial"
+     ],
+     "a": 3,
+     "e": "Definição básica."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Calundus registrados",
+      "Cabulas no século XIX",
+      "Código Penal de 1890",
+      "Reconhecimento legal dos cultos na Constituição de 1988"
+     ],
+     "e": "Do colonial ao contemporâneo."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar como Kimbanda e Umbanda se relacionam historicamente.",
+      "Distinguir a narrativa tradicional da fundação da Umbanda da análise acadêmica.",
+      "Reconhecer que há divergência sobre quem veio primeiro."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Kimbanda, Umbanda e Candomblé"
+    },
+    {
+     "type": "p",
+     "text": "A Umbanda é geralmente datada de 15 de novembro de 1908, quando Zélio Fernandino de Moraes, em Niterói, teria recebido o Caboclo das Sete Encruzilhadas. Essa é a narrativa de fundação da própria Umbanda. Pesquisadores veem um processo mais longo, no Rio de Janeiro e em outras cidades, que combinou cultos afro-brasileiros, espiritismo kardecista e catolicismo popular."
+    },
+    {
+     "type": "p",
+     "text": "Nesse processo, a Umbanda se apresentou como religião de 'luz' e caridade, e a palavra Quimbanda ficou associada às práticas e entidades vistas como 'da esquerda', sobretudo Exus e Pombagiras. O sociólogo Renato Ortiz, em A morte branca do feiticeiro negro (1978), analisou como a Umbanda se 'embranqueceu' e deixou o que considerava mais africano e mágico do lado da Quimbanda."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Religião",
+      "Traços gerais",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Candomblé",
+       "Orixás (nação ketu/nagô), inquices (Angola) e voduns (jeje); iniciação longa",
+       "Entidades são divindades, não espíritos de mortos"
+      ],
+      [
+       "Umbanda",
+       "Caboclos, pretos-velhos, crianças e outras entidades; mediunidade",
+       "Surge no início do século XX no Sudeste"
+      ],
+      [
+       "Kimbanda",
+       "Exus e Pombagiras como centro do culto",
+       "Algumas casas se dizem independentes; outras trabalham junto com a Umbanda"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "1908",
+       "Data tradicional da fundação da Umbanda."
+      ],
+      [
+       "Linha da esquerda",
+       "Expressão ligada a Exus e Pombagiras na classificação umbandista."
+      ],
+      [
+       "Renato Ortiz",
+       "Autor de A morte branca do feiticeiro negro."
+      ],
+      [
+       "Inquice",
+       "Divindade bantu no Candomblé de Angola."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existe literatura acadêmica sobre a separação entre Umbanda e Quimbanda no Rio de Janeiro do século XX, incluindo o livro de Ortiz de 1978."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Casas de Kimbanda afirmam fundamentos próprios, com Exus e Pombagiras como centro do culto, e não como parte menor de outra religião."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há pesquisadores que veem Kimbanda e Umbanda como lados de um mesmo campo religioso, e outros que veem religiões distintas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Muitos terreiros trabalham com dias e giras diferentes para a Umbanda e para a Kimbanda."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Quem afirma que a Kimbanda 'existia pronta antes de tudo' ou que 'nasceu só da Umbanda' faz uma alegação de origem que a documentação não resolve."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a data tradicional da fundação da Umbanda?",
+     "o": [
+      "13 de maio de 1888",
+      "7 de setembro de 1822",
+      "15 de novembro de 1908",
+      "1º de janeiro de 1900",
+      "21 de janeiro de 2007"
+     ],
+     "a": 2,
+     "e": "Narrativa de Zélio de Moraes."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a religião ao traço:",
+     "pairs": [
+      [
+       "Candomblé",
+       "Orixás, inquices e voduns"
+      ],
+      [
+       "Umbanda",
+       "Caboclos e pretos-velhos"
+      ],
+      [
+       "Kimbanda",
+       "Exus e Pombagiras no centro"
+      ],
+      [
+       "Espiritismo kardecista",
+       "Influência sobre a mediunidade umbandista"
+      ]
+     ],
+     "e": "Quadro geral."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem escreveu A morte branca do feiticeiro negro?",
+     "o": [
+      "Renato Ortiz",
+      "Zélio de Moraes",
+      "Pierre Verger",
+      "Gilberto Freyre",
+      "Câmara Cascudo"
+     ],
+     "a": 0,
+     "e": "Livro de 1978."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da narrativa à análise:",
+     "items": [
+      "Narrativa de fundação em 1908",
+      "Expansão da Umbanda no Rio",
+      "Separação entre Umbanda e Quimbanda",
+      "Análise acadêmica de Ortiz em 1978"
+     ],
+     "e": "Do relato à crítica."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a diversidade de casas e linhagens.",
+      "Explicar por que não existe um livro sagrado nem uma autoridade central.",
+      "Reconhecer o papel da transmissão oral e do segredo."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Diversidade e transmissão"
+    },
+    {
+     "type": "p",
+     "text": "Não há uma instituição única que fale por toda a Kimbanda. Cada casa tem seu líder, sua linhagem, seus fundamentos e suas regras. Existem casas que se dizem de Quimbanda, outras de Umbanda e Quimbanda, outras de Candomblé de Angola ou de Omolocô que trabalham com Exus, e grupos recentes que aproximam a Quimbanda de ideias do ocultismo ocidental."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Como costuma ser"
+     ],
+     "rows": [
+      [
+       "Texto sagrado",
+       "Não existe um livro único; há livros de autores e casas, que não valem para todos."
+      ],
+      [
+       "Transmissão",
+       "Oral, de líder a filho da casa, com aprendizado prático."
+      ],
+      [
+       "Autoridade",
+       "Local: o zelador ou a zeladora da casa."
+      ],
+      [
+       "Segredo",
+       "Fundamentos e iniciações são reservados aos iniciados."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Por isso, quem estuda de fora deve evitar frases do tipo 'a Kimbanda faz isso'. O mais correto é dizer 'em muitas casas', 'segundo esta linhagem' ou 'segundo este autor'."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Zelador / zeladora",
+       "Líder da casa."
+      ],
+      [
+       "Linhagem",
+       "Cadeia de ensino de uma casa."
+      ],
+      [
+       "Fundamento",
+       "Conhecimento ritual reservado."
+      ],
+      [
+       "Transmissão oral",
+       "Aprendizado pela prática e pela fala."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há uma autoridade central nem um cânone único aceito por todas as casas que se dizem de Kimbanda."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada casa afirma a legitimidade da sua linhagem e dos seus fundamentos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A variedade é vista por muitos pesquisadores como parte da natureza dessas religiões, e não como falta de seriedade."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Visitantes costumam ser orientados pela casa sobre o que podem ver e fazer."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Livros que prometem 'a verdadeira Kimbanda' para todos os casos fazem uma alegação que as próprias casas contestam."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe um livro sagrado único aceito por toda a Kimbanda?",
+     "o": [
+      "Sim, o Livro de Exu",
+      "Sim, a Bíblia",
+      "Sim, o Alcorão",
+      "Sim, o Kybalion",
+      "Não, há livros de autores e casas"
+     ],
+     "a": 4,
+     "e": "Não há cânone único."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o aspecto à característica:",
+     "pairs": [
+      [
+       "Autoridade",
+       "Local, do zelador da casa"
+      ],
+      [
+       "Transmissão",
+       "Oral e prática"
+      ],
+      [
+       "Segredo",
+       "Fundamentos reservados"
+      ],
+      [
+       "Texto",
+       "Sem cânone único"
+      ]
+     ],
+     "e": "Aspectos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que expressão evita generalizações indevidas?",
+     "o": [
+      "'Em muitas casas...'",
+      "'Toda a Kimbanda...'",
+      "'Sempre foi assim'",
+      "'Os africanos todos...'",
+      "'A única verdade é...'"
+     ],
+     "a": 0,
+     "e": "Dizer 'em muitas casas' reconhece a diversidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a hierarquia local de forma geral:",
+     "items": [
+      "Zelador ou zeladora",
+      "Médiuns",
+      "Assistentes (cambonos)",
+      "Visitantes"
+     ],
+     "e": "Esquema geral, que varia entre casas."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Resumir as crenças centrais da Kimbanda em termos de doutrina.",
+      "Distinguir o Exu do Candomblé do Exu da Kimbanda.",
+      "Reconhecer a diferença entre crença e fato científico."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Crenças centrais"
+    },
+    {
+     "type": "p",
+     "text": "Em muitas casas se afirma a existência de um ser supremo (Zambi, Nzambi ou Deus) e de espíritos intermediários, entre eles os Exus e as Pombagiras. A relação com essas entidades é de troca e de respeito: pede-se ajuda, oferece-se algo e se cumprem compromissos. A mediunidade, isto é, o ato de a entidade se manifestar no corpo de uma pessoa preparada, é central na Kimbanda e na Umbanda."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ideia",
+      "Em que consiste"
+     ],
+     "rows": [
+      [
+       "Ancestralidade",
+       "Respeito aos antepassados e a espíritos que viveram."
+      ],
+      [
+       "Reciprocidade",
+       "Troca de oferendas e proteção."
+      ],
+      [
+       "Mediunidade",
+       "Incorporação de entidades em médiuns."
+      ],
+      [
+       "Trabalho",
+       "Ritual feito para ajudar alguém em um problema."
+      ],
+      [
+       "Axé / força",
+       "Energia que mantém o equilíbrio, termo de origem iorubá usado em várias casas."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cuidado com a confusão de nomes: Èṣù, no Candomblé de tradição iorubá, é um orixá, divindade mensageira dos caminhos e da comunicação. O Exu da Kimbanda e da Umbanda é, na crença dessas casas, uma entidade espiritual de uma falange, geralmente ligada a espíritos de pessoas. Os dois nomes têm parentesco, mas não são a mesma coisa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Èṣù",
+       "Orixá mensageiro do Candomblé de tradição iorubá."
+      ],
+      [
+       "Exu (Kimbanda)",
+       "Entidade espiritual de uma falange."
+      ],
+      [
+       "Mediunidade",
+       "Manifestação de entidades em pessoas."
+      ],
+      [
+       "Reciprocidade",
+       "Troca entre pessoa e entidade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Èṣù (orixá) e Exu (entidade de Kimbanda ou Umbanda) são figuras relacionadas mas distintas dentro de sistemas religiosos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As casas ensinam que entidades protegem, aconselham e trabalham em troca de respeito e compromisso."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Antropólogos leem a incorporação como linguagem simbólica, ligada a identidade, gênero e poder social."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Pessoas procuram os terreiros para aconselhamento, saúde, relações e problemas de vida."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Afirmar que um trabalho de terreiro 'garante' resultado material não tem comprovação científica; trata-se de crença religiosa."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é mediunidade nessas religiões?",
+     "o": [
+      "Leitura de livros",
+      "Manifestação de entidades em uma pessoa preparada",
+      "Venda de objetos",
+      "Oferenda de comida",
+      "Visita a museu"
+     ],
+     "a": 1,
+     "e": "Incorporação é central."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a figura à descrição:",
+     "pairs": [
+      [
+       "Èṣù",
+       "Orixá mensageiro do Candomblé iorubá"
+      ],
+      [
+       "Exu de Kimbanda",
+       "Entidade espiritual de uma falange"
+      ],
+      [
+       "Zambi",
+       "Ser supremo"
+      ],
+      [
+       "Médium",
+       "Pessoa que recebe entidades"
+      ]
+     ],
+     "e": "Figuras."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a afirmação 'este trabalho garante o resultado'?",
+     "o": [
+      "Como fato científico",
+      "Como dado histórico",
+      "Como alegação sem comprovação científica",
+      "Como regra jurídica",
+      "Como método experimental"
+     ],
+     "a": 2,
+     "e": "É crença, não fato."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a lógica da reciprocidade:",
+     "items": [
+      "Pedido ou necessidade",
+      "Oferenda e compromisso",
+      "Atendimento pela entidade",
+      "Cumprimento do que foi prometido"
+     ],
+     "e": "Troca entre pessoa e entidade, na crença das casas."
+    }
+   ]
+  }
+ }
+}
