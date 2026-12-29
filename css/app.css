@@ -226,3 +226,5 @@ dialog.modal::backdrop{background:rgba(0,0,0,.65)}
 [hidden]{display:none !important}
 .perf,.via{margin:.3rem 0 .6rem 1.1rem;padding:0}.tbl{overflow-x:auto;display:block}
 .geocase .steps{margin:.3rem 0 .6rem 1.1rem}.diarylist{list-style:none;padding:0}.diarylist pre{white-space:pre-wrap;margin:.3rem 0 .8rem}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}.gallery figure{margin:0;background:var(--surface,#1a1a1f);border:1px solid var(--line,#333);border-radius:8px;padding:.6rem}.gallery img{width:100%;height:260px;object-fit:contain;background:#0d0d10;border-radius:4px}.gallery figcaption{font-size:.85rem;margin-top:.5rem}

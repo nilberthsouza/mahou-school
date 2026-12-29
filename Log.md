@@ -402,9 +402,16 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Verificado no navegador: teórica 100%, laboratório entregue pelo modal (94%), disciplina Geomancia com os 13 capítulos, 375 px sem rolagem horizontal, sem erros.
 - Disciplina concluída: Geomancia — A Ciência das Figuras. Próximo: Runas (spec em `Downloads/estrutura_curricular_runas.md`).
 
-## 2026-12-27 (43) — Kimbanda: nova disciplina (branch feat/kimbanda)
+## 2026-12-27 (44) — Kimbanda: nova disciplina (branch feat/kimbanda)
 - Pedido do usuário: criar uma branch sobre Kimbanda explicando o básico da religião, rituais etc. Branch `feat/kimbanda`, criada a partir de `main`.
 - Curso `kimbanda` (Trilha IV — Sistemas Contemporâneos), 5 capítulos: Cap. 1 (origens e fundamentos) e Cap. 2 (entidades, terreiro e rituais) `ready`; Cap. 3 (intolerância religiosa, direitos e respeito), Cap. 4 (cantos, pontos e cultura material) e Cap. 5 (revisão e avaliação final) `planned`.
 - Cada capítulo pronto: 5 aulas com 4 exercícios, 40 questões e prática de classificação (24 itens) nas cinco naturezas do curso (fato histórico, doutrina, interpretação, prática contemporânea, alegação sem comprovação). Testes: `tests/kimbanda.test.mjs` (5).
 - Decisões de abordagem: religião tratada com respeito e rigor histórico, sem tratar crenças como fato científico; descrição de rituais públicos (gira, pontos, oferendas) sem receitas, iniciação ou trabalhos; fundamentos reservados das casas não são divulgados; combate explícito ao estereótipo de "magia do mal" e à identificação de Exu com o diabo cristão. Cita Constituição art. 5º, VI, Lei 7.716/1989 e RE 494.601 (STF, 2019).
 - Pendente: revisão por praticantes ou pesquisadores da área (Prandi, Ortiz, Birman e outros) das atribuições de Exus e Pombagiras, da etimologia de pombagira e dos termos de organização do terreiro, que variam entre casas; produzir Cap. 3 a 5.
+
+## 2026-12-27 (43) — Galeria de referência: imagens do Tarot e do I Ching
+- Pedido do usuário: buscar no DuckDuckGo imagens da Wikipédia dos baralhos citados no Tarot e de itens do I Ching. As páginas foram localizadas pelo DuckDuckGo e as licenças conferidas na API do Wikimedia Commons antes de baixar.
+- 13 imagens em `docs/img/ref/` (3,7 MB): Rider-Waite-Smith (3), Visconti-Sforza (2), Marselha/Conver, Etteilla, tarocchi "de Mantegna", Fuxi, ordem de Fuxi (Legge, 1882), diagrama de Leibniz (1701), seda de Mawangdui e Bagua do Céu Anterior. Todas em domínio público ou CC BY 4.0; metadados (autoria, licença, fonte) em `content/data/reference-images.json`. Nova rota `#/gallery`.
+- Decisão: o baralho Thoth (Crowley/Harris, 1969) tem direitos autorais e não foi incluído. A foto das varetas de milefólio (CC BY-SA 4.0) foi evitada por exigir a mesma licença.
+- Pendente: o Commons limitou (429) o download do Bagua do Céu Posterior e da sequência do Rei Wen; tentar de novo depois.
+- Testes: `tests/reference-images.test.mjs` (2). Verificado no navegador: 13 de 13 imagens carregam.

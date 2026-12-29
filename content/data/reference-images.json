@@ -1,0 +1,122 @@
+{
+ "note": "Imagens do Wikimedia Commons em domínio público ou CC BY 4.0. Baralho Thoth (Crowley/Harris, 1969) e outros baralhos ainda sob direitos autorais não foram incluídos.",
+ "images": [
+  {
+   "file": "docs/img/ref/tarot-rws-00-fool.jpg",
+   "group": "tarot",
+   "title": "Rider-Waite-Smith: O Louco",
+   "author": "Pamela Colman Smith, 1909",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_00_Fool.jpg",
+   "caption": "Baralho Rider-Waite-Smith (Londres, 1909). O Louco, carta 0."
+  },
+  {
+   "file": "docs/img/ref/tarot-rws-01-magician.jpg",
+   "group": "tarot",
+   "title": "Rider-Waite-Smith: O Mago",
+   "author": "Pamela Colman Smith, 1909",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_01_Magician.jpg",
+   "caption": "Baralho Rider-Waite-Smith. O Mago, carta I."
+  },
+  {
+   "file": "docs/img/ref/tarot-rws-10-wheel.jpg",
+   "group": "tarot",
+   "title": "Rider-Waite-Smith: A Roda da Fortuna",
+   "author": "Pamela Colman Smith, 1909",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.jpg",
+   "caption": "Baralho Rider-Waite-Smith. A Roda da Fortuna, carta X."
+  },
+  {
+   "file": "docs/img/ref/tarot-visconti-00-fool.jpg",
+   "group": "tarot",
+   "title": "Visconti-Sforza: O Louco",
+   "author": "Bonifacio Bembo e Antonio Cicognara, século XV",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Visconti-sforza-00-fool.jpg",
+   "caption": "Um dos baralhos italianos mais antigos conservados, ligado à corte de Milão."
+  },
+  {
+   "file": "docs/img/ref/tarot-visconti-death.jpg",
+   "group": "tarot",
+   "title": "Visconti-Sforza: A Morte",
+   "author": "Bonifacio Bembo, século XV",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Visconti-Sforza_tarot_deck._Death.jpg",
+   "caption": "Carta da Morte do baralho Visconti-Sforza."
+  },
+  {
+   "file": "docs/img/ref/tarot-marseille-conver.jpg",
+   "group": "tarot",
+   "title": "Tarô de Marselha (modelo Conver)",
+   "author": "Nicolas Conver (modelo), estampa conservada na BnF",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Jeu_de_tarot_%C3%A0_enseignes_italiennes_dit_%22de_Marseille%22,_sur_le_mod%C3%A8le_du_tarot_de_Nicolas_Conver_-_jeu_de_cartes,_estampe_-_btv1b10539497f_(113_of_156).jpg",
+   "caption": "Folha de estampa no modelo Conver, tradição do tarô de Marselha."
+  },
+  {
+   "file": "docs/img/ref/tarot-etteilla-la-mort.jpg",
+   "group": "tarot",
+   "title": "Etteilla: A Morte",
+   "author": "Etteilla, 1890 (edição)",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:17_La_Mort_-_Etteilla_Tarot_1890.jpg",
+   "caption": "Baralho de Etteilla, primeiro tarô pensado para a cartomancia."
+  },
+  {
+   "file": "docs/img/ref/tarot-mantegna-rhetorica.jpg",
+   "group": "tarot",
+   "title": "Tarocchi \"de Mantegna\": Retórica",
+   "author": "Gravador italiano desconhecido, final do século XV",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Mantegna_Tarocchi_E23,_Rhetorica.jpg",
+   "caption": "Série de gravuras chamada \"tarocchi de Mantegna\"; não é um baralho de jogo comum e a atribuição a Mantegna é tradicional."
+  },
+  {
+   "file": "docs/img/ref/iching-fuxi-trigramas.jpg",
+   "group": "iching",
+   "title": "Fuxi e os oito trigramas",
+   "author": "Gravura chinesa, reproduzida em obra europeia",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Fuxi_et_les_Huit_Trigrammes.jpg",
+   "caption": "Fuxi, figura lendária a quem a tradição atribui os trigramas. É atribuição mítica, não fato histórico."
+  },
+  {
+   "file": "docs/img/ref/iching-fuxi-legge-1882.png",
+   "group": "iching",
+   "title": "Ordem de Fuxi em grade e círculo",
+   "author": "James Legge, Sacred Books of the East, vol. 16, 1882",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Fuxi_order_grid_and_circle_(SBE_vol_16,_1882).png",
+   "caption": "Diagrama da ordem atribuída a Fuxi (na tradição de Shao Yong), reproduzido por Legge."
+  },
+  {
+   "file": "docs/img/ref/iching-leibniz-1701.jpg",
+   "group": "iching",
+   "title": "Diagrama dos hexagramas de Leibniz, 1701",
+   "author": "Autor desconhecido (diagrama enviado a Leibniz)",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg",
+   "caption": "Leibniz relacionou o arranjo à sua aritmética binária; o diagrama chegou a ele por Joachim Bouvet."
+  },
+  {
+   "file": "docs/img/ref/iching-mawangdui-seda.jpg",
+   "group": "iching",
+   "title": "Seda de Mawangdui",
+   "author": "Fotografia de drs2biz",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Silk_from_Mawangdui.jpg",
+   "caption": "Manuscritos em seda de uma tumba da dinastia Han Ocidental (Mawangdui, 168 a.C.), entre eles uma versão do Yijing."
+  },
+  {
+   "file": "docs/img/ref/iching-bagua-ceu-anterior.svg",
+   "group": "iching",
+   "title": "Bagua do Céu Anterior (Fuxi)",
+   "author": "Rosmaryn",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bagua_Earlier_Heaven_arrangement.svg",
+   "caption": "Arranjo dos oito trigramas atribuído a Fuxi."
+  }
+ ]
+}
