@@ -401,3 +401,11 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Decisão: a ética é apresentada como recomendação contemporânea de cuidado, não como regra da tradição medieval; reforço de que a leitura não substitui orientação médica, jurídica ou financeira.
 - Verificado no navegador: teórica 100%, laboratório entregue pelo modal (94%), disciplina Geomancia com os 13 capítulos, 375 px sem rolagem horizontal, sem erros.
 - Disciplina concluída: Geomancia — A Ciência das Figuras. Próximo: Runas (spec em `Downloads/estrutura_curricular_runas.md`).
+
+## 2026-12-29 (45) — Goécia: Módulo I (Cap. 1–3) e imagens (branch feat/goecia)
+- Pedido do usuário: implementar a Goécia agora e usar o DuckDuckGo para conseguir imagens. Branch `feat/goecia`, a partir de `main`, em worktree separado.
+- Curso `goetia` (Trilha III — Magia Cerimonial) com os 14 capítulos da especificação (`docs/goecia-spec.md`). Cap. 1 (origens históricas), Cap. 2 (Lemegeton e Ars Goetia) e Cap. 3 (fontes e tradições relacionadas, com a atividade de comparar os catálogos) `ready`; Cap. 4 a 14 `planned`.
+- Cada capítulo pronto: 5 aulas com 4 exercícios, 40 questões, prática de classificação (24 itens). Testes: `tests/goetia.test.mjs` (6).
+- Diretriz: estudo histórico, textual e simbólico. O curso não traz instruções de operação nem de evocação, e os testes barram frases operacionais no texto. Crenças sobrenaturais não são tratadas como fato; cada nota diz se é fato, doutrina, interpretação, prática ou alegação.
+- Imagens (DuckDuckGo para localizar as páginas do Commons, licenças conferidas na API): 4 figuras em `docs/img/ref/` (círculo de manuscrito de 1572, tetragrama do mesmo manuscrito, círculo e triângulo da edição de 1904, círculos e selos em cópia da Wellcome). Metadados em `content/data/reference-images-goetia.json`. Deixei de fora duas imagens com licença CC BY-SA (selos da Goetia) e as pranchas do Dictionnaire infernal, que não tratam da Goécia.
+- Pendente: Cap. 4 a 14, a enciclopédia dos 72 espíritos (dados a conferir contra Mathers/Peterson e Weyer, sem inventar atributos) e conferir as datas e atribuições do Cap. 1–3 em Kieckhefer, Davies e Klaassen.

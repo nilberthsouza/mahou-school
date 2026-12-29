@@ -1,0 +1,838 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o sentido histórico de goēteia e de goēs na Grécia Antiga.",
+      "Distinguir o uso antigo do termo do uso moderno em grimórios.",
+      "Reconhecer que a palavra mudou de sentido ao longo dos séculos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Goēteia: o termo e seus sentidos"
+    },
+    {
+     "type": "p",
+     "text": "Goécia vem do grego goēteia, derivado de goēs, palavra que designava, na Grécia Antiga, um especialista em ritos, lamentos e encantamentos. Na maioria dos textos clássicos o termo carrega suspeita: o goēs é visto como charlatão, impostor ou praticante de magia condenável. Estudiosos como Walter Burkert propuseram ligação com lamentos funerários e com contato com os mortos, hipótese discutida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Origem",
+      "Sentido aproximado"
+     ],
+     "rows": [
+      [
+       "goēs",
+       "Grego antigo",
+       "Especialista ritual, muitas vezes visto como impostor"
+      ],
+      [
+       "goēteia",
+       "Grego antigo",
+       "Arte ou prática do goēs"
+      ],
+      [
+       "mageia",
+       "Persa, via grego",
+       "Prática dos magoi, depois 'magia'"
+      ],
+      [
+       "theourgia",
+       "Grego tardio",
+       "Ação divina ou ritual de ascensão (teurgia)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Em Platão, por exemplo, o vocabulário de goēs e de encantamento aparece em tom de acusação ou de ironia. No mundo greco-romano, a palavra se prestava a atacar rivais. Isso importa para o curso: o termo 'goécia' nunca foi um nome neutro de uma tradição unificada na Antiguidade."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "goēs",
+       "Especialista ritual, em geral visto com suspeita."
+      ],
+      [
+       "goēteia",
+       "Prática do goēs."
+      ],
+      [
+       "Teurgia",
+       "Ritual teúrgico, associado ao neoplatonismo."
+      ],
+      [
+       "Mageia",
+       "Termo ligado aos magos persas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O termo goēteia e goēs aparece em textos gregos desde o período clássico, em geral em sentido negativo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para praticantes modernos de goécia, a palavra nomeia uma tradição ritual própria; essa é uma doutrina contemporânea."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A relação do goēs com lamentos funerários é hipótese de especialistas, e não consenso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje 'goécia' costuma remeter à Ars Goetia, um uso bem diferente do antigo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a goécia 'é a magia mais antiga do mundo' é alegação sem comprovação; o termo antigo e a tradição de grimórios são coisas distintas."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De que palavra grega vem 'goécia'?",
+     "o": [
+      "goēteia",
+      "theourgia",
+      "mageia",
+      "kabbalah",
+      "hermeneia"
+     ],
+     "a": 0,
+     "e": "Do grego goēteia."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo ao sentido:",
+     "pairs": [
+      [
+       "goēs",
+       "Especialista ritual, muitas vezes suspeito"
+      ],
+      [
+       "goēteia",
+       "Prática do goēs"
+      ],
+      [
+       "mageia",
+       "Prática dos magoi"
+      ],
+      [
+       "theourgia",
+       "Ritual teúrgico"
+      ]
+     ],
+     "e": "Vocabulário grego."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como classificar 'a goécia é a magia mais antiga do mundo'?",
+     "o": [
+      "Fato histórico",
+      "Alegação sem comprovação",
+      "Doutrina de Platão",
+      "Dado de manuscrito",
+      "Decisão de concílio"
+     ],
+     "a": 1,
+     "e": "Mistura usos distintos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do uso antigo ao moderno:",
+     "items": [
+      "goēs na Grécia Antiga",
+      "goēteia como termo acusatório",
+      "Ars Goetia em manuscritos modernos",
+      "Edições do século XX"
+     ],
+     "e": "Mudança de sentido."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir goécia, teurgia e religião nas fontes antigas.",
+      "Reconhecer o contraste entre magia e religião como categoria disputada.",
+      "Situar a contribuição greco-egípcia e judaica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Magia, teurgia e religião"
+    },
+    {
+     "type": "p",
+     "text": "Os neoplatônicos tardios, como Jâmblico (séculos III e IV), defendiam a teurgia como ação ritual que une a alma aos deuses, e a distinguiam da goécia, tida por inferior e enganosa. Agostinho, no De civitate Dei (livro X), criticou tanto a teurgia quanto a goécia como relações com demônios. A fronteira entre 'magia' e 'religião' era, portanto, um tema de disputa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fonte ou tradição",
+      "Período aproximado",
+      "Relevância"
+     ],
+     "rows": [
+      [
+       "Papiros Mágicos Gregos",
+       "Séculos II a.C. a V d.C., Egito",
+       "Fórmulas, hinos e invocações greco-egípcios"
+      ],
+      [
+       "Testamento de Salomão",
+       "Antiguidade tardia, entre os séculos I e III",
+       "Salomão comanda demônios com um anel"
+      ],
+      [
+       "Flávio Josefo, Antiguidades 8",
+       "Século I",
+       "Relata exorcismos atribuídos a Salomão"
+      ],
+      [
+       "Jâmblico",
+       "Séculos III e IV",
+       "Defende a teurgia"
+      ],
+      [
+       "Agostinho",
+       "Século V",
+       "Critica magia, teurgia e goécia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Teurgia",
+       "Ritual de união com o divino, em Jâmblico."
+      ],
+      [
+       "Papiros Mágicos Gregos",
+       "Coleção de fórmulas do Egito greco-romano."
+      ],
+      [
+       "Testamento de Salomão",
+       "Texto tardo-antigo sobre Salomão e demônios."
+      ],
+      [
+       "Agostinho",
+       "Critica magia e teurgia em De civitate Dei."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os Papiros Mágicos Gregos, o Testamento de Salomão e as passagens de Josefo e de Agostinho existem e podem ser consultados em edições críticas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para neoplatônicos como Jâmblico, a teurgia era caminho religioso legítimo; essa é a doutrina da própria escola."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos criticam a oposição rígida entre 'magia' e 'religião' como categoria polêmica, e não neutra."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos às vezes usam 'teurgia' e 'goécia' para distinguir operações 'elevadas' e 'inferiores', uso que nem sempre segue Jâmblico."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a goécia antiga 'invocava os mesmos 72 espíritos' é alegação sem fonte: a lista de 72 é muito posterior."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem defendeu a teurgia e a distinguiu da goécia?",
+     "o": [
+      "Agostinho",
+      "Josefo",
+      "Jâmblico",
+      "Weyer",
+      "Crowley"
+     ],
+     "a": 2,
+     "e": "Neoplatônico dos séculos III e IV."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a fonte ao período:",
+     "pairs": [
+      [
+       "Papiros Mágicos Gregos",
+       "Século II a.C. ao V d.C."
+      ],
+      [
+       "Testamento de Salomão",
+       "Antiguidade tardia"
+      ],
+      [
+       "Josefo",
+       "Século I"
+      ],
+      [
+       "Agostinho",
+       "Século V"
+      ]
+     ],
+     "e": "Cronologia."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fez Agostinho no livro X do De civitate Dei?",
+     "o": [
+      "Defendeu a goécia",
+      "Traduziu o Lemegeton",
+      "Editou a Clavícula",
+      "Criticou magia, teurgia e goécia",
+      "Listou os 72 espíritos"
+     ],
+     "a": 3,
+     "e": "Critica ligada a demônios."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Papiros Mágicos Gregos",
+      "Josefo",
+      "Jâmblico",
+      "Agostinho"
+     ],
+     "e": "Do mais antigo ao mais recente, aproximadamente."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o papel da demonologia medieval na formação dos grimórios.",
+      "Explicar o que era a nigromancia medieval.",
+      "Citar estudos de referência sobre magia medieval."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Demonologia medieval e os primeiros grimórios"
+    },
+    {
+     "type": "p",
+     "text": "A Idade Média cristã herdou da Antiguidade a ideia de espíritos bons e maus e desenvolveu uma demonologia elaborada. Textos de magia ritual circulavam sobretudo em meios clericais e universitários. A nigromancia (necromancia, 'nigromancia' em muitos manuscritos) designava a magia ritual que lidava com espíritos, e era condenada pela Igreja, mas copiada por clérigos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Obra ou conceito",
+      "Ponto principal"
+     ],
+     "rows": [
+      [
+       "Ars Notoria",
+       "Texto medieval de orações e figuras para obter conhecimento, ligado à tradição salomônica"
+      ],
+      [
+       "Manual de Munique (Clm 849)",
+       "Coletânea do século XV de ritos de nigromancia, estudada por Richard Kieckhefer em Forbidden Rites (1998)"
+      ],
+      [
+       "Magic in the Middle Ages",
+       "Livro de Kieckhefer (1989) que é referência geral"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Nigromancia",
+       "Magia ritual medieval com espíritos."
+      ],
+      [
+       "Clérigo",
+       "Membro do clero, principal copista desses textos."
+      ],
+      [
+       "Kieckhefer",
+       "Historiador da magia medieval."
+      ],
+      [
+       "Ars Notoria",
+       "Tradição medieval de orações e figuras."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existem manuscritos medievais de magia ritual, como o Manual de Munique, editado e estudado academicamente."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A Igreja ensinava que demônios eram anjos caídos e que tratar com eles era pecado."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Historiadores veem em muitos desses textos a mistura de devoção cristã e magia, o que explica o uso de orações e nomes divinos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje esses manuscritos são lidos por historiadores e também por praticantes, com objetivos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que 'todos os grimórios medievais eram manuais de satanismo' é alegação sem base histórica."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que era nigromancia medieval?",
+     "o": [
+      "Medicina oficial",
+      "Astronomia",
+      "Agricultura",
+      "Música sacra",
+      "Magia ritual com espíritos, praticada às vezes por clérigos"
+     ],
+     "a": 4,
+     "e": "Termo medieval."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a obra ao tema:",
+     "pairs": [
+      [
+       "Ars Notoria",
+       "Orações e figuras para conhecimento"
+      ],
+      [
+       "Manual de Munique",
+       "Ritos de nigromancia do século XV"
+      ],
+      [
+       "Forbidden Rites",
+       "Estudo de Kieckhefer (1998)"
+      ],
+      [
+       "Magic in the Middle Ages",
+       "Obra geral de Kieckhefer (1989)"
+      ]
+     ],
+     "e": "Referências."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem copiava muitos desses textos na Idade Média?",
+     "o": [
+      "Clérigos",
+      "Soldados",
+      "Mercadores",
+      "Reis",
+      "Agricultores"
+     ],
+     "a": 0,
+     "e": "Meio clerical e universitário."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a explicação histórica:",
+     "items": [
+      "Herança antiga de espíritos",
+      "Demonologia cristã medieval",
+      "Cópia de textos por clérigos",
+      "Estudo acadêmico moderno"
+     ],
+     "e": "Da herança ao estudo."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a figura de Salomão na tradição mágica.",
+      "Reconhecer a atribuição lendária das obras a Salomão.",
+      "Distinguir textos antigos sobre Salomão de grimórios da primeira modernidade."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A tradição salomônica"
+    },
+    {
+     "type": "p",
+     "text": "O rei Salomão é descrito na Bíblia como sábio; em textos posteriores, judaicos, cristãos e islâmicos, aparece também como mestre de demônios. Josefo (Antiguidades 8) conta que Salomão deixou fórmulas de exorcismo. O Testamento de Salomão, de data antiga, tem um anel que dá poder sobre demônios. Muito mais tarde, na Idade Média e no início da época moderna, circulam grimórios atribuídos a Salomão, como a Clavícula de Salomão."
+    },
+    {
+     "type": "p",
+     "text": "Essas atribuições são pseudepigráficas: o nome famoso dá autoridade ao texto, mas os autores reais são desconhecidos. Isso é comum na tradição dos grimórios."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Pseudepigrafia",
+       "Atribuição de um texto a autor famoso."
+      ],
+      [
+       "Clavícula de Salomão",
+       "Grimório atribuído a Salomão."
+      ],
+      [
+       "Anel de Salomão",
+       "Objeto lendário de poder sobre demônios."
+      ],
+      [
+       "Josefo",
+       "Historiador do século I que cita exorcismos de Salomão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As atribuições a Salomão em grimórios são pseudepigráficas: os manuscritos usam o nome, mas os autores reais são desconhecidos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição salomônica, Salomão recebeu de Deus poder sobre espíritos; é ensinamento da própria tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há interpretações que veem em Salomão um símbolo de sabedoria ritual, e não uma figura histórica de mago."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos citam Salomão como autoridade simbólica para suas operações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Salomão 'escreveu' a Ars Goetia é alegação sem comprovação histórica."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é pseudepigrafia?",
+     "o": [
+      "Cópia exata",
+      "Atribuição de um texto a autor famoso",
+      "Tradução",
+      "Comentário",
+      "Dicionário"
+     ],
+     "a": 1,
+     "e": "Prática comum em grimórios."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo:",
+     "pairs": [
+      [
+       "Pseudepigrafia",
+       "Atribuição a autor famoso"
+      ],
+      [
+       "Anel de Salomão",
+       "Objeto lendário de poder"
+      ],
+      [
+       "Josefo",
+       "Relata exorcismos de Salomão"
+      ],
+      [
+       "Clavícula de Salomão",
+       "Grimório atribuído a Salomão"
+      ]
+     ],
+     "e": "Conceitos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Salomão escreveu a Ars Goetia?",
+     "o": [
+      "Sim, documentado",
+      "Sim, por Josefo",
+      "Não há comprovação; é atribuição lendária",
+      "Sim, por Agostinho",
+      "Sim, por decreto"
+     ],
+     "a": 2,
+     "e": "Atribuição lendária."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a tradição salomônica:",
+     "items": [
+      "Salomão bíblico, sábio",
+      "Salomão mestre de demônios em textos tardios",
+      "Grimórios atribuídos a Salomão",
+      "Edições modernas"
+     ],
+     "e": "Da figura aos livros."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar critérios de leitura crítica de fontes de magia.",
+      "Identificar fato histórico, doutrina, interpretação, prática e alegação num texto.",
+      "Construir uma linha do tempo geral da Goécia."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como ler as fontes"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Período",
+      "Marcos gerais"
+     ],
+     "rows": [
+      [
+       "Antiguidade",
+       "goēs e goēteia; Papiros Mágicos Gregos; Testamento de Salomão; Jâmblico; Agostinho"
+      ],
+      [
+       "Idade Média",
+       "Nigromancia clerical; Ars Notoria; demonologia"
+      ],
+      [
+       "Séculos XV a XVII",
+       "Grimórios salomônicos; Lemegeton em manuscritos ingleses"
+      ],
+      [
+       "Século XIX e XX",
+       "Edições, Golden Dawn, Mathers e Crowley"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "O leitor crítico se pergunta: de que época é o manuscrito? Quem o copiou? Quem o editou? Que parte é original e que parte é acréscimo? Que reivindicação de autoridade o texto faz? Sem essas perguntas, é fácil tomar uma lenda por história."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Manuscrito",
+       "Texto copiado à mão."
+      ],
+      [
+       "Edição",
+       "Texto publicado, com escolhas do editor."
+      ],
+      [
+       "Fonte primária",
+       "Documento da época estudada."
+      ],
+      [
+       "Fonte secundária",
+       "Estudo moderno sobre documentos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A datação e a proveniência de manuscritos podem ser estabelecidas, com margens, por paleografia e por catálogos de bibliotecas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As tradições de grimórios apresentam a si mesmas como herdeiras de uma sabedoria antiga."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem quanto o discurso de antiguidade era retórico."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se publicam edições comparadas de manuscritos, úteis para o estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Quem vende 'o grimório original de Salomão' faz alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que pergunta é típica de um leitor crítico?",
+     "o": [
+      "O texto é divino?",
+      "O autor é Salomão?",
+      "Isso funciona?",
+      "De que época é o manuscrito?",
+      "Quem tem mais seguidores?"
+     ],
+     "a": 3,
+     "e": "Datação e proveniência."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o termo:",
+     "pairs": [
+      [
+       "Manuscrito",
+       "Texto copiado à mão"
+      ],
+      [
+       "Edição",
+       "Texto publicado com escolhas do editor"
+      ],
+      [
+       "Fonte primária",
+       "Documento da época"
+      ],
+      [
+       "Fonte secundária",
+       "Estudo moderno"
+      ]
+     ],
+     "e": "Vocabulário."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "'O grimório original de Salomão' à venda é:",
+     "o": [
+      "Fato histórico",
+      "Doutrina",
+      "Dado de biblioteca",
+      "Prática comum",
+      "Alegação sem comprovação"
+     ],
+     "a": 4,
+     "e": "Cuidado com promessas de originalidade."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a leitura crítica:",
+     "items": [
+      "Identificar a fonte",
+      "Datar o manuscrito",
+      "Comparar edições",
+      "Escrever a conclusão com ressalvas"
+     ],
+     "e": "Método."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "note": "Imagens do Wikimedia Commons em domínio público ou CC BY 4.0, usadas como documentos históricos. A galeria só mostra figuras, sem instruções operacionais.",
+ "images": [
+  {
+   "file": "docs/img/ref/goecia-chave-salomao-circulo-1572.jpg",
+   "group": "goetia",
+   "title": "Círculo mágico em manuscrito da Chave de Salomão (1572)",
+   "author": "Manuscrito inglês, 1572 (Biblioteca Britânica)",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Key_of_Solomon_magic_circle.jpg",
+   "caption": "Círculo com turíbulos (olla) rotulados, de um dos manuscritos mais antigos da Clavícula de Salomão."
+  },
+  {
+   "file": "docs/img/ref/goecia-chave-salomao-tetragrama-1572.jpg",
+   "group": "goetia",
+   "title": "Tetragrama em manuscrito da Chave de Salomão (1572)",
+   "author": "Manuscrito inglês, 1572",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Key_of_Solomon_Tetragrammaton.jpg",
+   "caption": "Figura do mesmo manuscrito. A Chave Maior é outro grimório, distinto do Lemegeton."
+  },
+  {
+   "file": "docs/img/ref/goecia-circulo-triangulo-mathers-1904.png",
+   "group": "goetia",
+   "title": "Círculo e triângulo de Salomão (edição de 1904)",
+   "author": "S. L. MacGregor Mathers e Aleister Crowley, 1904",
+   "license": "Domínio público",
+   "source": "https://commons.wikimedia.org/wiki/File:Circle_of_Solomon_and_Triangle_of_Solomon_from_The_Lesser_Key_of_Solomon.png",
+   "caption": "Figura da edição The Book of the Goetia of Solomon the King, 1904. É uma figura de edição, e não o desenho de um manuscrito antigo."
+  },
+  {
+   "file": "docs/img/ref/goecia-circulos-selos-salomao-wellcome.jpg",
+   "group": "goetia",
+   "title": "Círculos e selos de Salomão, cópia do século XIX",
+   "author": "Wellcome Collection (cópia do século XIX)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Magical_circles_and_seals_of_Solomon,_19th_C_Wellcome_L0037441.jpg",
+   "caption": "Triângulo e círculo atribuídos a Salomão, em cópia do século XIX."
+  }
+ ]
+}

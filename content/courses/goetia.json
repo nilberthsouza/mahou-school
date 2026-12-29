@@ -1,0 +1,193 @@
+{
+  "id": "goetia",
+  "title": "Goécia — História, Textos e Simbolismo",
+  "description": "Estudo histórico, textual e simbólico da Goécia e da Ars Goetia, primeira parte do Lemegeton Clavicula Salomonis: origens, fontes, cosmologia, hierarquia dos 72 espíritos, selos, estrutura ritual descrita nos grimórios, interpretações modernas, ética e segurança. Sem instruções operacionais de evocação.",
+  "level": "Avançado",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Origens históricas da Goécia",
+      "status": "ready",
+      "summary": "Significado histórico de goēteia, magia na Grécia Antiga, teurgia e religião, influências judaicas, cristãs e greco-egípcias, demonologia medieval e formação da tradição salomônica.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Goēteia: o termo e seus sentidos",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Magia, teurgia e religião",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Demonologia medieval e primeiros grimórios",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "A tradição salomônica",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Como ler as fontes",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-01.json",
+      "questionsFile": "content/questions/goetia-chapter-01.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-01-classify.json"
+    },
+    {
+      "id": "ch02",
+      "title": "O Lemegeton e a Ars Goetia",
+      "status": "ready",
+      "summary": "As cinco partes do Lemegeton, manuscritos e edições, atribuição lendária a Salomão e transmissão textual.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O Lemegeton Clavicula Salomonis",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "As cinco partes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Manuscritos e edições",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Salomão, a Clavícula e a Pseudomonarchia",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Transmissão textual",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-02.json",
+      "questionsFile": "content/questions/goetia-chapter-02.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-02-classify.json"
+    },
+    {
+      "id": "ch03",
+      "title": "Fontes e tradições relacionadas",
+      "status": "ready",
+      "summary": "Pseudomonarchia Daemonum, De praestigiis daemonum, Heptameron, Picatrix, Clavícula de Salomão e comparação de catálogos.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Weyer e a Pseudomonarchia Daemonum",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Outras fontes e tradições",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Demonologia cristã e Renascimento",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Atividade: comparar os catálogos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Roteiro de pesquisa documental",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-03.json",
+      "questionsFile": "content/questions/goetia-chapter-03.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-03-classify.json"
+    },
+    {
+      "id": "ch04",
+      "title": "Cosmologia goética",
+      "status": "planned",
+      "summary": "Mundo espiritual, hierarquias celestes e infernais, angelologia, microcosmo e macrocosmo, cosmologia histórica e interpretações modernas.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Hierarquia dos 72 espíritos",
+      "status": "planned",
+      "summary": "Patentes, títulos, legiões, variações entre edições e leitura simbólica.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "Os 72 espíritos: catálogo e atributos",
+      "status": "planned",
+      "summary": "Enciclopédia com nome, patente, selo, legiões e capacidades descritas no grimório.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "Selos, nomes e simbolismo",
+      "status": "planned",
+      "summary": "Estrutura dos selos, variações manuscritas, originais e reconstruções modernas, critérios de autenticidade.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "Instrumentos e espaço ritual",
+      "status": "planned",
+      "summary": "Círculo, triângulo, pantáculo, vestimentas e sua função simbólica, comparando grimórios.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "Estrutura de uma operação goética",
+      "status": "planned",
+      "summary": "Etapas descritas nas fontes, estudadas como estrutura textual e histórica.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Orações, conjurações e fórmulas",
+      "status": "planned",
+      "summary": "Vocabulário, nomes divinos, latim e hebraico nos grimórios e análise crítica de conjurações históricas.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Métodos de evocação e interpretações",
+      "status": "planned",
+      "summary": "Evocação e invocação, leituras religiosa, psicológica e simbólica, limites epistemológicos.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Correspondências e sistemas associados",
+      "status": "planned",
+      "summary": "Planetas, elementos, cabala e sistemas modernos, com identificação da origem de cada associação.",
+      "lessons": []
+    },
+    {
+      "id": "ch13",
+      "title": "Goécia na magia moderna",
+      "status": "planned",
+      "summary": "Golden Dawn, Mathers, Crowley, Regardie e práticas contemporâneas.",
+      "lessons": []
+    },
+    {
+      "id": "ch14",
+      "title": "Laboratório, ética e avaliação final",
+      "status": "planned",
+      "summary": "Pesquisa documental, análise de selo, ficha catalográfica, ética, segurança e avaliações finais.",
+      "lessons": []
+    }
+  ]
+}

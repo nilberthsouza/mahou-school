@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "x01-01",
+   "q": "Quem escreveu Magic in the Middle Ages?",
+   "o": [
+    "Owen Davies",
+    "Claire Fanger",
+    "Richard Kieckhefer",
+    "Frank Klaassen",
+    "Israel Regardie"
+   ],
+   "a": 2,
+   "e": "Obra de 1989."
+  },
+  {
+   "id": "x01-02",
+   "q": "O que era a nigromancia medieval?",
+   "o": [
+    "Magia ritual com espíritos",
+    "Medicina",
+    "Astronomia",
+    "Poesia",
+    "Culinária"
+   ],
+   "a": 0,
+   "e": "Termo medieval."
+  },
+  {
+   "id": "x01-03",
+   "q": "Que estudioso propôs relação do goēs com lamentos funerários?",
+   "o": [
+    "Frank Klaassen",
+    "Owen Davies",
+    "Lon Milo DuQuette",
+    "Israel Regardie",
+    "Walter Burkert"
+   ],
+   "a": 4,
+   "e": "Hipótese discutida."
+  },
+  {
+   "id": "x01-04",
+   "q": "A lista dos 72 espíritos é antiga como os Papiros Gregos?",
+   "o": [
+    "Sim, idêntica",
+    "Não, é muito posterior",
+    "Sim, por Platão",
+    "Sim, por Josefo",
+    "Sim, por Jâmblico"
+   ],
+   "a": 1,
+   "e": "Cronologia."
+  },
+  {
+   "id": "x01-05",
+   "q": "Um manuscrito pode ser datado por:",
+   "o": [
+    "Votação",
+    "Intuição",
+    "Horóscopo",
+    "Paleografia e catálogos",
+    "Rumores"
+   ],
+   "a": 3,
+   "e": "Métodos históricos."
+  },
+  {
+   "id": "x01-06",
+   "q": "Uma nota 'alegação' neste curso indica:",
+   "o": [
+    "Afirmação sem comprovação",
+    "Documento oficial",
+    "Prova científica",
+    "Lei",
+    "Mapa"
+   ],
+   "a": 0,
+   "e": "Classificação do curso."
+  },
+  {
+   "id": "x01-07",
+   "q": "O que é pseudepigrafia?",
+   "o": [
+    "Tradução literal",
+    "Cópia exata",
+    "Atribuição de um texto a autor famoso",
+    "Dicionário",
+    "Poema"
+   ],
+   "a": 2,
+   "e": "Prática comum."
+  },
+  {
+   "id": "x01-08",
+   "q": "Uma nota 'doutrina' neste curso indica:",
+   "o": [
+    "Fato histórico verificável",
+    "Prova científica",
+    "Decisão judicial",
+    "Estatística",
+    "Ensinamento de uma tradição"
+   ],
+   "a": 4,
+   "e": "Classificação do curso."
+  },
+  {
+   "id": "x01-09",
+   "q": "O termo goēteia na Antiguidade era em geral:",
+   "o": [
+    "Honorífico",
+    "Pejorativo",
+    "Título oficial",
+    "Nome de uma religião",
+    "Nome de um livro"
+   ],
+   "a": 1,
+   "e": "Associado a charlatães."
+  },
+  {
+   "id": "x01-10",
+   "q": "Qual afirmação é doutrina de tradição?",
+   "o": [
+    "O manual é do século XV",
+    "Weyer listou 69 espíritos",
+    "O Lemegeton é do século XVII",
+    "Salomão recebeu de Deus poder sobre espíritos, segundo a tradição",
+    "Mathers editou em 1904"
+   ],
+   "a": 3,
+   "e": "Crença da tradição."
+  },
+  {
+   "id": "x01-11",
+   "q": "Qual afirmação é histórica e verificável?",
+   "o": [
+    "Salomão escreveu a Ars Goetia",
+    "A goécia é a magia mais antiga",
+    "Os 72 espíritos são fatos",
+    "A goécia garante poderes",
+    "O Manual de Munique é um manuscrito do século XV"
+   ],
+   "a": 4,
+   "e": "Dado de manuscrito."
+  },
+  {
+   "id": "x01-12",
+   "q": "A Igreja medieval ensinava que demônios eram:",
+   "o": [
+    "Deuses planetários",
+    "Animais",
+    "Anjos caídos",
+    "Humanos vivos",
+    "Ancestrais"
+   ],
+   "a": 2,
+   "e": "Doutrina cristã."
+  },
+  {
+   "id": "x01-13",
+   "q": "O curso apresenta a Goécia como:",
+   "o": [
+    "Estudo histórico, textual e simbólico",
+    "Manual de operações",
+    "Prova científica de espíritos",
+    "Entretenimento",
+    "Terapia"
+   ],
+   "a": 0,
+   "e": "Postura do curso."
+  },
+  {
+   "id": "x01-14",
+   "q": "Salomão escreveu a Ars Goetia?",
+   "o": [
+    "Sim, comprovado",
+    "Sim, documentado por Weyer",
+    "Sim, segundo a ciência",
+    "Não há comprovação, é atribuição lendária",
+    "Sim, segundo a Constituição"
+   ],
+   "a": 3,
+   "e": "Pseudepigrafia."
+  },
+  {
+   "id": "x01-15",
+   "q": "De que língua vem 'goécia'?",
+   "o": [
+    "Latim",
+    "Grego",
+    "Hebraico",
+    "Árabe",
+    "Persa"
+   ],
+   "a": 1,
+   "e": "Do grego goēteia."
+  },
+  {
+   "id": "x01-16",
+   "q": "Qual a atitude crítica diante de um 'grimório original de Salomão'?",
+   "o": [
+    "Aceitar sem questionar",
+    "Comprar imediatamente",
+    "Desconfiar e pedir datação e proveniência",
+    "Citar como fato",
+    "Traduzir sem fonte"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "x01-17",
+   "q": "Que obra de Kieckhefer estuda o Manual de Munique?",
+   "o": [
+    "Conjuring Spirits",
+    "Grimoires",
+    "The Golden Dawn",
+    "Transformations of Magic",
+    "Forbidden Rites"
+   ],
+   "a": 4,
+   "e": "Publicada em 1998."
+  },
+  {
+   "id": "x01-18",
+   "q": "Qual fonte lista os 72 espíritos da Ars Goetia?",
+   "o": [
+    "Lemegeton, parte Ars Goetia",
+    "Papiros Mágicos Gregos",
+    "Testamento de Salomão",
+    "Josefo",
+    "Agostinho"
+   ],
+   "a": 0,
+   "e": "Tema do curso."
+  },
+  {
+   "id": "x01-19",
+   "q": "Quando é correto dizer 'segundo a tradição'?",
+   "o": [
+    "Para afirmar fatos científicos",
+    "Para inventar fonte",
+    "Para ocultar autoria",
+    "Ao reportar crença sem afirmar como fato",
+    "Para trocar datas"
+   ],
+   "a": 3,
+   "e": "Cuidado de linguagem."
+  },
+  {
+   "id": "x01-20",
+   "q": "Os Papiros Mágicos Gregos foram produzidos em que região?",
+   "o": [
+    "Escandinávia",
+    "Egito greco-romano",
+    "Mesopotâmia assíria",
+    "Américas",
+    "Austrália"
+   ],
+   "a": 1,
+   "e": "Fonte egípcia."
+  },
+  {
+   "id": "x01-21",
+   "q": "O que são os Papiros Mágicos Gregos?",
+   "o": [
+    "Lista dos 72 espíritos",
+    "Coleção de fórmulas do Egito greco-romano",
+    "Manual de Munique",
+    "Edição de Mathers",
+    "Texto de Weyer"
+   ],
+   "a": 1,
+   "e": "Fonte antiga."
+  },
+  {
+   "id": "x01-22",
+   "q": "Que obra de Agostinho critica magia e teurgia?",
+   "o": [
+    "Confissões",
+    "Cidade do Sol",
+    "Summa Theologiae",
+    "De civitate Dei",
+    "Elementos"
+   ],
+   "a": 3,
+   "e": "Livro X."
+  },
+  {
+   "id": "x01-23",
+   "q": "Qual a origem da palavra mageia?",
+   "o": [
+    "Cartago",
+    "Roma",
+    "Magos persas",
+    "Egito",
+    "Índia"
+   ],
+   "a": 2,
+   "e": "Via grego."
+  },
+  {
+   "id": "x01-24",
+   "q": "A teurgia, em Jâmblico, é:",
+   "o": [
+    "Tradução de grimórios",
+    "Lista de demônios",
+    "Gênero de poesia",
+    "Tipo de moeda",
+    "Ação ritual que une a alma ao divino"
+   ],
+   "a": 4,
+   "e": "Conceito neoplatônico."
+  },
+  {
+   "id": "x01-25",
+   "q": "Quem relata exorcismos atribuídos a Salomão?",
+   "o": [
+    "Flávio Josefo",
+    "Reginald Scot",
+    "Johann Weyer",
+    "Mathers",
+    "Regardie"
+   ],
+   "a": 0,
+   "e": "Antiguidades, livro 8."
+  },
+  {
+   "id": "x01-26",
+   "q": "O que significa goēs na Grécia Antiga?",
+   "o": [
+    "Rei de Atenas",
+    "Médico do templo",
+    "Soldado",
+    "Especialista ritual, muitas vezes visto com suspeita",
+    "Tradutor"
+   ],
+   "a": 3,
+   "e": "Sentido clássico."
+  },
+  {
+   "id": "x01-27",
+   "q": "Que tipo de texto é o Testamento de Salomão quanto à autoria?",
+   "o": [
+    "De autoria comprovada de Salomão",
+    "Atribuído a Salomão, de autor desconhecido",
+    "Escrito por Weyer",
+    "Escrito por Crowley",
+    "Escrito por Mathers"
+   ],
+   "a": 1,
+   "e": "Pseudepigrafia."
+  },
+  {
+   "id": "x01-28",
+   "q": "A distinção entre magia e religião nas fontes antigas é:",
+   "o": [
+    "Consenso científico",
+    "Lei romana",
+    "Categoria disputada e polêmica",
+    "Definição neutra",
+    "Fato matemático"
+   ],
+   "a": 2,
+   "e": "Debate historiográfico."
+  },
+  {
+   "id": "x01-29",
+   "q": "Em que período Jâmblico escreveu sobre teurgia?",
+   "o": [
+    "Séculos III e IV",
+    "Século I a.C.",
+    "Século X",
+    "Século XV",
+    "Século XIX"
+   ],
+   "a": 0,
+   "e": "Neoplatonismo tardio."
+  },
+  {
+   "id": "x01-30",
+   "q": "O que é uma fonte primária?",
+   "o": [
+    "Estudo moderno",
+    "Resumo escolar",
+    "Comentário na internet",
+    "Tradução livre",
+    "Documento da época estudada"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x01-31",
+   "q": "Quem defendeu a teurgia como caminho ritual legítimo?",
+   "o": [
+    "Jâmblico",
+    "Agostinho",
+    "Weyer",
+    "Crowley",
+    "Mathers"
+   ],
+   "a": 0,
+   "e": "Neoplatônico."
+  },
+  {
+   "id": "x01-32",
+   "q": "Por que a datação do manuscrito importa?",
+   "o": [
+    "Porque dá autoridade divina",
+    "Porque prova eficácia",
+    "Porque define o preço",
+    "Porque comprova o autor lendário",
+    "Porque separa o antigo do acréscimo posterior"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x01-33",
+   "q": "O que é uma edição crítica?",
+   "o": [
+    "Cópia sem notas",
+    "Resumo",
+    "Panfleto",
+    "Edição com comparação de manuscritos e aparato de notas",
+    "Capa de livro"
+   ],
+   "a": 3,
+   "e": "Prática acadêmica."
+  },
+  {
+   "id": "x01-34",
+   "q": "O que é uma fonte secundária?",
+   "o": [
+    "Manuscrito da época",
+    "Estudo moderno sobre documentos",
+    "Papiro antigo",
+    "Inscrição original",
+    "Carta do século XVII"
+   ],
+   "a": 1,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x01-35",
+   "q": "O Testamento de Salomão é:",
+   "o": [
+    "Edição de Crowley",
+    "Tratado de Weyer",
+    "Texto antigo em que Salomão comanda demônios",
+    "Manuscrito do século XVIII",
+    "Catálogo da biblioteca"
+   ],
+   "a": 2,
+   "e": "Atribuição lendária."
+  },
+  {
+   "id": "x01-36",
+   "q": "Quem é o 'leitor crítico'?",
+   "o": [
+    "Quem aceita todas as lendas",
+    "Quem só lê resumos",
+    "Quem ignora manuscritos",
+    "Quem copia sem citar",
+    "Quem pergunta pela fonte, pela data e pela autoria"
+   ],
+   "a": 4,
+   "e": "Perfil esperado."
+  },
+  {
+   "id": "x01-37",
+   "q": "Quem eram os principais copistas de textos de nigromancia na Idade Média?",
+   "o": [
+    "Clérigos",
+    "Soldados",
+    "Mercadores",
+    "Reis",
+    "Agricultores"
+   ],
+   "a": 0,
+   "e": "Meio clerical."
+  },
+  {
+   "id": "x01-38",
+   "q": "A Ars Notoria é:",
+   "o": [
+    "Lista dos 72 espíritos",
+    "Texto medieval de orações e figuras para obter conhecimento",
+    "Obra de Weyer",
+    "Livro de Crowley",
+    "Mapa astrológico"
+   ],
+   "a": 1,
+   "e": "Tradição medieval."
+  },
+  {
+   "id": "x01-39",
+   "q": "Hoje o termo goécia costuma remeter a:",
+   "o": [
+    "Teurgia de Jâmblico",
+    "Papiros Gregos",
+    "Ars Notoria",
+    "Ars Goetia do Lemegeton",
+    "Dicionário infernal"
+   ],
+   "a": 3,
+   "e": "Uso moderno."
+  },
+  {
+   "id": "x01-40",
+   "q": "Que meio social ajuda a explicar o uso de orações nos grimórios?",
+   "o": [
+    "Corte persa",
+    "Indústria",
+    "Meio clerical e cristão",
+    "Exército",
+    "Comércio rural"
+   ],
+   "a": 2,
+   "e": "Mistura de devoção e magia."
+  }
+ ]
+}

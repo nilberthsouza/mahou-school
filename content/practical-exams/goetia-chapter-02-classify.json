@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre o Lemegeton",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Praticantes modernos costumam focar na Ars Goetia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso atual."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Algumas ordens modernas usam a edição de 1904 como texto base.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso atual."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Os manuscritos mostram variantes de nomes dos espíritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Verificável por comparação."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A Ars Goetia é independente da Pseudomonarchia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Comparação contradiz."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Os manuscritos do Lemegeton na British Library são do século XVII ou posteriores.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Datação."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A edição de 1904 é o texto original de Salomão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem base."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Cada selo tem uma forma única e original.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Há variantes."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: As variantes são parte da história viva do texto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de pesquisadores."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: O Lemegeton tem três mil anos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem base."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Para a tradição salomônica, o Lemegeton transmite conhecimento de Salomão sobre espíritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença da tradição."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Há bancos de imagens de manuscritos digitalizados.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Recurso atual."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: A edição de 1904 mistura texto antigo e intervenção editorial.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Crítica de estudiosos."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A Pseudomonarchia de Weyer lista 69 espíritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado textual."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Estudiosos veem o Lemegeton como compilação de materiais diversos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura acadêmica."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Pesquisadores discutem como as partes se relacionam.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Debate."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Peterson publicou uma edição baseada em manuscrito Sloane em 2001.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: A atribuição a Salomão é lendária.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Consenso acadêmico."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Hoje há edições comparadas dos manuscritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Prática editorial."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Cada parte do Lemegeton apresenta cosmologia e método próprios, segundo o texto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Descrição interna."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A edição de 1904 foi organizada por Crowley, segundo a página de rosto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Discoverie of Witchcraft, de Scot, saiu em 1584.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: As cinco partes foram escritas de uma vez por um autor.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "A crítica contesta."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: A forma exata do selo é essencial, segundo algumas ordens.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina de ordens."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: A Clavícula de Salomão é outro grimório, diferente do Lemegeton.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Obras distintas."
+  }
+ ]
+}

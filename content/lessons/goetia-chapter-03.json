@@ -1,0 +1,863 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a Pseudomonarchia Daemonum e seu autor.",
+      "Explicar o contexto do De praestigiis daemonum.",
+      "Reconhecer a postura de Weyer diante da perseguição a bruxas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Weyer e a Pseudomonarchia Daemonum"
+    },
+    {
+     "type": "p",
+     "text": "Johann Weyer (Wier, c. 1515-1588), médico em Cleves, publicou em 1563 o De praestigiis daemonum, obra que criticava a perseguição a mulheres acusadas de bruxaria e as tratava como vítimas de ilusão ou doença. A Pseudomonarchia Daemonum, 'a falsa monarquia dos demônios', aparece como apêndice em edições posteriores, a partir de 1577. Ela traz um catálogo de 69 demônios, com patentes, legiões e capacidades."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Obra",
+      "Conteúdo"
+     ],
+     "rows": [
+      [
+       "De praestigiis daemonum (1563)",
+       "Crítica à caça às bruxas; Weyer era médico"
+      ],
+      [
+       "Pseudomonarchia Daemonum (a partir de 1577)",
+       "Catálogo de 69 demônios, sem selos"
+      ],
+      [
+       "Discoverie of Witchcraft (Scot, 1584)",
+       "Reproduz a lista de Weyer em inglês"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Weyer",
+       "Médico que criticou a caça às bruxas."
+      ],
+      [
+       "Pseudomonarchia",
+       "Catálogo de 69 demônios."
+      ],
+      [
+       "De praestigiis",
+       "Obra de 1563."
+      ],
+      [
+       "Legião",
+       "Unidade de espíritos nos catálogos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Weyer publicou o De praestigiis daemonum em 1563 e a Pseudomonarchia aparece em edições a partir de 1577; ela lista 69 demônios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os catálogos descrevem espíritos como hierarquia de demônios, segundo a demonologia cristã."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem na Pseudomonarchia um registro erudito de material de grimórios, feito com propósito crítico."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a Pseudomonarchia é lida para estudar a origem de listas de demônios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Weyer praticava goécia é alegação sem base: ele a registrou e criticou."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos demônios lista a Pseudomonarchia?",
+     "o": [
+      "69",
+      "72",
+      "31",
+      "12",
+      "100"
+     ],
+     "a": 0,
+     "e": "Weyer lista 69."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a obra ao dado:",
+     "pairs": [
+      [
+       "De praestigiis daemonum",
+       "1563"
+      ],
+      [
+       "Pseudomonarchia",
+       "Apêndice a partir de 1577"
+      ],
+      [
+       "Discoverie of Witchcraft",
+       "1584"
+      ],
+      [
+       "Weyer",
+       "Médico em Cleves"
+      ]
+     ],
+     "e": "Cronologia."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Weyer praticava goécia?",
+     "o": [
+      "Sim, comprovado",
+      "Não, ele registrava e criticava",
+      "Sim, por Scot",
+      "Sim, por Josefo",
+      "Sim, por Jâmblico"
+     ],
+     "a": 1,
+     "e": "Postura crítica."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "De praestigiis daemonum",
+      "Pseudomonarchia como apêndice",
+      "Discoverie of Witchcraft",
+      "Edição de 1904"
+     ],
+     "e": "Cronologia."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o papel do Heptameron.",
+      "Situar o Picatrix na tradição de magia astral.",
+      "Reconhecer a Clavícula de Salomão e o Liber Officiorum Spirituum como fontes relacionadas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Outras fontes e tradições"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Obra",
+      "Descrição geral"
+     ],
+     "rows": [
+      [
+       "Heptameron",
+       "Texto de magia ritual atribuído a Pedro de Abano, mas impresso no século XVI e de autoria discutida"
+      ],
+      [
+       "Picatrix",
+       "Obra árabe de magia astral (Ghāyat al-ḥakīm), com versão em castelhano no século XIII e latina"
+      ],
+      [
+       "Clavícula de Salomão",
+       "Grimório atribuído a Salomão; Chave Maior"
+      ],
+      [
+       "Liber Officiorum Spirituum",
+       "Texto de espíritos, citado como fonte por Weyer; origem incerta"
+      ],
+      [
+       "Agrippa, De occulta philosophia",
+       "Obra renascentista de magia, 1531 a 1533"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Essas obras mostram que a Ars Goetia faz parte de uma rede de textos: copiam-se listas, orações e figuras de uma obra para outra. Por isso o estudo compara fontes, em vez de supor uma origem única."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Heptameron",
+       "Texto de magia ritual de autoria discutida."
+      ],
+      [
+       "Picatrix",
+       "Magia astral de origem árabe."
+      ],
+      [
+       "Agrippa",
+       "Autor de De occulta philosophia."
+      ],
+      [
+       "Liber Officiorum",
+       "Fonte citada por Weyer."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Picatrix foi composto em árabe e traduzido ao castelhano e ao latim; o Heptameron foi impresso no século XVI."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada obra apresenta sua cosmologia: o Picatrix, a magia astral; os grimórios salomônicos, hierarquias de espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem os grimórios como parte de uma rede intertextual, com empréstimos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos combinam Heptameron, Picatrix e Goetia em sistemas próprios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Heptameron foi escrito por Pedro de Abano, sem ressalvas, é alegação que a crítica contesta."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que obra é de magia astral de origem árabe?",
+     "o": [
+      "Heptameron",
+      "Clavícula",
+      "Picatrix",
+      "Pseudomonarchia",
+      "Ars Almadel"
+     ],
+     "a": 2,
+     "e": "Ghāyat al-ḥakīm."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a obra:",
+     "pairs": [
+      [
+       "Picatrix",
+       "Magia astral árabe"
+      ],
+      [
+       "Heptameron",
+       "Autoria discutida"
+      ],
+      [
+       "Clavícula",
+       "Chave Maior"
+      ],
+      [
+       "De occulta philosophia",
+       "Agrippa, século XVI"
+      ]
+     ],
+     "e": "Obras."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem escreveu o Heptameron?",
+     "o": [
+      "Salomão",
+      "Weyer",
+      "Crowley",
+      "Autoria discutida; atribuído a Pedro de Abano",
+      "Josefo"
+     ],
+     "a": 3,
+     "e": "Atribuição debatida."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene do mais antigo ao mais recente (aprox.):",
+     "items": [
+      "Picatrix, em árabe",
+      "Versão em castelhano no século XIII",
+      "Agrippa, De occulta philosophia",
+      "Edição de 1904"
+     ],
+     "e": "Linha do tempo."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer a influência da demonologia cristã medieval.",
+      "Explicar o papel do Renascimento na circulação dos textos.",
+      "Aplicar a ideia de rede intertextual."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Demonologia cristã e Renascimento"
+    },
+    {
+     "type": "p",
+     "text": "A demonologia cristã medieval organizou os demônios em hierarquias e ligou seus nomes a vícios, funções e patentes. O Renascimento, com a imprensa, trouxe edições de textos antigos e a circulação de ideias de magia natural, como as de Agrippa e Trithemius. Isso criou o ambiente em que catálogos como o de Weyer puderam circular e ser copiados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Influência",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Demonologia cristã",
+       "Hierarquia e função dos demônios"
+      ],
+      [
+       "Imprensa",
+       "Edições e circulação mais ampla"
+      ],
+      [
+       "Magia renascentista",
+       "Interesse em correspondências e nomes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Demonologia",
+       "Estudo dos demônios na tradição cristã."
+      ],
+      [
+       "Imprensa",
+       "Tecnologia que ampliou a circulação de textos."
+      ],
+      [
+       "Trithemius",
+       "Abade e autor da Steganographia."
+      ],
+      [
+       "Hierarquia",
+       "Ordem de patentes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A imprensa, a partir do século XV, ampliou a circulação de textos de magia e de demonologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A demonologia cristã trata os demônios como anjos caídos, com patentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Há quem veja nos catálogos de demônios uma forma de ordenar o medo, e outros um catálogo erudito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje esses catálogos são lidos como fontes para a história cultural."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Renascimento 'inventou' a magia é alegação sem base: ele reorganizou materiais anteriores."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a imprensa fez pela circulação de textos de magia?",
+     "o": [
+      "Proibiu tudo",
+      "Eliminou os manuscritos",
+      "Criou o Lemegeton",
+      "Fixou os selos",
+      "Ampliou a circulação"
+     ],
+     "a": 4,
+     "e": "Efeito da imprensa."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o fator ao efeito:",
+     "pairs": [
+      [
+       "Demonologia cristã",
+       "Hierarquia dos demônios"
+      ],
+      [
+       "Imprensa",
+       "Circulação ampla"
+      ],
+      [
+       "Magia renascentista",
+       "Correspondências e nomes"
+      ],
+      [
+       "Trithemius",
+       "Steganographia"
+      ]
+     ],
+     "e": "Influências."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Renascimento 'inventou' a magia?",
+     "o": [
+      "Não, reorganizou materiais anteriores",
+      "Sim",
+      "Sim, em 1500",
+      "Sim, por Weyer",
+      "Sim, por Scot"
+     ],
+     "a": 0,
+     "e": "Alegação falsa."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a influência:",
+     "items": [
+      "Demonologia medieval",
+      "Imprensa",
+      "Magia renascentista",
+      "Catálogos impressos"
+     ],
+     "e": "Do contexto ao texto."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Realizar a comparação entre os catálogos da Ars Goetia e da Pseudomonarchia.",
+      "Distinguir semelhanças, diferenças e acréscimos.",
+      "Anotar a fonte de cada afirmação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Atividade: comparar os catálogos"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério",
+      "Pseudomonarchia (Weyer)",
+      "Ars Goetia (Lemegeton)"
+     ],
+     "rows": [
+      [
+       "Número de entradas",
+       "69",
+       "72"
+      ],
+      [
+       "Selos",
+       "Não traz",
+       "Traz um selo para cada espírito"
+      ],
+      [
+       "Patentes e legiões",
+       "Sim",
+       "Sim"
+      ],
+      [
+       "Instruções de operação",
+       "Poucas ou nenhuma",
+       "Sim, com preâmbulo e fórmulas"
+      ],
+      [
+       "Primeira entrada",
+       "Bael, rei",
+       "Bael, rei"
+      ],
+      [
+       "Época do testemunho",
+       "Século XVI, impresso",
+       "Manuscritos do século XVII ou posteriores"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A atividade é de análise de texto: observar o que é igual, o que foi acrescentado e o que mudou, sem tomar posição sobre qualquer valor religioso. Use as colunas acima para montar sua ficha comparativa."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "69",
+       "Entradas da Pseudomonarchia."
+      ],
+      [
+       "72",
+       "Entradas da Ars Goetia."
+      ],
+      [
+       "Selos",
+       "Presentes na Ars Goetia, ausentes em Weyer."
+      ],
+      [
+       "Bael",
+       "Primeiro rei nas duas listas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Pseudomonarchia traz 69 entradas sem selos, e a Ars Goetia 72, com selos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Ambas organizam os espíritos por patente, seguindo a hierarquia cristã de demônios."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem os acréscimos da Ars Goetia como adaptação ritual de um catálogo erudito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes e historiadores usam comparações como essa com objetivos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as duas listas são idênticas é alegação que a comparação contradiz."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que catálogo traz selos?",
+     "o": [
+      "Pseudomonarchia",
+      "Ars Goetia",
+      "Discoverie",
+      "Picatrix",
+      "Heptameron"
+     ],
+     "a": 1,
+     "e": "Selos só na Goetia."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o critério:",
+     "pairs": [
+      [
+       "69",
+       "Pseudomonarchia"
+      ],
+      [
+       "72",
+       "Ars Goetia"
+      ],
+      [
+       "Selos",
+       "Ars Goetia"
+      ],
+      [
+       "Primeira entrada",
+       "Bael, nas duas"
+      ]
+     ],
+     "e": "Comparação."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As duas listas são idênticas?",
+     "o": [
+      "Sim",
+      "Sim, por Weyer",
+      "Não",
+      "Sim, por Crowley",
+      "Sim, por Scot"
+     ],
+     "a": 2,
+     "e": "Diferenças verificáveis."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene a atividade:",
+     "items": [
+      "Ler as duas fontes",
+      "Montar a tabela",
+      "Anotar diferenças",
+      "Escrever conclusão com ressalvas"
+     ],
+     "e": "Roteiro."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar um roteiro de pesquisa documental.",
+      "Montar uma ficha de fonte.",
+      "Reconhecer limites das fontes disponíveis."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Roteiro de pesquisa documental"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "1. Identificar",
+       "Qual obra, qual manuscrito ou edição?"
+      ],
+      [
+       "2. Datar",
+       "De que época é a cópia? E o texto?"
+      ],
+      [
+       "3. Autoria",
+       "Quem escreveu, copiou ou editou?"
+      ],
+      [
+       "4. Comparar",
+       "Que variantes existem em outras fontes?"
+      ],
+      [
+       "5. Contextualizar",
+       "Em que meio social circulava?"
+      ],
+      [
+       "6. Registrar",
+       "Que ressalvas e limites devem constar?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Uma ficha de fonte bem feita registra título, data, local, autor atribuído, autor real (se conhecido), língua, relação com outras fontes e limites. Esse roteiro vale para qualquer capítulo posterior."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Ficha de fonte",
+       "Registro padronizado de uma fonte."
+      ],
+      [
+       "Proveniência",
+       "Origem e trajetória do documento."
+      ],
+      [
+       "Datação",
+       "Estimativa da época do texto."
+      ],
+      [
+       "Limites",
+       "O que a fonte não permite concluir."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Fichas de fonte e catálogos de manuscritos são ferramentas padrão da pesquisa histórica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição define o que considera fonte legítima."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador distingue o que a fonte diz do que ela implica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje é comum consultar manuscritos digitalizados em bibliotecas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que 'a fonte prova a realidade dos espíritos' é alegação sem comprovação: ela prova o que o texto diz."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é uma ficha de fonte?",
+     "o": [
+      "Receita",
+      "Selo",
+      "Mapa",
+      "Registro padronizado de dados da fonte",
+      "Oração"
+     ],
+     "a": 3,
+     "e": "Ferramenta de pesquisa."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o passo:",
+     "pairs": [
+      [
+       "Identificar",
+       "Qual obra ou edição?"
+      ],
+      [
+       "Datar",
+       "De que época?"
+      ],
+      [
+       "Comparar",
+       "Há variantes?"
+      ],
+      [
+       "Registrar",
+       "Ressalvas e limites"
+      ]
+     ],
+     "e": "Passos."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A fonte 'prova a realidade dos espíritos'?",
+     "o": [
+      "Sim",
+      "Sim, por antiguidade",
+      "Sim, por edição",
+      "Sim, por tradução",
+      "Não, prova o que o texto diz"
+     ],
+     "a": 4,
+     "e": "Limite da fonte."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o roteiro:",
+     "items": [
+      "Identificar",
+      "Datar",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Roteiro de pesquisa."
+    }
+   ]
+  }
+ }
+}
