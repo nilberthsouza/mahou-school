@@ -314,9 +314,11 @@ async function viewTrigrams() {
 }
 async function viewGallery() {
   const d = await getJSON('content/data/reference-images.json');
+  const g = await getJSON('content/data/reference-images-goetia.json');
+  d.images = [...d.images, ...g.images];
   crumbs([['Galeria de referência']]);
   const sec = (g, title) => `<h2>${title}</h2><div class="gallery">${d.images.filter(i => i.group === g).map(i => `<figure><a href="${esc(i.file)}" target="_blank" rel="noopener"><img src="${esc(i.file)}" alt="${esc(i.title)}: ${esc(i.caption)}" loading="lazy"></a><figcaption><strong>${esc(i.title)}</strong><br>${esc(i.caption)}<br><span class="meta">${esc(i.author)} · ${esc(i.license)} · <a href="${esc(i.source)}" target="_blank" rel="noopener">fonte no Wikimedia Commons</a></span></figcaption></figure>`).join('')}</div>`;
-  show(`<h1>Galeria de referência</h1><p class="lead">Imagens históricas citadas nos cursos de Tarot e I Ching. ${esc(d.note)}</p>${sec('tarot', 'Tarot: baralhos históricos')}${sec('iching', 'I Ching: trigramas, hexagramas e manuscritos')}`);
+  show(`<h1>Galeria de referência</h1><p class="lead">Imagens históricas citadas nos cursos de Tarot, I Ching e Goécia. ${esc(d.note)}</p>${sec('tarot', 'Tarot: baralhos históricos')}${sec('iching', 'I Ching: trigramas, hexagramas e manuscritos')}${sec('goetia', 'Goécia: figuras históricas dos grimórios salomônicos')}`);
 }
 async function viewFigures() {
   const { list } = await figureData();

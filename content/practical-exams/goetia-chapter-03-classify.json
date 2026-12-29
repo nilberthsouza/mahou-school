@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre as fontes da Goécia",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Historiadores usam fichas de fonte.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Os catálogos organizam os demônios por patente.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Estrutura dos catálogos."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: A imprensa ampliou a circulação de textos de magia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Processo histórico."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A fonte prova a realidade dos espíritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Prova apenas o texto."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A Pseudomonarchia lista 69 demônios.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado textual."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: As listas de Weyer e da Ars Goetia são idênticas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Há diferenças."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: O Heptameron foi com certeza escrito por Pedro de Abano.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Autoria discutida."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Os grimórios atribuem a si autoridade antiga.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Retórica da tradição."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: O Renascimento inventou a magia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Reorganizou materiais."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A demonologia cristã trata os demônios como anjos caídos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina cristã."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Weyer praticava goécia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ele a registrou e criticou."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Há quem veja nos catálogos uma forma de ordenar o medo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura cultural."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: O De praestigiis daemonum é de 1563.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Os acréscimos da Ars Goetia são adaptação ritual de um catálogo erudito.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de estudiosos."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Hoje se consultam manuscritos digitalizados em bibliotecas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Prática atual."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Pesquisadores distinguem o que a fonte diz do que ela implica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Prática crítica."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Cada obra apresenta a sua cosmologia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Descrição interna."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Praticantes modernos combinam Heptameron, Picatrix e Goetia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso atual."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Estudiosos veem os grimórios como rede intertextual.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura acadêmica."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: O Picatrix foi composto em árabe.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado textual."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Scot reproduziu a lista de Weyer em 1584.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Weyer era médico em Cleves.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado biográfico."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: O roteiro de pesquisa vale para outros capítulos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método do curso."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: A Ars Goetia traz selos e a Pseudomonarchia não.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Verificável."
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch02",
+ "questions": [
+  {
+   "id": "x02-01",
+   "q": "As partes aparecem sempre na mesma ordem nos manuscritos?",
+   "o": [
+    "Sim",
+    "Só em 1904",
+    "Não",
+    "Só em Weyer",
+    "Só em Scot"
+   ],
+   "a": 2,
+   "e": "Variação."
+  },
+  {
+   "id": "x02-02",
+   "q": "O que é o almadel?",
+   "o": [
+    "Objeto de cera usado na Ars Almadel",
+    "Um livro",
+    "Uma espada",
+    "Um selo de ouro",
+    "Um mapa"
+   ],
+   "a": 0,
+   "e": "Elemento da quarta parte."
+  },
+  {
+   "id": "x02-03",
+   "q": "Que século predomina nos manuscritos conservados do Lemegeton?",
+   "o": [
+    "V",
+    "X",
+    "XII",
+    "XX",
+    "XVII"
+   ],
+   "a": 4,
+   "e": "Datação geral."
+  },
+  {
+   "id": "x02-04",
+   "q": "Qual atitude é correta ao citar o Lemegeton?",
+   "o": [
+    "Citar sem fonte",
+    "Indicar manuscrito ou edição",
+    "Atribuir tudo a Salomão",
+    "Ignorar variantes",
+    "Copiar sem aspas"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x02-05",
+   "q": "Como classificar 'o Lemegeton tem três mil anos'?",
+   "o": [
+    "Fato histórico",
+    "Doutrina",
+    "Dado de manuscrito",
+    "Alegação sem comprovação",
+    "Lei"
+   ],
+   "a": 3,
+   "e": "Sem base."
+  },
+  {
+   "id": "x02-06",
+   "q": "O que é uma variante textual?",
+   "o": [
+    "Forma diferente do mesmo trecho",
+    "Imagem",
+    "Mapa",
+    "Cópia exata",
+    "Poema"
+   ],
+   "a": 0,
+   "e": "Conceito de crítica textual."
+  },
+  {
+   "id": "x02-07",
+   "q": "Quem publicou uma edição baseada em manuscrito Sloane em 2001?",
+   "o": [
+    "Israel Regardie",
+    "Owen Davies",
+    "Joseph H. Peterson",
+    "Frank Klaassen",
+    "Lon Milo DuQuette"
+   ],
+   "a": 2,
+   "e": "Edição de Peterson."
+  },
+  {
+   "id": "x02-08",
+   "q": "A Ars Goetia depende de material anterior?",
+   "o": [
+    "Não, é independente",
+    "Não, por Salomão",
+    "Não, por Crowley",
+    "Não, por Mathers",
+    "Sim, como a Pseudomonarchia"
+   ],
+   "a": 4,
+   "e": "Comparação textual."
+  },
+  {
+   "id": "x02-09",
+   "q": "Onde estão muitos manuscritos do Lemegeton?",
+   "o": [
+    "Biblioteca de Alexandria",
+    "British Library",
+    "Louvre",
+    "Vaticano exclusivamente",
+    "Casa Branca"
+   ],
+   "a": 1,
+   "e": "Coleções Sloane e Harley."
+  },
+  {
+   "id": "x02-10",
+   "q": "O Lemegeton é uma obra:",
+   "o": [
+    "Escrita de uma vez",
+    "Escrita por Salomão",
+    "Escrita por Weyer",
+    "Compilada, de fontes diversas",
+    "Escrita por Josefo"
+   ],
+   "a": 3,
+   "e": "Visão acadêmica."
+  },
+  {
+   "id": "x02-11",
+   "q": "Qual parte do Lemegeton é mais conhecida?",
+   "o": [
+    "Ars Paulina",
+    "Ars Almadel",
+    "Ars Notoria",
+    "Ars Theurgia",
+    "Ars Goetia"
+   ],
+   "a": 4,
+   "e": "Foco do curso."
+  },
+  {
+   "id": "x02-12",
+   "q": "O que é uma edição crítica?",
+   "o": [
+    "Resumo escolar",
+    "Panfleto",
+    "Edição que compara manuscritos e registra variantes",
+    "Cartaz",
+    "Caderno"
+   ],
+   "a": 2,
+   "e": "Padrão acadêmico."
+  },
+  {
+   "id": "x02-13",
+   "q": "Bael e Baal ilustram:",
+   "o": [
+    "Variantes de nome",
+    "Erros de impressão de 2001",
+    "Selos oficiais",
+    "Patentes",
+    "Dias da semana"
+   ],
+   "a": 0,
+   "e": "Variação."
+  },
+  {
+   "id": "x02-14",
+   "q": "Por que a edição de 1904 exige cuidado crítico?",
+   "o": [
+    "Porque é a única",
+    "Porque é anterior a Weyer",
+    "Porque é manuscrita",
+    "Porque traz intervenções dos editores",
+    "Porque é em hebraico"
+   ],
+   "a": 3,
+   "e": "Crítica textual."
+  },
+  {
+   "id": "x02-15",
+   "q": "Como se chama o Lemegeton em português?",
+   "o": [
+    "Chave Maior",
+    "Chave Menor de Salomão",
+    "Livro das Horas",
+    "Picatrix",
+    "Heptameron"
+   ],
+   "a": 1,
+   "e": "Tradução usual."
+  },
+  {
+   "id": "x02-16",
+   "q": "A Pseudomonarchia traz selos?",
+   "o": [
+    "Sim, todos",
+    "Sim, só reis",
+    "Não",
+    "Sim, só duques",
+    "Sim, desenhados por Salomão"
+   ],
+   "a": 2,
+   "e": "Diferença para a Goetia."
+  },
+  {
+   "id": "x02-17",
+   "q": "A Ars Notoria é de origem:",
+   "o": [
+    "Do século XX",
+    "De Crowley",
+    "De Mathers",
+    "De Scot",
+    "Medieval, com circulação independente"
+   ],
+   "a": 4,
+   "e": "Tradição medieval."
+  },
+  {
+   "id": "x02-18",
+   "q": "Existe uma forma única e original de cada selo?",
+   "o": [
+    "Não há comprovação",
+    "Sim, comprovada",
+    "Sim, em Weyer",
+    "Sim, em Scot",
+    "Sim, em 1904"
+   ],
+   "a": 0,
+   "e": "Há variantes."
+  },
+  {
+   "id": "x02-19",
+   "q": "Que expressão sinaliza ressalva ao falar de Salomão?",
+   "o": [
+    "'Está provado'",
+    "'É fato'",
+    "'Sem dúvida'",
+    "'Segundo a tradição'",
+    "'Todos sabem'"
+   ],
+   "a": 3,
+   "e": "Linguagem cuidadosa."
+  },
+  {
+   "id": "x02-20",
+   "q": "O que é aparato crítico?",
+   "o": [
+    "Prefácio",
+    "Notas que registram variantes",
+    "Índice",
+    "Capa",
+    "Contracapa"
+   ],
+   "a": 1,
+   "e": "Ferramenta de edição."
+  },
+  {
+   "id": "x02-21",
+   "q": "Qual a primeira parte do Lemegeton?",
+   "o": [
+    "Ars Almadel",
+    "Ars Goetia",
+    "Ars Notoria",
+    "Ars Paulina",
+    "Picatrix"
+   ],
+   "a": 1,
+   "e": "Ordem usual."
+  },
+  {
+   "id": "x02-22",
+   "q": "Quantas partes tem o Lemegeton nas edições modernas?",
+   "o": [
+    "Duas",
+    "Sete",
+    "Doze",
+    "Cinco",
+    "Setenta e duas"
+   ],
+   "a": 3,
+   "e": "Estrutura."
+  },
+  {
+   "id": "x02-23",
+   "q": "Quem organizou a edição de 1904?",
+   "o": [
+    "Reginald Scot",
+    "Johann Weyer",
+    "Aleister Crowley",
+    "Josefo",
+    "Jâmblico"
+   ],
+   "a": 2,
+   "e": "Página de rosto."
+  },
+  {
+   "id": "x02-24",
+   "q": "O que faz um copista?",
+   "o": [
+    "Cria imagens",
+    "Julga processos",
+    "Cura doentes",
+    "Cobra impostos",
+    "Copia manuscritos, com erros e correções"
+   ],
+   "a": 4,
+   "e": "Transmissão."
+  },
+  {
+   "id": "x02-25",
+   "q": "O que descreve a Ars Paulina?",
+   "o": [
+    "Anjos ligados a horas e signos",
+    "72 espíritos",
+    "Orações para memória",
+    "Objeto de cera",
+    "Mapa de cidades"
+   ],
+   "a": 0,
+   "e": "Conteúdo geral."
+  },
+  {
+   "id": "x02-26",
+   "q": "O que é o Lemegeton?",
+   "o": [
+    "Peça de teatro",
+    "Tratado médico",
+    "Mapa astral",
+    "Coletânea de textos de magia salomônica em manuscritos ingleses",
+    "Diário de viagem"
+   ],
+   "a": 3,
+   "e": "Definição básica."
+  },
+  {
+   "id": "x02-27",
+   "q": "O que significa pseudepigrafia no caso do Lemegeton?",
+   "o": [
+    "Autoria comprovada",
+    "Atribuição a Salomão sem comprovação",
+    "Tradução fiel",
+    "Edição crítica",
+    "Cópia exata"
+   ],
+   "a": 1,
+   "e": "Conceito."
+  },
+  {
+   "id": "x02-28",
+   "q": "Qual a diferença geral entre Clavícula e Lemegeton?",
+   "o": [
+    "Nenhuma",
+    "A Clavícula é de 1904",
+    "Conteúdo e foco distintos",
+    "O Lemegeton é de Weyer",
+    "Ambos são iguais"
+   ],
+   "a": 2,
+   "e": "Obras distintas."
+  },
+  {
+   "id": "x02-29",
+   "q": "Que tipo de fonte é um manuscrito do século XVII?",
+   "o": [
+    "Fonte primária",
+    "Fonte secundária",
+    "Resumo",
+    "Blog",
+    "Tradução livre"
+   ],
+   "a": 0,
+   "e": "Documento da época."
+  },
+  {
+   "id": "x02-30",
+   "q": "Quantos espíritos Weyer lista na Pseudomonarchia?",
+   "o": [
+    "72",
+    "31",
+    "12",
+    "100",
+    "69"
+   ],
+   "a": 4,
+   "e": "Número de Weyer."
+  },
+  {
+   "id": "x02-31",
+   "q": "A origem do nome Lemegeton é:",
+   "o": [
+    "Incerta",
+    "Hebraica comprovada",
+    "Latina comprovada",
+    "Árabe comprovada",
+    "Grega comprovada"
+   ],
+   "a": 0,
+   "e": "Debatida."
+  },
+  {
+   "id": "x02-32",
+   "q": "Por que comparar a Ars Goetia e a Pseudomonarchia?",
+   "o": [
+    "Para provar eficácia",
+    "Para esconder fontes",
+    "Para traduzir",
+    "Para vender livros",
+    "Para ver o que foi acrescentado e alterado"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x02-33",
+   "q": "Quem é atribuído como autor da tradução em 1904?",
+   "o": [
+    "Johann Weyer",
+    "Josefo",
+    "Agostinho",
+    "S. L. MacGregor Mathers",
+    "Peterson"
+   ],
+   "a": 3,
+   "e": "Página de rosto."
+  },
+  {
+   "id": "x02-34",
+   "q": "Que obra reproduziu a lista de Weyer em inglês em 1584?",
+   "o": [
+    "Lemegeton",
+    "Discoverie of Witchcraft",
+    "Picatrix",
+    "Heptameron",
+    "Ars Almadel"
+   ],
+   "a": 1,
+   "e": "De Reginald Scot."
+  },
+  {
+   "id": "x02-35",
+   "q": "Quantos espíritos descreve a Ars Goetia?",
+   "o": [
+    "69",
+    "31",
+    "72",
+    "12",
+    "100"
+   ],
+   "a": 2,
+   "e": "Número tradicional."
+  },
+  {
+   "id": "x02-36",
+   "q": "O que são manuscritos Sloane?",
+   "o": [
+    "Edição de 1904",
+    "Texto de Weyer",
+    "Livro de Scot",
+    "Papiro grego",
+    "Coleção da British Library com textos do Lemegeton"
+   ],
+   "a": 4,
+   "e": "Fontes primárias."
+  },
+  {
+   "id": "x02-37",
+   "q": "A edição de 1904 é o texto original de Salomão?",
+   "o": [
+    "Não há comprovação",
+    "Sim",
+    "Sim, por Josefo",
+    "Sim, por Scot",
+    "Sim, por Weyer"
+   ],
+   "a": 0,
+   "e": "Alegação infundada."
+  },
+  {
+   "id": "x02-38",
+   "q": "Em que ano saiu a edição de Mathers e Crowley?",
+   "o": [
+    "1584",
+    "1904",
+    "1650",
+    "1888",
+    "2001"
+   ],
+   "a": 1,
+   "e": "The Book of the Goetia of Solomon the King."
+  },
+  {
+   "id": "x02-39",
+   "q": "O que é a Chave Maior?",
+   "o": [
+    "Lemegeton",
+    "Picatrix",
+    "Heptameron",
+    "Clavícula de Salomão",
+    "Pseudomonarchia"
+   ],
+   "a": 3,
+   "e": "Outro grimório."
+  },
+  {
+   "id": "x02-40",
+   "q": "Quem é Johann Weyer?",
+   "o": [
+    "Mago medieval",
+    "Rei inglês",
+    "Médico e autor da Pseudomonarchia",
+    "Papa",
+    "Poeta persa"
+   ],
+   "a": 2,
+   "e": "Século XVI."
+  }
+ ]
+}

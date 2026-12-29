@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "x03-01",
+   "q": "O que é a Clavícula de Salomão?",
+   "o": [
+    "Livro de Weyer",
+    "Tratado de Agrippa",
+    "Grimório atribuído a Salomão, a Chave Maior",
+    "Edição de 1904",
+    "Papiro"
+   ],
+   "a": 2,
+   "e": "Obra distinta."
+  },
+  {
+   "id": "x03-02",
+   "q": "O Heptameron é atribuído a:",
+   "o": [
+    "Pedro de Abano, com autoria discutida",
+    "Salomão",
+    "Weyer",
+    "Scot",
+    "Crowley"
+   ],
+   "a": 0,
+   "e": "Atribuição debatida."
+  },
+  {
+   "id": "x03-03",
+   "q": "A Pseudomonarchia aparece como:",
+   "o": [
+    "Livro independente de Salomão",
+    "Manuscrito de Sloane",
+    "Edição de Crowley",
+    "Papiro grego",
+    "Apêndice em edições a partir de 1577"
+   ],
+   "a": 4,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "x03-04",
+   "q": "O que um bom pesquisador faz com variantes?",
+   "o": [
+    "Ignora",
+    "Compara e registra",
+    "Escolhe a mais bonita",
+    "Apaga",
+    "Inventa"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x03-05",
+   "q": "Uma edição crítica serve para:",
+   "o": [
+    "Substituir os manuscritos",
+    "Dar autoridade divina",
+    "Esconder fontes",
+    "Comparar manuscritos e registrar variantes",
+    "Vender"
+   ],
+   "a": 3,
+   "e": "Padrão acadêmico."
+  },
+  {
+   "id": "x03-06",
+   "q": "O que é proveniência?",
+   "o": [
+    "Origem e trajetória de um documento",
+    "Preço",
+    "Tamanho",
+    "Idioma",
+    "Cor"
+   ],
+   "a": 0,
+   "e": "Termo técnico."
+  },
+  {
+   "id": "x03-07",
+   "q": "Quem escreveu a Steganographia?",
+   "o": [
+    "Weyer",
+    "Crowley",
+    "Trithemius",
+    "Scot",
+    "Peterson"
+   ],
+   "a": 2,
+   "e": "Abade e autor."
+  },
+  {
+   "id": "x03-08",
+   "q": "O que é uma ficha de fonte?",
+   "o": [
+    "Receita",
+    "Selo",
+    "Mapa",
+    "Oração",
+    "Registro padronizado dos dados da fonte"
+   ],
+   "a": 4,
+   "e": "Ferramenta."
+  },
+  {
+   "id": "x03-09",
+   "q": "Quantos demônios lista a Pseudomonarchia?",
+   "o": [
+    "72",
+    "69",
+    "31",
+    "12",
+    "100"
+   ],
+   "a": 1,
+   "e": "Número de Weyer."
+  },
+  {
+   "id": "x03-10",
+   "q": "Qual afirmação é alegação?",
+   "o": [
+    "O Heptameron foi impresso no século XVI",
+    "O Picatrix é árabe",
+    "Weyer era médico",
+    "A fonte prova a realidade dos espíritos",
+    "Scot publicou em 1584"
+   ],
+   "a": 3,
+   "e": "Sem comprovação."
+  },
+  {
+   "id": "x03-11",
+   "q": "Qual afirmação é doutrina cristã?",
+   "o": [
+    "Weyer lista 69 demônios",
+    "A imprensa ampliou a circulação",
+    "Scot publicou em 1584",
+    "O Picatrix é árabe",
+    "Demônios são anjos caídos"
+   ],
+   "a": 4,
+   "e": "Crença."
+  },
+  {
+   "id": "x03-12",
+   "q": "Qual afirmação é histórica?",
+   "o": [
+    "Salomão escreveu a Goetia",
+    "Os espíritos existem",
+    "A Pseudomonarchia lista 69 demônios",
+    "A goécia é infalível",
+    "O selo é único"
+   ],
+   "a": 2,
+   "e": "Dado textual."
+  },
+  {
+   "id": "x03-13",
+   "q": "O que é datação?",
+   "o": [
+    "Estimativa da época de um texto",
+    "Tradução",
+    "Edição",
+    "Cópia",
+    "Capa"
+   ],
+   "a": 0,
+   "e": "Termo técnico."
+  },
+  {
+   "id": "x03-14",
+   "q": "O que é o Liber Officiorum Spirituum?",
+   "o": [
+    "Livro de Crowley",
+    "Edição de 1904",
+    "Texto de Josefo",
+    "Texto de espíritos citado por Weyer, de origem incerta",
+    "Papiro egípcio"
+   ],
+   "a": 3,
+   "e": "Fonte relacionada."
+  },
+  {
+   "id": "x03-15",
+   "q": "Em que ano saiu o De praestigiis daemonum?",
+   "o": [
+    "1904",
+    "1563",
+    "1584",
+    "1531",
+    "2001"
+   ],
+   "a": 1,
+   "e": "Primeira edição."
+  },
+  {
+   "id": "x03-16",
+   "q": "Quantos espíritos a Ars Goetia descreve?",
+   "o": [
+    "69",
+    "31",
+    "72",
+    "12",
+    "100"
+   ],
+   "a": 2,
+   "e": "Número tradicional."
+  },
+  {
+   "id": "x03-17",
+   "q": "O Heptameron foi impresso em que século?",
+   "o": [
+    "V",
+    "X",
+    "XII",
+    "XX",
+    "XVI"
+   ],
+   "a": 4,
+   "e": "Impresso no século XVI."
+  },
+  {
+   "id": "x03-18",
+   "q": "O último passo do roteiro é:",
+   "o": [
+    "Registrar ressalvas e limites",
+    "Identificar",
+    "Datar",
+    "Comparar",
+    "Copiar"
+   ],
+   "a": 0,
+   "e": "Roteiro."
+  },
+  {
+   "id": "x03-19",
+   "q": "O que são legiões nos catálogos?",
+   "o": [
+    "Soldados romanos",
+    "Dias do ano",
+    "Notas musicais",
+    "Número de espíritos sob a autoridade de um demônio, no texto",
+    "Planetas"
+   ],
+   "a": 3,
+   "e": "Termo dos catálogos."
+  },
+  {
+   "id": "x03-20",
+   "q": "O primeiro passo do roteiro de pesquisa é:",
+   "o": [
+    "Concluir",
+    "Identificar a obra, o manuscrito ou a edição",
+    "Traduzir",
+    "Comprar",
+    "Citar"
+   ],
+   "a": 1,
+   "e": "Roteiro."
+  },
+  {
+   "id": "x03-21",
+   "q": "Weyer praticava goécia?",
+   "o": [
+    "Sim, comprovado",
+    "Não, registrava e criticava",
+    "Sim, por Scot",
+    "Sim, por Josefo",
+    "Sim, por Mathers"
+   ],
+   "a": 1,
+   "e": "Postura crítica."
+  },
+  {
+   "id": "x03-22",
+   "q": "Quem reproduziu a lista de Weyer em inglês em 1584?",
+   "o": [
+    "Aleister Crowley",
+    "Joseph Peterson",
+    "Owen Davies",
+    "Reginald Scot",
+    "Israel Regardie"
+   ],
+   "a": 3,
+   "e": "Discoverie of Witchcraft."
+  },
+  {
+   "id": "x03-23",
+   "q": "O Picatrix chegou ao Ocidente por:",
+   "o": [
+    "Imprensa de 1904",
+    "Cópia de Weyer",
+    "Tradução ao castelhano e ao latim",
+    "Tradução de Scot",
+    "Edição de Crowley"
+   ],
+   "a": 2,
+   "e": "Transmissão."
+  },
+  {
+   "id": "x03-24",
+   "q": "A fonte prova a realidade dos espíritos?",
+   "o": [
+    "Sim",
+    "Sim, por antiguidade",
+    "Sim, por edição",
+    "Sim, por tradução",
+    "Não, prova o que o texto diz"
+   ],
+   "a": 4,
+   "e": "Limite."
+  },
+  {
+   "id": "x03-25",
+   "q": "Que obra é de magia astral?",
+   "o": [
+    "Picatrix",
+    "Pseudomonarchia",
+    "Ars Almadel",
+    "Discoverie",
+    "Clavícula"
+   ],
+   "a": 0,
+   "e": "Tema do Picatrix."
+  },
+  {
+   "id": "x03-26",
+   "q": "Quem foi Johann Weyer?",
+   "o": [
+    "Rei de Cleves",
+    "Papa",
+    "Imperador",
+    "Médico que criticou a caça às bruxas",
+    "Soldado"
+   ],
+   "a": 3,
+   "e": "Século XVI."
+  },
+  {
+   "id": "x03-27",
+   "q": "A Ars Goetia faz parte de:",
+   "o": [
+    "Um sistema isolado",
+    "Uma rede de textos que se copiam",
+    "Um tratado médico",
+    "Um livro de culinária",
+    "Um mapa"
+   ],
+   "a": 1,
+   "e": "Visão acadêmica."
+  },
+  {
+   "id": "x03-28",
+   "q": "O Renascimento inventou a magia?",
+   "o": [
+    "Sim",
+    "Sim, por Weyer",
+    "Não, reorganizou materiais anteriores",
+    "Sim, por Scot",
+    "Sim, em 1500"
+   ],
+   "a": 2,
+   "e": "Alegação falsa."
+  },
+  {
+   "id": "x03-29",
+   "q": "Qual é o ano de publicação da Discoverie of Witchcraft, de Scot?",
+   "o": [
+    "1584",
+    "1563",
+    "1904",
+    "1531",
+    "2001"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "x03-30",
+   "q": "Qual a primeira entrada, Bael, nas duas listas?",
+   "o": [
+    "Duque",
+    "Conde",
+    "Cavaleiro",
+    "Presidente",
+    "Rei"
+   ],
+   "a": 4,
+   "e": "Primeiro rei."
+  },
+  {
+   "id": "x03-31",
+   "q": "A Pseudomonarchia traz selos?",
+   "o": [
+    "Não",
+    "Sim, todos",
+    "Sim, só reis",
+    "Sim, só duques",
+    "Sim, desenhados por Salomão"
+   ],
+   "a": 0,
+   "e": "Sem selos."
+  },
+  {
+   "id": "x03-32",
+   "q": "As patentes dos catálogos são:",
+   "o": [
+    "Apenas reis",
+    "Apenas duques",
+    "Apenas cavaleiros",
+    "Apenas condes",
+    "Reis, duques, príncipes, marqueses, condes, presidentes e cavaleiros, em variações"
+   ],
+   "a": 4,
+   "e": "Hierarquia."
+  },
+  {
+   "id": "x03-33",
+   "q": "Por que comparar catálogos?",
+   "o": [
+    "Para provar eficácia",
+    "Para ocultar fontes",
+    "Para traduzir",
+    "Para ver semelhanças, diferenças e acréscimos",
+    "Para vender"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x03-34",
+   "q": "Qual a diferença principal entre as listas?",
+   "o": [
+    "Não há diferença",
+    "A Ars Goetia traz selos e instruções",
+    "A Pseudomonarchia traz selos",
+    "Ambas trazem selos",
+    "Nenhuma traz patentes"
+   ],
+   "a": 1,
+   "e": "Comparação."
+  },
+  {
+   "id": "x03-35",
+   "q": "O Picatrix foi composto originalmente em:",
+   "o": [
+    "Latim",
+    "Inglês",
+    "Árabe",
+    "Grego antigo",
+    "Hebraico"
+   ],
+   "a": 2,
+   "e": "Ghāyat al-ḥakīm."
+  },
+  {
+   "id": "x03-36",
+   "q": "O curso lê esses catálogos como:",
+   "o": [
+    "Provas científicas",
+    "Manuais de operação",
+    "Receitas",
+    "Diário",
+    "Fontes históricas e simbólicas"
+   ],
+   "a": 4,
+   "e": "Postura do curso."
+  },
+  {
+   "id": "x03-37",
+   "q": "O que a imprensa fez pela magia?",
+   "o": [
+    "Ampliou a circulação de textos",
+    "Proibiu a magia",
+    "Criou os selos",
+    "Eliminou os grimórios",
+    "Traduziu o Lemegeton"
+   ],
+   "a": 0,
+   "e": "Efeito histórico."
+  },
+  {
+   "id": "x03-38",
+   "q": "De occulta philosophia é de:",
+   "o": [
+    "Weyer",
+    "Agrippa",
+    "Scot",
+    "Mathers",
+    "Josefo"
+   ],
+   "a": 1,
+   "e": "Entre 1531 e 1533."
+  },
+  {
+   "id": "x03-39",
+   "q": "O que é rede intertextual?",
+   "o": [
+    "Rede de pesca",
+    "Rede elétrica",
+    "Mapa",
+    "Conjunto de textos que se copiam e se influenciam",
+    "Biblioteca"
+   ],
+   "a": 3,
+   "e": "Conceito de estudo."
+  },
+  {
+   "id": "x03-40",
+   "q": "A demonologia cristã trata os demônios como:",
+   "o": [
+    "Deuses planetários",
+    "Animais",
+    "Anjos caídos",
+    "Humanos vivos",
+    "Ancestrais"
+   ],
+   "a": 2,
+   "e": "Doutrina cristã."
+  }
+ ]
+}

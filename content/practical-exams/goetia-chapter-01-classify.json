@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre as origens da Goécia",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Salomão escreveu a Ars Goetia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Atribuição lendária."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Salomão recebeu de Deus poder sobre espíritos, na tradição.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença salomônica."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Os Papiros Mágicos Gregos vêm do Egito greco-romano.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado histórico."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A relação do goēs com lamentos funerários é hipótese de especialistas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Debatida."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: O termo goēs aparece em textos gregos desde o período clássico.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Atestado em fontes."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A Igreja ensinava que demônios eram anjos caídos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina cristã."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: As atribuições a Salomão em grimórios são pseudepigráficas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Consenso acadêmico."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: A goécia antiga invocava os mesmos 72 espíritos de hoje.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Lista muito posterior."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: Quem vende o grimório original de Salomão apresenta evidência real.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem comprovação."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: O Testamento de Salomão é texto da Antiguidade tardia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Datação acadêmica."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Todos os grimórios medievais eram manuais de satanismo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem base."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Praticantes modernos citam Salomão como autoridade simbólica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso atual."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Para neoplatônicos como Jâmblico, a teurgia era caminho religioso legítimo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina da escola."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A mistura de orações cristãs e magia mostra devoção misturada com prática ritual.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura historiográfica."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Hoje manuscritos de magia são lidos por historiadores e praticantes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Dois públicos."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Alguns leitores veem Salomão como símbolo de sabedoria ritual.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura simbólica."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: O leitor crítico pergunta sobre data e autoria.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método de leitura."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: A goécia é a magia mais antiga do mundo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Mistura usos distintos."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O Manual de Munique é um manuscrito do século XV, editado por Kieckhefer.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado bibliográfico."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A oposição rígida entre magia e religião é categoria polêmica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Posição de estudiosos."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Agostinho criticou a teurgia e a goécia em De civitate Dei.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Livro X."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Hoje existem edições comparadas de manuscritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Prática editorial."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Josefo relata exorcismos atribuídos a Salomão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Antiguidades, livro 8."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: A teurgia une a alma aos deuses, segundo Jâmblico.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina neoplatônica."
+  }
+ ]
+}

@@ -1,0 +1,844 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o que é o Lemegeton e como o título é entendido.",
+      "Situar o Lemegeton nos manuscritos ingleses da primeira modernidade.",
+      "Reconhecer incertezas sobre o nome e a data."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Lemegeton Clavicula Salomonis"
+    },
+    {
+     "type": "p",
+     "text": "O Lemegeton Clavicula Salomonis, conhecido em português como a Chave Menor de Salomão, é uma compilação de textos de magia ritual preservada em manuscritos ingleses, em geral do século XVII e começo do XVIII. A origem do nome Lemegeton é incerta. O título 'Menor' o distingue da Clavícula de Salomão, a 'Chave Maior'."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "O que se sabe"
+     ],
+     "rows": [
+      [
+       "Quando foi compilado?",
+       "Em geral situado no século XVII; os manuscritos conservados são dessa época ou posteriores"
+      ],
+      [
+       "Onde estão os manuscritos?",
+       "Sobretudo na British Library, nas coleções Sloane e Harley"
+      ],
+      [
+       "Quem compilou?",
+       "Desconhecido; a atribuição a Salomão é lendária"
+      ],
+      [
+       "É uma obra única?",
+       "É uma coletânea, e nem todos os manuscritos têm as mesmas partes na mesma ordem"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Lemegeton",
+       "Coletânea de textos salomônicos em manuscritos ingleses."
+      ],
+      [
+       "Chave Menor",
+       "Nome moderno do Lemegeton."
+      ],
+      [
+       "Sloane e Harley",
+       "Coleções da British Library com manuscritos."
+      ],
+      [
+       "Compilação",
+       "Reunião de textos de origens diversas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os manuscritos do Lemegeton conservados na British Library são do século XVII ou posteriores."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para a tradição salomônica, o Lemegeton transmitiria conhecimento de Salomão sobre espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem o Lemegeton como compilação de materiais de datas e fontes diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Edições modernas costumam apresentar o Lemegeton como livro único, o que simplifica a história textual."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Lemegeton 'tem três mil anos' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como se chama o Lemegeton em português?",
+     "o": [
+      "Chave Menor de Salomão",
+      "Chave Maior de Salomão",
+      "Livro de Enoque",
+      "Picatrix",
+      "Heptameron"
+     ],
+     "a": 0,
+     "e": "Chave Menor."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a pergunta à resposta:",
+     "pairs": [
+      [
+       "Quando?",
+       "Século XVII, em geral"
+      ],
+      [
+       "Onde?",
+       "British Library"
+      ],
+      [
+       "Quem?",
+       "Desconhecido"
+      ],
+      [
+       "É único?",
+       "É uma coletânea"
+      ]
+     ],
+     "e": "Perfil do texto."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "'O Lemegeton tem três mil anos.' Isso é:",
+     "o": [
+      "Fato histórico",
+      "Alegação sem comprovação",
+      "Doutrina de Jâmblico",
+      "Dado de manuscrito",
+      "Lei"
+     ],
+     "a": 1,
+     "e": "Sem base."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene da lenda ao manuscrito:",
+     "items": [
+      "Salomão lendário",
+      "Tradições medievais",
+      "Manuscritos ingleses do século XVII",
+      "Edições modernas"
+     ],
+     "e": "Da atribuição ao texto."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nomear as cinco partes do Lemegeton.",
+      "Descrever o conteúdo geral de cada parte.",
+      "Situar a Ars Goetia dentro do conjunto."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As cinco partes"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parte",
+      "Conteúdo geral"
+     ],
+     "rows": [
+      [
+       "Ars Goetia",
+       "Catálogo de 72 espíritos, com patentes, selos e descrições, além de instruções de operação"
+      ],
+      [
+       "Ars Theurgia-Goetia",
+       "Espíritos associados a direções e hierarquias"
+      ],
+      [
+       "Ars Paulina",
+       "Anjos ligados às horas do dia e da noite e aos signos"
+      ],
+      [
+       "Ars Almadel",
+       "Procedimento com um objeto de cera, o almadel, e anjos associados"
+      ],
+      [
+       "Ars Notoria",
+       "Orações e figuras para obter conhecimento, derivadas de tradição medieval"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "A Ars Goetia é a parte mais conhecida e é o objeto principal deste curso. Mas os manuscritos nem sempre trazem as cinco partes, e a ordem varia. A Ars Notoria, por exemplo, aparece em tradições medievais independentes."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ars Goetia",
+       "Primeira parte; 72 espíritos."
+      ],
+      [
+       "Ars Theurgia-Goetia",
+       "Espíritos de direções e hierarquias."
+      ],
+      [
+       "Ars Paulina",
+       "Anjos das horas e dos signos."
+      ],
+      [
+       "Ars Almadel",
+       "Ritual com o almadel de cera."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Lemegeton, nas edições modernas, é dividido em cinco partes, e a Ars Goetia é a primeira."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada parte apresenta sua própria cosmologia e seu método, segundo o texto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Pesquisadores discutem como as partes se relacionam e se foram reunidas de propósito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos costumam focar na Ars Goetia e em partes isoladas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as cinco partes formam um sistema único e coerente, escrito de uma vez, é alegação que a crítica textual contesta."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a primeira parte do Lemegeton?",
+     "o": [
+      "Ars Notoria",
+      "Ars Almadel",
+      "Ars Goetia",
+      "Ars Paulina",
+      "Picatrix"
+     ],
+     "a": 2,
+     "e": "Primeira parte, nas edições modernas."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a parte ao conteúdo:",
+     "pairs": [
+      [
+       "Ars Goetia",
+       "72 espíritos"
+      ],
+      [
+       "Ars Paulina",
+       "Anjos de horas e signos"
+      ],
+      [
+       "Ars Almadel",
+       "Objeto de cera e anjos"
+      ],
+      [
+       "Ars Notoria",
+       "Orações para conhecimento"
+      ]
+     ],
+     "e": "Cinco partes."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As partes aparecem sempre na mesma ordem em todos os manuscritos?",
+     "o": [
+      "Sim, sempre",
+      "Sim, por decreto",
+      "Sim, por Weyer",
+      "Não, a ordem varia",
+      "Sim, por Crowley"
+     ],
+     "a": 3,
+     "e": "Variação textual."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as partes, segundo as edições modernas:",
+     "items": [
+      "Ars Goetia",
+      "Ars Theurgia-Goetia",
+      "Ars Paulina",
+      "Ars Almadel"
+     ],
+     "e": "Ordem usual das primeiras quatro."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Diferenciar manuscritos de edições modernas.",
+      "Reconhecer o papel de Mathers e Crowley na edição de 1904.",
+      "Explicar por que edições diferem entre si."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Manuscritos e edições"
+    },
+    {
+     "type": "p",
+     "text": "Os manuscritos mais citados do Lemegeton estão na British Library, nas coleções Sloane e Harley. Em 1904, a edição The Book of the Goetia of Solomon the King, com tradução e introdução atribuídas a S. L. MacGregor Mathers e organização de Aleister Crowley, tornou a Ars Goetia conhecida em inglês. Em 2001, Joseph H. Peterson publicou uma edição baseada em manuscrito Sloane."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Edição",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "Manuscritos Sloane e Harley",
+       "Fontes primárias, com variantes"
+      ],
+      [
+       "Mathers e Crowley, 1904",
+       "Edição popular, com introdução e acréscimos dos editores"
+      ],
+      [
+       "Peterson, 2001",
+       "Edição que busca fidelidade a um manuscrito"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Para o estudo, é preciso saber qual edição se está lendo: a de 1904 traz intervenções dos editores, e o estudo acadêmico costuma preferir edições próximas dos manuscritos."
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Sloane",
+       "Coleção da British Library."
+      ],
+      [
+       "Mathers e Crowley",
+       "Edição de 1904."
+      ],
+      [
+       "Peterson",
+       "Edição de 2001."
+      ],
+      [
+       "Variante",
+       "Diferença entre cópias."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A edição de 1904 foi publicada com Crowley como organizador e Mathers como autor da tradução, segundo a página de rosto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas ordens modernas tratam a edição de 1904 como texto base de práticas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos criticam a edição de 1904 por misturar texto antigo e intervenção editorial."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se publicam edições comparadas, mais próximas dos manuscritos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a edição de 1904 'é o texto original de Salomão' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ano saiu a edição de Mathers e Crowley?",
+     "o": [
+      "1584",
+      "1650",
+      "1888",
+      "2001",
+      "1904"
+     ],
+     "a": 4,
+     "e": "Edição de 1904."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a edição à característica:",
+     "pairs": [
+      [
+       "Sloane e Harley",
+       "Fontes primárias"
+      ],
+      [
+       "1904",
+       "Edição popular com intervenções"
+      ],
+      [
+       "Peterson, 2001",
+       "Mais próxima de um manuscrito"
+      ],
+      [
+       "Variante",
+       "Diferença entre cópias"
+      ]
+     ],
+     "e": "Panorama."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que importa saber a edição usada?",
+     "o": [
+      "Porque há intervenções dos editores",
+      "Porque dá autoridade divina",
+      "Porque muda a data",
+      "Porque prova eficácia",
+      "Porque define o preço"
+     ],
+     "a": 0,
+     "e": "Método."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene cronologicamente:",
+     "items": [
+      "Manuscritos Sloane e Harley",
+      "Weyer e Scot",
+      "Edição de 1904",
+      "Edição de 2001"
+     ],
+     "e": "Cronologia geral."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a atribuição lendária a Salomão.",
+      "Distinguir o Lemegeton da Clavícula de Salomão.",
+      "Reconhecer a relação com a Pseudomonarchia de Weyer."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Salomão, a Clavícula e a Pseudomonarchia"
+    },
+    {
+     "type": "p",
+     "text": "A atribuição a Salomão é lendária e dá autoridade ao texto. A Clavícula de Salomão (Chave Maior) é outro grimório, com conteúdo diferente: foca em instrumentos, orações e preparação, enquanto o Lemegeton traz catálogos de espíritos. A Ars Goetia tem forte parentesco com a Pseudomonarchia Daemonum, de Johann Weyer, publicada no século XVI."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Obra",
+      "Relação com a Ars Goetia"
+     ],
+     "rows": [
+      [
+       "Clavícula de Salomão",
+       "Outro grimório salomônico, com conteúdo diferente"
+      ],
+      [
+       "Pseudomonarchia Daemonum (Weyer)",
+       "Catálogo de 69 demônios anterior, sem selos"
+      ],
+      [
+       "Discoverie of Witchcraft (Scot, 1584)",
+       "Reproduziu a lista de Weyer em inglês"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Chave Maior",
+       "Clavícula de Salomão."
+      ],
+      [
+       "Chave Menor",
+       "Lemegeton."
+      ],
+      [
+       "Weyer",
+       "Autor da Pseudomonarchia."
+      ],
+      [
+       "Scot",
+       "Reproduziu a lista em inglês em 1584."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Pseudomonarchia de Weyer lista 69 espíritos e foi publicada no século XVI; a Ars Goetia, preservada em manuscritos posteriores, lista 72."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição, o nome de Salomão garante procedência sagrada."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos concluem que a Ars Goetia depende de material anterior, como a Pseudomonarchia."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje costuma-se comparar as duas listas para ver o que foi acrescentado."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a Ars Goetia é independente da Pseudomonarchia é alegação que a comparação de textos contradiz."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos espíritos lista a Pseudomonarchia de Weyer?",
+     "o": [
+      "72",
+      "69",
+      "31",
+      "12",
+      "100"
+     ],
+     "a": 1,
+     "e": "Weyer lista 69."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe a obra:",
+     "pairs": [
+      [
+       "Clavícula de Salomão",
+       "Chave Maior"
+      ],
+      [
+       "Lemegeton",
+       "Chave Menor"
+      ],
+      [
+       "Weyer",
+       "Pseudomonarchia"
+      ],
+      [
+       "Scot",
+       "Discoverie of Witchcraft"
+      ]
+     ],
+     "e": "Obras."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Ars Goetia é independente da Pseudomonarchia?",
+     "o": [
+      "Sim, totalmente",
+      "Sim, por Salomão",
+      "Não, depende de material anterior",
+      "Sim, por Josefo",
+      "Sim, por Agostinho"
+     ],
+     "a": 2,
+     "e": "Comparação de textos."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene as fontes:",
+     "items": [
+      "Pseudomonarchia de Weyer",
+      "Discoverie of Witchcraft de Scot",
+      "Manuscritos do Lemegeton",
+      "Edição de 1904"
+     ],
+     "e": "Cronologia."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever problemas de transmissão textual.",
+      "Reconhecer variantes de nomes e erros de cópia.",
+      "Aplicar cuidado na tradução e na citação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Transmissão textual"
+    },
+    {
+     "type": "p",
+     "text": "Um texto copiado à mão muda: o copista erra, corrige, resume, acrescenta. Os nomes dos espíritos aparecem com variantes (Bael, Baal; Vassago, Vasago), as ilustrações são redesenhadas e as traduções introduzem escolhas. Quem estuda precisa anotar o manuscrito ou a edição que usa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Problema",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Variantes de nome",
+       "Bael e Baal em fontes diferentes"
+      ],
+      [
+       "Erros de cópia",
+       "Palavras trocadas ou omitidas"
+      ],
+      [
+       "Redesenho de selos",
+       "Cópias refeitas por copistas e editores"
+      ],
+      [
+       "Tradução",
+       "Escolhas que mudam o sentido"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Variante",
+       "Forma diferente do mesmo elemento."
+      ],
+      [
+       "Copista",
+       "Quem copia o manuscrito."
+      ],
+      [
+       "Aparato crítico",
+       "Notas que registram variantes."
+      ],
+      [
+       "Redesenho",
+       "Selo refeito por outra mão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cópias manuscritas do mesmo texto apresentam variantes, o que é verificável pela comparação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas ordens ensinam que a forma exata do selo é essencial; é uma doutrina que não se sustenta sem a comparação de fontes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Pesquisadores veem as variantes como parte da história viva do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há bancos de imagens de manuscritos digitalizados para comparação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma única forma 'correta' e original de cada selo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é um aparato crítico?",
+     "o": [
+      "Capa decorada",
+      "Lista de preços",
+      "Imagem de selo",
+      "Notas que registram variantes entre manuscritos",
+      "Biografia"
+     ],
+     "a": 3,
+     "e": "Ferramenta de edição."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe o problema ao exemplo:",
+     "pairs": [
+      [
+       "Variante de nome",
+       "Bael e Baal"
+      ],
+      [
+       "Erro de cópia",
+       "Palavra omitida"
+      ],
+      [
+       "Redesenho",
+       "Selo refeito"
+      ],
+      [
+       "Tradução",
+       "Escolha que muda o sentido"
+      ]
+     ],
+     "e": "Problemas."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Há uma forma única e original de cada selo?",
+     "o": [
+      "Sim, comprovada",
+      "Sim, por decreto",
+      "Sim, por Weyer",
+      "Sim, por Scot",
+      "Não há comprovação"
+     ],
+     "a": 4,
+     "e": "Há variantes."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene o cuidado de citação:",
+     "items": [
+      "Identificar o manuscrito ou edição",
+      "Anotar variantes",
+      "Citar a fonte",
+      "Escrever com ressalvas"
+     ],
+     "e": "Método."
+    }
+   ]
+  }
+ }
+}
