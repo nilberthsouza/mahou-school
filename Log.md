@@ -441,3 +441,11 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Prática do Cap. 14: laboratório de classificação (24 afirmações) sobre todo o curso, sem prática operacional. A avaliação final é a prova teórica de 40 questões.
 - Decisão: o Cap. 13 inclui cuidado com saúde mental e respeito a crenças; o curso não recomenda práticas nem promete resultados.
 - Pendências de conferência (nada foi checado contra as fontes): catálogo dos 72 espíritos; datas e obras citadas (Reuchlin, Liber 777 de 1909, Golden Dawn 1888, Kieckhefer, Davies, Klaassen); a tradição dos 72 nomes (Êxodo 14:19 a 21); usos em cultura popular, citados sem títulos específicos.
+
+## 2026-12-30 (49) — Goécia: conferência do catálogo dos 72 contra as fontes (branch feat/goecia)
+- Conferido contra Mathers e Crowley (1904), na transcrição da Wikisource e na lista classificada do sacred-texts.com, e contra a transcrição de Peterson do manuscrito Sloane 3825 (CC BY 4.0).
+- Numeração (1 a 72) e nomes: corretos. Patentes: corretas; Ipos (conde e príncipe) e Murmur (duque e conde) seguem o texto da entrada, enquanto a lista classificada de 1904 lhes dá uma patente só.
+- **Erros achados e corrigidos (de legiões, vindos da memória):** Bifrons 26 para 6; Ose 3 para 30 (Mathers; o manuscrito Sloane tem 3); Valac 30 para 38; Haures 20 para 36. O Cap. 5 foi regenerado com Ose = 30.
+- Grafias: o catálogo mantém os nomes comuns (Gamigin, Bathin, Uvall, Camio, Cimejes) e agora registra as formas de Mathers como variantes (Samigina, Bathim, Vual, Caim, Cimeies). Três atribuições foram ajustadas (Gamigin, Gusion, Balam).
+- Divergências entre Mathers e Sloane ficam em `legionsSloane3825`: Marax 36, Focalor 348 (provável erro de cópia), Vine 35, Ose 3, Valac 30 e Belial 80. A página mostra o valor do Sloane sob o de Mathers.
+- Limites: Bael (66), Paimon (200) e Gremory (26) foram conferidos só no Sloane, porque a extração automática da transcrição de 1904 não os alcançou. A Pseudomonarchia de Weyer não foi conferida. As datas e obras dos Cap. 8 a 14 (Reuchlin, Liber 777, Kieckhefer, Davies, Klaassen) continuam sem conferência.

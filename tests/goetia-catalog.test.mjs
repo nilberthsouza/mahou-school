@@ -12,7 +12,7 @@ test('catálogo: 72 entradas numeradas de 1 a 72, ids únicos, patentes válidas
   assert.equal(new Set(L.map(s => s.id)).size, 72);
   for (const s of L) { assert.ok(s.ranks.length >= 1 && s.ranks.every(r => RANKS.includes(r)), s.name); assert.ok(s.legions > 0); assert.ok(s.described); }
   assert.ok(d.verifyAgainst.length >= 3);
-  assert.match(d.source, /conferir|variam/);
+  assert.match(d.source, /Mathers/); assert.match(d.source, /Sloane/);
 });
 
 test('catálogo: dados-chave conferidos (Bael 1º rei, Andromalius 72º, Paimon 200 legiões)', () => {
@@ -33,4 +33,13 @@ test('filtros: por patente, por nome sem acento e por variante', () => {
 test('catálogo: sem texto operacional nas atribuições', () => {
   const txt = JSON.stringify(L).toLowerCase();
   for (const bad of ['passo a passo', 'como evocar', 'receita de', 'conjuração', 'invocar']) assert.ok(!txt.includes(bad), bad);
+});
+
+test('catálogo: valores corrigidos após conferência com Mathers (1904)', () => {
+  const g = n => L.find(s => s.name === n);
+  assert.equal(g('Bifrons').legions, 6); assert.equal(g('Ose').legions, 30);
+  assert.equal(g('Valac').legions, 38); assert.equal(g('Haures').legions, 36);
+  assert.equal(g('Belial').legions, 50); assert.equal(g('Belial').legionsSloane3825, 80);
+  assert.ok(g('Gamigin').variants.includes('Samigina') && g('Bathin').variants.includes('Bathim'));
+  assert.deepEqual(g('Ipos').ranks.sort(), ['conde', 'príncipe']);
 });
