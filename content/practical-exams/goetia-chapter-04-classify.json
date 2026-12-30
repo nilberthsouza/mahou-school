@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre a cosmologia goética",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Hoje fichas comparativas são ferramenta de estudo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Os catálogos reaproveitam modelos cristãos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: A lenda prova fatos sobre Salomão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Narrativa."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: O Testamento de Salomão é texto antigo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Datação acadêmica."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Existe tabela única e original.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem comprovação."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Salomão recebeu poder sobre espíritos, segundo a tradição.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Crença."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Os 72 nomes divinos associados são tradição moderna.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Camada recente."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: A lenda explica o número 72.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A cosmologia da Goetia é revelação antiga intacta.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem comprovação."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Os 72 espíritos são os nove coros.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem base."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Pseudo-Dionísio descreveu nove ordens de anjos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tratado conservado."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Praticantes modernos citam a lenda como mito de origem.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso atual."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A lenda do vaso consta no texto da Ars Goetia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado textual."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A Igreja ensinava a invocar demônios.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem base."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: As correspondências são camadas acrescentadas ao longo do tempo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: O pesquisador separa camadas históricas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Praticantes usam tabelas de autores recentes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Uso."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: As patentes dos catálogos refletem o modelo feudal.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O poder dos demônios é limitado por Deus, na doutrina cristã.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A hierarquia celeste influenciou a teologia medieval.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Historiografia."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Demônios são anjos caídos, segundo a doutrina cristã.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Cada tradição defende seu quadro de correspondências.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: A lenda dá autoridade ao catálogo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Função."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: As correspondências variam entre manuscritos e autores.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Verificável."
+  }
+ ]
+}

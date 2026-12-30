@@ -1,0 +1,856 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nomear as patentes da Ars Goetia.",
+      "Explicar a lógica da hierarquia de corte.",
+      "Reconhecer que o catálogo mistura patentes simples e compostas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As patentes"
+    },
+    {
+     "type": "p",
+     "text": "A Ars Goetia organiza os espíritos em patentes: rei, duque, príncipe, marquês, conde, presidente e cavaleiro. Alguns espíritos têm mais de uma patente (por exemplo, 'duque e conde', ou 'presidente e conde' conforme a edição). A lista de patentes é um dado textual e varia entre edições e manuscritos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Patente",
+      "Nas listas do curso (contagem aproximada)"
+     ],
+     "rows": [
+      [
+       "Rei",
+       "9"
+      ],
+      [
+       "Duque",
+       "23"
+      ],
+      [
+       "Príncipe",
+       "7"
+      ],
+      [
+       "Marquês",
+       "15"
+      ],
+      [
+       "Conde",
+       "12"
+      ],
+      [
+       "Presidente",
+       "14"
+      ],
+      [
+       "Cavaleiro",
+       "1"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Rei",
+       "Patente mais alta, nove entradas na lista do curso."
+      ],
+      [
+       "Duque",
+       "Patente com mais entradas na lista do curso."
+      ],
+      [
+       "Cavaleiro",
+       "Patente com uma única entrada."
+      ],
+      [
+       "Patente composta",
+       "Dupla patente de uma entrada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Nas edições modernas, a Ars Goetia atribui patentes a todos os 72 espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A hierarquia segue o modelo de corte medieval, segundo o texto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem as patentes como transposição da sociedade feudal."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje as patentes são usadas para organizar estudos comparativos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as patentes têm poder 'real' sobre o mundo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas patentes diferentes o curso lista?",
+     "o": [
+      "Sete",
+      "Três",
+      "Cinco",
+      "Doze",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Rei",
+       "Maior patente"
+      ],
+      [
+       "Duque",
+       "Mais entradas"
+      ],
+      [
+       "Cavaleiro",
+       "Uma entrada"
+      ],
+      [
+       "Composta",
+       "Dupla patente"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As patentes têm poder real sobre o mundo?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Salomão",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Rei",
+      "Príncipe",
+      "Marquês",
+      "Cavaleiro"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o que são legiões no texto.",
+      "Ler os números de legiões como dado textual.",
+      "Evitar interpretar as legiões como contagem real."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Legiões e números"
+    },
+    {
+     "type": "p",
+     "text": "Cada entrada da Ars Goetia informa quantas legiões de espíritos o chefe comanda: Paimon, 200; Beleth, 85; Bael, 66; Asmoday, 72. Os números variam entre manuscritos e edições. Para o historiador, são elementos de uma convenção textual, e não contagens de seres."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Espírito",
+      "Legiões (lista do curso)"
+     ],
+     "rows": [
+      [
+       "Bael",
+       "66"
+      ],
+      [
+       "Paimon",
+       "200"
+      ],
+      [
+       "Beleth",
+       "85"
+      ],
+      [
+       "Asmoday",
+       "72"
+      ],
+      [
+       "Belial",
+       "50"
+      ],
+      [
+       "Ose",
+       "3"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Legião",
+       "Unidade de espíritos sob um chefe."
+      ],
+      [
+       "Paimon",
+       "200 legiões na lista."
+      ],
+      [
+       "Ose",
+       "3 legiões na lista."
+      ],
+      [
+       "Variação",
+       "Números diferem entre fontes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Ars Goetia informa o número de legiões de cada espírito, e os números variam entre edições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição apresenta esses números como medida de poder do espírito."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O historiador vê nos números uma convenção textual."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Estudos comparativos organizam os números em tabelas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os números de legiões são contagens reais é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que dado mostra a força de um espírito no texto?",
+     "o": [
+      "Cor",
+      "Idade",
+      "Número de legiões",
+      "Altura",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Paimon",
+       "200"
+      ],
+      [
+       "Beleth",
+       "85"
+      ],
+      [
+       "Bael",
+       "66"
+      ],
+      [
+       "Ose",
+       "3"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os números de legiões são contagens reais?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Scot",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ose",
+      "Belial",
+      "Bael",
+      "Paimon"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever patentes compostas e variações.",
+      "Reconhecer discrepâncias entre manuscritos.",
+      "Anotar variantes numa ficha."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Patentes compostas e variações"
+    },
+    {
+     "type": "p",
+     "text": "Em algumas entradas a patente aparece dupla, como 'presidente e conde' ou 'duque e conde'. Os manuscritos nem sempre concordam, e as edições resolvem de modos distintos. O curso adota uma lista de referência e registra que cada dado deve ser conferido em Mathers e Crowley (1904), Peterson (2001) e Weyer."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Patente dupla",
+       "Conferir a edição"
+      ],
+      [
+       "Número de legiões diferente",
+       "Registrar variante"
+      ],
+      [
+       "Nome com variantes",
+       "Anotar todas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Patente composta",
+       "Mais de uma patente na entrada."
+      ],
+      [
+       "Variante",
+       "Diferença entre fontes."
+      ],
+      [
+       "Edição de referência",
+       "Edição usada como base."
+      ],
+      [
+       "Conferência",
+       "Comparação com a fonte."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há discrepâncias de patente e de legiões entre manuscritos e edições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições fixam uma lista única como canônica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Pesquisadores consideram as discrepâncias parte da história do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se publicam edições comparadas com notas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma única lista é 'a original' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é patente composta?",
+     "o": [
+      "Mais de uma patente na entrada",
+      "Duas entradas",
+      "Uma legião",
+      "Um selo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Variante",
+       "Diferença entre fontes"
+      ],
+      [
+       "Edição de referência",
+       "Base"
+      ],
+      [
+       "Conferência",
+       "Comparação"
+      ],
+      [
+       "Patente composta",
+       "Dupla"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe lista única original?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por 1904",
+      "Sim, por Peterson",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a entrada",
+      "Comparar as fontes",
+      "Anotar a variante",
+      "Registrar a ressalva"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar a hierarquia dos catálogos com outras hierarquias.",
+      "Reconhecer o modelo de corte no catálogo.",
+      "Aplicar o conceito de transposição."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hierarquia comparada"
+    },
+    {
+     "type": "p",
+     "text": "A hierarquia de patentes lembra a organização da corte, e difere dos nove coros angélicos. A Pseudomonarchia de Weyer também usa patentes, o que mostra a circulação do modelo. Comparar hierarquias ajuda a entender como cada tradição organizava o invisível."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Hierarquia",
+      "Modelo"
+     ],
+     "rows": [
+      [
+       "Nove coros",
+       "Tríades de anjos"
+      ],
+      [
+       "Catálogos",
+       "Patentes de corte"
+      ],
+      [
+       "Weyer",
+       "Patentes semelhantes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Coro",
+       "Ordem de anjos."
+      ],
+      [
+       "Transposição",
+       "Adaptação de modelo social."
+      ],
+      [
+       "Corte",
+       "Modelo de patentes."
+      ],
+      [
+       "Weyer",
+       "Também usa patentes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Pseudomonarchia de Weyer também usa patentes de corte."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição organiza o invisível segundo seu modelo social."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem nas patentes uma transposição do mundo feudal."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje as patentes servem de critério de organização de catálogos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a hierarquia dos catálogos é a hierarquia 'real' do mundo espiritual é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que modelo social inspira as patentes?",
+     "o": [
+      "Exército moderno",
+      "Escola",
+      "Corte medieval",
+      "Fábrica",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Coro",
+       "Anjos"
+      ],
+      [
+       "Corte",
+       "Patentes"
+      ],
+      [
+       "Transposição",
+       "Adaptação"
+      ],
+      [
+       "Weyer",
+       "Patentes semelhantes"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A hierarquia é a 'real' do mundo espiritual?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Dionísio",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Modelo feudal",
+      "Hierarquia celeste",
+      "Catálogos",
+      "Estudo comparado"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler tabelas de patentes e legiões.",
+      "Fazer contagens a partir do catálogo.",
+      "Registrar ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Tabelas e estatísticas do catálogo"
+    },
+    {
+     "type": "p",
+     "text": "Na lista adotada pelo curso há 72 espíritos e a soma das legiões é 2614. Esses números dependem da lista; servem de exercício de leitura de dados, e não de medida de realidade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Medida",
+      "Valor na lista do curso"
+     ],
+     "rows": [
+      [
+       "Espíritos",
+       "72"
+      ],
+      [
+       "Soma de legiões",
+       "2614"
+      ],
+      [
+       "Reis",
+       "9"
+      ],
+      [
+       "Duques",
+       "23"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Estatística",
+       "Contagem sobre os dados."
+      ],
+      [
+       "Lista do curso",
+       "Base conferível."
+      ],
+      [
+       "Soma",
+       "Total de legiões."
+      ],
+      [
+       "Ressalva",
+       "Limite do dado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Contagens dependem da lista adotada, e listas diferem entre edições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição trata os números como símbolos de poder."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador trata números como dados textuais."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje tabelas e gráficos ajudam a comparar edições."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a soma das legiões mede algo real é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Para que servem as tabelas do curso?",
+     "o": [
+      "Para exercício de leitura de dados",
+      "Para medir poder real",
+      "Para prever",
+      "Para curar",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Espíritos",
+       "72"
+      ],
+      [
+       "Reis",
+       "9"
+      ],
+      [
+       "Duques",
+       "23"
+      ],
+      [
+       "Soma de legiões",
+       "2614"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A soma das legiões mede algo real?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Coletar dados",
+      "Contar",
+      "Tabelar",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

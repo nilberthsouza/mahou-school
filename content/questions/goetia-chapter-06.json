@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch06",
+ "questions": [
+  {
+   "id": "x06-01",
+   "q": "Em que posição da lista adotada pelo curso aparece Marbas?",
+   "o": [
+    "34",
+    "15",
+    "5",
+    "58",
+    "11"
+   ],
+   "a": 2,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-02",
+   "q": "Em que posição da lista adotada pelo curso aparece Vassago?",
+   "o": [
+    "3",
+    "11",
+    "68",
+    "31",
+    "8"
+   ],
+   "a": 0,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-03",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Orobas?",
+   "o": [
+    "rei",
+    "conde",
+    "duque",
+    "marquês",
+    "príncipe"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-04",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Andromalius?",
+   "o": [
+    "rei",
+    "conde",
+    "príncipe",
+    "duque",
+    "marquês"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-05",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Seere?",
+   "o": [
+    "duque",
+    "marquês",
+    "rei",
+    "príncipe",
+    "cavaleiro"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-06",
+   "q": "Sitri também aparece como:",
+   "o": [
+    "Sytry",
+    "Asmoday",
+    "Bael",
+    "Paimon",
+    "Raum"
+   ],
+   "a": 0,
+   "e": "Variante."
+  },
+  {
+   "id": "x06-07",
+   "q": "Que atribuição o texto faz a Stolas, segundo o resumo neutro da lista do curso?",
+   "o": [
+    "filosofia e almas dos mortos",
+    "artes liberais e transformação",
+    "astronomia e propriedades de ervas e pedras",
+    "passado, presente e futuro",
+    "conhecimento do passado, do futuro e de coisas perdidas"
+   ],
+   "a": 2,
+   "e": "Resumo do dado textual; conferir na edição."
+  },
+  {
+   "id": "x06-08",
+   "q": "Qual a origem da numeração de 1 a 72?",
+   "o": [
+    "Manuscritos de Salomão",
+    "Papiros Gregos",
+    "Platão",
+    "Josefo",
+    "Edições modernas"
+   ],
+   "a": 4,
+   "e": "Convenção."
+  },
+  {
+   "id": "x06-09",
+   "q": "O que é uma variante de nome?",
+   "o": [
+    "Outro espírito",
+    "Outra grafia do mesmo nome",
+    "Outra patente",
+    "Outro selo",
+    "Outra edição"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x06-10",
+   "q": "A ordem da lista tem significado oculto comprovado?",
+   "o": [
+    "Sim",
+    "Sim, por Salomão",
+    "Sim, por Weyer",
+    "Não há comprovação",
+    "Sim, por Scot"
+   ],
+   "a": 3,
+   "e": "Alegação."
+  },
+  {
+   "id": "x06-11",
+   "q": "Em que posição da lista adotada pelo curso aparece Bael?",
+   "o": [
+    "44",
+    "22",
+    "53",
+    "9",
+    "1"
+   ],
+   "a": 4,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-12",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Raum?",
+   "o": [
+    "duque",
+    "rei",
+    "conde",
+    "presidente",
+    "cavaleiro"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-13",
+   "q": "Que atribuição o texto faz a Paimon, segundo o resumo neutro da lista do curso?",
+   "o": [
+    "artes, ciências e assuntos secretos",
+    "cidades e engenho",
+    "tesouros, amor e destruição de cidades",
+    "artes liberais e transformação",
+    "filosofia e almas dos mortos"
+   ],
+   "a": 0,
+   "e": "Resumo do dado textual; conferir na edição."
+  },
+  {
+   "id": "x06-14",
+   "q": "Em que posição da lista adotada pelo curso aparece Agares?",
+   "o": [
+    "13",
+    "72",
+    "16",
+    "2",
+    "50"
+   ],
+   "a": 3,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-15",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Forneus?",
+   "o": [
+    "príncipe",
+    "marquês",
+    "conde",
+    "cavaleiro",
+    "rei"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-16",
+   "q": "Em que posição da lista adotada pelo curso aparece Seere?",
+   "o": [
+    "55",
+    "41",
+    "70",
+    "60",
+    "59"
+   ],
+   "a": 2,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-17",
+   "q": "Em que posição da lista adotada pelo curso aparece Asmoday?",
+   "o": [
+    "7",
+    "29",
+    "6",
+    "18",
+    "32"
+   ],
+   "a": 4,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-18",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Gusion?",
+   "o": [
+    "duque",
+    "príncipe",
+    "marquês",
+    "rei",
+    "presidente"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-19",
+   "q": "Em que posição da lista adotada pelo curso aparece Orobas?",
+   "o": [
+    "8",
+    "27",
+    "67",
+    "55",
+    "72"
+   ],
+   "a": 3,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-20",
+   "q": "Que atribuição o texto faz a Asmoday, segundo o resumo neutro da lista do curso?",
+   "o": [
+    "música",
+    "aritmética, geometria e tesouros ocultos",
+    "compreensão do canto das aves",
+    "tesouros, amor e destruição de cidades",
+    "astrologia e transformação"
+   ],
+   "a": 1,
+   "e": "Resumo do dado textual; conferir na edição."
+  },
+  {
+   "id": "x06-21",
+   "q": "Asmoday também aparece como:",
+   "o": [
+    "Bael",
+    "Asmodai",
+    "Gaap",
+    "Ipos",
+    "Raum"
+   ],
+   "a": 1,
+   "e": "Variante."
+  },
+  {
+   "id": "x06-22",
+   "q": "Quem é o último da lista do curso?",
+   "o": [
+    "Bael",
+    "Paimon",
+    "Belial",
+    "Andromalius",
+    "Dantalion"
+   ],
+   "a": 3,
+   "e": "Posição 72."
+  },
+  {
+   "id": "x06-23",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Haures?",
+   "o": [
+    "presidente",
+    "príncipe",
+    "duque",
+    "rei",
+    "marquês"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-24",
+   "q": "Quantas entradas tem a lista do curso?",
+   "o": [
+    "69",
+    "31",
+    "12",
+    "100",
+    "72"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "x06-25",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Naberius?",
+   "o": [
+    "marquês",
+    "conde",
+    "presidente",
+    "duque",
+    "rei"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-26",
+   "q": "Em que posição da lista adotada pelo curso aparece Paimon?",
+   "o": [
+    "19",
+    "32",
+    "11",
+    "9",
+    "54"
+   ],
+   "a": 3,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-27",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Focalor?",
+   "o": [
+    "marquês",
+    "duque",
+    "príncipe",
+    "cavaleiro",
+    "conde"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-28",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Zepar?",
+   "o": [
+    "conde",
+    "presidente",
+    "duque",
+    "rei",
+    "príncipe"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-29",
+   "q": "Em que posição da lista adotada pelo curso aparece Gamigin?",
+   "o": [
+    "4",
+    "15",
+    "59",
+    "57",
+    "12"
+   ],
+   "a": 0,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-30",
+   "q": "O catálogo do curso é:",
+   "o": [
+    "Lista oficial",
+    "Manual",
+    "Prova",
+    "Receita",
+    "Lista de referência para estudo"
+   ],
+   "a": 4,
+   "e": "Natureza."
+  },
+  {
+   "id": "x06-31",
+   "q": "As atribuições no catálogo são:",
+   "o": [
+    "Resumos neutros do que o texto diz",
+    "Promessas",
+    "Receitas",
+    "Provas",
+    "Instruções"
+   ],
+   "a": 0,
+   "e": "Postura."
+  },
+  {
+   "id": "x06-32",
+   "q": "Que atribuição o texto faz a Amdusias, segundo o resumo neutro da lista do curso?",
+   "o": [
+    "furtos, na descrição do texto",
+    "construção de fortificações",
+    "astrologia e artes liberais",
+    "batalhas e ferimentos",
+    "música"
+   ],
+   "a": 4,
+   "e": "Resumo do dado textual; conferir na edição."
+  },
+  {
+   "id": "x06-33",
+   "q": "Em que posição da lista adotada pelo curso aparece Belial?",
+   "o": [
+    "16",
+    "40",
+    "24",
+    "68",
+    "14"
+   ],
+   "a": 3,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-34",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Alloces?",
+   "o": [
+    "cavaleiro",
+    "duque",
+    "marquês",
+    "rei",
+    "presidente"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-35",
+   "q": "Se houver divergência com a edição, vale:",
+   "o": [
+    "O catálogo do curso",
+    "Um blog",
+    "A edição",
+    "A memória",
+    "A intuição"
+   ],
+   "a": 2,
+   "e": "Regra."
+  },
+  {
+   "id": "x06-36",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Bune?",
+   "o": [
+    "conde",
+    "rei",
+    "presidente",
+    "cavaleiro",
+    "duque"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-37",
+   "q": "Em que posição da lista adotada pelo curso aparece Dantalion?",
+   "o": [
+    "71",
+    "25",
+    "48",
+    "13",
+    "9"
+   ],
+   "a": 0,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-38",
+   "q": "Em que posição da lista adotada pelo curso aparece Andromalius?",
+   "o": [
+    "38",
+    "72",
+    "54",
+    "19",
+    "70"
+   ],
+   "a": 1,
+   "e": "Ordem das edições modernas."
+  },
+  {
+   "id": "x06-39",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Dantalion?",
+   "o": [
+    "cavaleiro",
+    "príncipe",
+    "presidente",
+    "duque",
+    "rei"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x06-40",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Gamigin?",
+   "o": [
+    "cavaleiro",
+    "duque",
+    "marquês",
+    "conde",
+    "príncipe"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  }
+ ]
+}

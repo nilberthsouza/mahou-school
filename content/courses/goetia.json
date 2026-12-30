@@ -115,30 +115,146 @@
     {
       "id": "ch04",
       "title": "Cosmologia goética",
-      "status": "planned",
+      "status": "ready",
       "summary": "Mundo espiritual, hierarquias celestes e infernais, angelologia, microcosmo e macrocosmo, cosmologia histórica e interpretações modernas.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Anjos, queda e demônios",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Salomão e o vaso de latão",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Hierarquias celestes e infernais",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Astrologia e correspondências",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Leitura crítica da cosmologia",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-04.json",
+      "questionsFile": "content/questions/goetia-chapter-04.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-04-classify.json"
     },
     {
       "id": "ch05",
       "title": "Hierarquia dos 72 espíritos",
-      "status": "planned",
+      "status": "ready",
       "summary": "Patentes, títulos, legiões, variações entre edições e leitura simbólica.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "As patentes",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Legiões e números",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Patentes compostas e variações",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Hierarquia comparada",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Tabelas e estatísticas do catálogo",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-05.json",
+      "questionsFile": "content/questions/goetia-chapter-05.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-05-classify.json"
     },
     {
       "id": "ch06",
       "title": "Os 72 espíritos: catálogo e atributos",
-      "status": "planned",
+      "status": "ready",
       "summary": "Enciclopédia com nome, patente, selo, legiões e capacidades descritas no grimório.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Anatomia de uma entrada",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Ordem e numeração",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Nomes e variantes",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Atribuições: o que o texto diz",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Usando o catálogo",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-06.json",
+      "questionsFile": "content/questions/goetia-chapter-06.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-06-classify.json"
     },
     {
       "id": "ch07",
       "title": "Selos, nomes e simbolismo",
-      "status": "planned",
+      "status": "ready",
       "summary": "Estrutura dos selos, variações manuscritas, originais e reconstruções modernas, critérios de autenticidade.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O selo como imagem histórica",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Sigilos e figuras em outras tradições",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Nomes: grafias e etimologias hipotéticas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Simbolismo e leitura iconográfica",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Limites e uso da galeria",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-07.json",
+      "questionsFile": "content/questions/goetia-chapter-07.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-07-classify.json"
     },
     {
       "id": "ch08",

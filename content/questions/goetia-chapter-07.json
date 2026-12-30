@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch07",
+ "questions": [
+  {
+   "id": "x07-01",
+   "q": "Os selos variam entre cópias?",
+   "o": [
+    "Não",
+    "Só em 1904",
+    "Sim",
+    "Só em Weyer",
+    "Só em Scot"
+   ],
+   "a": 2,
+   "e": "Verificável."
+  },
+  {
+   "id": "x07-02",
+   "q": "O que é um pentáculo?",
+   "o": [
+    "Figura mágica em disco ou estrela",
+    "Instrumento musical",
+    "Legião",
+    "Edição",
+    "Patente"
+   ],
+   "a": 0,
+   "e": "Definição."
+  },
+  {
+   "id": "x07-03",
+   "q": "Belial aparece em:",
+   "o": [
+    "Papiros egípcios",
+    "Edição de 1904",
+    "Weyer apenas",
+    "Scot apenas",
+    "Textos bíblicos e de Qumran"
+   ],
+   "a": 4,
+   "e": "Fonte."
+  },
+  {
+   "id": "x07-04",
+   "q": "A figura 'tem poder comprovado'?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, por tradição",
+    "Sim, por Scot",
+    "Sim, por Weyer"
+   ],
+   "a": 1,
+   "e": "Alegação."
+  },
+  {
+   "id": "x07-05",
+   "q": "O que é iconografia?",
+   "o": [
+    "Estudo de nomes",
+    "Estudo de números",
+    "Estudo de ervas",
+    "Estudo das imagens",
+    "Estudo de textos"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x07-06",
+   "q": "Bael lembra qual divindade?",
+   "o": [
+    "Baal",
+    "Isis",
+    "Zeus",
+    "Odin",
+    "Thor"
+   ],
+   "a": 0,
+   "e": "Semelhança."
+  },
+  {
+   "id": "x07-07",
+   "q": "Qual verbo cabe ao historiador diante de uma figura?",
+   "o": [
+    "Consagrar",
+    "Ativar",
+    "Descrever e comparar",
+    "Prever",
+    "Curar"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "x07-08",
+   "q": "O que é domínio público?",
+   "o": [
+    "Obra paga",
+    "Obra secreta",
+    "Obra religiosa",
+    "Obra pessoal",
+    "Obra sem restrição de direitos"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x07-09",
+   "q": "Que fonte traz caracteres e sinais antigos?",
+   "o": [
+    "Pseudomonarchia",
+    "Papiros Mágicos Gregos",
+    "Lemegeton",
+    "Scot",
+    "Heptameron"
+   ],
+   "a": 1,
+   "e": "Fonte antiga."
+  },
+  {
+   "id": "x07-10",
+   "q": "Asmoday lembra qual figura?",
+   "o": [
+    "Baal",
+    "Isis",
+    "Zeus",
+    "Asmodeus, de Tobias",
+    "Odin"
+   ],
+   "a": 3,
+   "e": "Semelhança."
+  },
+  {
+   "id": "x07-11",
+   "q": "O que é crédito de imagem?",
+   "o": [
+    "Preço",
+    "Cor",
+    "Moldura",
+    "Peso",
+    "Citação do autor"
+   ],
+   "a": 4,
+   "e": "Prática."
+  },
+  {
+   "id": "x07-12",
+   "q": "O que é um selo na Ars Goetia?",
+   "o": [
+    "Número de legiões",
+    "Nome do copista",
+    "Figura associada a uma entrada",
+    "Edição",
+    "Patente"
+   ],
+   "a": 2,
+   "e": "Definição."
+  },
+  {
+   "id": "x07-13",
+   "q": "Que imagem da galeria vem de uma edição de 1904?",
+   "o": [
+    "Círculo e triângulo de Salomão",
+    "Círculo de 1572",
+    "Tetragrama de 1572",
+    "Trigrama do I Ching",
+    "Carta do Tarot"
+   ],
+   "a": 0,
+   "e": "Dado da galeria."
+  },
+  {
+   "id": "x07-14",
+   "q": "O que é etimologia?",
+   "o": [
+    "Estudo de imagens",
+    "Estudo de mapas",
+    "Estudo de números",
+    "Estudo da origem das palavras",
+    "Estudo de música"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x07-15",
+   "q": "Qual afirmação é alegação?",
+   "o": [
+    "A imagem de 1904 é de domínio público",
+    "Toda imagem da internet é livre",
+    "A galeria traz crédito",
+    "Selos variam",
+    "Bael lembra Baal"
+   ],
+   "a": 1,
+   "e": "Sem base."
+  },
+  {
+   "id": "x07-16",
+   "q": "Um símbolo pode ter sentido:",
+   "o": [
+    "Só científico",
+    "Só jurídico",
+    "Religioso, estético ou mnemônico",
+    "Só financeiro",
+    "Só esportivo"
+   ],
+   "a": 2,
+   "e": "Variação."
+  },
+  {
+   "id": "x07-17",
+   "q": "Toda imagem da internet é livre?",
+   "o": [
+    "Sim",
+    "Sim, no Commons",
+    "Sim, em 1904",
+    "Sim, por licença universal",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Cuidado."
+  },
+  {
+   "id": "x07-18",
+   "q": "A tradição vê o selo como:",
+   "o": [
+    "Representação do espírito no ritual, segundo a doutrina",
+    "Elemento decorativo comprovado",
+    "Documento científico",
+    "Fato histórico",
+    "Prova"
+   ],
+   "a": 0,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x07-19",
+   "q": "Qual recorte o curso adota?",
+   "o": [
+    "Operacional",
+    "Comercial",
+    "Publicitário",
+    "Histórico, textual e simbólico",
+    "Esportivo"
+   ],
+   "a": 3,
+   "e": "Postura."
+  },
+  {
+   "id": "x07-20",
+   "q": "Por que o curso evita imagens CC BY-SA de selos?",
+   "o": [
+    "Por serem falsas",
+    "Para manter licenças compatíveis do material",
+    "Por não terem selos",
+    "Por serem pagas",
+    "Por serem secretas"
+   ],
+   "a": 1,
+   "e": "Decisão."
+  },
+  {
+   "id": "x07-21",
+   "q": "Qual pergunta é típica da leitura iconográfica?",
+   "o": [
+    "A imagem funciona?",
+    "O que a imagem mostra e para quem?",
+    "Quem tem mais seguidores?",
+    "Quanto custa?",
+    "É divina?"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x07-22",
+   "q": "A cultura visual da magia é:",
+   "o": [
+    "Prova de eficácia",
+    "Lei",
+    "Manual",
+    "Objeto de estudo histórico",
+    "Receita"
+   ],
+   "a": 3,
+   "e": "Postura."
+  },
+  {
+   "id": "x07-23",
+   "q": "Que tradição traz círculos e pentáculos?",
+   "o": [
+    "Pseudomonarchia",
+    "Picatrix",
+    "Clavícula de Salomão",
+    "Weyer",
+    "Scot"
+   ],
+   "a": 2,
+   "e": "Obra."
+  },
+  {
+   "id": "x07-24",
+   "q": "Que informação a galeria mostra para cada imagem?",
+   "o": [
+    "Só o nome",
+    "Só a data",
+    "Nada",
+    "Só a cor",
+    "Autor, licença e link da fonte"
+   ],
+   "a": 4,
+   "e": "Padrão."
+  },
+  {
+   "id": "x07-25",
+   "q": "Qual afirmação é doutrina?",
+   "o": [
+    "Na tradição, o selo representa o espírito",
+    "Os selos variam entre cópias",
+    "A galeria tem licença livre",
+    "Bael lembra Baal",
+    "A edição é de 1904"
+   ],
+   "a": 0,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x07-26",
+   "q": "Bael é 'o mesmo' que Baal?",
+   "o": [
+    "Sim",
+    "Sim, por tradição",
+    "Sim, por Weyer",
+    "É hipótese, sem comprovação",
+    "Sim, por Scot"
+   ],
+   "a": 3,
+   "e": "Cuidado."
+  },
+  {
+   "id": "x07-27",
+   "q": "O curso ensina a produzir selos?",
+   "o": [
+    "Sim",
+    "Não",
+    "Sim, no Cap. 7",
+    "Sim, no Cap. 8",
+    "Sim, por Weyer"
+   ],
+   "a": 1,
+   "e": "Limite."
+  },
+  {
+   "id": "x07-28",
+   "q": "Como o curso trata os selos?",
+   "o": [
+    "Como instruções",
+    "Como receitas",
+    "Como documentos visuais",
+    "Como provas",
+    "Como promessas"
+   ],
+   "a": 2,
+   "e": "Postura."
+  },
+  {
+   "id": "x07-29",
+   "q": "Um selo pode ser estudado sem ser usado?",
+   "o": [
+    "Sim, como documento",
+    "Não",
+    "Só por praticantes",
+    "Só por religiosos",
+    "Só por editores"
+   ],
+   "a": 0,
+   "e": "Postura."
+  },
+  {
+   "id": "x07-30",
+   "q": "A leitura iconográfica:",
+   "o": [
+    "Atribui poder",
+    "Prevê o futuro",
+    "Cura",
+    "Condena",
+    "Descreve e compara imagens"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x07-31",
+   "q": "Que imagem da galeria vem de um manuscrito de 1572?",
+   "o": [
+    "Círculo da Chave de Salomão",
+    "Círculo e triângulo de 1904",
+    "Selo do Lemegeton",
+    "Carta de Marselha",
+    "Hexagrama"
+   ],
+   "a": 0,
+   "e": "Dado da galeria."
+  },
+  {
+   "id": "x07-32",
+   "q": "Qual afirmação é histórica?",
+   "o": [
+    "O selo tem poder comprovado",
+    "Há um selo verdadeiro",
+    "Todos os sigilos têm a mesma origem",
+    "Bael é Baal",
+    "Os selos variam entre manuscritos"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "x07-33",
+   "q": "Que licença tem a imagem da Wellcome na galeria?",
+   "o": [
+    "CC BY-SA",
+    "Todos os direitos reservados",
+    "Nenhuma",
+    "CC BY 4.0",
+    "GPL"
+   ],
+   "a": 3,
+   "e": "Dado da galeria."
+  },
+  {
+   "id": "x07-34",
+   "q": "Um selo é 'o verdadeiro'?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, por 1904",
+    "Sim, por Weyer",
+    "Sim, por Scot"
+   ],
+   "a": 1,
+   "e": "Alegação."
+  },
+  {
+   "id": "x07-35",
+   "q": "O que são caracteres mágicos?",
+   "o": [
+    "Letras do alfabeto grego comuns",
+    "Notas musicais",
+    "Sinais de aspecto de escrita em textos de magia",
+    "Algarismos",
+    "Mapas"
+   ],
+   "a": 2,
+   "e": "Definição."
+  },
+  {
+   "id": "x07-36",
+   "q": "A edição de 1904 reproduz os selos:",
+   "o": [
+    "Sem qualquer mudança",
+    "Sem selos",
+    "Só em hebraico",
+    "Só em latim",
+    "Com intervenção dos editores"
+   ],
+   "a": 4,
+   "e": "Crítica."
+  },
+  {
+   "id": "x07-37",
+   "q": "O que é redesenho?",
+   "o": [
+    "Cópia refeita por outra mão",
+    "Cópia exata",
+    "Tradução",
+    "Edição",
+    "Comentário"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "x07-38",
+   "q": "O que é proveniência?",
+   "o": [
+    "Preço",
+    "Origem e trajetória de um documento",
+    "Idioma",
+    "Cor",
+    "Tamanho"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x07-39",
+   "q": "Todos os sigilos têm a mesma origem?",
+   "o": [
+    "Sim",
+    "Sim, por Salomão",
+    "Sim, por Agrippa",
+    "Não há comprovação",
+    "Sim, por Weyer"
+   ],
+   "a": 3,
+   "e": "Alegação."
+  },
+  {
+   "id": "x07-40",
+   "q": "O que deve constar ao usar uma imagem?",
+   "o": [
+    "Preço",
+    "Cor",
+    "Autor, licença e fonte",
+    "Tamanho",
+    "Peso"
+   ],
+   "a": 2,
+   "e": "Boa prática."
+  }
+ ]
+}

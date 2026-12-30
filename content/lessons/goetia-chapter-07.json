@@ -1,0 +1,824 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o selo como imagem de manuscrito.",
+      "Situar selos e sigilos na história da magia.",
+      "Distinguir manuscrito, redesenho e edição moderna."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O selo como imagem histórica"
+    },
+    {
+     "type": "p",
+     "text": "Na Ars Goetia, cada espírito vem com uma figura chamada selo ou sigilo. Selos são figuras geométricas com linhas, círculos e caracteres, redesenhadas por copistas e editores. O curso estuda essas figuras como documentos visuais, e não ensina a produzi-las nem a usá-las. Na Galeria de referência há figuras históricas de manuscritos e de edições, com licença livre."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo de imagem",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Manuscrito do século XVII",
+       "Desenho de copista, com variações"
+      ],
+      [
+       "Edição de 1904",
+       "Redesenho com intervenção dos editores"
+      ],
+      [
+       "Edições recentes",
+       "Reconstruções e comparações"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Selo",
+       "Figura associada a uma entrada."
+      ],
+      [
+       "Sigilo",
+       "Figura simbólica."
+      ],
+      [
+       "Redesenho",
+       "Cópia refeita por outra mão."
+      ],
+      [
+       "Documento visual",
+       "Imagem como fonte."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As edições e os manuscritos trazem figuras associadas a cada espírito, com variações entre cópias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição, o selo representa o espírito no ritual; é doutrina da própria tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem selos como produtos de uma cultura visual da magia."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso não ensina a fazer selos; estuda-os como documentos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um selo é 'o verdadeiro' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como o curso trata os selos?",
+     "o": [
+      "Como documentos visuais",
+      "Como instruções",
+      "Como receitas",
+      "Como provas",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Selo",
+       "Figura da entrada"
+      ],
+      [
+       "Redesenho",
+       "Cópia refeita"
+      ],
+      [
+       "Documento visual",
+       "Imagem como fonte"
+      ],
+      [
+       "Sigilo",
+       "Figura simbólica"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um selo é 'o verdadeiro'?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por 1904",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Manuscrito",
+      "Cópia",
+      "Redesenho",
+      "Edição moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer a história dos sigilos em outras tradições.",
+      "Comparar tipos de figuras mágicas.",
+      "Evitar generalizações."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sigilos e figuras em outras tradições"
+    },
+    {
+     "type": "p",
+     "text": "Figuras mágicas aparecem em muitas tradições: caracteres dos Papiros Mágicos Gregos, círculos e pentáculos da Clavícula de Salomão, sigilos de espíritos em Agrippa e nos grimórios. A comparação mostra que 'selo' é uma categoria ampla, com funções e formas diferentes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tradição",
+      "Tipo de figura"
+     ],
+     "rows": [
+      [
+       "Papiros Mágicos Gregos",
+       "Caracteres e sinais"
+      ],
+      [
+       "Clavícula de Salomão",
+       "Círculos e pentáculos"
+      ],
+      [
+       "Grimórios do século XVII",
+       "Sigilos de espíritos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Pentáculo",
+       "Figura mágica em disco ou estrela."
+      ],
+      [
+       "Caracteres",
+       "Sinais de aspecto de escrita."
+      ],
+      [
+       "Círculo",
+       "Figura de delimitação, nos grimórios."
+      ],
+      [
+       "Categoria",
+       "Conceito amplo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Figuras mágicas aparecem nos Papiros Mágicos Gregos, em Agrippa e em grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição interpreta as figuras segundo sua doutrina."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos comparam funções, formas e fontes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje pesquisadores estudam as figuras como cultura visual."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que todos os sigilos têm a mesma origem é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tradição traz círculos e pentáculos?",
+     "o": [
+      "Pseudomonarchia",
+      "Picatrix",
+      "Clavícula de Salomão",
+      "Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Papiros Gregos",
+       "Caracteres"
+      ],
+      [
+       "Clavícula",
+       "Círculos e pentáculos"
+      ],
+      [
+       "Agrippa",
+       "Sigilos"
+      ],
+      [
+       "Grimórios",
+       "Sigilos de espíritos"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Todos os sigilos têm a mesma origem?",
+     "o": [
+      "Sim",
+      "Sim, por Salomão",
+      "Sim, por Agrippa",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Papiros Gregos",
+      "Idade Média",
+      "Grimórios do século XVII",
+      "Edição de 1904"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o nome do espírito como elemento textual.",
+      "Reconhecer variantes e etimologias hipotéticas.",
+      "Evitar afirmar etimologias sem fonte."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nomes: grafias e etimologias hipotéticas"
+    },
+    {
+     "type": "p",
+     "text": "Nomes de espíritos misturam formas hebraicas, gregas, latinas e outras. Alguns se parecem com divindades antigas: Bael lembra Baal; Asmoday lembra Asmodeus, do Livro de Tobias; Belial aparece em textos bíblicos e de Qumran. São semelhanças notadas por estudiosos, e cada identificação é hipótese, não fato demonstrado."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nome",
+      "Semelhança notada"
+     ],
+     "rows": [
+      [
+       "Bael",
+       "Baal, divindade semítica"
+      ],
+      [
+       "Asmoday",
+       "Asmodeus, em Tobias"
+      ],
+      [
+       "Belial",
+       "Termo de textos bíblicos e de Qumran"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Etimologia",
+       "Origem de uma palavra."
+      ],
+      [
+       "Baal",
+       "Divindade semítica."
+      ],
+      [
+       "Asmodeus",
+       "Demônio do Livro de Tobias."
+      ],
+      [
+       "Hipótese",
+       "Proposta não demonstrada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há semelhanças entre alguns nomes e figuras antigas, o que é verificável como semelhança."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições afirmam que os espíritos são as mesmas figuras antigas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos tratam cada identificação como hipótese."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há estudos comparativos de nomes, com cautela."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Bael é 'o mesmo' que Baal sem ressalva é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Bael lembra qual divindade?",
+     "o": [
+      "Baal",
+      "Isis",
+      "Zeus",
+      "Odin",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Bael",
+       "Baal"
+      ],
+      [
+       "Asmoday",
+       "Asmodeus"
+      ],
+      [
+       "Belial",
+       "Textos de Qumran"
+      ],
+      [
+       "Etimologia",
+       "Origem da palavra"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Bael é 'o mesmo' que Baal?",
+     "o": [
+      "Sim",
+      "É hipótese, sem comprovação",
+      "Sim, por tradição",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Notar a semelhança",
+      "Formular hipótese",
+      "Buscar fontes",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler o simbolismo geral das figuras.",
+      "Distinguir símbolo e eficácia.",
+      "Aplicar leitura iconográfica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Simbolismo e leitura iconográfica"
+    },
+    {
+     "type": "p",
+     "text": "A iconografia descreve elementos: linhas, círculos, cruzes, letras, nomes. O historiador descreve e compara; não atribui poder. Um símbolo pode ter sentido religioso, estético ou mnemônico, conforme o uso. A pergunta crítica é 'o que a imagem mostra e para quem?'"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento visual",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Círculo",
+       "Que função tem na página?"
+      ],
+      [
+       "Letras e nomes",
+       "Em que língua e grafia?"
+      ],
+      [
+       "Cruz",
+       "Que tradição o uso sugere?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Iconografia",
+       "Estudo das imagens."
+      ],
+      [
+       "Mnemônico",
+       "Que ajuda a lembrar."
+      ],
+      [
+       "Descrição",
+       "Registro do que a imagem mostra."
+      ],
+      [
+       "Eficácia",
+       "Efeito atribuído; não verificável."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Figuras de manuscritos mostram elementos geométricos e caracteres, o que se pode descrever."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para a tradição, a figura tem valor ritual."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem o simbolismo como linguagem visual de uma cultura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso pratica descrição de figuras, sem instruções."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a figura 'tem poder comprovado' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que faz a leitura iconográfica?",
+     "o": [
+      "Atribui poder",
+      "Prevê o futuro",
+      "Descreve e compara imagens",
+      "Cura",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Iconografia",
+       "Estudo de imagens"
+      ],
+      [
+       "Mnemônico",
+       "Ajuda a lembrar"
+      ],
+      [
+       "Descrição",
+       "O que a imagem mostra"
+      ],
+      [
+       "Eficácia",
+       "Não verificável"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A figura tem poder comprovado?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Scot",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Descrever",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar limites éticos e críticos ao estudo de selos.",
+      "Usar a galeria como fonte.",
+      "Registrar proveniência e licença."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limites e uso da galeria"
+    },
+    {
+     "type": "p",
+     "text": "O curso não traz instruções para criar, consagrar ou usar selos. Ele os estuda como patrimônio histórico, com crédito, licença e proveniência de cada imagem. Ao usar imagens, confira a licença no Commons e registre autor, data e fonte."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prática",
+      "Motivo"
+     ],
+     "rows": [
+      [
+       "Registrar autor e licença",
+       "Respeitar a licença"
+      ],
+      [
+       "Citar a fonte",
+       "Permitir conferência"
+      ],
+      [
+       "Não reproduzir instruções",
+       "Foco histórico"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Licença",
+       "Condição de uso de uma imagem."
+      ],
+      [
+       "Proveniência",
+       "Origem do documento."
+      ],
+      [
+       "Crédito",
+       "Citação do autor."
+      ],
+      [
+       "Domínio público",
+       "Sem restrição de direitos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Imagens da galeria têm licença livre verificada no Wikimedia Commons."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições restringem a circulação de selos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O curso adota o recorte histórico e crítico."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se cita autoria e licença de cada imagem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que 'toda imagem da internet é livre' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que deve constar ao usar uma imagem?",
+     "o": [
+      "Autor, licença e fonte",
+      "Preço",
+      "Cor",
+      "Tamanho",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Licença",
+       "Condição de uso"
+      ],
+      [
+       "Proveniência",
+       "Origem"
+      ],
+      [
+       "Crédito",
+       "Citação do autor"
+      ],
+      [
+       "Domínio público",
+       "Sem restrição"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Toda imagem da internet é livre?",
+     "o": [
+      "Sim",
+      "Não",
+      "Sim, no Commons",
+      "Sim, em 1904",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar",
+      "Conferir a licença",
+      "Registrar a fonte",
+      "Usar com crédito"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
