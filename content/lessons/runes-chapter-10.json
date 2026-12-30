@@ -1,0 +1,836 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: preparar a consulta: pergunta e intenção.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Preparar a consulta: pergunta e intenção"
+    },
+    {
+     "type": "p",
+     "text": "Uma consulta de estudo começa por uma boa pergunta. Perguntas abertas ('o que devo considerar sobre...?') convidam à reflexão; perguntas fechadas de sim ou não e perguntas sobre terceiros sem consentimento são pouco úteis e podem ser inadequadas. A tradição divinatória moderna trata a consulta como diálogo do consulente com os símbolos, e não como previsão. Registre a data, a pergunta e o método usados, para poder revisar depois."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo de pergunta",
+      "Uso"
+     ],
+     "rows": [
+      [
+       "Aberta",
+       "Convida à reflexão"
+      ],
+      [
+       "Fechada",
+       "Pouco útil na leitura simbólica"
+      ],
+      [
+       "Sobre terceiros",
+       "Exige cuidado e consentimento"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Pergunta aberta",
+       "Convida à reflexão."
+      ],
+      [
+       "Registro",
+       "Data, pergunta e método."
+      ],
+      [
+       "Consulente",
+       "Quem consulta."
+      ],
+      [
+       "Leitura simbólica",
+       "Diálogo com os símbolos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há registro histórico de um método único de consulta rúnica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna trata a consulta como diálogo simbólico."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma pergunta bem formulada orienta a reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar data e método ajuda a revisão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a consulta revela o futuro com certeza é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tipo de pergunta convida à reflexão?",
+     "o": [
+      "Pergunta aberta",
+      "Pergunta de sim ou não",
+      "Pergunta sobre terceiros",
+      "Pergunta sobre loteria",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Pergunta aberta",
+       "Convida à reflexão."
+      ],
+      [
+       "Registro",
+       "Data, pergunta e método."
+      ],
+      [
+       "Consulente",
+       "Quem consulta."
+      ],
+      [
+       "Leitura simbólica",
+       "Diálogo com os símbolos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A consulta revela o futuro com certeza: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pensar na pergunta",
+      "Escrever",
+      "Escolher o método",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: métodos de 1, 3, 5 e 9 runas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Métodos de 1, 3, 5 e 9 runas"
+    },
+    {
+     "type": "p",
+     "text": "Os métodos de consulta mais ensinados hoje tiram 1 runa (conselho do momento), 3 runas (por exemplo, situação, desafio e caminho), 5 runas (cruz) ou 9 runas (três grupos de três). As posições e seus nomes são convenções modernas e variam entre autores. Atribui-se a Tácito, na Germânia (cap. 10), a descrição de um sorteio de varetas marcadas com sinais, mas ele não fala em runas, e a ligação com o método moderno é interpretação. O curso oferece o sorteio de estudo na enciclopédia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Método",
+      "Uso didático"
+     ],
+     "rows": [
+      [
+       "1 runa",
+       "Conselho do momento"
+      ],
+      [
+       "3 runas",
+       "Situação, desafio e caminho"
+      ],
+      [
+       "5 runas",
+       "Cruz: passado, presente, desafio, apoio, direção"
+      ],
+      [
+       "9 runas",
+       "Três grupos de três"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "1 runa",
+       "Conselho do momento."
+      ],
+      [
+       "3 runas",
+       "Três posições de leitura."
+      ],
+      [
+       "Germânia 10",
+       "Sorteio de varetas, sem citar runas."
+      ],
+      [
+       "Posição",
+       "Convenção moderna de cada lugar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Tácito descreve sorteio de varetas marcadas, sem mencionar runas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos ensinam leituras de 1, 3, 5 e 9 runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A ligação entre as varetas de Tácito e o método moderno é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso oferece sorteio de estudo na enciclopédia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que Tácito descreve a consulta com runas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas tem uma leitura de três posições?",
+     "o": [
+      "Uma",
+      "Cinco",
+      "Nove",
+      "Três",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "1 runa",
+       "Conselho do momento."
+      ],
+      [
+       "3 runas",
+       "Três posições de leitura."
+      ],
+      [
+       "Germânia 10",
+       "Sorteio de varetas, sem citar runas."
+      ],
+      [
+       "Posição",
+       "Convenção moderna de cada lugar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Tácito descreve a consulta com runas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pergunta",
+      "Sorteio",
+      "Posições",
+      "Leitura"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: sorteio físico e digital.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sorteio físico e digital"
+    },
+    {
+     "type": "p",
+     "text": "O sorteio físico usa peças marcadas (pedra, madeira ou cartão), embaralhadas em saco ou sobre um pano, e tiradas uma a uma. O sorteio digital usa um gerador pseudoaleatório. No curso, o sorteio de estudo evita repetir runas e não usa invertidas. A mesma semente repete o resultado, o que permite revisar uma leitura. Nenhum dos dois formatos é mais autêntico: o que importa para o estudo é a clareza do método e do registro."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Formato",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "Físico",
+       "Peças em saco ou pano"
+      ],
+      [
+       "Digital",
+       "Gerador pseudoaleatório; semente repete"
+      ],
+      [
+       "Do curso",
+       "Sem repetição e sem invertidas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Sorteio físico",
+       "Peças marcadas tiradas à mão."
+      ],
+      [
+       "Sorteio digital",
+       "Gerador pseudoaleatório."
+      ],
+      [
+       "Semente",
+       "Valor que repete um sorteio."
+      ],
+      [
+       "Sem repetição",
+       "Cada runa sai uma vez."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Geradores pseudoaleatórios repetem o resultado com a mesma semente."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Praticantes preferem peças físicas por razões simbólicas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Nenhum formato é mais autêntico para o estudo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O sorteio do curso não repete runas na mesma leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o sorteio físico é mais verdadeiro que o digital é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a mesma semente faz?",
+     "o": [
+      "Muda o sorteio",
+      "Apaga a leitura",
+      "Repete o sorteio",
+      "Prevê o futuro",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Sorteio físico",
+       "Peças marcadas tiradas à mão."
+      ],
+      [
+       "Sorteio digital",
+       "Gerador pseudoaleatório."
+      ],
+      [
+       "Semente",
+       "Valor que repete um sorteio."
+      ],
+      [
+       "Sem repetição",
+       "Cada runa sai uma vez."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O sorteio físico é mais verdadeiro que o digital: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Embaralhar ou gerar",
+      "Tirar",
+      "Posicionar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: leitura em camadas e registro.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura em camadas e registro"
+    },
+    {
+     "type": "p",
+     "text": "Para ler uma posição, siga três passos: nomear a runa e seu valor (dado), lembrar o significado histórico do nome (fonte), e só então refletir sobre a leitura moderna (interpretação). O registro inclui data, pergunta, método, runas sorteadas e uma síntese curta. O Diário rúnico guarda isso localmente no navegador, sem envio a servidor. Revise o registro depois, para conferir se a leitura ajudou a pensar, e não se acertou um evento."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Camada"
+     ],
+     "rows": [
+      [
+       "Nomear runa e valor",
+       "Dado"
+      ],
+      [
+       "Significado do nome",
+       "Histórica"
+      ],
+      [
+       "Leitura moderna",
+       "Interpretação"
+      ],
+      [
+       "Registro",
+       "Memória do estudo"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Nomear",
+       "Dar nome e valor da runa."
+      ],
+      [
+       "Camada",
+       "Histórica, mitológica ou moderna."
+      ],
+      [
+       "Síntese",
+       "Resumo da leitura."
+      ],
+      [
+       "Revisão",
+       "Conferir se ajudou a pensar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O nome e o valor das runas são dados de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos oferecem leituras por posição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese da leitura é interpretação do consulente."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O Diário rúnico do curso guarda registros localmente."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o registro confirma que a previsão acertou é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o primeiro passo da leitura?",
+     "o": [
+      "Prever o evento",
+      "Escolher a cor",
+      "Citar um deus",
+      "Nomear a runa e seu valor",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Nomear",
+       "Dar nome e valor da runa."
+      ],
+      [
+       "Camada",
+       "Histórica, mitológica ou moderna."
+      ],
+      [
+       "Síntese",
+       "Resumo da leitura."
+      ],
+      [
+       "Revisão",
+       "Conferir se ajudou a pensar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O registro confirma que a previsão acertou: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Nomear",
+      "Lembrar o nome histórico",
+      "Refletir",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: cuidados na consulta.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Cuidados na consulta"
+    },
+    {
+     "type": "p",
+     "text": "Algumas perguntas pedem cautela: saúde, finanças, direito, relações de abuso, luto e decisões graves. Nesses casos, a consulta não substitui profissionais. Se o consulente parecer em sofrimento, a atitude correta é acolher e sugerir apoio adequado. Nunca se deve afirmar que uma runa 'confirma' diagnóstico, morte, gravidez ou infidelidade. O curso trata a consulta como exercício de reflexão e de estudo, com limites claros."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Saúde",
+       "Encaminhar a profissional"
+      ],
+      [
+       "Finanças e direito",
+       "Não substituir orientação"
+      ],
+      [
+       "Luto e sofrimento",
+       "Acolher e sugerir apoio"
+      ],
+      [
+       "Terceiros",
+       "Respeitar consentimento"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Cautela",
+       "Evitar afirmações sobre temas graves."
+      ],
+      [
+       "Encaminhar",
+       "Sugerir ajuda profissional."
+      ],
+      [
+       "Acolher",
+       "Escutar sem julgar."
+      ],
+      [
+       "Consentimento",
+       "Autorização de terceiros."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A consulta rúnica não tem valor médico ou jurídico."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos recomendam cautela em temas graves."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura deve ser formulada como hipótese de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em sofrimento, o correto é acolher e sugerir apoio."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma runa confirma um diagnóstico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer diante de sofrimento intenso?",
+     "o": [
+      "Prever o desfecho",
+      "Acolher e sugerir apoio adequado",
+      "Cobrar uma segunda consulta",
+      "Ignorar",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Cautela",
+       "Evitar afirmações sobre temas graves."
+      ],
+      [
+       "Encaminhar",
+       "Sugerir ajuda profissional."
+      ],
+      [
+       "Acolher",
+       "Escutar sem julgar."
+      ],
+      [
+       "Consentimento",
+       "Autorização de terceiros."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma runa confirma um diagnóstico: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escutar",
+      "Acolher",
+      "Sugerir apoio",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

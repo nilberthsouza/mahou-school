@@ -26,6 +26,13 @@ export function layersOf(r) {
 
 // Sorteio para estudo (1, 3, 5 ou 9 runas); não é previsão. Cada runa sai uma vez; sem invertidas.
 export const DRAW_SIZES = [1, 3, 5, 9];
+// Posições didáticas por método: convenções modernas, que variam entre autores (Cap. 10).
+export const SPREADS = {
+  1: ['Conselho do momento'],
+  3: ['Situação', 'Desafio', 'Caminho'],
+  5: ['Passado', 'Presente', 'Desafio', 'Apoio', 'Direção'],
+  9: ['Grupo 1: origem', 'Grupo 1: contexto', 'Grupo 1: raiz', 'Grupo 2: presente', 'Grupo 2: tensão', 'Grupo 2: apoio', 'Grupo 3: caminho', 'Grupo 3: cuidado', 'Grupo 3: desfecho possível']
+};
 export function drawRunes(list, n, rng) {
   if (!DRAW_SIZES.includes(n)) throw new Error('Tamanho de sorteio inválido: use 1, 3, 5 ou 9.');
   return shuffle(list.slice(), rng).slice(0, n);

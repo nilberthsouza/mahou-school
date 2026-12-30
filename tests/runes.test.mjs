@@ -11,10 +11,10 @@ const ready = course.chapters.filter(c => c.status === 'ready');
 const CATS = ['Fato histórico', 'Doutrina da tradição', 'Interpretação', 'Prática contemporânea', 'Alegação sem comprovação'];
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-test('Runas: curso de 14 capítulos, contrato válido, capítulos 1 a 7 prontos e o restante planned', () => {
+test('Runas: curso de 14 capítulos, contrato válido, capítulos 1 a 12 prontos e o restante planned', () => {
   assert.equal(course.id, 'runes'); assert.equal(course.chapters.length, 14);
   assert.deepEqual(V.validateCourse(course), []);
-  assert.deepEqual(course.chapters.map(c => c.status), [...Array(7).fill('ready'), ...Array(7).fill('planned')]);
+  assert.deepEqual(course.chapters.map(c => c.status), [...Array(12).fill('ready'), ...Array(2).fill('planned')]);
   for (const c of course.chapters.filter(c => c.status === 'planned')) assert.deepEqual(c.lessons, [], c.id);
   const t = j('content/tracks/divination.json').courses.find(c => c.id === 'runes');
   assert.equal(t.status, 'ready');

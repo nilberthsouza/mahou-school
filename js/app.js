@@ -9,7 +9,7 @@ import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 import { renderFigureSheet, figureDotsHtml } from './ui/figuresheet.js';
-import { filterRunes, compareRunes, layersOf, drawRunes, DRAW_SIZES, ETTIR, LAYERS } from './core/runes.js';
+import { filterRunes, compareRunes, layersOf, drawRunes, DRAW_SIZES, SPREADS, ETTIR, LAYERS } from './core/runes.js';
 import { filterSpirits, countByRank, totalLegions, RANKS as GOETIA_RANKS } from './core/goetia-catalog.js';
 import { filterFigures, findHousesBySubject, readFigureInHouse, chartTendencies, significatorAgreement } from './core/geomancy-tools.js';
 import { renderMothers } from './ui/mothersview.js';
@@ -369,7 +369,7 @@ async function viewRunes() {
    <label for="rl" class="meta">Camada exibida</label><select id="rl"><option value="all">Todas as camadas</option><option value="historical">${LAYERS.historical}</option><option value="mythological">${LAYERS.mythological}</option><option value="modern">${LAYERS.modern}</option></select></div>
    <p class="meta" id="rcount" aria-live="polite"></p><div id="rlist"></div>
    <h2>Comparar duas runas</h2><div class="filters"><label for="ca" class="meta">Primeira</label><select id="ca">${opt}</select><label for="cb" class="meta">Segunda</label><select id="cb">${opt}</select></div><div id="rcmp" aria-live="polite"></div>
-   <h2>Sorteio de estudo</h2><p class="meta">Sorteio aleatório para praticar leitura. Não prevê nada e não usa runas invertidas.</p>
+   <h2>Sorteio de estudo</h2><p class="meta">Sorteio aleatório para praticar leitura. As posições são convenções modernas e variam entre autores; nada aqui prevê o futuro, e não há runas invertidas.</p>
    <div class="filters"><label for="dn" class="meta">Quantidade</label><select id="dn">${DRAW_SIZES.map(n => `<option>${n}</option>`).join('')}</select><button id="dg" class="btn" type="button">Sortear</button></div><div id="dout" aria-live="polite"></div>
    <p class="meta">Referências: ${d.refs.map(esc).join('; ')}.</p>`);
   const paint = () => {
@@ -384,7 +384,7 @@ async function viewRunes() {
     $('rcmp').innerHTML = `<div class="table-wrap"><table class="data"><thead><tr><th></th><th>${esc(a.symbol)} ${esc(a.id)}</th><th>${esc(b.symbol)} ${esc(b.id)}</th></tr></thead><tbody>${compareRunes(a, b).map(x => `<tr><th>${esc(x.label)}</th><td>${esc(x.a)}</td><td>${esc(x.b)}</td></tr>`).join('')}</tbody></table></div>`; };
   $('rq').oninput = paint; $('re').oninput = paint; $('rl').oninput = paint; $('ca').oninput = cmp; $('cb').oninput = cmp; $('cb').value = list[1].id;
   $('dg').onclick = () => { const r = drawRunes(list, Number($('dn').value), makeRng(Date.now()));
-    $('dout').innerHTML = `<ol>${r.map(x => `<li><span aria-hidden="true">${esc(x.symbol)}</span> <strong>${esc(x.id)}</strong>: ${esc(x.nameMeaning)}. ${esc(x.consultation)}</li>`).join('')}</ol>`; };
+    $('dout').innerHTML = `<ol>${r.map(x => `<li><em>${esc(SPREADS[r.length][r.indexOf(x)])}</em>: <span aria-hidden="true">${esc(x.symbol)}</span> <strong>${esc(x.id)}</strong>: ${esc(x.nameMeaning)}. ${esc(x.consultation)}</li>`).join('')}</ol>`; };
   paint(); cmp();
 }
 async function viewMothers() {

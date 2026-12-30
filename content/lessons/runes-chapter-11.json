@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: combinações e sequências.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Combinações e sequências"
+    },
+    {
+     "type": "p",
+     "text": "Ler várias runas juntas exige método. Primeiro, leia cada runa pelo nome e pelo valor; depois observe as relações entre posições vizinhas: complemento, tensão, repetição. Combinações entre runas são tratadas por manuais modernos como 'frases', mas não há gramática rúnica de leitura divinatória atestada em fontes antigas. A sequência é um recurso de narrativa do consulente, e deve ser tratada como tal."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Relação",
+      "Pergunta de leitura"
+     ],
+     "rows": [
+      [
+       "Complemento",
+       "As runas reforçam o mesmo tema?"
+      ],
+      [
+       "Tensão",
+       "As runas puxam em sentidos opostos?"
+      ],
+      [
+       "Repetição",
+       "O tema reaparece?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Complemento",
+       "Runas que reforçam um tema."
+      ],
+      [
+       "Tensão",
+       "Runas de sentidos opostos."
+      ],
+      [
+       "Repetição",
+       "Tema que reaparece."
+      ],
+      [
+       "Gramática rúnica",
+       "Não atestada para divinação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há gramática antiga de leitura divinatória atestada."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos tratam combinações como frases."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A sequência é um recurso narrativo do consulente."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Observar complemento e tensão organiza a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma gramática antiga de combinação de runas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe gramática divinatória atestada?",
+     "o": [
+      "Sim, em Kylver",
+      "Sim, em Rök",
+      "Não",
+      "Sim, no Hávamál",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Complemento",
+       "Runas que reforçam um tema."
+      ],
+      [
+       "Tensão",
+       "Runas de sentidos opostos."
+      ],
+      [
+       "Repetição",
+       "Tema que reaparece."
+      ],
+      [
+       "Gramática rúnica",
+       "Não atestada para divinação."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe uma gramática antiga de combinação de runas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler cada runa",
+      "Ver as vizinhas",
+      "Ver relações",
+      "Sintetizar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: leitura da posição e dos grupos.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura da posição e dos grupos"
+    },
+    {
+     "type": "p",
+     "text": "Cada posição de um método tem um papel (por exemplo, 'desafio' ou 'apoio'). Leia a runa à luz desse papel, e não de forma isolada. Em métodos de 9 runas, leia os três grupos separadamente e depois entre si. Em cada passo, anote a camada: dado (nome e valor), fonte (significado histórico do nome) e interpretação. O leitor atento evita misturar essas camadas na síntese."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Camada"
+     ],
+     "rows": [
+      [
+       "Papel da posição",
+       "Convenção moderna"
+      ],
+      [
+       "Nome e valor",
+       "Dado"
+      ],
+      [
+       "Síntese",
+       "Interpretação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Papel da posição",
+       "Função do lugar na leitura."
+      ],
+      [
+       "Grupo",
+       "Conjunto de posições."
+      ],
+      [
+       "Camada",
+       "Dado, fonte ou interpretação."
+      ],
+      [
+       "Síntese",
+       "Resumo final."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Papéis de posições são convenções de manuais modernos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O nome e o valor de cada runa são dados."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese da leitura é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Anotar as camadas evita misturas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o papel da posição é um dado histórico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O papel de uma posição é:",
+     "o": [
+      "Dado histórico",
+      "Convenção moderna",
+      "Inscrição antiga",
+      "Lei nórdica",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Papel da posição",
+       "Função do lugar na leitura."
+      ],
+      [
+       "Grupo",
+       "Conjunto de posições."
+      ],
+      [
+       "Camada",
+       "Dado, fonte ou interpretação."
+      ],
+      [
+       "Síntese",
+       "Resumo final."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O papel da posição é um dado histórico: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ver a posição",
+      "Ler a runa",
+      "Anotar a camada",
+      "Sintetizar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: viés de confirmação e outros vieses.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Viés de confirmação e outros vieses"
+    },
+    {
+     "type": "p",
+     "text": "O viés de confirmação é a tendência de notar o que confirma uma expectativa e ignorar o resto. Outros vieses comuns são o efeito Forer (aceitar descrições vagas como pessoais), a ilusão de controle e o pensamento retrospectivo. A consulta simbólica, por ser aberta, favorece esses vieses. Como se proteger: formular a pergunta antes de sortear, registrar a leitura e revisá-la depois, e buscar o que a leitura não explica."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Viés",
+      "Descrição"
+     ],
+     "rows": [
+      [
+       "Confirmação",
+       "Notar só o que confirma"
+      ],
+      [
+       "Forer",
+       "Aceitar texto vago como pessoal"
+      ],
+      [
+       "Retrospectivo",
+       "Dizer depois que 'já sabia'"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Viés de confirmação",
+       "Notar só o que confirma."
+      ],
+      [
+       "Efeito Forer",
+       "Aceitar descrições vagas."
+      ],
+      [
+       "Retrospecto",
+       "Reinterpretar depois do fato."
+      ],
+      [
+       "Revisão",
+       "Reler o registro depois."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A psicologia descreve o viés de confirmação e o efeito Forer."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Praticantes modernos recomendam registrar e revisar leituras."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Perguntas abertas e símbolos amplos favorecem a projeção."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O registro prévio reduz o viés retrospectivo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que vieses não afetam consultas simbólicas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como reduzir o viés retrospectivo?",
+     "o": [
+      "Mudar a leitura depois",
+      "Apagar o registro",
+      "Registrar a leitura antes do evento",
+      "Ignorar o resultado",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Viés de confirmação",
+       "Notar só o que confirma."
+      ],
+      [
+       "Efeito Forer",
+       "Aceitar descrições vagas."
+      ],
+      [
+       "Retrospecto",
+       "Reinterpretar depois do fato."
+      ],
+      [
+       "Revisão",
+       "Reler o registro depois."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Vieses não afetam consultas simbólicas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Registrar",
+      "Aguardar",
+      "Reler",
+      "Comparar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: contradições e leituras difíceis.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Contradições e leituras difíceis"
+    },
+    {
+     "type": "p",
+     "text": "Há leituras em que as runas parecem se contradizer. Em vez de forçar uma harmonia, descreva a tensão: ela pode ser o centro da reflexão. Se uma runa parece 'negativa', lembre-se de que os aspectos construtivo e destrutivo são interpretações modernas e que o nome histórico (por exemplo, 'granizo' ou 'necessidade') descreve fenômenos, e não sentenças. Evite dramatizar: uma runa de crise não anuncia desgraça."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Resposta"
+     ],
+     "rows": [
+      [
+       "Contradição",
+       "Descrever a tensão"
+      ],
+      [
+       "Runa 'negativa'",
+       "Ver nome histórico e aspectos"
+      ],
+      [
+       "Leitura vaga",
+       "Voltar à pergunta"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Contradição",
+       "Duas runas de sentidos opostos."
+      ],
+      [
+       "Tensão",
+       "Núcleo possível da reflexão."
+      ],
+      [
+       "Dramatizar",
+       "Anunciar desgraça sem base."
+      ],
+      [
+       "Aspecto destrutivo",
+       "Leitura moderna de risco."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O nome histórico de uma runa descreve um fenômeno, não uma sentença."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos descrevem aspectos construtivo e destrutivo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Descrever a tensão é método de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em leituras vagas, volta-se à pergunta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma runa de crise anuncia desgraça é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer diante de runas contraditórias?",
+     "o": [
+      "Forçar harmonia",
+      "Descartar uma",
+      "Sortear de novo sem registrar",
+      "Descrever a tensão",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Contradição",
+       "Duas runas de sentidos opostos."
+      ],
+      [
+       "Tensão",
+       "Núcleo possível da reflexão."
+      ],
+      [
+       "Dramatizar",
+       "Anunciar desgraça sem base."
+      ],
+      [
+       "Aspecto destrutivo",
+       "Leitura moderna de risco."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma runa de crise anuncia desgraça: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Notar a contradição",
+      "Descrever",
+      "Ver a pergunta",
+      "Refletir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: estudos de caso de leitura.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos de caso de leitura"
+    },
+    {
+     "type": "p",
+     "text": "Exemplo didático: pergunta 'o que considerar sobre uma mudança de trabalho?'. Sorteio de 3 runas: situação, desafio, caminho. Leitura: nomear cada runa (nome e valor), lembrar o significado histórico, aplicar a leitura moderna à posição, descrever relações e vieses possíveis, e propor perguntas de reflexão, não decisões. Os estudos de caso do curso são sempre fictícios e didáticos. O teste final do capítulo avalia se a leitura separa dado, fonte e interpretação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Entrega"
+     ],
+     "rows": [
+      [
+       "Pergunta",
+       "Aberta, registrada"
+      ],
+      [
+       "Runas",
+       "Nomeadas com valor"
+      ],
+      [
+       "Leitura",
+       "Em camadas"
+      ],
+      [
+       "Fecho",
+       "Perguntas de reflexão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Caso didático",
+       "Exemplo fictício de leitura."
+      ],
+      [
+       "Perguntas de reflexão",
+       "Fecho sem decisões."
+      ],
+      [
+       "Camadas",
+       "Dado, fonte, interpretação."
+      ],
+      [
+       "Registro",
+       "Guarda a leitura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os casos do curso são fictícios e didáticos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos propõem posições para leitura de três runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O fecho adequado é uma pergunta de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O registro permite rever a leitura depois."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a leitura decide a mudança de trabalho é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como deve ser o fecho de uma leitura?",
+     "o": [
+      "Decisão definitiva",
+      "Perguntas de reflexão",
+      "Previsão do resultado",
+      "Ordem ao consulente",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Caso didático",
+       "Exemplo fictício de leitura."
+      ],
+      [
+       "Perguntas de reflexão",
+       "Fecho sem decisões."
+      ],
+      [
+       "Camadas",
+       "Dado, fonte, interpretação."
+      ],
+      [
+       "Registro",
+       "Guarda a leitura."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A leitura decide a mudança de trabalho: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pergunta",
+      "Sorteio",
+      "Leitura em camadas",
+      "Fecho reflexivo"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: runas invertidas: o que são.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Runas invertidas: o que são"
+    },
+    {
+     "type": "p",
+     "text": "Runas invertidas (o 'merkstave', em alguns manuais) são runas que saem de cabeça para baixo no sorteio, lidas como variação de sentido. Esse recurso é moderno: as inscrições históricas não usam a ideia, e várias runas, pela forma, são simétricas e não têm posição invertida (por exemplo, Gebo, Isa, Ingwaz e Dagaz). Por isso, muitos autores só leem a inversão nas runas assimétricas. O sorteio de estudo do curso não usa invertidas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "Origem do conceito",
+       "Moderna"
+      ],
+      [
+       "Runas simétricas",
+       "Não podem ser invertidas"
+      ],
+      [
+       "Sorteio do curso",
+       "Sem invertidas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Runa invertida",
+       "Runa lida de cabeça para baixo."
+      ],
+      [
+       "Runa simétrica",
+       "Forma sem posição invertida."
+      ],
+      [
+       "Conceito moderno",
+       "Sem base em inscrições."
+      ],
+      [
+       "Opção do curso",
+       "Sem invertidas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As inscrições históricas não distinguem runas invertidas como categoria de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Alguns manuais modernos leem a inversão em runas assimétricas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A inversão é recurso interpretativo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes usam ou não invertidas conforme a escola."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as inscrições antigas distinguem runas invertidas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Runas simétricas podem ser invertidas?",
+     "o": [
+      "Sim, todas",
+      "Sim, só as de Tyr",
+      "Não",
+      "Sim, as do Segundo Ætt",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Runa invertida",
+       "Runa lida de cabeça para baixo."
+      ],
+      [
+       "Runa simétrica",
+       "Forma sem posição invertida."
+      ],
+      [
+       "Conceito moderno",
+       "Sem base em inscrições."
+      ],
+      [
+       "Opção do curso",
+       "Sem invertidas."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As inscrições antigas distinguem runas invertidas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Sortear",
+      "Ver a forma",
+      "Ver a simetria",
+      "Decidir a leitura"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: a runa em branco.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A runa em branco"
+    },
+    {
+     "type": "p",
+     "text": "A 'runa em branco' (Wyrd) foi popularizada por Ralph Blum em The Book of Runes (1982). Ela não faz parte do Elder Futhark histórico de 24 runas e não aparece em inscrições antigas. Blum a apresentou como símbolo de destino e de mistério. Muitos praticantes modernos a rejeitam ou a usam com consciência de sua origem moderna. O curso não a inclui no conjunto de 24 e a registra como recurso de um autor moderno."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "Runa em branco",
+       "Criação moderna, 1982"
+      ],
+      [
+       "Autor",
+       "Ralph Blum"
+      ],
+      [
+       "Elder Futhark",
+       "24 runas, sem runa em branco"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Runa em branco",
+       "Peça sem símbolo."
+      ],
+      [
+       "Ralph Blum",
+       "Autor de The Book of Runes."
+      ],
+      [
+       "Wyrd",
+       "Nome moderno dado à peça."
+      ],
+      [
+       "24 runas",
+       "Conjunto histórico do Elder Futhark."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Elder Futhark tem 24 runas e nenhuma é 'em branco'."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Ralph Blum popularizou a runa em branco em 1982."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A runa em branco é criação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há praticantes que a rejeitam e outros que a usam."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a runa em branco é uma runa histórica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem popularizou a runa em branco?",
+     "o": [
+      "Edred Thorsson",
+      "Guido von List",
+      "Ralph Blum",
+      "Tácito",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Runa em branco",
+       "Peça sem símbolo."
+      ],
+      [
+       "Ralph Blum",
+       "Autor de The Book of Runes."
+      ],
+      [
+       "Wyrd",
+       "Nome moderno dado à peça."
+      ],
+      [
+       "24 runas",
+       "Conjunto histórico do Elder Futhark."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A runa em branco é uma runa histórica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ver o conjunto",
+      "Notar a peça extra",
+      "Ver a origem",
+      "Decidir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: sistemas alternativos: armanen e outros.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sistemas alternativos: Armanen e outros"
+    },
+    {
+     "type": "p",
+     "text": "O Futhark Armanen, de Guido von List (início do século XX), tem 18 runas e foi criado sem apoio em inscrições históricas. Parte de sua história está ligada ao nacionalismo völkisch; o uso político posterior de símbolos rúnicos por regimes e grupos extremistas é parte da história a ser tratada com clareza, sem justificá-lo. Outros sistemas modernos, como os de Thorsson, reorganizam o futhark em esquemas próprios. Ao encontrar uma tabela de runas, pergunte: que sistema é este? Quem o criou? Quando?"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sistema",
+      "Origem"
+     ],
+     "rows": [
+      [
+       "Elder Futhark",
+       "Histórico, 24 runas"
+      ],
+      [
+       "Armanen",
+       "Criação moderna, 18 runas"
+      ],
+      [
+       "Sistemas de autores",
+       "Reorganizações modernas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Futhark Armanen",
+       "18 runas criadas por List."
+      ],
+      [
+       "Völkisch",
+       "Movimento nacionalista alemão."
+      ],
+      [
+       "Sistema moderno",
+       "Criação recente."
+      ],
+      [
+       "Uso político",
+       "Apropriação ideológica de símbolos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Futhark Armanen é de Guido von List, início do século XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Parte da história das runas inclui o uso por regimes extremistas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Cada autor moderno reorganiza o futhark do seu modo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A pergunta de método é: que sistema, quem criou, quando."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Futhark Armanen é um sistema histórico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas tem o Armanen?",
+     "o": [
+      "18",
+      "16",
+      "24",
+      "33",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Futhark Armanen",
+       "18 runas criadas por List."
+      ],
+      [
+       "Völkisch",
+       "Movimento nacionalista alemão."
+      ],
+      [
+       "Sistema moderno",
+       "Criação recente."
+      ],
+      [
+       "Uso político",
+       "Apropriação ideológica de símbolos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Futhark Armanen é um sistema histórico: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o sistema",
+      "Ver o autor",
+      "Ver a data",
+      "Classificar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: younger futhark e futhorc em consulta.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Younger Futhark e Futhorc em consulta"
+    },
+    {
+     "type": "p",
+     "text": "Alguns praticantes usam o Younger Futhark (16 runas) ou o Futhorc anglo-saxão (de 26 a 33 runas) para consulta, com base nos poemas rúnicos correspondentes. Os poemas são fontes parciais e tardias, e a transposição para a divinação é uma prática moderna. Usar mais de um sistema exige rotulagem: indique sempre qual conjunto foi usado na leitura. O curso mantém o Elder Futhark como referência principal."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sistema",
+      "Uso em consulta"
+     ],
+     "rows": [
+      [
+       "Younger Futhark",
+       "16 runas, uso minoritário"
+      ],
+      [
+       "Futhorc",
+       "26 a 33 runas, uso minoritário"
+      ],
+      [
+       "Elder Futhark",
+       "Referência do curso"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Younger Futhark",
+       "16 runas."
+      ],
+      [
+       "Futhorc",
+       "Runas anglo-saxãs."
+      ],
+      [
+       "Poemas rúnicos",
+       "Fontes tardias dos nomes."
+      ],
+      [
+       "Rotulagem",
+       "Indicar o sistema usado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os poemas rúnicos são fontes tardias de nomes e imagens."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Há praticantes que consultam com o Younger Futhark ou o Futhorc."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A transposição dos poemas para a divinação é leitura moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Rotular o sistema evita confusões."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os poemas rúnicos descrevem leituras divinatórias é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que sistema é a referência do curso?",
+     "o": [
+      "Elder Futhark",
+      "Armanen",
+      "Younger Futhark",
+      "Futhorc",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Younger Futhark",
+       "16 runas."
+      ],
+      [
+       "Futhorc",
+       "Runas anglo-saxãs."
+      ],
+      [
+       "Poemas rúnicos",
+       "Fontes tardias dos nomes."
+      ],
+      [
+       "Rotulagem",
+       "Indicar o sistema usado."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os poemas rúnicos descrevem leituras divinatórias: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher o sistema",
+      "Rotular",
+      "Ler a runa",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: escolhendo e avaliando sistemas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Escolhendo e avaliando sistemas"
+    },
+    {
+     "type": "p",
+     "text": "Para avaliar um sistema de runas, use cinco perguntas: qual a fonte histórica? quem o criou? quando? que alegações faz? o que ele distingue entre dado e interpretação? Sistemas que prometem 'saber antigo' sem fonte merecem cautela. Sistemas que declaram ser reconstruções modernas são mais transparentes. A escolha é pessoal, mas deve ser informada. Ao fim deste módulo, você deve conseguir apresentar a origem de qualquer sistema usado em uma consulta."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Finalidade"
+     ],
+     "rows": [
+      [
+       "Fonte histórica?",
+       "Checar apoio"
+      ],
+      [
+       "Quem criou?",
+       "Identificar autoria"
+      ],
+      [
+       "Quando?",
+       "Evitar anacronismo"
+      ],
+      [
+       "Que alegações?",
+       "Avaliar promessas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Transparência",
+       "Declarar que é reconstrução moderna."
+      ],
+      [
+       "Alegação",
+       "Promessa do sistema."
+      ],
+      [
+       "Escolha informada",
+       "Decisão com base nas fontes."
+      ],
+      [
+       "Autoria",
+       "Quem criou o sistema."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Alguns sistemas modernos declaram ser reconstruções."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Há sistemas que se apresentam como saber antigo sem fonte."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A escolha de sistema é pessoal, mas deve ser informada."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "As cinco perguntas ajudam a avaliar a origem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que todo sistema de runas é saber antigo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que pergunta avalia a autoria?",
+     "o": [
+      "Qual a cor?",
+      "Quantas runas há no saco?",
+      "Quem criou o sistema?",
+      "Qual a hora?",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Transparência",
+       "Declarar que é reconstrução moderna."
+      ],
+      [
+       "Alegação",
+       "Promessa do sistema."
+      ],
+      [
+       "Escolha informada",
+       "Decisão com base nas fontes."
+      ],
+      [
+       "Autoria",
+       "Quem criou o sistema."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Todo sistema de runas é saber antigo: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte",
+      "Autor",
+      "Data",
+      "Alegações"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

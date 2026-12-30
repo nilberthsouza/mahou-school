@@ -40,3 +40,8 @@ test('sorteio de estudo: tamanhos 1/3/5/9, sem repetição e reprodutível por s
   assert.deepEqual(drawRunes(L, 5, makeRng(3)).map(r => r.id), drawRunes(L, 5, makeRng(3)).map(r => r.id));
   assert.throws(() => drawRunes(L, 4, makeRng(1)));
 });
+
+test('posições dos métodos: uma por runa sorteada, em 1/3/5/9', async () => {
+  const { SPREADS, DRAW_SIZES } = await import('../js/core/runes.js');
+  for (const n of DRAW_SIZES) assert.equal(SPREADS[n].length, n);
+});

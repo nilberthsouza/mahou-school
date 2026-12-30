@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch10",
+ "questions": [
+  {
+   "id": "r10-01",
+   "q": "Um método de 9 runas tem:",
+   "o": [
+    "Um grupo de nove",
+    "Duas fileiras",
+    "Três grupos de três",
+    "Cinco grupos",
+    "Quatro grupos"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-02",
+   "q": "Como classificar: \"Pedir apoio profissional em temas graves é prática recomendada.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ética."
+  },
+  {
+   "id": "r10-03",
+   "q": "O Diário rúnico guarda registros:",
+   "o": [
+    "Em servidor",
+    "Na nuvem",
+    "Em e-mail",
+    "Em redes",
+    "Localmente no navegador"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-04",
+   "q": "Como classificar: \"Não há registro histórico de um método único de consulta rúnica.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-05",
+   "q": "A consulta de estudo é:",
+   "o": [
+    "Prova de previsão",
+    "Diagnóstico",
+    "Contrato",
+    "Exercício de reflexão",
+    "Garantia"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-06",
+   "q": "Qual é o primeiro passo de leitura?",
+   "o": [
+    "Nomear runa e valor",
+    "Prever",
+    "Ignorar o nome",
+    "Citar autor",
+    "Cobrar"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-07",
+   "q": "Como classificar: \"Tácito descreve a consulta com runas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-08",
+   "q": "Como classificar: \"Manuais modernos ensinam leituras de 1, 3, 5 e 9 runas.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-09",
+   "q": "O que faz a mesma semente?",
+   "o": [
+    "Muda o sorteio",
+    "Repete o sorteio",
+    "Prevê",
+    "Apaga",
+    "Cobra"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-10",
+   "q": "A síntese da leitura é:",
+   "o": [
+    "Fato",
+    "Dado",
+    "Lei",
+    "Interpretação",
+    "Fonte"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "r10-12",
+   "q": "Qual é a característica de uma pergunta aberta?",
+   "o": [
+    "Pede sim ou não",
+    "Fala de terceiros",
+    "Convida à reflexão",
+    "Pede data",
+    "Exige prova"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-13",
+   "q": "Como classificar: \"O sorteio do curso não repete runas na mesma leitura.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-14",
+   "q": "Diante de sofrimento intenso, o correto é:",
+   "o": [
+    "Prever",
+    "Prometer",
+    "Ignorar",
+    "Acolher e sugerir apoio",
+    "Cobrar"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r10-16",
+   "q": "Como classificar: \"Os valores das runas são dados de runologia.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-17",
+   "q": "Como classificar: \"Manuais modernos recomendam cautela em temas graves.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-18",
+   "q": "Como classificar: \"O sorteio físico é mais verdadeiro que o digital.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-19",
+   "q": "Como classificar: \"Praticantes preferem peças físicas por razões simbólicas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-20",
+   "q": "Como classificar: \"A ligação entre as varetas de Tácito e o método moderno é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-21",
+   "q": "Como classificar: \"Tácito descreve sorteio de varetas marcadas, sem mencionar runas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-22",
+   "q": "Como classificar: \"O registro confirma que a previsão acertou.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-23",
+   "q": "O sorteio digital usa:",
+   "o": [
+    "Peças de madeira",
+    "Pedras",
+    "Gerador pseudoaleatório",
+    "Sacos",
+    "Pano"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-24",
+   "q": "Como classificar: \"O Diário rúnico do curso guarda registros localmente.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r10-26",
+   "q": "Diante de tema de saúde a consulta:",
+   "o": [
+    "Substitui o médico",
+    "Faz diagnóstico",
+    "Confirma exames",
+    "Não substitui profissional",
+    "Dá receita"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-27",
+   "q": "O que Tácito descreve na Germânia, cap. 10?",
+   "o": [
+    "Uma leitura de 9 runas",
+    "Sorteio de varetas marcadas, sem citar runas",
+    "Um oráculo com runas",
+    "Um poema",
+    "Uma bindrune"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-28",
+   "q": "O que registrar numa consulta?",
+   "o": [
+    "Só a runa",
+    "Só a data",
+    "Data, pergunta, método e runas",
+    "Nada",
+    "Só o resultado"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-29",
+   "q": "Como classificar: \"Uma runa confirma um diagnóstico.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-30",
+   "q": "Perguntas sobre terceiros exigem:",
+   "o": [
+    "Segredo",
+    "Previsão",
+    "Pressa",
+    "Cobrança",
+    "Cuidado e consentimento"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-31",
+   "q": "Como classificar: \"A consulta revela o futuro com certeza.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "r10-33",
+   "q": "Como classificar: \"A síntese de uma leitura é interpretação do consulente.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-34",
+   "q": "As posições dos métodos modernos são:",
+   "o": [
+    "Fatos históricos",
+    "Convenções modernas",
+    "Regras de Kylver",
+    "Leis nórdicas",
+    "Dados de Rök"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-35",
+   "q": "Como classificar: \"A Germânia de Tácito é do ano 98 d.C.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r10-36",
+   "q": "Um método de 5 runas é chamado de:",
+   "o": [
+    "Linha",
+    "Roda",
+    "Círculo",
+    "Espiral",
+    "Cruz"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-37",
+   "q": "Um método de 1 runa dá:",
+   "o": [
+    "Conselho do momento",
+    "Cruz completa",
+    "Três grupos",
+    "Previsão",
+    "Resultado seguro"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-38",
+   "q": "Como classificar: \"A leitura deve ser formulada como hipótese de reflexão.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-39",
+   "q": "O sorteio de estudo do curso:",
+   "o": [
+    "Usa invertidas",
+    "Repete runas",
+    "Prevê eventos",
+    "Não repete runas e não usa invertidas",
+    "É secreto"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r10-40",
+   "q": "Como classificar: \"A tradição moderna trata a consulta como diálogo com os símbolos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

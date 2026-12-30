@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch12",
+ "questions": [
+  {
+   "id": "r12-01",
+   "q": "Quem popularizou a runa em branco?",
+   "o": [
+    "Guido von List",
+    "Edred Thorsson",
+    "Ralph Blum",
+    "Tácito",
+    "Snorri"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-02",
+   "q": "Como classificar: \"The Book of Runes é de Ralph Blum, 1982.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-03",
+   "q": "A inversão é um recurso:",
+   "o": [
+    "Atestado em Kylver",
+    "Citado em Tácito",
+    "Gravado em Rök",
+    "Dos poemas rúnicos",
+    "Moderno"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-04",
+   "q": "Como classificar: \"As inscrições antigas distinguem runas invertidas.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-05",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r12-06",
+   "q": "Uma pergunta de avaliação de sistema é:",
+   "o": [
+    "Quem o criou?",
+    "Qual a cor?",
+    "Quanto custa?",
+    "Quem usa?",
+    "Quantas runas há no saco?"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-07",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r12-08",
+   "q": "Como classificar: \"Rotular o sistema evita confusões.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-09",
+   "q": "O uso político de símbolos rúnicos por regimes extremistas é:",
+   "o": [
+    "Um mérito",
+    "Parte da história a ser tratada com clareza",
+    "Irrelevante",
+    "Uma tradição antiga",
+    "Uma regra de leitura"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-10",
+   "q": "Um sistema transparente:",
+   "o": [
+    "Esconde a autoria",
+    "Cita 'saber secreto'",
+    "Alega ser antigo",
+    "Declara ser reconstrução moderna",
+    "Evita datas"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "r12-12",
+   "q": "Quantas runas tem o Futhark Armanen?",
+   "o": [
+    "16",
+    "24",
+    "18",
+    "33",
+    "28"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-13",
+   "q": "Como classificar: \"A transposição dos poemas para a divinação é leitura moderna.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-14",
+   "q": "Como classificar: \"O Futhark Armanen é de Guido von List, início do século XX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-15",
+   "q": "Como classificar: \"Os poemas rúnicos descrevem leituras divinatórias.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-16",
+   "q": "Como classificar: \"Todo sistema de runas é saber antigo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-17",
+   "q": "Como classificar: \"A runa em branco é uma runa histórica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-18",
+   "q": "Sistemas que prometem saber antigo sem fonte merecem:",
+   "o": [
+    "Cautela",
+    "Confiança",
+    "Citação",
+    "Pressa",
+    "Cobrança"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-19",
+   "q": "O que é uma runa invertida?",
+   "o": [
+    "Runa dupla",
+    "Runa de Odin",
+    "Runa em branco",
+    "Runa lida de cabeça para baixo",
+    "Runa de pedra"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-20",
+   "q": "Como classificar: \"Alguns manuais modernos leem a inversão em runas assimétricas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-21",
+   "q": "Como classificar: \"O uso político de símbolos rúnicos faz parte da história a ser tratada com clareza.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura crítica."
+  },
+  {
+   "id": "r12-22",
+   "q": "Como classificar: \"A inversão é recurso interpretativo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-23",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r12-24",
+   "q": "Runas simétricas:",
+   "o": [
+    "Sempre invertem",
+    "São do Terceiro Ætt",
+    "Não existem",
+    "São as mais fortes",
+    "Não têm posição invertida"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-25",
+   "q": "Em que ano foi publicado The Book of Runes?",
+   "o": [
+    "1982",
+    "1708",
+    "1904",
+    "1987",
+    "1250"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-26",
+   "q": "O Futhark Armanen é de:",
+   "o": [
+    "Odin",
+    "Snorri",
+    "Tácito",
+    "Guido von List",
+    "Ole Worm"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-27",
+   "q": "Para usar mais de um sistema, deve-se:",
+   "o": [
+    "Misturar sem avisar",
+    "Rotular qual foi usado",
+    "Escolher o mais antigo",
+    "Esconder",
+    "Evitar registros"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-28",
+   "q": "Como classificar: \"Há praticantes que consultam com o Younger Futhark ou o Futhorc.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-29",
+   "q": "Os poemas rúnicos são fontes:",
+   "o": [
+    "Tardias e parciais",
+    "Antigas e completas",
+    "Manuais de leitura",
+    "Inscrições",
+    "Eddas"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-30",
+   "q": "Qual é a referência principal do curso?",
+   "o": [
+    "Armanen",
+    "Futhorc",
+    "Younger Futhark",
+    "Blum",
+    "Elder Futhark"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-31",
+   "q": "Como classificar: \"Autores como Thorsson reorganizam o futhark em esquemas próprios.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-32",
+   "q": "Como classificar: \"O Armanen tem 18 runas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "r12-33",
+   "q": "Como classificar: \"Há praticantes que rejeitam a runa em branco e outros que a usam.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-34",
+   "q": "O Futhark Armanen foi criado:",
+   "o": [
+    "Com base em Kylver",
+    "Sem apoio em inscrições históricas",
+    "A partir de Vimose",
+    "Segundo Rök",
+    "Segundo Jelling"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-35",
+   "q": "Como classificar: \"O Elder Futhark tem 24 runas e nenhuma é em branco.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-36",
+   "q": "Como classificar: \"A escolha de sistema é pessoal, mas deve ser informada.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-37",
+   "q": "Como classificar: \"As cinco perguntas ajudam a avaliar a origem de um sistema.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-38",
+   "q": "Quantas runas tem o Younger Futhark?",
+   "o": [
+    "24",
+    "16",
+    "18",
+    "33",
+    "12"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-39",
+   "q": "A runa em branco faz parte do Elder Futhark histórico?",
+   "o": [
+    "Sim",
+    "Sim, a 25ª",
+    "Sim, do 3º Ætt",
+    "Não",
+    "Sim, de Kylver"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r12-40",
+   "q": "Como classificar: \"O Futhark Armanen é um sistema histórico.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

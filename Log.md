@@ -465,3 +465,10 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Nomes dos Ættir (Freyr e Freyja, Hagal, Tyr) tratados como convenção moderna, e não como dado histórico.
 - `js/core/runes.js` (filtros, comparação, camadas, sorteio de 1/3/5/9 runas sem invertidas, validação) e rota `#/runes` (Enciclopédia rúnica, com alternância de camadas, comparador e sorteio de estudo). Corrigido na hora um bug em que o filtro 'Todos os Ættir' retornava 0 (valor '0' como texto).
 - 472 testes passando (`tests/runes-data.test.mjs`, `tests/runes.test.mjs`).
+
+## 2026-12-30 (52) — Runas: Módulo III (Cap. 8–12)
+- Cap. 8 (magia germânica), 9 (correspondências), 10 (métodos de consulta), 11 (interpretação avançada) e 12 (invertidas e sistemas alternativos) `ready`: 12 de 14 capítulos prontos. Cada um com 5 aulas, 40 questões e prática de classificação de 23 itens.
+- Postura aplicada: sem tabela universal de correspondências (cada correspondência exige autor, obra e ano); bindrunes de intenção, galdr reconstruído, runas invertidas, runa em branco (Blum, 1982) e Armanen (List) tratados como criações modernas; a Germânia de Tácito (cap. 10) descreve sorteio de varetas sem citar runas; viés de confirmação e efeito Forer ensinados como proteção do consulente; cautela com saúde, finanças, direito e luto.
+- Sorteio de estudo da enciclopédia agora mostra o nome da posição (`SPREADS` em `js/core/runes.js`, convenções modernas para 1, 3, 5 e 9 runas).
+- **A conferir:** Ljóðatal como Hávamál 146 a 163; MacLeod e Mees (2006) como ano; Tácito, Germânia 10; "merkstave" como termo; classificação de runas simétricas por forma (usei só Gebo, Isa, Ingwaz e Dagaz como exemplos); detalhes sobre o Armanen (18 runas) e o ambiente völkisch.
+- 473 testes passando.

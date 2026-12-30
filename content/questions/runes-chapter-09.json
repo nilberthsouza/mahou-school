@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch09",
+ "questions": [
+  {
+   "id": "r09-01",
+   "q": "Equivalências entre Tarot e runas são:",
+   "o": [
+    "Fatos naturais",
+    "Dados históricos",
+    "Propostas de autores",
+    "Regras de inscrição",
+    "Leis"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-02",
+   "q": "Os nomes Tiwaz e Ingwaz mostram:",
+   "o": [
+    "Ligação por nome a figuras míticas",
+    "Que todas as runas têm deuses",
+    "Que não há runas de deuses",
+    "Cores antigas",
+    "Elementos antigos"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-03",
+   "q": "Como classificar: \"A tradição esotérica moderna propõe deuses para cada runa.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-04",
+   "q": "Como classificar: \"As equivalências entre sistemas são propostas de autores.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-05",
+   "q": "Como classificar: \"A divergência entre tabelas mostra o caráter interpretativo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-06",
+   "q": "O que é uma correspondência rúnica?",
+   "o": [
+    "Ligação proposta por um autor entre runa e outro elemento",
+    "Letra do alfabeto",
+    "Nome de pedra",
+    "Verso de poema",
+    "Cidade"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-07",
+   "q": "A ligação de runas a signos é:",
+   "o": [
+    "Dado germânico antigo",
+    "Fato de Kylver",
+    "Sincretismo moderno",
+    "Doutrina de Odin",
+    "Regra de Rök"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-08",
+   "q": "Como classificar: \"O nome Tiwaz remete a Tyr.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-09",
+   "q": "Como classificar: \"Comparar tabelas lado a lado é exercício de estudo.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-10",
+   "q": "Como classificar: \"As fontes antigas não registram cores ou elementos para as runas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-11",
+   "q": "A árvore da vida é uma estrutura:",
+   "o": [
+    "Nórdica antiga",
+    "Rúnica",
+    "Viking",
+    "Anglo-saxã",
+    "Cabalística"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-12",
+   "q": "Como classificar: \"Autor, obra e ano identificam a origem de uma tabela.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-13",
+   "q": "Como classificar: \"Existe uma tabela universal de correspondências rúnicas.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r09-15",
+   "q": "Como classificar: \"Alguns autores ligam runas à árvore da vida cabalística.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-16",
+   "q": "Como classificar: \"As runas têm correspondência astrológica antiga comprovada.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-17",
+   "q": "Como classificar: \"Manuais modernos atribuem cores e elementos às runas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-18",
+   "q": "Existe tabela universal de correspondências rúnicas?",
+   "o": [
+    "Não",
+    "Sim, a de Thorsson",
+    "Sim, a de Blum",
+    "Sim, a de Tácito",
+    "Sim, a de Snorri"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-19",
+   "q": "Como classificar: \"Cada runa pertence a um deus em fontes antigas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-20",
+   "q": "Como classificar: \"Atribuir cores às runas é prática de autores modernos.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Camada moderna."
+  },
+  {
+   "id": "r09-21",
+   "q": "Ligações de runas a elementos como fogo ou água são:",
+   "o": [
+    "Fatos de Kylver",
+    "Criações modernas",
+    "Doutrina de Rök",
+    "Dados de Tácito",
+    "Citações do Hávamál"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-22",
+   "q": "Misturar tabelas de autores sem avisar:",
+   "o": [
+    "É recomendável",
+    "É obrigatório",
+    "Não importa",
+    "Deve ser evitado",
+    "É tradição"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-23",
+   "q": "Como classificar: \"A ligação de Tiwaz a Tyr se apoia no nome da runa.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Base textual."
+  },
+  {
+   "id": "r09-24",
+   "q": "O que é sincretismo?",
+   "o": [
+    "Uma runa",
+    "Um deus",
+    "Uma pedra",
+    "Um poema",
+    "Mistura de tradições"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-25",
+   "q": "A ligação entre Ansuz e Odin é:",
+   "o": [
+    "Leitura moderna a partir de um nome que significa deus",
+    "Fato de Kylver",
+    "Dado de Rök",
+    "Registro romano",
+    "Lei viking"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-26",
+   "q": "Qual runa tem nome ligado a Tyr?",
+   "o": [
+    "Fehu",
+    "Dagaz",
+    "Laguz",
+    "Tiwaz",
+    "Berkano"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-27",
+   "q": "O que se deve registrar de cada correspondência?",
+   "o": [
+    "Só a runa",
+    "Autor, obra e ano",
+    "Só a cor",
+    "Só o elemento",
+    "Nada"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-28",
+   "q": "Como classificar: \"Misturar tabelas de autores diferentes não altera nada.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-29",
+   "q": "Em consulta, uma correspondência é:",
+   "o": [
+    "Ponto de partida de reflexão",
+    "Verdade absoluta",
+    "Previsão",
+    "Obrigação",
+    "Ordem"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-30",
+   "q": "Fontes germânicas antigas registram cores para runas?",
+   "o": [
+    "Sim",
+    "Sim, no Hávamál",
+    "Sim, em Kylver",
+    "Sim, em Rök",
+    "Não há comprovação disso"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "r09-32",
+   "q": "Como classificar: \"Autores modernos propõem tabelas de correspondências.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-33",
+   "q": "Como classificar: \"As cores das runas são um saber antigo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r09-35",
+   "q": "A divergência entre tabelas de dois autores mostra:",
+   "o": [
+    "Que um deles errou sempre",
+    "Uma tabela antiga",
+    "O caráter interpretativo",
+    "Um segredo",
+    "Que runas são variáveis em inscrições"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r09-37",
+   "q": "A ligação de Thurisaz a Thor é:",
+   "o": [
+    "Associação moderna",
+    "Atestada em Kylver",
+    "Dado de Rök",
+    "Fato do Hávamál",
+    "Registro romano"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-38",
+   "q": "O exercício final do capítulo é:",
+   "o": [
+    "Decorar cores",
+    "Comparar tabelas e registrar divergências",
+    "Escolher a melhor tabela",
+    "Prever eventos",
+    "Copiar um autor"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-39",
+   "q": "Como classificar: \"Fontes germânicas antigas não ligam runas a signos do zodíaco.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r09-40",
+   "q": "Como classificar: \"A ligação de uma runa a um deus específico é, em geral, interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

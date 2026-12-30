@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: magia e escrita: o que as fontes dizem.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Magia e escrita: o que as fontes dizem"
+    },
+    {
+     "type": "p",
+     "text": "Algumas inscrições rúnicas têm caráter que estudiosos chamam de mágico ou ritual: fórmulas repetidas, palavras sem sentido gramatical claro, objetos de proteção e amuletos. O estudo mais citado é o de MacLeod e Mees, Runic Amulets and Magic Objects (2006), que reúne e examina essas peças criticamente. Mesmo entre elas, muitas leituras são incertas, e a interpretação 'mágica' é sempre uma hipótese que depende da leitura do texto e do objeto."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo de peça",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Amuletos",
+       "Objetos pequenos com inscrição curta"
+      ],
+      [
+       "Fórmulas",
+       "Sequências repetidas, às vezes de sentido discutido"
+      ],
+      [
+       "Objetos de uso",
+       "Armas, joias e utensílios com nome ou marca"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Amuleto",
+       "Objeto com inscrição protetora, em hipótese."
+      ],
+      [
+       "Fórmula",
+       "Sequência de runas repetida."
+      ],
+      [
+       "Runic Amulets and Magic Objects",
+       "Estudo crítico de MacLeod e Mees."
+      ],
+      [
+       "Leitura incerta",
+       "Texto que admite mais de uma leitura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Estudiosos catalogam inscrições que podem ter função ritual ou protetora."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna fala de 'poder das runas' como sistema."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O caráter mágico de uma inscrição é hipótese que depende da leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há catálogos acadêmicos que reúnem as peças."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a maioria das inscrições rúnicas é mágica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que obra estuda criticamente amuletos rúnicos?",
+     "o": [
+      "Runelore",
+      "The Book of Runes",
+      "Runic Amulets and Magic Objects",
+      "Germânia",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Amuleto",
+       "Objeto com inscrição protetora, em hipótese."
+      ],
+      [
+       "Fórmula",
+       "Sequência de runas repetida."
+      ],
+      [
+       "Runic Amulets and Magic Objects",
+       "Estudo crítico de MacLeod e Mees."
+      ],
+      [
+       "Leitura incerta",
+       "Texto que admite mais de uma leitura."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A maioria das inscrições rúnicas é mágica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a inscrição",
+      "Examinar o objeto",
+      "Comparar peças",
+      "Formular hipótese"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: galdr, encantamentos e o hávamál.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Galdr, encantamentos e o Hávamál"
+    },
+    {
+     "type": "p",
+     "text": "Galdr é termo nórdico antigo ligado a canto e encantamento; aparece em fontes literárias como a Edda Poética. No Hávamál, depois do Rúnatal vem uma lista de encantamentos (estrofes 146 a 163, os Ljóðatal) que Odin diz conhecer, de proteção, cura e outros efeitos. São textos poéticos do período cristão, e não manuais de prática. Reconstruções modernas de 'galdr' como canto de runas são construções contemporâneas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "Galdr",
+       "Termo ligado a encantamento cantado"
+      ],
+      [
+       "Ljóðatal",
+       "Lista de encantamentos em Hávamál 146 a 163"
+      ],
+      [
+       "Reconstrução moderna",
+       "Prática atual inspirada nas fontes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Galdr",
+       "Encantamento cantado."
+      ],
+      [
+       "Ljóðatal",
+       "Lista de encantamentos do Hávamál."
+      ],
+      [
+       "Fonte literária",
+       "Texto poético tardio."
+      ],
+      [
+       "Reconstrução",
+       "Prática atual inspirada no texto."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Hávamál contém uma lista de encantamentos atribuídos a Odin."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Neopagãos germânicos reconstroem práticas de canto inspiradas nos poemas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O texto é poesia mítica, e não instrução prática."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há grupos que praticam canto rúnico como exercício moderno."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Hávamál ensina um método de galdr é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que são os Ljóðatal?",
+     "o": [
+      "Inscrição de Kylver",
+      "Poema de Rök",
+      "Lista de encantamentos no Hávamál",
+      "Mapa dos Ættir",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Galdr",
+       "Encantamento cantado."
+      ],
+      [
+       "Ljóðatal",
+       "Lista de encantamentos do Hávamál."
+      ],
+      [
+       "Fonte literária",
+       "Texto poético tardio."
+      ],
+      [
+       "Reconstrução",
+       "Prática atual inspirada no texto."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Hávamál ensina um método de galdr: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler o poema",
+      "Notar a data",
+      "Separar mito e prática",
+      "Concluir com cautela"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: bindrunes: o que são e o que se sabe.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Bindrunes: o que são e o que se sabe"
+    },
+    {
+     "type": "p",
+     "text": "Bindrune é a junção de duas ou mais runas em um só sinal, compartilhando traços. Existem em inscrições históricas, com função muitas vezes simplesmente de economia de espaço ou de assinatura. Bindrunes de 'poder' com propósito mágico definido, desenhadas por intenção, são sobretudo criação da prática moderna. O Construtor de bindrunes, como ferramenta do curso, é um exercício de desenho e estudo, e não promete efeito."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "Bindrune histórica",
+       "Existe em inscrições; função variável"
+      ],
+      [
+       "Bindrune moderna de intenção",
+       "Prática contemporânea"
+      ],
+      [
+       "Desenho de estudo",
+       "Exercício de composição"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Bindrune",
+       "Junção de runas em um só sinal."
+      ],
+      [
+       "Economia de espaço",
+       "Possível função histórica."
+      ],
+      [
+       "Bindrune de intenção",
+       "Prática moderna."
+      ],
+      [
+       "Desenho de estudo",
+       "Exercício didático."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há bindrunes em inscrições históricas, com funções variadas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Praticantes modernos desenham bindrunes de intenção."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A função de cada bindrune histórica é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há desenhos de bindrunes feitos como exercício."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que toda bindrune histórica tinha função mágica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é uma bindrune?",
+     "o": [
+      "Um poema rúnico",
+      "Junção de duas ou mais runas em um sinal",
+      "Um tipo de pedra",
+      "Um nome de deus",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Bindrune",
+       "Junção de runas em um só sinal."
+      ],
+      [
+       "Economia de espaço",
+       "Possível função histórica."
+      ],
+      [
+       "Bindrune de intenção",
+       "Prática moderna."
+      ],
+      [
+       "Desenho de estudo",
+       "Exercício didático."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Toda bindrune histórica tinha função mágica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher runas",
+      "Combinar traços",
+      "Conferir legibilidade",
+      "Registrar o propósito"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: amuletos, talismãs e ritos modernos.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Amuletos, talismãs e ritos modernos"
+    },
+    {
+     "type": "p",
+     "text": "Amuletos com runas existem em achados arqueológicos; a função exata é, muitas vezes, hipótese. Hoje, joias e objetos com runas são comuns. Ritos modernos que usam runas (talhar, tingir, cantar) são práticas contemporâneas, com variações entre grupos e autores, como Edred Thorsson. O curso trata essas práticas como objeto de estudo e não ensina a aplicá-las como remédio ou proteção garantida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prática",
+      "Camada"
+     ],
+     "rows": [
+      [
+       "Amuleto arqueológico",
+       "Histórica, função em hipótese"
+      ],
+      [
+       "Joia com runas",
+       "Prática contemporânea"
+      ],
+      [
+       "Rito moderno",
+       "Prática contemporânea, varia entre autores"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Amuleto arqueológico",
+       "Achado com inscrição."
+      ],
+      [
+       "Joia rúnica",
+       "Objeto contemporâneo."
+      ],
+      [
+       "Rito moderno",
+       "Prática atual."
+      ],
+      [
+       "Edred Thorsson",
+       "Autor de sistema esotérico moderno."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há amuletos com runas em achados arqueológicos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Grupos modernos adotam ritos com runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A função de um amuleto antigo costuma ser hipótese."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Joias e objetos com runas são comuns hoje."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um amuleto rúnico garante proteção é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que camada pertence um rito rúnico atual?",
+     "o": [
+      "Fato histórico",
+      "Doutrina medieval",
+      "Dado de Kylver",
+      "Prática contemporânea",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Amuleto arqueológico",
+       "Achado com inscrição."
+      ],
+      [
+       "Joia rúnica",
+       "Objeto contemporâneo."
+      ],
+      [
+       "Rito moderno",
+       "Prática atual."
+      ],
+      [
+       "Edred Thorsson",
+       "Autor de sistema esotérico moderno."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um amuleto rúnico garante proteção: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Achado",
+      "Hipótese de uso",
+      "Prática atual",
+      "Estudo crítico"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: prática documentada e reconstrução moderna.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Prática documentada e reconstrução moderna"
+    },
+    {
+     "type": "p",
+     "text": "Para cada afirmação sobre magia rúnica, pergunte: há um texto ou objeto que a sustente? Qual a data? Quem a interpreta? O que está documentado inclui inscrições, um conjunto de poemas e relatos literários. O que é reconstrução moderna inclui sistemas completos de práticas, tabelas de correspondências e rituais estruturados. Os dois níveis podem coexistir no estudo, desde que rotulados. A ética do curso pede que ninguém seja induzido a abandonar tratamento médico ou decisão legal por causa de runas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "Há fonte?",
+       "Evita invenção"
+      ],
+      [
+       "Qual a data?",
+       "Evita anacronismo"
+      ],
+      [
+       "Quem interpreta?",
+       "Identifica a camada"
+      ],
+      [
+       "Quais os riscos?",
+       "Protege o consulente"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Documentado",
+       "Atestado em texto ou objeto."
+      ],
+      [
+       "Reconstrução",
+       "Montagem moderna a partir de fragmentos."
+      ],
+      [
+       "Anacronismo",
+       "Atribuir a uma época algo posterior."
+      ],
+      [
+       "Ética",
+       "Evitar dano ao consulente."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Inscrições e poemas são fontes documentadas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Sistemas rituais completos são construções modernas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Quem estuda deve rotular cada camada."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A consulta rúnica não substitui orientação profissional."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as runas substituem tratamento médico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual pergunta evita anacronismo?",
+     "o": [
+      "Qual a data da fonte?",
+      "Quem gostou da runa?",
+      "Qual a cor da runa?",
+      "Quantas runas há?",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Documentado",
+       "Atestado em texto ou objeto."
+      ],
+      [
+       "Reconstrução",
+       "Montagem moderna a partir de fragmentos."
+      ],
+      [
+       "Anacronismo",
+       "Atribuir a uma época algo posterior."
+      ],
+      [
+       "Ética",
+       "Evitar dano ao consulente."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As runas substituem tratamento médico: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Citar a fonte",
+      "Datar",
+      "Identificar o autor",
+      "Avaliar riscos"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

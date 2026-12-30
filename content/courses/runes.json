@@ -259,37 +259,182 @@
     {
       "id": "ch08",
       "title": "Runas e magia germânica",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Magia e escrita nas fontes, galdr e Hávamál, bindrunes, amuletos e ritos modernos, e a distinção entre prática documentada e reconstrução.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Magia e escrita: o que as fontes dizem",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Galdr, encantamentos e o Hávamál",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Bindrunes: o que são e o que se sabe",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Amuletos, talismãs e ritos modernos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Prática documentada e reconstrução moderna",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-08.json",
+      "questionsFile": "content/questions/runes-chapter-08.json",
+      "practicalFile": "content/practical-exams/runes-chapter-08-classify.json"
     },
     {
       "id": "ch09",
       "title": "Runas e correspondências",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Como se propõem correspondências com deuses, elementos, cores e sistemas, por que não há tabela universal e como citar tabelas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Correspondências: o que são e de onde vêm",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Deuses e runas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Elementos, cores e outras tabelas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Astrologia, números e sistemas comparados",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Como citar e usar tabelas com critério",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-09.json",
+      "questionsFile": "content/questions/runes-chapter-09.json",
+      "practicalFile": "content/practical-exams/runes-chapter-09-classify.json"
     },
     {
       "id": "ch10",
       "title": "Métodos de consulta",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Pergunta, métodos de 1, 3, 5 e 9 runas, sorteio físico e digital, leitura em camadas, registro e cuidados.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Preparar a consulta: pergunta e intenção",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Métodos de 1, 3, 5 e 9 runas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Sorteio físico e digital",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Leitura em camadas e registro",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Cuidados na consulta",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-10.json",
+      "questionsFile": "content/questions/runes-chapter-10.json",
+      "practicalFile": "content/practical-exams/runes-chapter-10-classify.json"
     },
     {
       "id": "ch11",
       "title": "Interpretação avançada",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Combinações, posições, viés de confirmação, contradições e estudos de caso de leitura.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Combinações e sequências",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Leitura da posição e dos grupos",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Viés de confirmação e outros vieses",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Contradições e leituras difíceis",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Estudos de caso de leitura",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-11.json",
+      "questionsFile": "content/questions/runes-chapter-11.json",
+      "practicalFile": "content/practical-exams/runes-chapter-11-classify.json"
     },
     {
       "id": "ch12",
       "title": "Runas invertidas e sistemas alternativos",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Runas invertidas, runa em branco, Armanen e outros sistemas, Younger Futhark e Futhorc, e como avaliar sistemas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Runas invertidas: o que são",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "A runa em branco",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Sistemas alternativos: Armanen e outros",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Younger Futhark e Futhorc em consulta",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Escolhendo e avaliando sistemas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-12.json",
+      "questionsFile": "content/questions/runes-chapter-12.json",
+      "practicalFile": "content/practical-exams/runes-chapter-12-classify.json"
     },
     {
       "id": "ch13",

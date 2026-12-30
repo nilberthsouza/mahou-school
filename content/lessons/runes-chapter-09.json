@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: correspondências: o que são e de onde vêm.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Correspondências: o que são e de onde vêm"
+    },
+    {
+     "type": "p",
+     "text": "Correspondência é uma ligação que um autor propõe entre uma runa e outra coisa: um deus, um elemento, uma cor, uma planta, uma pedra, um signo. Não existe tabela universal de correspondências rúnicas. Cada tabela pertence a um autor ou a uma tradição, e muitas combinam fontes de épocas distintas. Regra do curso: sempre registrar o autor e a obra de cada correspondência, e tratá-la como proposta, e não como fato."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Exigência"
+     ],
+     "rows": [
+      [
+       "Autor",
+       "Quem propõe?"
+      ],
+      [
+       "Obra e data",
+       "Onde e quando?"
+      ],
+      [
+       "Tipo",
+       "Histórica, mitológica ou moderna?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Correspondência",
+       "Ligação proposta entre uma runa e outro elemento."
+      ],
+      [
+       "Tabela de autor",
+       "Conjunto atribuído a uma obra."
+      ],
+      [
+       "Tabela universal",
+       "Não existe."
+      ],
+      [
+       "Rotular",
+       "Registrar autor, obra e camada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As fontes antigas não trazem tabelas de correspondências com elementos ou cores."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Autores modernos propõem tabelas de correspondências."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Cada tabela é leitura de um autor."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há manuais que apresentam correspondências como guia de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma tabela universal de correspondências rúnicas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe tabela universal de correspondências?",
+     "o": [
+      "Não existe",
+      "Existe, a de Thorsson",
+      "Existe, a de Blum",
+      "Existe, a de Tácito",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Correspondência",
+       "Ligação proposta entre uma runa e outro elemento."
+      ],
+      [
+       "Tabela de autor",
+       "Conjunto atribuído a uma obra."
+      ],
+      [
+       "Tabela universal",
+       "Não existe."
+      ],
+      [
+       "Rotular",
+       "Registrar autor, obra e camada."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe uma tabela universal de correspondências rúnicas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o autor",
+      "Registrar a obra",
+      "Datar",
+      "Classificar a camada"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: deuses e runas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Deuses e runas"
+    },
+    {
+     "type": "p",
+     "text": "Algumas runas têm ligação textual com deuses: Tiwaz com Tyr (pelo próprio nome), Ing com Ing ou Yngvi, e Ansuz com 'deus' (áss). Outras ligações, como Fehu a Freyr, Thurisaz a Thor ou Berkano a Frigg, são associações propostas por autores modernos, e variam. Em inscrições antigas, runas não aparecem como símbolos de deuses específicos. A ligação mais sólida, a de Tiwaz, é de nome."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Ligação"
+     ],
+     "rows": [
+      [
+       "Tiwaz",
+       "Nome ligado ao deus Tyr (base textual)"
+      ],
+      [
+       "Ingwaz",
+       "Nome ligado a Ing (fontes tardias)"
+      ],
+      [
+       "Ansuz",
+       "'Deus' em geral; Odin é leitura moderna"
+      ],
+      [
+       "Thurisaz",
+       "'Gigante'; Thor é associação moderna"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Tiwaz",
+       "Nome ligado a Tyr."
+      ],
+      [
+       "Ingwaz",
+       "Nome ligado a Ing."
+      ],
+      [
+       "Ansuz",
+       "'Deus' em sentido amplo."
+      ],
+      [
+       "Thor e Thurisaz",
+       "Associação moderna."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O nome Tiwaz remete a Tyr."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Autores modernos propõem deuses para cada runa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A ligação de uma runa a um deus específico é, em geral, interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes homenageiam deuses ao estudar runas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que cada runa pertence a um deus em fontes antigas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que runa tem nome ligado a um deus por base textual?",
+     "o": [
+      "Tiwaz",
+      "Fehu",
+      "Raidho",
+      "Laguz",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tiwaz",
+       "Nome ligado a Tyr."
+      ],
+      [
+       "Ingwaz",
+       "Nome ligado a Ing."
+      ],
+      [
+       "Ansuz",
+       "'Deus' em sentido amplo."
+      ],
+      [
+       "Thor e Thurisaz",
+       "Associação moderna."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Cada runa pertence a um deus em fontes antigas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler o nome",
+      "Achar a fonte",
+      "Separar a associação moderna",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: elementos, cores e outras tabelas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Elementos, cores e outras tabelas"
+    },
+    {
+     "type": "p",
+     "text": "Elementos (fogo, água, terra, ar), cores, árvores, plantas e pedras ligados a runas são criações modernas, de autores como Edred Thorsson ou de manuais populares, e diferem entre si. A mesma runa pode ter cores diferentes em dois livros. As tabelas servem para estudo comparado: se dois autores divergem, isso mostra o caráter interpretativo. Nenhuma delas deve ser apresentada como saber antigo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "Elementos",
+       "Modernos, variam entre autores"
+      ],
+      [
+       "Cores",
+       "Modernas, variam"
+      ],
+      [
+       "Plantas e pedras",
+       "Modernas, variam"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Elemento",
+       "Fogo, água, terra ou ar atribuído."
+      ],
+      [
+       "Cor",
+       "Cor atribuída por um autor."
+      ],
+      [
+       "Divergência",
+       "Autores propõem tabelas diferentes."
+      ],
+      [
+       "Estudo comparado",
+       "Comparar tabelas de autores."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As fontes antigas não registram cores para as runas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos atribuem cores e elementos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A divergência entre tabelas mostra o caráter interpretativo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Estudar duas tabelas lado a lado é exercício útil."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as cores das runas são um saber antigo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que mostra a divergência entre tabelas de autores?",
+     "o": [
+      "Caráter interpretativo",
+      "Erro de impressão",
+      "Prova de antiguidade",
+      "Segredo oculto",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Elemento",
+       "Fogo, água, terra ou ar atribuído."
+      ],
+      [
+       "Cor",
+       "Cor atribuída por um autor."
+      ],
+      [
+       "Divergência",
+       "Autores propõem tabelas diferentes."
+      ],
+      [
+       "Estudo comparado",
+       "Comparar tabelas de autores."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As cores das runas são um saber antigo: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher a runa",
+      "Comparar autores",
+      "Anotar divergências",
+      "Concluir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: astrologia, números e sistemas comparados.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Astrologia, números e sistemas comparados"
+    },
+    {
+     "type": "p",
+     "text": "Runas são também ligadas a signos, planetas, números e à árvore da vida cabalística por autores do ocultismo moderno. Essas combinações misturam tradições distintas (nórdica, hermética, cabalística) e não derivam de fontes germânicas antigas. São sincretismo moderno e podem ser estudadas como tal. O estudo comparado com Tarot, I Ching ou Geomancia mostra que cada sistema tem estrutura própria; equivalências entre eles são propostas de autores, e não correspondências naturais."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Combinação",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "Runas e signos",
+       "Sincretismo moderno"
+      ],
+      [
+       "Runas e números",
+       "Proposta de autores"
+      ],
+      [
+       "Runas e árvore da vida",
+       "Sincretismo moderno"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Sincretismo",
+       "Mistura de tradições."
+      ],
+      [
+       "Astrologia rúnica",
+       "Proposta moderna."
+      ],
+      [
+       "Árvore da vida",
+       "Estrutura cabalística, não nórdica."
+      ],
+      [
+       "Equivalência",
+       "Proposta de autor entre sistemas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Fontes germânicas antigas não ligam runas a signos do zodíaco."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Autores modernos misturam tradições em suas tabelas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As equivalências entre sistemas são propostas de autores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Comparar sistemas ajuda a ver a estrutura de cada um."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as runas têm correspondência astrológica antiga comprovada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como classificar a ligação entre runas e signos?",
+     "o": [
+      "Sincretismo moderno",
+      "Fato histórico germânico",
+      "Inscrição de Kylver",
+      "Doutrina de Tácito",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Sincretismo",
+       "Mistura de tradições."
+      ],
+      [
+       "Astrologia rúnica",
+       "Proposta moderna."
+      ],
+      [
+       "Árvore da vida",
+       "Estrutura cabalística, não nórdica."
+      ],
+      [
+       "Equivalência",
+       "Proposta de autor entre sistemas."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As runas têm correspondência astrológica antiga comprovada: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o sistema",
+      "Ver a fonte",
+      "Notar a mistura",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: como citar e usar tabelas com critério.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como citar e usar tabelas com critério"
+    },
+    {
+     "type": "p",
+     "text": "Para usar uma tabela de correspondências com critério: registrar autor, obra e ano; separar o que é atestado (nome, valor, ordem) do que é proposta moderna; nunca misturar duas tabelas sem avisar; e aceitar que, para o mesmo objetivo de estudo, tabelas diferentes servem. Na consulta, uma correspondência é ponto de partida de reflexão, não verdade. O exercício do curso é comparar duas ou três tabelas e registrar onde divergem."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Prática"
+     ],
+     "rows": [
+      [
+       "1",
+       "Registrar autor, obra e ano"
+      ],
+      [
+       "2",
+       "Separar atestado de proposta"
+      ],
+      [
+       "3",
+       "Não misturar tabelas sem aviso"
+      ],
+      [
+       "4",
+       "Usar como ponto de partida"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Citar",
+       "Registrar autor, obra e ano."
+      ],
+      [
+       "Atestado",
+       "Dado confirmado em fonte."
+      ],
+      [
+       "Proposta",
+       "Ligação sugerida por autor."
+      ],
+      [
+       "Ponto de partida",
+       "Uso reflexivo da tabela."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Autor, obra e ano identificam a origem de uma tabela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Tabelas diferentes servem a usos de estudo diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Uma correspondência é ponto de partida de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar divergências é parte do exercício do curso."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que misturar tabelas de autores diferentes não altera nada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que registrar de uma tabela?",
+     "o": [
+      "Só a cor",
+      "Só o preço",
+      "Autor, obra e ano",
+      "Só o símbolo",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Citar",
+       "Registrar autor, obra e ano."
+      ],
+      [
+       "Atestado",
+       "Dado confirmado em fonte."
+      ],
+      [
+       "Proposta",
+       "Ligação sugerida por autor."
+      ],
+      [
+       "Ponto de partida",
+       "Uso reflexivo da tabela."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Misturar tabelas de autores diferentes não altera nada: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Anotar autor",
+      "Separar atestado",
+      "Comparar tabelas",
+      "Usar com critério"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
