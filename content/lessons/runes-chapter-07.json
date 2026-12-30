@@ -1,0 +1,856 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever tiwaz e berkano nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛏ Tiwaz e ᛒ Berkano"
+    },
+    {
+     "type": "p",
+     "text": "ᛏ Tiwaz (*tīwaz; transliteração t; valor /t/). Nome: o deus Tyr. Camada histórica: O nome liga-se ao deus Tyr e, no poema anglo-saxão, a 'honra' ou 'glória'. Camada mitológica e tradicional: Tyr, deus ligado à lei e à justiça, que perde a mão no lobo Fenrir. Camada esotérica moderna: justiça, sacrifício e honra. Aspecto construtivo: Coragem, justiça e compromisso. Aspecto destrutivo: Rigidez e sacrifício vão. Em consulta: Perguntas sobre decisões justas e compromissos."
+    },
+    {
+     "type": "p",
+     "text": "ᛒ Berkano (*berkanan; transliteração b; valor /b/). Nome: bétula. Camada histórica: O nome 'bétula' aparece nos poemas. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: nascimento e crescimento. Aspecto construtivo: Começos, cuidado e crescimento. Aspecto destrutivo: Dependência excessiva. Em consulta: Perguntas sobre novos começos e família."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛏ tiwaz",
+       "*tīwaz; /t/",
+       "o deus Tyr"
+      ],
+      [
+       "ᛒ berkano",
+       "*berkanan; /b/",
+       "bétula"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fctiwaz",
+     "cards": [
+      [
+       "ᛏ tiwaz",
+       "O deus tyr."
+      ],
+      [
+       "ᛒ berkano",
+       "Bétula."
+      ],
+      [
+       "Valor de tiwaz",
+       "/t/ (transliteração t)."
+      ],
+      [
+       "Valor de berkano",
+       "/b/ (transliteração b)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Tiwaz e berkano têm nomes reconstruídos (*tīwaz e *berkanan), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, tiwaz é associada a justiça, sacrifício e honra e berkano a nascimento e crescimento."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de tiwaz como 'coragem, justiça e compromisso' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, tiwaz e berkano servem para organizar reflexão: perguntas sobre decisões justas e compromissos e perguntas sobre novos começos e família"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que tiwaz ou berkano 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de tiwaz?",
+     "o": [
+      "o deus Tyr",
+      "auroque (boi selvagem)",
+      "alce (ou planta alce)",
+      "teixo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "tiwaz",
+       "o deus Tyr"
+      ],
+      [
+       "berkano",
+       "bétula"
+      ],
+      [
+       "tiwaz (valor)",
+       "/t/"
+      ],
+      [
+       "berkano (valor)",
+       "/b/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Tiwaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "tiwaz",
+      "berkano",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever ehwaz e mannaz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛖ Ehwaz e ᛗ Mannaz"
+    },
+    {
+     "type": "p",
+     "text": "ᛖ Ehwaz (*ehwaz; transliteração e; valor /e(ː)/). Nome: cavalo. Camada histórica: O nome 'cavalo' vem do poema anglo-saxão; a runa não consta no Younger Futhark. Camada mitológica e tradicional: Sem figura mítica fixa; o cavalo ocupa lugar em mitos nórdicos, como Sleipnir, sem ligação direta com a runa. Camada esotérica moderna: cavalo, movimento e parceria. Aspecto construtivo: Confiança, cooperação e avanço. Aspecto destrutivo: Dependência de parceiro. Em consulta: Perguntas sobre parcerias e deslocamentos."
+    },
+    {
+     "type": "p",
+     "text": "ᛗ Mannaz (*mannaz; transliteração m; valor /m/). Nome: homem, ser humano. Camada histórica: O nome 'homem' aparece nos poemas; Tácito cita Mannus, ancestral mítico dos germânicos. Camada mitológica e tradicional: Mannus, ancestral mítico nos relatos de Tácito (Germânia, 2), é por vezes associado ao nome, o que é interpretação. Camada esotérica moderna: humanidade e sociedade. Aspecto construtivo: Comunidade, colaboração e consciência de si. Aspecto destrutivo: Isolamento ou conformismo. Em consulta: Perguntas sobre relações e papel social."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛖ ehwaz",
+       "*ehwaz; /e(ː)/",
+       "cavalo"
+      ],
+      [
+       "ᛗ mannaz",
+       "*mannaz; /m/",
+       "homem, ser humano"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcehwaz",
+     "cards": [
+      [
+       "ᛖ ehwaz",
+       "Cavalo."
+      ],
+      [
+       "ᛗ mannaz",
+       "Homem, ser humano."
+      ],
+      [
+       "Valor de ehwaz",
+       "/e(ː)/ (transliteração e)."
+      ],
+      [
+       "Valor de mannaz",
+       "/m/ (transliteração m)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Ehwaz e mannaz têm nomes reconstruídos (*ehwaz e *mannaz), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, ehwaz é associada a cavalo, movimento e parceria e mannaz a humanidade e sociedade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de ehwaz como 'confiança, cooperação e avanço' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, ehwaz e mannaz servem para organizar reflexão: perguntas sobre parcerias e deslocamentos e perguntas sobre relações e papel social"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que ehwaz ou mannaz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de ehwaz?",
+     "o": [
+      "cavalo",
+      "ano, bom ano, colheita",
+      "herança, propriedade ancestral",
+      "teixo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "ehwaz",
+       "cavalo"
+      ],
+      [
+       "mannaz",
+       "homem, ser humano"
+      ],
+      [
+       "ehwaz (valor)",
+       "/e(ː)/"
+      ],
+      [
+       "mannaz (valor)",
+       "/m/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Ehwaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "ehwaz",
+      "mannaz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever laguz e ingwaz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛚ Laguz e ᛜ Ingwaz"
+    },
+    {
+     "type": "p",
+     "text": "ᛚ Laguz (*laguz; transliteração l; valor /l/). Nome: água, líquido. Camada histórica: O nome 'água' aparece nos poemas. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: água e fluxo. Aspecto construtivo: Intuição, fluxo e adaptação. Aspecto destrutivo: Confusão e dispersão. Em consulta: Perguntas sobre emoções e intuição."
+    },
+    {
+     "type": "p",
+     "text": "ᛜ Ingwaz (*ingwaz; transliteração ŋ; valor /ŋ/). Nome: Ing (herói ou deus da fertilidade). Camada histórica: O poema anglo-saxão cita Ing entre os Dinamarqueses do leste; a runa liga-se ao nome do deus ou herói. Camada mitológica e tradicional: Ing ou Yngvi aparece em fontes nórdicas ligado a Freyr, o que é associação de fontes tardias. Camada esotérica moderna: fertilidade e potencial. Aspecto construtivo: Potencial, gestação e recolhimento. Aspecto destrutivo: Inércia e adiamento. Em consulta: Perguntas sobre projetos em gestação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛚ laguz",
+       "*laguz; /l/",
+       "água, líquido"
+      ],
+      [
+       "ᛜ ingwaz",
+       "*ingwaz; /ŋ/",
+       "Ing (herói ou deus da fertilidade)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fclaguz",
+     "cards": [
+      [
+       "ᛚ laguz",
+       "Água, líquido."
+      ],
+      [
+       "ᛜ ingwaz",
+       "Ing (herói ou deus da fertilidade)."
+      ],
+      [
+       "Valor de laguz",
+       "/l/ (transliteração l)."
+      ],
+      [
+       "Valor de ingwaz",
+       "/ŋ/ (transliteração ŋ)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Laguz e ingwaz têm nomes reconstruídos (*laguz e *ingwaz), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, laguz é associada a água e fluxo e ingwaz a fertilidade e potencial."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de laguz como 'intuição, fluxo e adaptação' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, laguz e ingwaz servem para organizar reflexão: perguntas sobre emoções e intuição e perguntas sobre projetos em gestação"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que laguz ou ingwaz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de laguz?",
+     "o": [
+      "água, líquido",
+      "necessidade, aflição",
+      "sol",
+      "gado, riqueza",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "laguz",
+       "água, líquido"
+      ],
+      [
+       "ingwaz",
+       "Ing (herói ou deus da fertilidade)"
+      ],
+      [
+       "laguz (valor)",
+       "/l/"
+      ],
+      [
+       "ingwaz (valor)",
+       "/ŋ/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Laguz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "laguz",
+      "ingwaz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever dagaz e othala nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛞ Dagaz e ᛟ Othala"
+    },
+    {
+     "type": "p",
+     "text": "ᛞ Dagaz (*dagaz; transliteração d; valor /d/). Nome: dia. Camada histórica: O nome 'dia' vem do poema anglo-saxão; a runa não consta no Younger Futhark. Camada mitológica e tradicional: Dagr (Dia), filho de Nótt, aparece em Vafþrúðnismál, sem ligação direta com a runa. Camada esotérica moderna: transformação e despertar. Aspecto construtivo: Amanhecer, virada e clareza. Aspecto destrutivo: Ilusão de mudança. Em consulta: Perguntas sobre viradas e despertar."
+    },
+    {
+     "type": "p",
+     "text": "ᛟ Othala (*ōþala-; transliteração o; valor /o(ː)/). Nome: herança, propriedade ancestral. Camada histórica: O nome 'herança' ou 'propriedade' é de poemas; a runa não consta no Younger Futhark. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: herança e ancestralidade. Aspecto construtivo: Raízes, pertencimento e legado. Aspecto destrutivo: Apego excessivo ao passado. Em consulta: Perguntas sobre família e herança."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛞ dagaz",
+       "*dagaz; /d/",
+       "dia"
+      ],
+      [
+       "ᛟ othala",
+       "*ōþala-; /o(ː)/",
+       "herança, propriedade ancestral"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcdagaz",
+     "cards": [
+      [
+       "ᛞ dagaz",
+       "Dia."
+      ],
+      [
+       "ᛟ othala",
+       "Herança, propriedade ancestral."
+      ],
+      [
+       "Valor de dagaz",
+       "/d/ (transliteração d)."
+      ],
+      [
+       "Valor de othala",
+       "/o(ː)/ (transliteração o)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dagaz e othala têm nomes reconstruídos (*dagaz e *ōþala-), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, dagaz é associada a transformação e despertar e othala a herança e ancestralidade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de dagaz como 'amanhecer, virada e clareza' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, dagaz e othala servem para organizar reflexão: perguntas sobre viradas e despertar e perguntas sobre família e herança"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que dagaz ou othala 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de dagaz?",
+     "o": [
+      "dia",
+      "alegria, satisfação",
+      "água, líquido",
+      "cavalgada, viagem",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "dagaz",
+       "dia"
+      ],
+      [
+       "othala",
+       "herança, propriedade ancestral"
+      ],
+      [
+       "dagaz (valor)",
+       "/d/"
+      ],
+      [
+       "othala (valor)",
+       "/o(ː)/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Dagaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "dagaz",
+      "othala",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar o Terceiro Ætt como conjunto.",
+      "Distinguir o nome moderno do Ætt do dado histórico.",
+      "Comparar duas runas do Ætt."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O terceiro ætt em conjunto"
+    },
+    {
+     "type": "p",
+     "text": "O terceiro ætt reúne as runas Tiwaz, Berkano, Ehwaz, Mannaz, Laguz, Ingwaz, Dagaz, Othala. O nome moderno do grupo, Tyr, é convenção da tradição esotérica contemporânea. Os temas modernos do Terceiro Ætt giram em torno de justiça, crescimento, parceria, humanidade, fluxo, potencial, virada e herança. Na camada histórica, o que se pode afirmar é: a ordem do futhark, os nomes reconstruídos e os valores fonéticos. Use o comparador da Enciclopédia rúnica para ver duas runas lado a lado e treine a leitura reflexiva: nenhuma ficha prevê eventos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Significado do nome"
+     ],
+     "rows": [
+      [
+       "ᛏ tiwaz",
+       "o deus Tyr"
+      ],
+      [
+       "ᛒ berkano",
+       "bétula"
+      ],
+      [
+       "ᛖ ehwaz",
+       "cavalo"
+      ],
+      [
+       "ᛗ mannaz",
+       "homem, ser humano"
+      ],
+      [
+       "ᛚ laguz",
+       "água, líquido"
+      ],
+      [
+       "ᛜ ingwaz",
+       "Ing (herói ou deus da fertilidade)"
+      ],
+      [
+       "ᛞ dagaz",
+       "dia"
+      ],
+      [
+       "ᛟ othala",
+       "herança, propriedade ancestral"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcs",
+     "cards": [
+      [
+       "Ætt 3",
+       "Tiwaz a Othala."
+      ],
+      [
+       "Nome moderno",
+       "Tyr."
+      ],
+      [
+       "Camada histórica",
+       "Ordem, nomes reconstruídos e valores."
+      ],
+      [
+       "Consulta",
+       "Reflexiva, sem previsão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O terceiro ætt compreende as runas Tiwaz a Othala; ordem e valores são dados da runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna associa o grupo a Tyr."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese temática do grupo é interpretação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, compare duas runas por vez na enciclopédia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o tema do Ætt determina o destino é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o nome moderno de o Terceiro Ætt?",
+     "o": [
+      "Tyr",
+      "Freyr e Freyja",
+      "Hagal",
+      "Odin e Thor",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "tiwaz",
+       "o deus Tyr"
+      ],
+      [
+       "berkano",
+       "bétula"
+      ],
+      [
+       "ehwaz",
+       "cavalo"
+      ],
+      [
+       "mannaz",
+       "homem, ser humano"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O tema do Ætt determina o destino?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Odin",
+      "Sim, por tradição",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "tiwaz",
+      "berkano",
+      "ehwaz",
+      "mannaz"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

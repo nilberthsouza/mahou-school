@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch05",
+ "questions": [
+  {
+   "id": "r05-01",
+   "q": "Qual é o significado do nome *ansuz?",
+   "o": [
+    "herança, propriedade ancestral",
+    "necessidade, aflição",
+    "deus (Áss)",
+    "cavalgada, viagem",
+    "auroque (boi selvagem)"
+   ],
+   "a": 2,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-02",
+   "q": "Como classificar: \"Uruz: nome reconstruído *ūruz.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-03",
+   "q": "A que Ætt pertence ansuz?",
+   "o": [
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir",
+    "1º (Freyr e Freyja)"
+   ],
+   "a": 4,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-04",
+   "q": "Qual é o significado do nome *kauną?",
+   "o": [
+    "cavalgada, viagem",
+    "úlcera ou ferida (e, em inglês antigo, tocha)",
+    "bétula",
+    "gelo",
+    "presente, dádiva"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-05",
+   "q": "Como classificar: \"Na tradição moderna, thurisaz é associada a espinho, ameaça e força destrutiva.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r05-06",
+   "q": "A que Ætt pertence raidho?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 0,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-07",
+   "q": "Qual é o valor fonético de wunjo?",
+   "o": [
+    "/a(ː)/",
+    "/ŋ/",
+    "/w/",
+    "/n/",
+    "/m/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-08",
+   "q": "Qual é o valor fonético de uruz?",
+   "o": [
+    "/l/",
+    "/n/",
+    "/d/",
+    "/m/",
+    "/u(ː)/"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-09",
+   "q": "Como classificar: \"Na tradição moderna, uruz é associada a força e resistência.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r05-10",
+   "q": "Como classificar: \"A leitura de thurisaz como 'defesa e limite, no sentido de 'espinho que protege'' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r05-11",
+   "q": "Qual é o significado do nome *raidō?",
+   "o": [
+    "gigante, monstro (e, em inglês antigo, espinho)",
+    "granizo",
+    "cavalo",
+    "Ing (herói ou deus da fertilidade)",
+    "cavalgada, viagem"
+   ],
+   "a": 4,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-12",
+   "q": "Como classificar: \"Na tradição moderna, fehu é associada a riqueza, gado e recursos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r05-13",
+   "q": "Qual é o significado do nome *fehu?",
+   "o": [
+    "gado, riqueza",
+    "presente, dádiva",
+    "teixo",
+    "cavalgada, viagem",
+    "água, líquido"
+   ],
+   "a": 0,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-14",
+   "q": "Como classificar: \"A leitura de raidho como 'deslocamento, ritmo e coordenação' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r05-15",
+   "q": "Qual é o valor fonético de gebo?",
+   "o": [
+    "/ŋ/",
+    "/ɡ/",
+    "/z/",
+    "/e(ː)/",
+    "/b/"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-16",
+   "q": "A que Ætt pertence fehu?",
+   "o": [
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "1º (Freyr e Freyja)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-17",
+   "q": "Como classificar: \"Kenaz: nome reconstruído *kauną.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-18",
+   "q": "Qual é o valor fonético de raidho?",
+   "o": [
+    "/r/",
+    "/s/",
+    "/ɡ/",
+    "/p/",
+    "/e(ː)/"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-19",
+   "q": "Qual é o significado do nome *wunjō?",
+   "o": [
+    "gigante, monstro (e, em inglês antigo, espinho)",
+    "ano, bom ano, colheita",
+    "cavalo",
+    "alegria, satisfação",
+    "presente, dádiva"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-20",
+   "q": "A que Ætt pertence kenaz?",
+   "o": [
+    "2º (Hagal)",
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 1,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-21",
+   "q": "Como classificar: \"A leitura de ansuz como 'clareza de fala, sabedoria e inspiração' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r05-22",
+   "q": "Como classificar: \"Ansuz: nome reconstruído *ansuz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-23",
+   "q": "Qual é o valor fonético de thurisaz?",
+   "o": [
+    "/h/",
+    "/k/",
+    "/θ/, /ð/",
+    "/ɸ/, /f/",
+    "/e(ː)/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-24",
+   "q": "Como classificar: \"Raidho: nome reconstruído *raidō.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-25",
+   "q": "Como classificar: \"A leitura de fehu como 'prosperidade, partilha e cuidado com os recursos' é interpretação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r05-26",
+   "q": "Qual é o significado do nome *gebō?",
+   "o": [
+    "auroque (boi selvagem)",
+    "cavalgada, viagem",
+    "granizo",
+    "presente, dádiva",
+    "desconhecido"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-27",
+   "q": "Qual é o significado do nome *þurisaz?",
+   "o": [
+    "Ing (herói ou deus da fertilidade)",
+    "gigante, monstro (e, em inglês antigo, espinho)",
+    "alce (ou planta alce)",
+    "herança, propriedade ancestral",
+    "homem, ser humano"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-28",
+   "q": "Qual é o valor fonético de ansuz?",
+   "o": [
+    "/j/",
+    "/ɸ/, /f/",
+    "/a(ː)/",
+    "/z/",
+    "/k/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-29",
+   "q": "Qual é o significado do nome *ūruz?",
+   "o": [
+    "auroque (boi selvagem)",
+    "gado, riqueza",
+    "Ing (herói ou deus da fertilidade)",
+    "granizo",
+    "ano, bom ano, colheita"
+   ],
+   "a": 0,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r05-30",
+   "q": "A que Ætt pertence gebo?",
+   "o": [
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir",
+    "1º (Freyr e Freyja)"
+   ],
+   "a": 4,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-31",
+   "q": "A que Ætt pertence uruz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 0,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-32",
+   "q": "Como classificar: \"Fehu: nome reconstruído *fehu.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-33",
+   "q": "Como classificar: \"Na tradição moderna, ansuz é associada a divindade, comunicação e inspiração.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r05-34",
+   "q": "Como classificar: \"Thurisaz: nome reconstruído *þurisaz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-35",
+   "q": "A que Ætt pertence thurisaz?",
+   "o": [
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "1º (Freyr e Freyja)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-36",
+   "q": "Como classificar: \"A leitura de uruz como 'vigor, saúde e persistência' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r05-37",
+   "q": "Como classificar: \"Na tradição moderna, raidho é associada a viagem e movimento.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r05-38",
+   "q": "A que Ætt pertence wunjo?",
+   "o": [
+    "2º (Hagal)",
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 1,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r05-39",
+   "q": "Qual é o valor fonético de fehu?",
+   "o": [
+    "/p/",
+    "/θ/, /ð/",
+    "/r/",
+    "/ɸ/, /f/",
+    "/d/"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r05-40",
+   "q": "Qual é o valor fonético de kenaz?",
+   "o": [
+    "/m/",
+    "/æː/, /ɨ(ː)/, /ç/ (valor incerto)",
+    "/k/",
+    "/n/",
+    "/a(ː)/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  }
+ ]
+}

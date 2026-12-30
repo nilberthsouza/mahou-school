@@ -1,0 +1,840 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a estrutura do Elder Futhark.",
+      "Explicar a ordem das 24 runas.",
+      "Identificar onde a ordem é atestada."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A ordem das 24 runas"
+    },
+    {
+     "type": "p",
+     "text": "O Elder Futhark tem 24 runas em ordem fixa: ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ | ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ | ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ. A ordem completa é atestada em peças como a pedra de Kylver (c. 400) e o bracteado de Vadstena (c. 500). Há pequenas variações: na pedra de Kylver, por exemplo, a ordem de algumas runas finais difere da convenção usada hoje (a runa do 'd' e a do 'o' trocam de lugar em algumas peças). Convencionalmente, escreve-se ᛞ antes de ᛟ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Posição",
+      "Runas"
+     ],
+     "rows": [
+      [
+       "1 a 8",
+       "f u þ a r k g w"
+      ],
+      [
+       "9 a 16",
+       "h n i j ï p z s"
+      ],
+      [
+       "17 a 24",
+       "t b e m l ŋ d o"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Futhark",
+       "Série das runas na ordem tradicional."
+      ],
+      [
+       "Atestação",
+       "Prova material da ordem, em peça."
+      ],
+      [
+       "Kylver",
+       "Pedra com o futhark completo."
+      ],
+      [
+       "Vadstena",
+       "Bracteado com o futhark em três grupos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A ordem completa do Elder Futhark é atestada em peças materiais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna ensina a ordem como sequência de aprendizado e de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem a razão da ordem, sem consenso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes memorizam a ordem para recitar o futhark."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ordem esconde uma mensagem mágica comprovada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas tem o Elder Futhark?",
+     "o": [
+      "24",
+      "16",
+      "18",
+      "33",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "1 a 8",
+       "Primeiro Ætt"
+      ],
+      [
+       "9 a 16",
+       "Segundo Ætt"
+      ],
+      [
+       "17 a 24",
+       "Terceiro Ætt"
+      ],
+      [
+       "Kylver",
+       "Pedra com o futhark"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ordem esconde uma mensagem mágica comprovada?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, no Kylver",
+      "Sim, em Vadstena",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "f u þ a r k",
+      "g w",
+      "h n i j",
+      "t b e m"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir nome da runa, valor fonético e significado moderno.",
+      "Reconhecer que os nomes são reconstruções.",
+      "Citar as fontes dos nomes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nome, valor fonético e significado moderno"
+    },
+    {
+     "type": "p",
+     "text": "Três coisas diferentes costumam ser confundidas. Primeiro, o nome da runa: uma palavra, em geral reconstruída em proto-germânico (por exemplo *fehu), apoiada em poemas rúnicos tardios. Segundo, o valor fonético: o som que a runa representa (por exemplo, /f/). Terceiro, o significado divinatório moderno: a leitura que manuais atuais atribuem à runa, que varia entre autores. Em inscrições antigas, a runa funciona como letra. O significado do nome só importa em usos específicos, como quando uma runa representa a palavra inteira, o que é raro."
+    },
+    {
+     "type": "p",
+     "text": "Regra de estudo: ao ler qualquer afirmação sobre uma runa, pergunte a qual das três camadas pertence e qual é a fonte."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Camada",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Nome",
+       "Qual palavra? Em que fonte?"
+      ],
+      [
+       "Valor",
+       "Qual som?"
+      ],
+      [
+       "Significado moderno",
+       "Qual autor? Em que obra?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Nome",
+       "Palavra associada à runa."
+      ],
+      [
+       "Valor fonético",
+       "Som da runa."
+      ],
+      [
+       "Significado moderno",
+       "Leitura divinatória atual."
+      ],
+      [
+       "Runa-palavra",
+       "Uso de uma runa como palavra inteira."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As runas funcionam como letras nas inscrições antigas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição divinatória moderna usa o nome como chave de leitura."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O significado moderno é interpretação que varia entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje manuais apresentam palavras-chave por runa."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o nome da runa define seu significado em toda inscrição é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o valor fonético de ᚠ?",
+     "o": [
+      "/f/",
+      "/k/",
+      "/m/",
+      "/s/",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Nome",
+       "Palavra associada"
+      ],
+      [
+       "Valor",
+       "Som"
+      ],
+      [
+       "Moderno",
+       "Leitura divinatória"
+      ],
+      [
+       "Runa-palavra",
+       "Runa como palavra"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O nome da runa define seu significado em toda inscrição?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, sempre",
+      "Sim, no Elder",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a runa",
+      "Ver o valor",
+      "Ver o nome",
+      "Consultar a fonte"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever os sons do Elder Futhark.",
+      "Reconhecer as runas de leitura incerta.",
+      "Transliterar as seis primeiras runas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Fonética do Elder Futhark"
+    },
+    {
+     "type": "p",
+     "text": "A maior parte das runas representa um som consonantal ou vocálico claro: f, u, a, r, k, g, w, h, n, i, j, p, z, s, t, b, e, m, l, d, o. Algumas têm leitura menos certa: ᛇ (ï, valor discutido), ᛈ (p, rara e de nome desconhecido) e ᛉ (z, som que mudou no fim do período). A runa ᚦ vale /θ/ ou /ð/ (o 'th'). Há variantes de forma, como ᚺ e ᚻ para o 'h'. O exercício didático ᚠᚢᚦᚨᚱᚲ se translitera f u þ a r k."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "ᚦ",
+       "/θ/, /ð/ (th)"
+      ],
+      [
+       "ᛇ",
+       "incerto (ï)"
+      ],
+      [
+       "ᛈ",
+       "/p/, rara"
+      ],
+      [
+       "ᛉ",
+       "/z/"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Thorn",
+       "Runa ᚦ, som de 'th'."
+      ],
+      [
+       "Runa incerta",
+       "Runa de leitura discutida."
+      ],
+      [
+       "Variante de forma",
+       "Outra grafia da mesma runa."
+      ],
+      [
+       "Transliteração",
+       "Letra latina convencional."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os valores fonéticos vêm da runologia e da comparação entre línguas germânicas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição divinatória moderna dá pouco peso à fonética."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de ᛇ e de ᛈ é interpretação sob discussão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se usam tabelas fonéticas de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que todos os valores fonéticos são certos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que som tem ᚦ?",
+     "o": [
+      "/θ/ ou /ð/ (th)",
+      "/k/",
+      "/m/",
+      "/l/",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "ᚦ",
+       "th"
+      ],
+      [
+       "ᛇ",
+       "ï, incerto"
+      ],
+      [
+       "ᛈ",
+       "p, rara"
+      ],
+      [
+       "ᛉ",
+       "z"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Todos os valores fonéticos são certos?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, todos",
+      "Sim, nos poemas",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "f",
+      "u",
+      "þ",
+      "a"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever os três Ættir.",
+      "Distinguir a divisão antiga dos nomes modernos.",
+      "Explicar a ligação aos deuses como convenção moderna."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os três Ættir"
+    },
+    {
+     "type": "p",
+     "text": "Os 24 caracteres se dividem em três grupos de oito, chamados Ættir (singular ætt, 'família'). A divisão em três grupos é atestada no bracteado de Vadstena. Os nomes dos Ættir hoje difundidos (Freyr e Freyja, Hagal, Tyr) são convenção moderna: as fontes antigas não os nomeiam assim, e a escolha é da tradição esotérica contemporânea (ligações a deuses nórdicos). O Primeiro Ætt vai de Fehu a Wunjo, o Segundo de Hagalaz a Sowilo, e o Terceiro de Tiwaz a Othala."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ætt",
+      "Runas",
+      "Nome moderno"
+     ],
+     "rows": [
+      [
+       "1º",
+       "Fehu a Wunjo",
+       "Freyr e Freyja"
+      ],
+      [
+       "2º",
+       "Hagalaz a Sowilo",
+       "Hagal"
+      ],
+      [
+       "3º",
+       "Tiwaz a Othala",
+       "Tyr"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Ætt",
+       "Grupo de oito runas."
+      ],
+      [
+       "Vadstena",
+       "Peça que divide o futhark em três."
+      ],
+      [
+       "Primeiro Ætt",
+       "Fehu a Wunjo."
+      ],
+      [
+       "Terceiro Ætt",
+       "Tiwaz a Othala."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O bracteado de Vadstena divide o futhark em três grupos de oito."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna nomeia os Ættir por deuses."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A associação de cada Ætt a um tema é interpretação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes estudam um Ætt de cada vez."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os nomes dos Ættir são antigos e comprovados é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos Ættir existem?",
+     "o": [
+      "Três",
+      "Dois",
+      "Quatro",
+      "Oito",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "1º",
+       "Fehu a Wunjo"
+      ],
+      [
+       "2º",
+       "Hagalaz a Sowilo"
+      ],
+      [
+       "3º",
+       "Tiwaz a Othala"
+      ],
+      [
+       "Ætt",
+       "Grupo de oito"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os nomes dos Ættir são antigos e comprovados?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em Vadstena",
+      "Sim, em Kylver",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Primeiro Ætt",
+      "Segundo Ætt",
+      "Terceiro Ætt",
+      "Elder Futhark"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Preparar uma ficha de estudo de uma runa.",
+      "Aplicar as três camadas.",
+      "Reconhecer a enciclopédia rúnica do curso."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Como estudar uma ficha rúnica"
+    },
+    {
+     "type": "p",
+     "text": "Cada ficha do curso traz: símbolo, nome reconstruído, valor, significado do nome, camada histórica, camada mitológica, camada esotérica moderna, aspectos construtivo e destrutivo, uso em consulta e exemplo. Use a Enciclopédia rúnica (#/runes) para filtrar por Ætt, buscar por nome e comparar duas runas. A alternância de camadas permite ler só a parte histórica, só a mitológica ou só a moderna. Os exemplos de consulta são reflexivos e nunca preveem eventos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "O que diz"
+     ],
+     "rows": [
+      [
+       "Nome e valor",
+       "Convenções da runologia"
+      ],
+      [
+       "Camada histórica",
+       "O que as fontes atestam"
+      ],
+      [
+       "Camada moderna",
+       "Leitura de manuais atuais"
+      ],
+      [
+       "Em consulta",
+       "Pergunta para reflexão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Ficha",
+       "Resumo de uma runa."
+      ],
+      [
+       "Camada",
+       "Nível de fonte."
+      ],
+      [
+       "Comparador",
+       "Mostra duas runas lado a lado."
+      ],
+      [
+       "Consulta reflexiva",
+       "Leitura sem previsão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A ficha separa o que as fontes atestam do que manuais modernos afirmam."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna oferece leituras como guia de reflexão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Cada leitura de consulta é uma interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A enciclopédia permite filtrar e comparar fichas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ficha de uma runa prevê eventos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde filtrar e comparar runas no curso?",
+     "o": [
+      "Na Enciclopédia rúnica (#/runes)",
+      "No Diário",
+      "Na Biblioteca",
+      "No Histórico",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Ficha",
+       "Resumo de uma runa"
+      ],
+      [
+       "Camada",
+       "Nível de fonte"
+      ],
+      [
+       "Comparador",
+       "Duas runas"
+      ],
+      [
+       "Consulta reflexiva",
+       "Sem previsão"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ficha de uma runa prevê eventos?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a moderna",
+      "Sim, a histórica",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Símbolo",
+      "Nome",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

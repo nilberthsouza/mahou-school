@@ -1,0 +1,372 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre o Segundo Ætt",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Na tradição moderna, isa é associada a gelo e imobilidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Uma runa garante um resultado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Na tradição moderna, eihwaz é associada a teixo e resistência.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: O tema do Ætt determina o destino.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Os nomes Hagal para o Ætt são doutrina da tradição moderna.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Convenção."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Isa: nome reconstruído *īsaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Nauthiz: nome reconstruído *naudiz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Algiz: nome reconstruído ?*algiz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: Hagalaz: nome reconstruído *hagalaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A ficha prevê eventos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: A leitura de nauthiz como 'consciência do que falta; resistência' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Jera: nome reconstruído *jēra-.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Na tradição moderna, nauthiz é associada a necessidade e restrição.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A leitura de jera como 'resultado do esforço e ciclos naturais' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: A leitura de sowilo como 'energia, clareza e êxito' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A leitura de perthro como 'abertura ao acaso e ao mistério' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: A leitura de isa como 'pausa, concentração, preservação' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Na tradição moderna, hagalaz é associada a granizo e ruptura.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: A leitura de hagalaz como 'limpeza de estruturas, transformação' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Na tradição moderna, sowilo é associada a sol e vitória.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: A leitura de eihwaz como 'resistência, ligação entre ciclos e longevidade' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Na tradição moderna, algiz é associada a proteção e defesa em interpretações modernas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Na tradição moderna, jera é associada a ciclo e colheita.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Sowilo: nome reconstruído *sōwilō.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p25",
+   "q": "Classifique a afirmação: Perthro: nome reconstruído ?*perþō.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p26",
+   "q": "Classifique a afirmação: Na tradição moderna, perthro é associada a significado incerto; associações modernas incluem sorte, jogo ou recipiente.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p27",
+   "q": "Classifique a afirmação: A leitura de algiz como 'defesa, cuidado e vigilância' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p28",
+   "q": "Classifique a afirmação: Eihwaz: nome reconstruído ?*ī(h)waz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  }
+ ]
+}

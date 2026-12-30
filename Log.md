@@ -456,3 +456,12 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Diretriz da especificação aplicada: três camadas (histórica, mitológica/tradicional, esotérica moderna) mapeadas nas cinco categorias da prática; nenhuma correspondência moderna é tratada como histórica, e o Futhark Armanen, a runa em branco (Blum, 1982) e a apropriação nazista de símbolos aparecem com contexto crítico.
 - A conferir (escritos de memória, sem checagem em fonte): datas e peças do Cap. 1 (Vimose, Øvre Stabu, Kylver, Vadstena, Rök, Jelling, Bryggen), contagens de runas do Futhorc, estrofes do Hávamál e obras citadas (Birkett, MacLeod e Mees, Düwel, Thorsson, Blum).
 - Pendente de módulos seguintes: enciclopédia das 24 runas (dados e fichas), laboratório de consulta, construtor de bindrunes, decodificador de inscrições e diário rúnico.
+
+## 2026-12-30 (51) — Runas: Módulo II (Cap. 4–7) e enciclopédia rúnica
+- Cap. 4 (estrutura do Elder Futhark), Cap. 5 (Primeiro Ætt), Cap. 6 (Segundo Ætt) e Cap. 7 (Terceiro Ætt) `ready`; 7 de 14 capítulos prontos. Cap. 5 a 7 são gerados a partir das 24 fichas, com 5 aulas, 40 questões e prática de 28 itens cada.
+- `content/data/runes-elder-futhark.json`: 24 fichas (símbolo, nome proto-germânico, transliteração, IPA, significado do nome, nomes do inglês antigo e do nórdico, camadas histórica/mitológica/moderna, aspectos construtivo e destrutivo, consulta e exemplo).
+- **Conferido** (2026-12-30, tabela da Wikipédia sobre o Elder Futhark): nomes proto-germânicos, transliteração, valores e significados dos nomes. Perthro marcada como de significado desconhecido; Eihwaz, Kenaz e Algiz com nome incerto.
+- **A conferir:** nomes do inglês antigo e nórdico dos poemas rúnicos (escritos de memória), mitologia ligada a Mannus, Ing, Sól, Tyr; todas as colunas `modern`, `constructive`, `destructive`, `consultation` e `example`, que são leituras modernas de manuais e não têm fonte única.
+- Nomes dos Ættir (Freyr e Freyja, Hagal, Tyr) tratados como convenção moderna, e não como dado histórico.
+- `js/core/runes.js` (filtros, comparação, camadas, sorteio de 1/3/5/9 runas sem invertidas, validação) e rota `#/runes` (Enciclopédia rúnica, com alternância de camadas, comparador e sorteio de estudo). Corrigido na hora um bug em que o filtro 'Todos os Ættir' retornava 0 (valor '0' como texto).
+- 472 testes passando (`tests/runes-data.test.mjs`, `tests/runes.test.mjs`).

@@ -1,0 +1,856 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever hagalaz e nauthiz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᚺ Hagalaz e ᚾ Nauthiz"
+    },
+    {
+     "type": "p",
+     "text": "ᚺ Hagalaz (*hagalaz; transliteração h; valor /h/). Nome: granizo. Camada histórica: O nome 'granizo' aparece nos poemas; a runa tem variantes de forma (ᚺ e ᚻ). Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: granizo e ruptura. Aspecto construtivo: Limpeza de estruturas, transformação. Aspecto destrutivo: Perda súbita, ruptura. Em consulta: Perguntas sobre crises e mudanças bruscas."
+    },
+    {
+     "type": "p",
+     "text": "ᚾ Nauthiz (*naudiz; transliteração n; valor /n/). Nome: necessidade, aflição. Camada histórica: O nome 'necessidade' aparece nos poemas; liga-se a restrição e a carência. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: necessidade e restrição. Aspecto construtivo: Consciência do que falta; resistência. Aspecto destrutivo: Privação e limitação. Em consulta: Perguntas sobre limites e carências."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᚺ hagalaz",
+       "*hagalaz; /h/",
+       "granizo"
+      ],
+      [
+       "ᚾ nauthiz",
+       "*naudiz; /n/",
+       "necessidade, aflição"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fchagalaz",
+     "cards": [
+      [
+       "ᚺ hagalaz",
+       "Granizo."
+      ],
+      [
+       "ᚾ nauthiz",
+       "Necessidade, aflição."
+      ],
+      [
+       "Valor de hagalaz",
+       "/h/ (transliteração h)."
+      ],
+      [
+       "Valor de nauthiz",
+       "/n/ (transliteração n)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Hagalaz e nauthiz têm nomes reconstruídos (*hagalaz e *naudiz), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, hagalaz é associada a granizo e ruptura e nauthiz a necessidade e restrição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de hagalaz como 'limpeza de estruturas, transformação' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, hagalaz e nauthiz servem para organizar reflexão: perguntas sobre crises e mudanças bruscas e perguntas sobre limites e carências"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que hagalaz ou nauthiz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de hagalaz?",
+     "o": [
+      "granizo",
+      "alegria, satisfação",
+      "gado, riqueza",
+      "auroque (boi selvagem)",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "hagalaz",
+       "granizo"
+      ],
+      [
+       "nauthiz",
+       "necessidade, aflição"
+      ],
+      [
+       "hagalaz (valor)",
+       "/h/"
+      ],
+      [
+       "nauthiz (valor)",
+       "/n/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Hagalaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "hagalaz",
+      "nauthiz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever isa e jera nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛁ Isa e ᛃ Jera"
+    },
+    {
+     "type": "p",
+     "text": "ᛁ Isa (*īsaz; transliteração i; valor /i(ː)/). Nome: gelo. Camada histórica: O nome 'gelo' aparece em todos os poemas rúnicos. Camada mitológica e tradicional: Sem figura mítica fixa; o gelo ocupa lugar na cosmogonia (Ginnungagap). Camada esotérica moderna: gelo e imobilidade. Aspecto construtivo: Pausa, concentração, preservação. Aspecto destrutivo: Estagnação e bloqueio. Em consulta: Perguntas sobre períodos de espera."
+    },
+    {
+     "type": "p",
+     "text": "ᛃ Jera (*jēra-; transliteração j; valor /j/). Nome: ano, bom ano, colheita. Camada histórica: O nome liga-se a ano e a colheita, e nos poemas nórdicos o nome é 'ár' (boa colheita). Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: ciclo e colheita. Aspecto construtivo: Resultado do esforço e ciclos naturais. Aspecto destrutivo: Impaciência com o tempo certo. Em consulta: Perguntas sobre prazos e resultados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛁ isa",
+       "*īsaz; /i(ː)/",
+       "gelo"
+      ],
+      [
+       "ᛃ jera",
+       "*jēra-; /j/",
+       "ano, bom ano, colheita"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcisa",
+     "cards": [
+      [
+       "ᛁ isa",
+       "Gelo."
+      ],
+      [
+       "ᛃ jera",
+       "Ano, bom ano, colheita."
+      ],
+      [
+       "Valor de isa",
+       "/i(ː)/ (transliteração i)."
+      ],
+      [
+       "Valor de jera",
+       "/j/ (transliteração j)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Isa e jera têm nomes reconstruídos (*īsaz e *jēra-), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, isa é associada a gelo e imobilidade e jera a ciclo e colheita."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de isa como 'pausa, concentração, preservação' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, isa e jera servem para organizar reflexão: perguntas sobre períodos de espera e perguntas sobre prazos e resultados"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que isa ou jera 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de isa?",
+     "o": [
+      "gelo",
+      "herança, propriedade ancestral",
+      "dia",
+      "água, líquido",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "isa",
+       "gelo"
+      ],
+      [
+       "jera",
+       "ano, bom ano, colheita"
+      ],
+      [
+       "isa (valor)",
+       "/i(ː)/"
+      ],
+      [
+       "jera (valor)",
+       "/j/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Isa garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "isa",
+      "jera",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever eihwaz e perthro nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛇ Eihwaz e ᛈ Perthro"
+    },
+    {
+     "type": "p",
+     "text": "ᛇ Eihwaz (?*ī(h)waz; transliteração ï; valor /æː/, /ɨ(ː)/, /ç/ (valor incerto)). Nome: teixo. Camada histórica: O valor sonoro e a forma são incertos; o nome 'teixo' vem do poema anglo-saxão. Camada mitológica e tradicional: O teixo é associado a Yggdrasil por alguns autores modernos, hipótese interpretativa. Camada esotérica moderna: teixo e resistência. Aspecto construtivo: Resistência, ligação entre ciclos e longevidade. Aspecto destrutivo: Rigidez. Em consulta: Perguntas sobre resiliência e continuidade."
+    },
+    {
+     "type": "p",
+     "text": "ᛈ Perthro (?*perþō; transliteração p; valor /p/). Nome: desconhecido. Camada histórica: O significado histórico do nome é incerto; hipóteses incluem peça de jogo ou recipiente, sem consenso. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: significado incerto; associações modernas incluem sorte, jogo ou recipiente. Aspecto construtivo: Abertura ao acaso e ao mistério. Aspecto destrutivo: Fatalismo ou jogo sem cuidado. Em consulta: Perguntas sobre acaso e destino."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛇ eihwaz",
+       "?*ī(h)waz; /æː/, /ɨ(ː)/, /ç/ (valor incerto)",
+       "teixo"
+      ],
+      [
+       "ᛈ perthro",
+       "?*perþō; /p/",
+       "desconhecido"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fceihwaz",
+     "cards": [
+      [
+       "ᛇ eihwaz",
+       "Teixo."
+      ],
+      [
+       "ᛈ perthro",
+       "Desconhecido."
+      ],
+      [
+       "Valor de eihwaz",
+       "/æː/, /ɨ(ː)/, /ç/ (valor incerto) (transliteração ï)."
+      ],
+      [
+       "Valor de perthro",
+       "/p/ (transliteração p)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Eihwaz e perthro têm nomes reconstruídos (?*ī(h)waz e ?*perþō), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, eihwaz é associada a teixo e resistência e perthro a significado incerto; associações modernas incluem sorte, jogo ou recipiente."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de eihwaz como 'resistência, ligação entre ciclos e longevidade' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, eihwaz e perthro servem para organizar reflexão: perguntas sobre resiliência e continuidade e perguntas sobre acaso e destino"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que eihwaz ou perthro 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de eihwaz?",
+     "o": [
+      "teixo",
+      "úlcera ou ferida (e, em inglês antigo, tocha)",
+      "homem, ser humano",
+      "o deus Tyr",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "eihwaz",
+       "teixo"
+      ],
+      [
+       "perthro",
+       "desconhecido"
+      ],
+      [
+       "eihwaz (valor)",
+       "/æː/, /ɨ(ː)/, /ç/ (valor incerto)"
+      ],
+      [
+       "perthro (valor)",
+       "/p/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Eihwaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "eihwaz",
+      "perthro",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever algiz e sowilo nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᛉ Algiz e ᛊ Sowilo"
+    },
+    {
+     "type": "p",
+     "text": "ᛉ Algiz (?*algiz; transliteração z; valor /z/). Nome: alce (ou planta alce). Camada histórica: O nome em inglês antigo 'eolh' é de significado incerto (alce); a runa tornou-se o 'ýr' (teixo) no Younger Futhark com valor diferente. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: proteção e defesa em interpretações modernas. Aspecto construtivo: Defesa, cuidado e vigilância. Aspecto destrutivo: Isolamento defensivo. Em consulta: Perguntas sobre proteção e limites pessoais."
+    },
+    {
+     "type": "p",
+     "text": "ᛊ Sowilo (*sōwilō; transliteração s; valor /s/). Nome: sol. Camada histórica: O nome 'sol' aparece nos poemas; há variantes de forma (ᛊ e ᛋ). Camada mitológica e tradicional: O sol aparece como figura feminina (Sól) em fontes nórdicas. Camada esotérica moderna: sol e vitória. Aspecto construtivo: Energia, clareza e êxito. Aspecto destrutivo: Orgulho e ofuscação. Em consulta: Perguntas sobre vitalidade e metas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᛉ algiz",
+       "?*algiz; /z/",
+       "alce (ou planta alce)"
+      ],
+      [
+       "ᛊ sowilo",
+       "*sōwilō; /s/",
+       "sol"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcalgiz",
+     "cards": [
+      [
+       "ᛉ algiz",
+       "Alce (ou planta alce)."
+      ],
+      [
+       "ᛊ sowilo",
+       "Sol."
+      ],
+      [
+       "Valor de algiz",
+       "/z/ (transliteração z)."
+      ],
+      [
+       "Valor de sowilo",
+       "/s/ (transliteração s)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Algiz e sowilo têm nomes reconstruídos (?*algiz e *sōwilō), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, algiz é associada a proteção e defesa em interpretações modernas e sowilo a sol e vitória."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de algiz como 'defesa, cuidado e vigilância' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, algiz e sowilo servem para organizar reflexão: perguntas sobre proteção e limites pessoais e perguntas sobre vitalidade e metas"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que algiz ou sowilo 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de algiz?",
+     "o": [
+      "alce (ou planta alce)",
+      "bétula",
+      "presente, dádiva",
+      "alegria, satisfação",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "algiz",
+       "alce (ou planta alce)"
+      ],
+      [
+       "sowilo",
+       "sol"
+      ],
+      [
+       "algiz (valor)",
+       "/z/"
+      ],
+      [
+       "sowilo (valor)",
+       "/s/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Algiz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "algiz",
+      "sowilo",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar o Segundo Ætt como conjunto.",
+      "Distinguir o nome moderno do Ætt do dado histórico.",
+      "Comparar duas runas do Ætt."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O segundo ætt em conjunto"
+    },
+    {
+     "type": "p",
+     "text": "O segundo ætt reúne as runas Hagalaz, Nauthiz, Isa, Jera, Eihwaz, Perthro, Algiz, Sowilo. O nome moderno do grupo, Hagal, é convenção da tradição esotérica contemporânea. Os temas modernos do Segundo Ætt giram em torno de crise, necessidade, pausa, ciclos, resistência, acaso, proteção e vitalidade. Na camada histórica, o que se pode afirmar é: a ordem do futhark, os nomes reconstruídos e os valores fonéticos. Use o comparador da Enciclopédia rúnica para ver duas runas lado a lado e treine a leitura reflexiva: nenhuma ficha prevê eventos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Significado do nome"
+     ],
+     "rows": [
+      [
+       "ᚺ hagalaz",
+       "granizo"
+      ],
+      [
+       "ᚾ nauthiz",
+       "necessidade, aflição"
+      ],
+      [
+       "ᛁ isa",
+       "gelo"
+      ],
+      [
+       "ᛃ jera",
+       "ano, bom ano, colheita"
+      ],
+      [
+       "ᛇ eihwaz",
+       "teixo"
+      ],
+      [
+       "ᛈ perthro",
+       "desconhecido"
+      ],
+      [
+       "ᛉ algiz",
+       "alce (ou planta alce)"
+      ],
+      [
+       "ᛊ sowilo",
+       "sol"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcs",
+     "cards": [
+      [
+       "Ætt 2",
+       "Hagalaz a Sowilo."
+      ],
+      [
+       "Nome moderno",
+       "Hagal."
+      ],
+      [
+       "Camada histórica",
+       "Ordem, nomes reconstruídos e valores."
+      ],
+      [
+       "Consulta",
+       "Reflexiva, sem previsão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O segundo ætt compreende as runas Hagalaz a Sowilo; ordem e valores são dados da runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna associa o grupo a Hagal."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese temática do grupo é interpretação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, compare duas runas por vez na enciclopédia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o tema do Ætt determina o destino é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o nome moderno de o Segundo Ætt?",
+     "o": [
+      "Hagal",
+      "Freyr e Freyja",
+      "Tyr",
+      "Odin e Thor",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "hagalaz",
+       "granizo"
+      ],
+      [
+       "nauthiz",
+       "necessidade, aflição"
+      ],
+      [
+       "isa",
+       "gelo"
+      ],
+      [
+       "jera",
+       "ano, bom ano, colheita"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O tema do Ætt determina o destino?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Odin",
+      "Sim, por tradição",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "hagalaz",
+      "nauthiz",
+      "isa",
+      "jera"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch07",
+ "questions": [
+  {
+   "id": "r07-01",
+   "q": "Qual é o valor fonético de tiwaz?",
+   "o": [
+    "/j/",
+    "/u(ː)/",
+    "/t/",
+    "/l/",
+    "/i(ː)/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-02",
+   "q": "Como classificar: \"Tiwaz: nome reconstruído *tīwaz.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-03",
+   "q": "Qual é o valor fonético de laguz?",
+   "o": [
+    "/æː/, /ɨ(ː)/, /ç/ (valor incerto)",
+    "/ɡ/",
+    "/w/",
+    "/o(ː)/",
+    "/l/"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-04",
+   "q": "A que Ætt pertence dagaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 1,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-05",
+   "q": "Qual é o significado do nome *dagaz?",
+   "o": [
+    "Ing (herói ou deus da fertilidade)",
+    "gelo",
+    "necessidade, aflição",
+    "dia",
+    "alegria, satisfação"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-06",
+   "q": "Qual é o significado do nome *tīwaz?",
+   "o": [
+    "o deus Tyr",
+    "úlcera ou ferida (e, em inglês antigo, tocha)",
+    "Ing (herói ou deus da fertilidade)",
+    "herança, propriedade ancestral",
+    "necessidade, aflição"
+   ],
+   "a": 0,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-07",
+   "q": "A que Ætt pertence ingwaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-08",
+   "q": "Qual é o significado do nome *mannaz?",
+   "o": [
+    "teixo",
+    "Ing (herói ou deus da fertilidade)",
+    "gelo",
+    "o deus Tyr",
+    "homem, ser humano"
+   ],
+   "a": 4,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-09",
+   "q": "Qual é o valor fonético de berkano?",
+   "o": [
+    "/θ/, /ð/",
+    "/b/",
+    "/d/",
+    "/j/",
+    "/l/"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-10",
+   "q": "Qual é o valor fonético de ehwaz?",
+   "o": [
+    "/w/",
+    "/ŋ/",
+    "/j/",
+    "/e(ː)/",
+    "/r/"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-11",
+   "q": "Como classificar: \"A leitura de mannaz como 'comunidade, colaboração e consciência de si' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r07-12",
+   "q": "Como classificar: \"Na tradição moderna, ehwaz é associada a cavalo, movimento e parceria.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r07-13",
+   "q": "Como classificar: \"Ingwaz: nome reconstruído *ingwaz.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-14",
+   "q": "Como classificar: \"Na tradição moderna, tiwaz é associada a justiça, sacrifício e honra.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r07-15",
+   "q": "Como classificar: \"A leitura de ehwaz como 'confiança, cooperação e avanço' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r07-16",
+   "q": "A que Ætt pertence berkano?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-17",
+   "q": "Qual é o valor fonético de mannaz?",
+   "o": [
+    "/r/",
+    "/h/",
+    "/t/",
+    "/j/",
+    "/m/"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-18",
+   "q": "Como classificar: \"A leitura de tiwaz como 'coragem, justiça e compromisso' é interpretação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r07-19",
+   "q": "Como classificar: \"Na tradição moderna, laguz é associada a água e fluxo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r07-20",
+   "q": "Qual é o significado do nome *ehwaz?",
+   "o": [
+    "úlcera ou ferida (e, em inglês antigo, tocha)",
+    "cavalo",
+    "desconhecido",
+    "alegria, satisfação",
+    "granizo"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-21",
+   "q": "Como classificar: \"Laguz: nome reconstruído *laguz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-22",
+   "q": "Qual é o valor fonético de dagaz?",
+   "o": [
+    "/z/",
+    "/o(ː)/",
+    "/m/",
+    "/d/",
+    "/θ/, /ð/"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-23",
+   "q": "Qual é o valor fonético de ingwaz?",
+   "o": [
+    "/e(ː)/",
+    "/ɡ/",
+    "/ŋ/",
+    "/θ/, /ð/",
+    "/j/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-24",
+   "q": "A que Ætt pertence laguz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir",
+    "3º (Tyr)"
+   ],
+   "a": 4,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-25",
+   "q": "Qual é o significado do nome *ōþala-?",
+   "o": [
+    "herança, propriedade ancestral",
+    "gigante, monstro (e, em inglês antigo, espinho)",
+    "desconhecido",
+    "homem, ser humano",
+    "Ing (herói ou deus da fertilidade)"
+   ],
+   "a": 0,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-26",
+   "q": "Como classificar: \"Mannaz: nome reconstruído *mannaz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-27",
+   "q": "Como classificar: \"A leitura de berkano como 'começos, cuidado e crescimento' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r07-28",
+   "q": "A que Ætt pertence othala?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-29",
+   "q": "Como classificar: \"Na tradição moderna, berkano é associada a nascimento e crescimento.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r07-30",
+   "q": "Qual é o significado do nome *ingwaz?",
+   "o": [
+    "desconhecido",
+    "gigante, monstro (e, em inglês antigo, espinho)",
+    "ano, bom ano, colheita",
+    "dia",
+    "Ing (herói ou deus da fertilidade)"
+   ],
+   "a": 4,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-31",
+   "q": "Como classificar: \"A leitura de laguz como 'intuição, fluxo e adaptação' é interpretação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r07-32",
+   "q": "Como classificar: \"Ehwaz: nome reconstruído *ehwaz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-33",
+   "q": "A que Ætt pertence ehwaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "3º (Tyr)",
+    "A todos os Ættir"
+   ],
+   "a": 3,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-34",
+   "q": "Qual é o valor fonético de othala?",
+   "o": [
+    "/b/",
+    "/o(ː)/",
+    "/t/",
+    "/n/",
+    "/z/"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-35",
+   "q": "Como classificar: \"Na tradição moderna, mannaz é associada a humanidade e sociedade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r07-36",
+   "q": "A que Ætt pertence mannaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir",
+    "3º (Tyr)"
+   ],
+   "a": 4,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-37",
+   "q": "A que Ætt pertence tiwaz?",
+   "o": [
+    "3º (Tyr)",
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 0,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r07-38",
+   "q": "Como classificar: \"Berkano: nome reconstruído *berkanan.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r07-39",
+   "q": "Qual é o significado do nome *berkanan?",
+   "o": [
+    "deus (Áss)",
+    "gelo",
+    "o deus Tyr",
+    "bétula",
+    "úlcera ou ferida (e, em inglês antigo, tocha)"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r07-40",
+   "q": "Qual é o significado do nome *laguz?",
+   "o": [
+    "granizo",
+    "dia",
+    "água, líquido",
+    "sol",
+    "cavalgada, viagem"
+   ],
+   "a": 2,
+   "e": "Nome reconstruído."
+  }
+ ]
+}

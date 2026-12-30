@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "r04-01",
+   "q": "Como classificar: \"O bracteado de Vadstena divide o futhark em três grupos de oito.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-02",
+   "q": "Qual runa tem nome de significado desconhecido?",
+   "o": [
+    "Perthro",
+    "Fehu",
+    "Isa",
+    "Dagaz",
+    "Laguz"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-03",
+   "q": "Como classificar: \"O significado divinatório moderno varia entre autores.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-04",
+   "q": "Onde comparar runas lado a lado no curso?",
+   "o": [
+    "Diário",
+    "Enciclopédia rúnica",
+    "Histórico",
+    "Biblioteca",
+    "Conquistas"
+   ],
+   "a": 1,
+   "e": "Ferramenta."
+  },
+  {
+   "id": "r04-05",
+   "q": "Como classificar: \"A tradição moderna ensina o futhark como sequência de aprendizado.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-06",
+   "q": "Como classificar: \"Manuais usam o nome da runa como chave de leitura.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-07",
+   "q": "Qual runa tem o valor /θ/ ou /ð/?",
+   "o": [
+    "Fehu",
+    "Raidho",
+    "Thurisaz",
+    "Kenaz",
+    "Gebo"
+   ],
+   "a": 2,
+   "e": "Fonética."
+  },
+  {
+   "id": "r04-08",
+   "q": "Em inscrições antigas a runa funciona, em geral, como:",
+   "o": [
+    "Carta de oráculo",
+    "Moeda",
+    "Número",
+    "Imagem de deus",
+    "Letra"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-09",
+   "q": "Como classificar: \"A leitura de ᛇ e de ᛈ é interpretação sob discussão.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-10",
+   "q": "Como classificar: \"A enciclopédia do curso permite filtrar e comparar fichas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-11",
+   "q": "Como classificar: \"A ficha de uma runa prevê eventos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-12",
+   "q": "Qual runa vem logo depois de Kenaz?",
+   "o": [
+    "Raidho",
+    "Wunjo",
+    "Gebo",
+    "Hagalaz",
+    "Isa"
+   ],
+   "a": 2,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-13",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r04-14",
+   "q": "Os nomes das runas foram:",
+   "o": [
+    "Gravados em Kylver",
+    "Citados em Rök",
+    "Escritos por Odin",
+    "Reconstruídos de fontes tardias",
+    "Revelados"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r04-15",
+   "q": "Qual é a primeira runa do Segundo Ætt?",
+   "o": [
+    "Fehu",
+    "Hagalaz",
+    "Tiwaz",
+    "Wunjo",
+    "Sowilo"
+   ],
+   "a": 1,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-16",
+   "q": "Quantas runas tem o Elder Futhark?",
+   "o": [
+    "16",
+    "18",
+    "24",
+    "26",
+    "33"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-17",
+   "q": "Como classificar: \"Praticantes estudam um Ætt de cada vez.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-18",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "r04-19",
+   "q": "Como classificar: \"Os nomes das runas são reconstruções a partir de fontes tardias.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-20",
+   "q": "Que peça traz o futhark completo, c. 400?",
+   "o": [
+    "Pedra de Rök",
+    "Pedra de Kylver",
+    "Bryggen",
+    "Jelling",
+    "Vimose"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-21",
+   "q": "Como classificar: \"Todos os valores fonéticos são certos.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-22",
+   "q": "Como classificar: \"A ordem completa do Elder Futhark é atestada em Kylver e Vadstena.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-23",
+   "q": "Que peça divide o futhark em três grupos de oito?",
+   "o": [
+    "Pedra de Rök",
+    "Bryggen",
+    "Bracteado de Vadstena",
+    "Jelling",
+    "Vimose"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-24",
+   "q": "Qual é a primeira runa do futhark?",
+   "o": [
+    "Uruz",
+    "Algiz",
+    "Dagaz",
+    "Othala",
+    "Fehu"
+   ],
+   "a": 4,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-25",
+   "q": "O significado divinatório moderno é:",
+   "o": [
+    "Leitura de manuais atuais",
+    "Fato histórico",
+    "Valor fonético",
+    "Nome antigo",
+    "Letra"
+   ],
+   "a": 0,
+   "e": "Camada."
+  },
+  {
+   "id": "r04-26",
+   "q": "Qual é a primeira runa do Terceiro Ætt?",
+   "o": [
+    "Fehu",
+    "Hagalaz",
+    "Sowilo",
+    "Tiwaz",
+    "Othala"
+   ],
+   "a": 3,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-27",
+   "q": "O que é um Ætt?",
+   "o": [
+    "Uma runa",
+    "Grupo de oito runas",
+    "Um poema",
+    "Um deus",
+    "Um som"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "r04-28",
+   "q": "Qual é a última runa convencional do futhark?",
+   "o": [
+    "Dagaz",
+    "Fehu",
+    "Othala",
+    "Mannaz",
+    "Ingwaz"
+   ],
+   "a": 2,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-29",
+   "q": "Como classificar: \"A associação de cada Ætt a um tema é interpretação moderna.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-30",
+   "q": "Como classificar: \"As runas funcionam como letras nas inscrições antigas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-31",
+   "q": "Como classificar: \"A tradição moderna nomeia os Ættir por deuses.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-32",
+   "q": "Como classificar: \"O nome da runa define seu significado em toda inscrição.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-33",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r04-34",
+   "q": "Os nomes Freyr e Freyja, Hagal e Tyr para os Ættir são:",
+   "o": [
+    "Atestados em Kylver",
+    "Convenção moderna",
+    "Citados em Tácito",
+    "Escritos em Rök",
+    "Gravados em Vimose"
+   ],
+   "a": 1,
+   "e": "Camada."
+  },
+  {
+   "id": "r04-35",
+   "q": "Que runa é a oitava da série?",
+   "o": [
+    "Fehu",
+    "Hagalaz",
+    "Wunjo",
+    "Tiwaz",
+    "Dagaz"
+   ],
+   "a": 2,
+   "e": "Ordem."
+  },
+  {
+   "id": "r04-36",
+   "q": "Como classificar: \"Os nomes dos Ættir são antigos e comprovados.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-37",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "r04-38",
+   "q": "Como classificar: \"A ordem esconde uma mensagem mágica comprovada.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r04-39",
+   "q": "Como classificar: \"O valor de ᚦ é /θ/ ou /ð/.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "r04-40",
+   "q": "Como classificar: \"Hoje se usam tabelas fonéticas de runologia.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

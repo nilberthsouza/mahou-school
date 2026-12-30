@@ -115,30 +115,146 @@
     {
       "id": "ch04",
       "title": "Estrutura do Elder Futhark",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Ordem das 24 runas, nome, valor fonético e significado moderno, os três Ættir e como estudar uma ficha.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "A ordem das 24 runas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Nome, valor fonético e significado moderno",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Fonética do Elder Futhark",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Os três Ættir",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Como estudar uma ficha rúnica",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-04.json",
+      "questionsFile": "content/questions/runes-chapter-04.json",
+      "practicalFile": "content/practical-exams/runes-chapter-04-classify.json"
     },
     {
       "id": "ch05",
       "title": "Primeiro Ætt: Freyr e Freyja",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Fehu, Uruz, Thurisaz, Ansuz, Raidho, Kenaz, Gebo e Wunjo, com as três camadas em cada ficha.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "ᚠ Fehu e ᚢ Uruz",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "ᚦ Thurisaz e ᚨ Ansuz",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "ᚱ Raidho e ᚲ Kenaz",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "ᚷ Gebo e ᚹ Wunjo",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "O primeiro ætt em conjunto",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-05.json",
+      "questionsFile": "content/questions/runes-chapter-05.json",
+      "practicalFile": "content/practical-exams/runes-chapter-05-classify.json"
     },
     {
       "id": "ch06",
       "title": "Segundo Ætt: Hagal",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Hagalaz, Nauthiz, Isa, Jera, Eihwaz, Perthro (significado histórico incerto), Algiz e Sowilo.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "ᚺ Hagalaz e ᚾ Nauthiz",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "ᛁ Isa e ᛃ Jera",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "ᛇ Eihwaz e ᛈ Perthro",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "ᛉ Algiz e ᛊ Sowilo",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "O segundo ætt em conjunto",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-06.json",
+      "questionsFile": "content/questions/runes-chapter-06.json",
+      "practicalFile": "content/practical-exams/runes-chapter-06-classify.json"
     },
     {
       "id": "ch07",
       "title": "Terceiro Ætt: Tyr",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Tiwaz, Berkano, Ehwaz, Mannaz, Laguz, Ingwaz, Dagaz e Othala.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "ᛏ Tiwaz e ᛒ Berkano",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "ᛖ Ehwaz e ᛗ Mannaz",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "ᛚ Laguz e ᛜ Ingwaz",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "ᛞ Dagaz e ᛟ Othala",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "O terceiro ætt em conjunto",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-07.json",
+      "questionsFile": "content/questions/runes-chapter-07.json",
+      "practicalFile": "content/practical-exams/runes-chapter-07-classify.json"
     },
     {
       "id": "ch08",

@@ -1,0 +1,372 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre o Terceiro Ætt",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: A leitura de laguz como 'intuição, fluxo e adaptação' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Othala: nome reconstruído *ōþala-.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Na tradição moderna, mannaz é associada a humanidade e sociedade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A ficha prevê eventos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A leitura de berkano como 'começos, cuidado e crescimento' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Os nomes Tyr para o Ætt são doutrina da tradição moderna.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Convenção."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Na tradição moderna, berkano é associada a nascimento e crescimento.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Uma runa garante um resultado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A leitura de tiwaz como 'coragem, justiça e compromisso' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A leitura de mannaz como 'comunidade, colaboração e consciência de si' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Na tradição moderna, ehwaz é associada a cavalo, movimento e parceria.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Dagaz: nome reconstruído *dagaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Mannaz: nome reconstruído *mannaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Ingwaz: nome reconstruído *ingwaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: A leitura de ehwaz como 'confiança, cooperação e avanço' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A leitura de dagaz como 'amanhecer, virada e clareza' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: A leitura de othala como 'raízes, pertencimento e legado' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Na tradição moderna, tiwaz é associada a justiça, sacrifício e honra.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O tema do Ætt determina o destino.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Sem fonte."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Na tradição moderna, othala é associada a herança e ancestralidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Laguz: nome reconstruído *laguz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Na tradição moderna, dagaz é associada a transformação e despertar.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Tiwaz: nome reconstruído *tīwaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Na tradição moderna, ingwaz é associada a fertilidade e potencial.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p25",
+   "q": "Classifique a afirmação: Berkano: nome reconstruído *berkanan.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "p26",
+   "q": "Classifique a afirmação: A leitura de ingwaz como 'potencial, gestação e recolhimento' é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "p27",
+   "q": "Classifique a afirmação: Na tradição moderna, laguz é associada a água e fluxo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "p28",
+   "q": "Classifique a afirmação: Ehwaz: nome reconstruído *ehwaz.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  }
+ ]
+}

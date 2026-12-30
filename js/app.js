@@ -9,6 +9,7 @@ import { renderBlocks, bindBlocks } from './ui/blocks.js';
 import { renderCardSheet, filterCards, roman } from './ui/cardsheet.js';
 import { renderTrigramSheet, filterTrigrams } from './ui/trigramsheet.js';
 import { renderFigureSheet, figureDotsHtml } from './ui/figuresheet.js';
+import { filterRunes, compareRunes, layersOf, drawRunes, DRAW_SIZES, ETTIR, LAYERS } from './core/runes.js';
 import { filterSpirits, countByRank, totalLegions, RANKS as GOETIA_RANKS } from './core/goetia-catalog.js';
 import { filterFigures, findHousesBySubject, readFigureInHouse, chartTendencies, significatorAgreement } from './core/geomancy-tools.js';
 import { renderMothers } from './ui/mothersview.js';
@@ -112,7 +113,7 @@ async function hexagramData() {
   return { catalog, sheets, trigrams: t.trigrams, list: Object.values(catalog).sort((x, y) => x.n - y.n) };
 }
 
-const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/gallery', 'Galeria de referência'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['#/xor', 'Laboratório de combinação'], ['#/houses', 'As doze casas'], ['#/chart', 'Mapa das casas'], ['#/reading', 'Leitura da consulta'], ['#/advanced', 'Técnicas avançadas'], ['#/cases', 'Estudos de caso'], ['#/geodiary', 'Diário geomântico'], ['#/goetia-spirits', 'Catálogo dos 72 espíritos'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
+const NAV = [['#/', 'Dashboard'], ['#/library', 'Biblioteca'], ['#/history', 'Histórico acadêmico'], ['#/achievements', 'Conquistas'], ['#/lab/tarot', 'Laboratório de leitura'], ['#/cards', 'Cartas do Tarot'], ['#/gallery', 'Galeria de referência'], ['#/trigrams', 'Trigramas do I Ching'], ['#/hexagrams', 'Hexagramas do I Ching'], ['#/cast', 'Simulador de consulta'], ['#/builder', 'Construtor de hexagramas'], ['#/compare', 'Comparador de hexagramas'], ['#/diary', 'Diário de consultas'], ['#/figures', 'Figuras da Geomancia'], ['#/mothers', 'Gerador das Mães'], ['#/shield', 'Escudo geomântico'], ['#/xor', 'Laboratório de combinação'], ['#/houses', 'As doze casas'], ['#/chart', 'Mapa das casas'], ['#/reading', 'Leitura da consulta'], ['#/advanced', 'Técnicas avançadas'], ['#/cases', 'Estudos de caso'], ['#/geodiary', 'Diário geomântico'], ['#/goetia-spirits', 'Catálogo dos 72 espíritos'], ['#/runes', 'Enciclopédia rúnica'], ['sep'], ['#/settings', 'Configurações e backup'], ['#/about', 'Sobre a escola']];
 function renderNav(path) {
   $('nav').innerHTML = NAV.map(n => {
     if (n[0] === 'sep') return '<div class="spacer"></div><div class="sep"></div>';
@@ -356,6 +357,35 @@ async function viewGoetiaSpirits() {
     $('gcount').textContent = `${f.length} de ${list.length} espíritos${f.length ? ` · ${totalLegions(f)} legiões na seleção` : ''}`;
   };
   $('gq').oninput = paint; $('gr').oninput = paint; paint();
+}
+async function viewRunes() {
+  const d = await getJSON('content/data/runes-elder-futhark.json'); const list = d.runes;
+  crumbs([['Enciclopédia rúnica']]);
+  const opt = list.map(r => `<option value="${r.id}">${r.n}. ${esc(r.symbol)} ${esc(r.id)}</option>`).join('');
+  show(`<h1>Enciclopédia rúnica: as 24 runas do Elder Futhark</h1><p class="lead">Cada ficha separa três camadas: a histórica, a mitológica e tradicional e a esotérica moderna. Os significados modernos não são significados históricos.</p>
+   <div class="banner">${esc(d.source)}</div>
+   <div class="filters"><label for="rq" class="meta">Buscar por nome, símbolo ou palavra-chave (ex.: ᚠ, gelo, auroque)</label><input id="rq" type="search" autocomplete="off">
+   <label for="re" class="meta">Ætt</label><select id="re"><option value="0">Todos</option>${Object.entries(ETTIR).map(([k, v]) => `<option value="${k}">${k}º: ${esc(v)}</option>`).join('')}</select>
+   <label for="rl" class="meta">Camada exibida</label><select id="rl"><option value="all">Todas as camadas</option><option value="historical">${LAYERS.historical}</option><option value="mythological">${LAYERS.mythological}</option><option value="modern">${LAYERS.modern}</option></select></div>
+   <p class="meta" id="rcount" aria-live="polite"></p><div id="rlist"></div>
+   <h2>Comparar duas runas</h2><div class="filters"><label for="ca" class="meta">Primeira</label><select id="ca">${opt}</select><label for="cb" class="meta">Segunda</label><select id="cb">${opt}</select></div><div id="rcmp" aria-live="polite"></div>
+   <h2>Sorteio de estudo</h2><p class="meta">Sorteio aleatório para praticar leitura. Não prevê nada e não usa runas invertidas.</p>
+   <div class="filters"><label for="dn" class="meta">Quantidade</label><select id="dn">${DRAW_SIZES.map(n => `<option>${n}</option>`).join('')}</select><button id="dg" class="btn" type="button">Sortear</button></div><div id="dout" aria-live="polite"></div>
+   <p class="meta">Referências: ${d.refs.map(esc).join('; ')}.</p>`);
+  const paint = () => {
+    const f = filterRunes(list, { query: $('rq').value, ett: $('re').value }); const ly = $('rl').value;
+    $('rcount').textContent = `${f.length} de ${list.length} runas`;
+    $('rlist').innerHTML = f.map(r => `<section class="card"><h3><span aria-hidden="true">${esc(r.symbol)}</span> ${r.n}. ${esc(r.id)} <small class="meta">(${esc(r.protoGermanic)}; ${esc(r.translit)}; ${esc(r.ipa)})</small></h3>
+      <p class="meta">${r.ett}º Ætt (${esc(ETTIR[r.ett])}) · Significado do nome: ${esc(r.nameMeaning)} · Inglês antigo: ${esc(r.oldEnglish)} · Nórdico antigo: ${esc(r.oldNorse)}</p>
+      ${layersOf(r).filter(([k]) => ly === 'all' || ly === k).map(([k, v]) => `<p><strong>${LAYERS[k]}:</strong> ${esc(v)}</p>`).join('')}
+      ${ly === 'all' || ly === 'modern' ? `<p><strong>Em consulta:</strong> ${esc(r.consultation)} <em>${esc(r.example)}</em></p>` : ''}</section>`).join('');
+  };
+  const cmp = () => { const a = list.find(r => r.id === $('ca').value), b = list.find(r => r.id === $('cb').value);
+    $('rcmp').innerHTML = `<div class="table-wrap"><table class="data"><thead><tr><th></th><th>${esc(a.symbol)} ${esc(a.id)}</th><th>${esc(b.symbol)} ${esc(b.id)}</th></tr></thead><tbody>${compareRunes(a, b).map(x => `<tr><th>${esc(x.label)}</th><td>${esc(x.a)}</td><td>${esc(x.b)}</td></tr>`).join('')}</tbody></table></div>`; };
+  $('rq').oninput = paint; $('re').oninput = paint; $('rl').oninput = paint; $('ca').oninput = cmp; $('cb').oninput = cmp; $('cb').value = list[1].id;
+  $('dg').onclick = () => { const r = drawRunes(list, Number($('dn').value), makeRng(Date.now()));
+    $('dout').innerHTML = `<ol>${r.map(x => `<li><span aria-hidden="true">${esc(x.symbol)}</span> <strong>${esc(x.id)}</strong>: ${esc(x.nameMeaning)}. ${esc(x.consultation)}</li>`).join('')}</ol>`; };
+  paint(); cmp();
 }
 async function viewMothers() {
   crumbs([['Gerador das quatro Mães']]);
@@ -910,7 +940,7 @@ function notFound() { crumbs([['Página não encontrada']]); show('<h1>Página n
 const routes = [
   [/^\/$/, viewDashboard], [/^\/library$/, viewLibrary], [/^\/course\/([\w-]+)$/, viewCourse],
   [/^\/study\/([\w-]+)\/([\w-]+)\/([\w-]+)$/, viewStudy], [/^\/exam\/([\w-]+)\/([\w-]+)\/(theory|practical|quiz)$/, viewExam],
-  [/^\/advanced$/, viewAdvanced], [/^\/cases$/, viewCases], [/^\/geodiary$/, viewGeoDiary], [/^\/cards$/, viewCards], [/^\/gallery$/, viewGallery], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/goetia-spirits$/, viewGoetiaSpirits], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/xor$/, viewXor], [/^\/houses$/, viewHouses], [/^\/chart$/, viewChart], [/^\/reading$/, viewGeoReading], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
+  [/^\/advanced$/, viewAdvanced], [/^\/cases$/, viewCases], [/^\/geodiary$/, viewGeoDiary], [/^\/cards$/, viewCards], [/^\/gallery$/, viewGallery], [/^\/card\/([\w-]+)$/, viewCard], [/^\/trigrams$/, viewTrigrams], [/^\/figures$/, viewFigures], [/^\/goetia-spirits$/, viewGoetiaSpirits], [/^\/runes$/, viewRunes], [/^\/mothers$/, viewMothers], [/^\/shield$/, viewShield], [/^\/xor$/, viewXor], [/^\/houses$/, viewHouses], [/^\/chart$/, viewChart], [/^\/reading$/, viewGeoReading], [/^\/figure\/([\w-]+)$/, viewFigure], [/^\/hexagrams$/, viewHexagrams], [/^\/cast$/, viewCast], [/^\/builder$/, viewBuilder], [/^\/compare(?:\/(\d+))?$/, viewCompare], [/^\/diary$/, viewDiary], [/^\/hexagram\/(\d+)$/, viewHexagram], [/^\/trigram\/([\w-]+)$/, viewTrigram], [/^\/history$/, viewHistory], [/^\/achievements$/, viewAchievements], [/^\/lab\/tarot$/, viewLab],
   [/^\/settings$/, viewSettings], [/^\/about$/, viewAbout],
 ];
 async function route() {

@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch06",
+ "questions": [
+  {
+   "id": "r06-01",
+   "q": "Como classificar: \"Hagalaz: nome reconstruído *hagalaz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-02",
+   "q": "Como classificar: \"Eihwaz: nome reconstruído ?*ī(h)waz.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-03",
+   "q": "Como classificar: \"Isa: nome reconstruído *īsaz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-04",
+   "q": "Qual é o valor fonético de algiz?",
+   "o": [
+    "/d/",
+    "/z/",
+    "/u(ː)/",
+    "/a(ː)/",
+    "/m/"
+   ],
+   "a": 1,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-05",
+   "q": "A que Ætt pertence jera?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "2º (Hagal)",
+    "A todos os Ættir"
+   ],
+   "a": 3,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-06",
+   "q": "Qual é o valor fonético de nauthiz?",
+   "o": [
+    "/n/",
+    "/ɡ/",
+    "/d/",
+    "/u(ː)/",
+    "/m/"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-07",
+   "q": "Qual é o significado do nome ?*perþō?",
+   "o": [
+    "úlcera ou ferida (e, em inglês antigo, tocha)",
+    "presente, dádiva",
+    "desconhecido",
+    "herança, propriedade ancestral",
+    "o deus Tyr"
+   ],
+   "a": 2,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-08",
+   "q": "Como classificar: \"Na tradição moderna, hagalaz é associada a granizo e ruptura.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r06-09",
+   "q": "Qual é o significado do nome *naudiz?",
+   "o": [
+    "dia",
+    "necessidade, aflição",
+    "auroque (boi selvagem)",
+    "alegria, satisfação",
+    "granizo"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-10",
+   "q": "Qual é o significado do nome *hagalaz?",
+   "o": [
+    "deus (Áss)",
+    "alce (ou planta alce)",
+    "Ing (herói ou deus da fertilidade)",
+    "granizo",
+    "sol"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-11",
+   "q": "Como classificar: \"Perthro: nome reconstruído ?*perþō.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-12",
+   "q": "A que Ætt pertence nauthiz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-13",
+   "q": "A que Ætt pertence perthro?",
+   "o": [
+    "2º (Hagal)",
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 0,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-14",
+   "q": "A que Ætt pertence eihwaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "2º (Hagal)",
+    "A todos os Ættir"
+   ],
+   "a": 3,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-15",
+   "q": "A que Ætt pertence hagalaz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "2º (Hagal)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 1,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-16",
+   "q": "Como classificar: \"Na tradição moderna, eihwaz é associada a teixo e resistência.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r06-17",
+   "q": "Como classificar: \"Nauthiz: nome reconstruído *naudiz.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-18",
+   "q": "Como classificar: \"A leitura de nauthiz como 'consciência do que falta; resistência' é interpretação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r06-19",
+   "q": "Como classificar: \"A leitura de hagalaz como 'limpeza de estruturas, transformação' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r06-20",
+   "q": "Qual é o significado do nome *sōwilō?",
+   "o": [
+    "presente, dádiva",
+    "sol",
+    "água, líquido",
+    "herança, propriedade ancestral",
+    "desconhecido"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-21",
+   "q": "Como classificar: \"A leitura de eihwaz como 'resistência, ligação entre ciclos e longevidade' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r06-22",
+   "q": "Qual é o significado do nome ?*ī(h)waz?",
+   "o": [
+    "presente, dádiva",
+    "alegria, satisfação",
+    "sol",
+    "teixo",
+    "ano, bom ano, colheita"
+   ],
+   "a": 3,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-23",
+   "q": "A que Ætt pertence algiz?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "2º (Hagal)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 2,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-24",
+   "q": "Qual é o valor fonético de isa?",
+   "o": [
+    "/z/",
+    "/p/",
+    "/b/",
+    "/θ/, /ð/",
+    "/i(ː)/"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-25",
+   "q": "A que Ætt pertence isa?",
+   "o": [
+    "2º (Hagal)",
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "A todos os Ættir"
+   ],
+   "a": 0,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-26",
+   "q": "Como classificar: \"A leitura de isa como 'pausa, concentração, preservação' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r06-27",
+   "q": "Como classificar: \"A leitura de jera como 'resultado do esforço e ciclos naturais' é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura moderna."
+  },
+  {
+   "id": "r06-28",
+   "q": "Como classificar: \"Na tradição moderna, jera é associada a ciclo e colheita.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r06-29",
+   "q": "Qual é o significado do nome *īsaz?",
+   "o": [
+    "gelo",
+    "auroque (boi selvagem)",
+    "dia",
+    "gado, riqueza",
+    "alegria, satisfação"
+   ],
+   "a": 0,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-30",
+   "q": "Como classificar: \"Na tradição moderna, isa é associada a gelo e imobilidade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r06-31",
+   "q": "Qual é o valor fonético de perthro?",
+   "o": [
+    "/p/",
+    "/l/",
+    "/s/",
+    "/n/",
+    "/r/"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-32",
+   "q": "Como classificar: \"Na tradição moderna, nauthiz é associada a necessidade e restrição.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Leitura de manuais."
+  },
+  {
+   "id": "r06-33",
+   "q": "Qual é o valor fonético de sowilo?",
+   "o": [
+    "/k/",
+    "/θ/, /ð/",
+    "/e(ː)/",
+    "/s/",
+    "/u(ː)/"
+   ],
+   "a": 3,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-34",
+   "q": "Qual é o significado do nome *jēra-?",
+   "o": [
+    "Ing (herói ou deus da fertilidade)",
+    "ano, bom ano, colheita",
+    "homem, ser humano",
+    "presente, dádiva",
+    "sol"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-35",
+   "q": "Como classificar: \"Jera: nome reconstruído *jēra-.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-36",
+   "q": "Qual é o valor fonético de eihwaz?",
+   "o": [
+    "/ɸ/, /f/",
+    "/p/",
+    "/z/",
+    "/a(ː)/",
+    "/æː/, /ɨ(ː)/, /ç/ (valor incerto)"
+   ],
+   "a": 4,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-37",
+   "q": "Qual é o valor fonético de jera?",
+   "o": [
+    "/j/",
+    "/ɸ/, /f/",
+    "/u(ː)/",
+    "/d/",
+    "/s/"
+   ],
+   "a": 0,
+   "e": "Tabela de runologia."
+  },
+  {
+   "id": "r06-38",
+   "q": "Qual é o significado do nome ?*algiz?",
+   "o": [
+    "sol",
+    "alce (ou planta alce)",
+    "ano, bom ano, colheita",
+    "homem, ser humano",
+    "Ing (herói ou deus da fertilidade)"
+   ],
+   "a": 1,
+   "e": "Nome reconstruído."
+  },
+  {
+   "id": "r06-39",
+   "q": "A que Ætt pertence sowilo?",
+   "o": [
+    "1º (Freyr e Freyja)",
+    "3º (Tyr)",
+    "A nenhum Ætt",
+    "2º (Hagal)",
+    "A todos os Ættir"
+   ],
+   "a": 3,
+   "e": "Ordem do futhark."
+  },
+  {
+   "id": "r06-40",
+   "q": "Qual é o valor fonético de hagalaz?",
+   "o": [
+    "/a(ː)/",
+    "/u(ː)/",
+    "/h/",
+    "/p/",
+    "/θ/, /ð/"
+   ],
+   "a": 2,
+   "e": "Tabela de runologia."
+  }
+ ]
+}

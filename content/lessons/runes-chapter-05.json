@@ -1,0 +1,856 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever fehu e uruz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᚠ Fehu e ᚢ Uruz"
+    },
+    {
+     "type": "p",
+     "text": "ᚠ Fehu (*fehu; transliteração f; valor /ɸ/, /f/). Nome: gado, riqueza. Camada histórica: Os poemas anglo-saxão e nórdicos associam o nome a riqueza e a gado (bem móvel). Camada mitológica e tradicional: Sem figura mítica fixa; o nome remete a riqueza e ao gado, ligados em poemas a conflitos por bens. Camada esotérica moderna: riqueza, gado e recursos. Aspecto construtivo: Prosperidade, partilha e cuidado com os recursos. Aspecto destrutivo: Cobiça, discórdia por bens. Em consulta: Perguntas sobre recursos, dinheiro e bens."
+    },
+    {
+     "type": "p",
+     "text": "ᚢ Uruz (*ūruz; transliteração u; valor /u(ː)/). Nome: auroque (boi selvagem). Camada histórica: O poema anglo-saxão descreve o auroque como animal forte e feroz; o poema nórdico usa 'úr' no sentido de garoa ou escória. Camada mitológica e tradicional: Sem figura mítica fixa; o auroque é animal real, extinto no século XVII. Camada esotérica moderna: força e resistência. Aspecto construtivo: Vigor, saúde e persistência. Aspecto destrutivo: Teimosia e força bruta. Em consulta: Perguntas sobre saúde, esforço e perseverança."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᚠ fehu",
+       "*fehu; /ɸ/, /f/",
+       "gado, riqueza"
+      ],
+      [
+       "ᚢ uruz",
+       "*ūruz; /u(ː)/",
+       "auroque (boi selvagem)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcfehu",
+     "cards": [
+      [
+       "ᚠ fehu",
+       "Gado, riqueza."
+      ],
+      [
+       "ᚢ uruz",
+       "Auroque (boi selvagem)."
+      ],
+      [
+       "Valor de fehu",
+       "/ɸ/, /f/ (transliteração f)."
+      ],
+      [
+       "Valor de uruz",
+       "/u(ː)/ (transliteração u)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Fehu e uruz têm nomes reconstruídos (*fehu e *ūruz), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, fehu é associada a riqueza, gado e recursos e uruz a força e resistência."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de fehu como 'prosperidade, partilha e cuidado com os recursos' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, fehu e uruz servem para organizar reflexão: perguntas sobre recursos, dinheiro e bens e perguntas sobre saúde, esforço e perseverança"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que fehu ou uruz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de fehu?",
+     "o": [
+      "gado, riqueza",
+      "gigante, monstro (e, em inglês antigo, espinho)",
+      "ano, bom ano, colheita",
+      "deus (Áss)",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "fehu",
+       "gado, riqueza"
+      ],
+      [
+       "uruz",
+       "auroque (boi selvagem)"
+      ],
+      [
+       "fehu (valor)",
+       "/ɸ/, /f/"
+      ],
+      [
+       "uruz (valor)",
+       "/u(ː)/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Fehu garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "fehu",
+      "uruz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever thurisaz e ansuz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᚦ Thurisaz e ᚨ Ansuz"
+    },
+    {
+     "type": "p",
+     "text": "ᚦ Thurisaz (*þurisaz; transliteração þ; valor /θ/, /ð/). Nome: gigante, monstro (e, em inglês antigo, espinho). Camada histórica: O nome nórdico é 'gigante' e o inglês antigo é 'espinho'; as fontes divergem em sentido, o que é típico da evolução dos nomes. Camada mitológica e tradicional: O nome nórdico remete aos þursar, gigantes dos mitos; o inglês antigo é 'espinho', sem relação mítica. Camada esotérica moderna: espinho, ameaça e força destrutiva. Aspecto construtivo: Defesa e limite, no sentido de 'espinho que protege'. Aspecto destrutivo: Dor, conflito e impulso destrutivo. Em consulta: Perguntas sobre conflitos e obstáculos."
+    },
+    {
+     "type": "p",
+     "text": "ᚨ Ansuz (*ansuz; transliteração a; valor /a(ː)/). Nome: deus (Áss). Camada histórica: O nome é associado a 'deus' (Áss), e o poema anglo-saxão liga 'os' a boca ou fala; os sentidos são discutidos. Camada mitológica e tradicional: O nome 'deus' é frequentemente associado a Odin nas leituras modernas; é uma associação interpretativa. Camada esotérica moderna: divindade, comunicação e inspiração. Aspecto construtivo: Clareza de fala, sabedoria e inspiração. Aspecto destrutivo: Palavras enganosas e arrogância. Em consulta: Perguntas sobre comunicação e conselho."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᚦ thurisaz",
+       "*þurisaz; /θ/, /ð/",
+       "gigante, monstro (e, em inglês antigo, espinho)"
+      ],
+      [
+       "ᚨ ansuz",
+       "*ansuz; /a(ː)/",
+       "deus (Áss)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcthurisaz",
+     "cards": [
+      [
+       "ᚦ thurisaz",
+       "Gigante, monstro (e, em inglês antigo, espinho)."
+      ],
+      [
+       "ᚨ ansuz",
+       "Deus (áss)."
+      ],
+      [
+       "Valor de thurisaz",
+       "/θ/, /ð/ (transliteração þ)."
+      ],
+      [
+       "Valor de ansuz",
+       "/a(ː)/ (transliteração a)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Thurisaz e ansuz têm nomes reconstruídos (*þurisaz e *ansuz), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, thurisaz é associada a espinho, ameaça e força destrutiva e ansuz a divindade, comunicação e inspiração."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de thurisaz como 'defesa e limite, no sentido de 'espinho que protege'' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, thurisaz e ansuz servem para organizar reflexão: perguntas sobre conflitos e obstáculos e perguntas sobre comunicação e conselho"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que thurisaz ou ansuz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de thurisaz?",
+     "o": [
+      "gigante, monstro (e, em inglês antigo, espinho)",
+      "gelo",
+      "alegria, satisfação",
+      "Ing (herói ou deus da fertilidade)",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "thurisaz",
+       "gigante, monstro (e, em inglês antigo, espinho)"
+      ],
+      [
+       "ansuz",
+       "deus (Áss)"
+      ],
+      [
+       "thurisaz (valor)",
+       "/θ/, /ð/"
+      ],
+      [
+       "ansuz (valor)",
+       "/a(ː)/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Thurisaz garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "thurisaz",
+      "ansuz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever raidho e kenaz nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᚱ Raidho e ᚲ Kenaz"
+    },
+    {
+     "type": "p",
+     "text": "ᚱ Raidho (*raidō; transliteração r; valor /r/). Nome: cavalgada, viagem. Camada histórica: Os poemas ligam o nome a cavalgar e a viajar, em sentido físico e figurado. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: viagem e movimento. Aspecto construtivo: Deslocamento, ritmo e coordenação. Aspecto destrutivo: Atraso, rota errada. Em consulta: Perguntas sobre mudanças, viagens e caminhos."
+    },
+    {
+     "type": "p",
+     "text": "ᚲ Kenaz (*kauną; transliteração k; valor /k/). Nome: úlcera ou ferida (e, em inglês antigo, tocha). Camada histórica: O nome nórdico 'kaun' significa úlcera; o inglês antigo 'cen' é 'tocha'; o significado do protonome é incerto. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: tocha, conhecimento e iluminação. Aspecto construtivo: Clareza, saber e criatividade. Aspecto destrutivo: Fogo que consome, doença. Em consulta: Perguntas sobre aprendizado e clareza."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᚱ raidho",
+       "*raidō; /r/",
+       "cavalgada, viagem"
+      ],
+      [
+       "ᚲ kenaz",
+       "*kauną; /k/",
+       "úlcera ou ferida (e, em inglês antigo, tocha)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcraidho",
+     "cards": [
+      [
+       "ᚱ raidho",
+       "Cavalgada, viagem."
+      ],
+      [
+       "ᚲ kenaz",
+       "Úlcera ou ferida (e, em inglês antigo, tocha)."
+      ],
+      [
+       "Valor de raidho",
+       "/r/ (transliteração r)."
+      ],
+      [
+       "Valor de kenaz",
+       "/k/ (transliteração k)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Raidho e kenaz têm nomes reconstruídos (*raidō e *kauną), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, raidho é associada a viagem e movimento e kenaz a tocha, conhecimento e iluminação."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de raidho como 'deslocamento, ritmo e coordenação' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, raidho e kenaz servem para organizar reflexão: perguntas sobre mudanças, viagens e caminhos e perguntas sobre aprendizado e clareza"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que raidho ou kenaz 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de raidho?",
+     "o": [
+      "cavalgada, viagem",
+      "água, líquido",
+      "Ing (herói ou deus da fertilidade)",
+      "cavalo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "raidho",
+       "cavalgada, viagem"
+      ],
+      [
+       "kenaz",
+       "úlcera ou ferida (e, em inglês antigo, tocha)"
+      ],
+      [
+       "raidho (valor)",
+       "/r/"
+      ],
+      [
+       "kenaz (valor)",
+       "/k/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Raidho garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "raidho",
+      "kenaz",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever gebo e wunjo nas três camadas.",
+      "Distinguir o nome histórico do significado esotérico moderno.",
+      "Aplicar as runas em uma leitura reflexiva, sem previsão."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "ᚷ Gebo e ᚹ Wunjo"
+    },
+    {
+     "type": "p",
+     "text": "ᚷ Gebo (*gebō; transliteração g; valor /ɡ/). Nome: presente, dádiva. Camada histórica: O nome 'presente' aparece no poema anglo-saxão; a runa não consta no Younger Futhark de 16. Camada mitológica e tradicional: Sem figura mítica fixa; o tema do presente liga-se a reciprocidade em textos germânicos. Camada esotérica moderna: presente e reciprocidade. Aspecto construtivo: Troca equilibrada e generosidade. Aspecto destrutivo: Dívida e obrigação opressiva. Em consulta: Perguntas sobre troca, parceria e dívidas."
+    },
+    {
+     "type": "p",
+     "text": "ᚹ Wunjo (*wunjō; transliteração w; valor /w/). Nome: alegria, satisfação. Camada histórica: O poema anglo-saxão descreve 'wynn' como alegria; a runa não consta no Younger Futhark. Camada mitológica e tradicional: Sem figura mítica fixa. Camada esotérica moderna: alegria e satisfação. Aspecto construtivo: Contentamento, harmonia. Aspecto destrutivo: Contentamento vazio ou alheio à realidade. Em consulta: Perguntas sobre bem-estar e relações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Nome e valor",
+      "Camada histórica (resumo)"
+     ],
+     "rows": [
+      [
+       "ᚷ gebo",
+       "*gebō; /ɡ/",
+       "presente, dádiva"
+      ],
+      [
+       "ᚹ wunjo",
+       "*wunjō; /w/",
+       "alegria, satisfação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcgebo",
+     "cards": [
+      [
+       "ᚷ gebo",
+       "Presente, dádiva."
+      ],
+      [
+       "ᚹ wunjo",
+       "Alegria, satisfação."
+      ],
+      [
+       "Valor de gebo",
+       "/ɡ/ (transliteração g)."
+      ],
+      [
+       "Valor de wunjo",
+       "/w/ (transliteração w)."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Gebo e wunjo têm nomes reconstruídos (*gebō e *wunjō), conferidos em tabela de runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição esotérica moderna, gebo é associada a presente e reciprocidade e wunjo a alegria e satisfação."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de gebo como 'troca equilibrada e generosidade' é interpretação moderna; as fontes antigas registram apenas o nome."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em consulta de estudo, gebo e wunjo servem para organizar reflexão: perguntas sobre troca, parceria e dívidas e perguntas sobre bem-estar e relações"
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que gebo ou wunjo 'garantem' um resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o significado do nome de gebo?",
+     "o": [
+      "presente, dádiva",
+      "cavalgada, viagem",
+      "alce (ou planta alce)",
+      "herança, propriedade ancestral",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "gebo",
+       "presente, dádiva"
+      ],
+      [
+       "wunjo",
+       "alegria, satisfação"
+      ],
+      [
+       "gebo (valor)",
+       "/ɡ/"
+      ],
+      [
+       "wunjo (valor)",
+       "/w/"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Gebo garante um resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "gebo",
+      "wunjo",
+      "Camada histórica",
+      "Camada moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar o Primeiro Ætt como conjunto.",
+      "Distinguir o nome moderno do Ætt do dado histórico.",
+      "Comparar duas runas do Ætt."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O primeiro ætt em conjunto"
+    },
+    {
+     "type": "p",
+     "text": "O primeiro ætt reúne as runas Fehu, Uruz, Thurisaz, Ansuz, Raidho, Kenaz, Gebo, Wunjo. O nome moderno do grupo, Freyr e Freyja, é convenção da tradição esotérica contemporânea. Os temas modernos do Primeiro Ætt giram em torno de recursos, força, comunicação, movimento, saber, troca e alegria. Na camada histórica, o que se pode afirmar é: a ordem do futhark, os nomes reconstruídos e os valores fonéticos. Use o comparador da Enciclopédia rúnica para ver duas runas lado a lado e treine a leitura reflexiva: nenhuma ficha prevê eventos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Significado do nome"
+     ],
+     "rows": [
+      [
+       "ᚠ fehu",
+       "gado, riqueza"
+      ],
+      [
+       "ᚢ uruz",
+       "auroque (boi selvagem)"
+      ],
+      [
+       "ᚦ thurisaz",
+       "gigante, monstro (e, em inglês antigo, espinho)"
+      ],
+      [
+       "ᚨ ansuz",
+       "deus (Áss)"
+      ],
+      [
+       "ᚱ raidho",
+       "cavalgada, viagem"
+      ],
+      [
+       "ᚲ kenaz",
+       "úlcera ou ferida (e, em inglês antigo, tocha)"
+      ],
+      [
+       "ᚷ gebo",
+       "presente, dádiva"
+      ],
+      [
+       "ᚹ wunjo",
+       "alegria, satisfação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fcs",
+     "cards": [
+      [
+       "Ætt 1",
+       "Fehu a Wunjo."
+      ],
+      [
+       "Nome moderno",
+       "Freyr e Freyja."
+      ],
+      [
+       "Camada histórica",
+       "Ordem, nomes reconstruídos e valores."
+      ],
+      [
+       "Consulta",
+       "Reflexiva, sem previsão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O primeiro ætt compreende as runas Fehu a Wunjo; ordem e valores são dados da runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna associa o grupo a Freyr e Freyja."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese temática do grupo é interpretação moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, compare duas runas por vez na enciclopédia."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o tema do Ætt determina o destino é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o nome moderno de o Primeiro Ætt?",
+     "o": [
+      "Freyr e Freyja",
+      "Hagal",
+      "Tyr",
+      "Odin e Thor",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "fehu",
+       "gado, riqueza"
+      ],
+      [
+       "uruz",
+       "auroque (boi selvagem)"
+      ],
+      [
+       "thurisaz",
+       "gigante, monstro (e, em inglês antigo, espinho)"
+      ],
+      [
+       "ansuz",
+       "deus (Áss)"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O tema do Ætt determina o destino?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Odin",
+      "Sim, por tradição",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "fehu",
+      "uruz",
+      "thurisaz",
+      "ansuz"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

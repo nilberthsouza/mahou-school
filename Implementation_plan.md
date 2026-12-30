@@ -72,8 +72,9 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - [x] Catálogo dos 72 conferido contra Mathers (1904) e Sloane 3825; 4 erros de legiões corrigidos.
 - [ ] Conferir citações bibliográficas dos Cap. 8 a 14 e a Pseudomonarchia de Weyer.
 
-## Runas (branch feat/runas) — **Em andamento (Cap. 1–3 prontos)**
+## Runas (branch feat/runas) — **Em andamento (Cap. 1–7 prontos)**
 - [x] Curso `runes` com 14 capítulos; Módulo I (Cap. 1 a 3).
-- [ ] Módulo II (Cap. 4 a 7: Elder Futhark e as três Ættir, com fichas e enciclopédia das 24 runas), Módulo III (Cap. 8 a 12) e Módulo IV (Cap. 13 e 14).
-- [ ] Ferramentas: enciclopédia, laboratório de consulta, construtor de bindrunes, decodificador e diário rúnico.
+- [x] Módulo II (Cap. 4 a 7) e enciclopédia das 24 runas (`#/runes`).
+- [ ] Módulo III (Cap. 8 a 12) e Módulo IV (Cap. 13 e 14).
+- [ ] Ferramentas restantes: laboratório de consulta, construtor de bindrunes, decodificador e diário rúnico.
 - [ ] Conferir datas e citações do Módulo I em fontes.
