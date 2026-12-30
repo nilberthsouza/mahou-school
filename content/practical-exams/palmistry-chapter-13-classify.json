@@ -1,0 +1,307 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre o laboratório de quiromancia",
+ "instructions": "Classifique cada afirmação como fato histórico ou anatômico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Declarar ambiguidades e limites é parte do relatório.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: O estudo crítico exige distinguir tipos de afirmação.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Toda mão se encaixa com certeza em um só formato.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A rubrica final soma 100 pontos.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: As diferenças entre as mãos provam mudanças na vida.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A tradição dá nomes planetários aos montes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: A leitura do conjunto é interpretação simbólica.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: O caso fictício prova a validade do método.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A localização exata de cada monte é consensual em todas as escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Os casos do laboratório são fictícios.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Anotar dúvidas é parte do método.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: O relatório de leitura tem seções fixas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Duas leituras diferentes do mesmo caso provam que uma delas está errada.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Leituras de dois estudantes diferem pelo caráter interpretativo.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: A revisão crítica procura afirmações categóricas e termos clínicos.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: A classificação do formato depende do avaliador.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Separar observação e interpretação evita erros.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A tradição oferece categorias de formato.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: A tradição propõe leituras para cada elemento do caso.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Cada comunidade tem seus critérios de autoridade.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: A rubrica final dá 20 pontos à integração e coerência.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Regra do curso."
+  }
+ ]
+}

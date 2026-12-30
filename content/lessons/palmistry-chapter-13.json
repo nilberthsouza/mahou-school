@@ -1,0 +1,840 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Laboratório 1: anatomia e formatos.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 1: anatomia e formatos"
+    },
+    {
+     "type": "p",
+     "text": "Exercício de identificação: dada a descrição de uma mão fictícia, nomeie as estruturas (palma, dorso, eminências tenar e hipotênar, pregas) e classifique o formato em uma tradição declarada. Exemplo fictício: 'palma quadrada, dedos de pontas retas, proporção equilibrada'. Resposta: formato quadrado (prático), na tradição clássica; observe que a maioria das mãos é mista e anote a dúvida. A rubrica final dá 15 pontos à observação e à descrição anatômica e 15 à identificação de formatos, dedos e montes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Entrega"
+     ],
+     "rows": [
+      [
+       "Nomear estruturas",
+       "Vocabulário anatômico"
+      ],
+      [
+       "Classificar o formato",
+       "Tradição declarada"
+      ],
+      [
+       "Anotar dúvidas",
+       "Mãos mistas e limites"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão fictícia",
+       "Caso didático."
+      ],
+      [
+       "Vocabulário anatômico",
+       "Termos neutros."
+      ],
+      [
+       "Formato",
+       "Categoria da tradição."
+      ],
+      [
+       "Dúvida",
+       "Registro de incerteza."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os casos do laboratório são fictícios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição oferece categorias de formato."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A classificação depende do avaliador."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Anotar dúvidas é parte do método."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que toda mão se encaixa com certeza em um só formato é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o formato de uma palma quadrada com dedos de pontas retas?",
+     "o": [
+      "Elementar",
+      "Quadrado (prático), na tradição clássica",
+      "Cônico",
+      "Psíquico",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão fictícia",
+       "Caso didático."
+      ],
+      [
+       "Vocabulário anatômico",
+       "Termos neutros."
+      ],
+      [
+       "Formato",
+       "Categoria da tradição."
+      ],
+      [
+       "Dúvida",
+       "Registro de incerteza."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Toda mão se encaixa com certeza em um só formato: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Nomear",
+      "Classificar",
+      "Anotar dúvidas",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Laboratório 2: montes e linhas.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 2: montes e linhas"
+    },
+    {
+     "type": "p",
+     "text": "Dado um esquema ou descrição de uma mão fictícia, localize os montes (Vênus, Júpiter, Saturno, Apolo, Mercúrio, Marte e Lua) e as linhas principais (Vida, Cabeça, Coração, Destino, Sol e Mercúrio). Para cada linha, anote: início, término, profundidade, curvatura e ramificações. Não interprete ainda: apenas descreva e localize. A rubrica dá 20 pontos à identificação de linhas e marcas, e o erro mais comum é interpretar antes de descrever."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Registro"
+     ],
+     "rows": [
+      [
+       "Monte",
+       "Localização e volume"
+      ],
+      [
+       "Linha",
+       "Início, término, profundidade, curvatura"
+      ],
+      [
+       "Interpretação",
+       "Fica para depois"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Localização",
+       "Posição na mão."
+      ],
+      [
+       "Volume",
+       "Desenvolvido, plano ou pouco definido."
+      ],
+      [
+       "Profundidade",
+       "Quão marcada é a linha."
+      ],
+      [
+       "Erro comum",
+       "Interpretar antes de descrever."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As escolas diferem em detalhes da localização dos montes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição dá nomes planetários aos montes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Descrever antes de interpretar organiza a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O erro mais comum é interpretar cedo demais."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a localização exata de cada monte é consensual em todas as escolas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o erro mais comum no laboratório?",
+     "o": [
+      "Interpretar antes de descrever",
+      "Descrever demais",
+      "Registrar demais",
+      "Anotar dúvidas",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Localização",
+       "Posição na mão."
+      ],
+      [
+       "Volume",
+       "Desenvolvido, plano ou pouco definido."
+      ],
+      [
+       "Profundidade",
+       "Quão marcada é a linha."
+      ],
+      [
+       "Erro comum",
+       "Interpretar antes de descrever."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A localização exata de cada monte é consensual em todas as escolas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar montes",
+      "Mapear linhas",
+      "Descrever",
+      "Só depois interpretar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Laboratório 3: marcas e comparação das mãos.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 3: marcas e comparação das mãos"
+    },
+    {
+     "type": "p",
+     "text": "Identifique marcas (estrelas, cruzes, ilhas, quadrados, triângulos, grades, pontos e ramificações) em descrições de caso, indicando forma, localização e grau de confiança. Depois compare duas mãos fictícias (A e B), registrando em tabela as diferenças observáveis de formato, montes e linhas. Anote o campo 'interpretação tradicional' separado do campo 'observação'. Inclua o aviso: não inferir mudanças biográficas ou psicológicas a partir das diferenças."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "Conteúdo"
+     ],
+     "rows": [
+      [
+       "Observação",
+       "Diferença observável"
+      ],
+      [
+       "Interpretação tradicional",
+       "Em tradição declarada"
+      ],
+      [
+       "Aviso",
+       "Não inferir fatos biográficos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Tabela de comparação",
+       "Diferenças lado a lado."
+      ],
+      [
+       "Grau de confiança",
+       "Baixo, médio ou alto."
+      ],
+      [
+       "Campo separado",
+       "Observação e interpretação distintas."
+      ],
+      [
+       "Aviso",
+       "Lembrete dos limites."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O laboratório usa mãos fictícias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição oferece leituras de diferenças entre mãos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Inferir mudanças biográficas não tem base."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Separar observação e interpretação evita erros."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as diferenças entre as mãos provam mudanças na vida é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que campos devem ficar separados?",
+     "o": [
+      "Data e hora",
+      "Observação e interpretação",
+      "Cor e forma",
+      "Nome e idade",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tabela de comparação",
+       "Diferenças lado a lado."
+      ],
+      [
+       "Grau de confiança",
+       "Baixo, médio ou alto."
+      ],
+      [
+       "Campo separado",
+       "Observação e interpretação distintas."
+      ],
+      [
+       "Aviso",
+       "Lembrete dos limites."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As diferenças entre as mãos provam mudanças na vida: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever A",
+      "Descrever B",
+      "Montar a tabela",
+      "Interpretar com aviso"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Laboratório 4: leitura guiada de um caso fictício.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 4: leitura guiada de um caso fictício"
+    },
+    {
+     "type": "p",
+     "text": "Caso fictício 1 (resumo): mão direita (dominante) de formato mais próximo do quadrado, polegar flexível, monte de Vênus desenvolvido, linha da Vida contínua e curva, linha da Cabeça reta, linha do Coração curva terminando sob o indicador, sem linha do Destino, uma ilha curta na linha da Cabeça. Tarefa: seguir o método integrado (observar, atribuir, interpretar em hipótese, apontar ambiguidades e limites). Exemplo de formulação: 'na tradição clássica ocidental, o conjunto é lido como...; isto é uma interpretação simbólica e não um fato sobre a pessoa'."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Observar",
+       "Formato, polegar, monte, linhas"
+      ],
+      [
+       "Atribuir",
+       "Categorias da tradição"
+      ],
+      [
+       "Interpretar",
+       "Em hipótese, citando os elementos"
+      ],
+      [
+       "Limites",
+       "Ambiguidades declaradas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Caso fictício",
+       "Pessoa inventada para exercício."
+      ],
+      [
+       "Formulação em hipótese",
+       "Linguagem condicional."
+      ],
+      [
+       "Ambiguidade",
+       "Ponto duvidoso."
+      ],
+      [
+       "Limite",
+       "O que a leitura não permite concluir."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O caso apresentado é fictício."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição propõe leituras para cada elemento do caso."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura do conjunto é interpretação simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Declarar ambiguidades e limites é parte do relatório."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o caso fictício prova a validade do método é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como deve ser a formulação da leitura?",
+     "o": [
+      "Como certeza",
+      "Como previsão",
+      "Em hipótese, citando os elementos",
+      "Como diagnóstico",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Caso fictício",
+       "Pessoa inventada para exercício."
+      ],
+      [
+       "Formulação em hipótese",
+       "Linguagem condicional."
+      ],
+      [
+       "Ambiguidade",
+       "Ponto duvidoso."
+      ],
+      [
+       "Limite",
+       "O que a leitura não permite concluir."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O caso fictício prova a validade do método: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Atribuir",
+      "Interpretar em hipótese",
+      "Declarar limites"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Laboratório 5: relatório, comparação entre leituras e revisão crítica.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 5: relatório, comparação entre leituras e revisão crítica"
+    },
+    {
+     "type": "p",
+     "text": "O relatório de leitura tem as seções: condições de observação, descrição anatômica, formato, dedos e polegar, montes, linhas principais, linhas secundárias e marcas, comparação das mãos, tradição escolhida, interpretação integrada, ambiguidades e limites, e linguagem responsável. Compare as leituras de dois estudantes para o mesmo caso: as diferenças mostram o caráter interpretativo. Revise leituras anteriores buscando afirmações categóricas, generalizações (efeito Forer) e termos clínicos, e reescreva-as. A rubrica final soma 100 pontos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério",
+      "Pontos"
+     ],
+     "rows": [
+      [
+       "Observação e descrição anatômica",
+       "15"
+      ],
+      [
+       "Formatos, dedos e montes",
+       "15"
+      ],
+      [
+       "Linhas e marcas",
+       "20"
+      ],
+      [
+       "Tradição escolhida",
+       "15"
+      ],
+      [
+       "Integração e coerência",
+       "20"
+      ],
+      [
+       "Ética, limites e comunicação",
+       "15"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Relatório",
+       "Documento estruturado da leitura."
+      ],
+      [
+       "Revisão crítica",
+       "Releitura em busca de erros."
+      ],
+      [
+       "Rubrica",
+       "Critérios com pontos."
+      ],
+      [
+       "Afirmação categórica",
+       "Frase sem ressalva."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O relatório tem seções fixas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A rubrica soma 100 pontos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Leituras de dois estudantes diferem pelo caráter interpretativo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A revisão crítica procura afirmações categóricas e termos clínicos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que duas leituras diferentes do mesmo caso provam que uma delas está errada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos pontos soma a rubrica?",
+     "o": [
+      "50",
+      "70",
+      "100",
+      "200",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Relatório",
+       "Documento estruturado da leitura."
+      ],
+      [
+       "Revisão crítica",
+       "Releitura em busca de erros."
+      ],
+      [
+       "Rubrica",
+       "Critérios com pontos."
+      ],
+      [
+       "Afirmação categórica",
+       "Frase sem ressalva."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Duas leituras diferentes do mesmo caso provam que uma delas está errada: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escrever",
+      "Comparar leituras",
+      "Revisar",
+      "Reescrever"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

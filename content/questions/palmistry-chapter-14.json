@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch14",
+ "questions": [
+  {
+   "id": "q14-01",
+   "q": "A linha da Vida prevê a expectativa de vida?",
+   "o": [
+    "Sim",
+    "Sim, o comprimento",
+    "Não",
+    "Sim, a profundidade",
+    "Sim, as ilhas"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-02",
+   "q": "Evidência científica é:",
+   "o": [
+    "Resultado de método controlado e replicável",
+    "Opinião",
+    "Tradição",
+    "Crença",
+    "Boato"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-03",
+   "q": "Como classificar: \"Muitas pessoas creem na quiromancia.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-04",
+   "q": "Como classificar: \"Distinguir crença, tradição e evidência é conduta responsável.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-05",
+   "q": "Como classificar: \"A linguagem categórica pode induzir medo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-06",
+   "q": "O consentimento deve ser:",
+   "o": [
+    "Livre, informado e revogável",
+    "Obrigatório e secreto",
+    "Dado por terceiros",
+    "Único para tudo",
+    "Verbal sem explicação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-07",
+   "q": "Diante de sofrimento, o correto é:",
+   "o": [
+    "Prever",
+    "Cobrar",
+    "Acolher e sugerir apoio",
+    "Ignorar",
+    "Prosseguir"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-08",
+   "q": "Como classificar: \"Imagens de mãos podem ser identificáveis.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-09",
+   "q": "Como classificar: \"O curso usa casos fictícios nos exercícios.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-10",
+   "q": "Como classificar: \"A prova teórica final tem 40 questões.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-11",
+   "q": "A leitura pode diagnosticar doenças?",
+   "o": [
+    "Sim",
+    "Sim, as da pele",
+    "Sim, as da unha",
+    "Sim, as do coração",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-12",
+   "q": "Como classificar: \"Registros devem ser apagados a pedido.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-13",
+   "q": "Como classificar: \"É aceitável publicar imagens de mãos de consulentes sem autorização.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "q14-15",
+   "q": "Como classificar: \"Manuais éticos recomendam consentimento informado.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-16",
+   "q": "Como classificar: \"Uma tradição antiga é uma evidência científica.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-17",
+   "q": "Como classificar: \"Encaminhar a um profissional é conduta responsável.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-18",
+   "q": "Imagens de mãos são:",
+   "o": [
+    "Dados pessoais potencialmente identificáveis",
+    "Sempre anônimas",
+    "Públicas",
+    "Livres",
+    "Irrelevantes"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-19",
+   "q": "Como classificar: \"É aceitável cobrar para remover um mau agouro.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-20",
+   "q": "Como classificar: \"A rubrica prática soma 100 pontos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Regra do curso."
+  },
+  {
+   "id": "q14-21",
+   "q": "Que linguagem se prefere?",
+   "o": [
+    "Categórica",
+    "De hipótese e de tradição",
+    "De sentença",
+    "De previsão",
+    "De ordem"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-22",
+   "q": "Ao notar alteração de unha ou pele:",
+   "o": [
+    "Diagnosticar",
+    "Prescrever",
+    "Prever a cura",
+    "Sugerir procurar um profissional",
+    "Ignorar"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-23",
+   "q": "Como classificar: \"Não há evidência científica robusta de que as linhas da mão prevejam personalidade, saúde ou destino.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "q14-24",
+   "q": "Há evidência robusta de que linhas prevejam o destino?",
+   "o": [
+    "Sim",
+    "Sim, em parte",
+    "Sim, na Vida",
+    "Sim, no Coração",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-25",
+   "q": "Qual a nota mínima em cada parte?",
+   "o": [
+    "70%",
+    "50%",
+    "90%",
+    "100%",
+    "30%"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-26",
+   "q": "Para menores é necessário:",
+   "o": [
+    "Nada",
+    "Pagamento",
+    "Segredo",
+    "Autorização dos responsáveis",
+    "Assinatura do quiromante"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-27",
+   "q": "Nos exercícios do curso usam-se:",
+   "o": [
+    "Casos reais",
+    "Casos fictícios",
+    "Casos clínicos",
+    "Casos jurídicos",
+    "Casos secretos"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-28",
+   "q": "Como classificar: \"A aprovação habilita a prever o futuro de outras pessoas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-29",
+   "q": "A leitura deve orientar decisões financeiras?",
+   "o": [
+    "Não",
+    "Sim",
+    "Sim, as pequenas",
+    "Sim, as médias",
+    "Sim, sempre"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-30",
+   "q": "Quantas questões tem a prova teórica?",
+   "o": [
+    "20",
+    "100",
+    "10",
+    "70",
+    "40"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "q14-32",
+   "q": "Como classificar: \"Manuais éticos pedem linguagem de hipótese.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-33",
+   "q": "Como classificar: \"A linha da Vida permite calcular a expectativa de vida.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q14-35",
+   "q": "Induzir medo é:",
+   "o": [
+    "Recomendável",
+    "Obrigatório",
+    "Conduta antiética",
+    "Tradição",
+    "Neutro"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q14-37",
+   "q": "Tradição é:",
+   "o": [
+    "Conjunto de práticas e ideias transmitido",
+    "Confiança pessoal",
+    "Experimento controlado",
+    "Lei",
+    "Diagnóstico"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-38",
+   "q": "Quantos pontos soma a rubrica prática?",
+   "o": [
+    "40",
+    "100",
+    "70",
+    "200",
+    "50"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-39",
+   "q": "Como classificar: \"Há tradição documentada de leitura das mãos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q14-40",
+   "q": "Como classificar: \"Explorar vulnerabilidades é conduta antiética.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

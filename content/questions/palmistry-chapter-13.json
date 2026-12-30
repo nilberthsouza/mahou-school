@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch13",
+ "questions": [
+  {
+   "id": "q13-01",
+   "q": "Qual é a nota mínima para aprovar a prática?",
+   "o": [
+    "50%",
+    "90%",
+    "70%",
+    "100%",
+    "30%"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-02",
+   "q": "Como classificar: \"Separar observação e interpretação evita erros.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "q13-03",
+   "q": "A leitura deve ser formulada:",
+   "o": [
+    "Como certeza",
+    "Como previsão",
+    "Como diagnóstico",
+    "Como sentença",
+    "Em hipótese"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-04",
+   "q": "Como classificar: \"A rubrica final soma 100 pontos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-05",
+   "q": "O relatório inclui:",
+   "o": [
+    "Previsões",
+    "Diagnósticos",
+    "Cobrança",
+    "Ambiguidades e limites",
+    "Sentenças"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-06",
+   "q": "Que campos devem ficar separados?",
+   "o": [
+    "Observação e interpretação",
+    "Data e hora",
+    "Nome e idade",
+    "Cor e forma",
+    "Tradição e idade"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-07",
+   "q": "Como classificar: \"A localização exata de cada monte é consensual em todas as escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-08",
+   "q": "Como classificar: \"A tradição dá nomes planetários aos montes.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-09",
+   "q": "O que se registra de cada linha?",
+   "o": [
+    "Só a cor",
+    "Início, término, profundidade, curvatura e ramificações",
+    "Só o nome",
+    "Só a data",
+    "Nada"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-10",
+   "q": "Os casos do laboratório são:",
+   "o": [
+    "Reais",
+    "Clínicos",
+    "Jurídicos",
+    "Fictícios",
+    "Secretos"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "q13-12",
+   "q": "Quantos pontos soma a rubrica prática?",
+   "o": [
+    "70",
+    "50",
+    "100",
+    "200",
+    "150"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-13",
+   "q": "Como classificar: \"A revisão crítica procura afirmações categóricas e termos clínicos.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-14",
+   "q": "A revisão crítica procura:",
+   "o": [
+    "Cores bonitas",
+    "Palavras longas",
+    "Datas",
+    "Afirmações categóricas, generalizações e termos clínicos",
+    "Nomes"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q13-16",
+   "q": "Como classificar: \"O relatório de leitura tem seções fixas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-17",
+   "q": "Como classificar: \"A tradição propõe leituras para cada elemento do caso.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-18",
+   "q": "Como classificar: \"As diferenças entre as mãos provam mudanças na vida.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-19",
+   "q": "Como classificar: \"Declarar ambiguidades e limites é parte do relatório.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-20",
+   "q": "Como classificar: \"A leitura do conjunto é interpretação simbólica.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-21",
+   "q": "Como classificar: \"Os casos do laboratório são fictícios.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-22",
+   "q": "Como classificar: \"O caso fictício prova a validade do método.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-23",
+   "q": "O formato de palma quadrada com dedos retos é:",
+   "o": [
+    "Elementar",
+    "Cônico",
+    "Quadrado (prático)",
+    "Psíquico",
+    "Filosófico"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-24",
+   "q": "Como classificar: \"Anotar dúvidas é parte do método.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q13-26",
+   "q": "Duas leituras do mesmo caso mostram:",
+   "o": [
+    "Que uma é falsa",
+    "Que a mão mudou",
+    "Uma lei",
+    "O caráter interpretativo",
+    "Um diagnóstico"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-27",
+   "q": "Quantos pontos vale identificar linhas e marcas?",
+   "o": [
+    "15",
+    "20",
+    "5",
+    "30",
+    "50"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-28",
+   "q": "Quantos pontos vale a integração e coerência?",
+   "o": [
+    "15",
+    "5",
+    "20",
+    "30",
+    "50"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-29",
+   "q": "Como classificar: \"Duas leituras diferentes do mesmo caso provam que uma delas está errada.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-30",
+   "q": "A observação deve vir:",
+   "o": [
+    "Depois da previsão",
+    "Junto do diagnóstico",
+    "Sem registro",
+    "Sem descrição",
+    "Antes da interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-31",
+   "q": "Como classificar: \"Toda mão se encaixa com certeza em um só formato.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "q13-33",
+   "q": "Como classificar: \"A classificação do formato depende do avaliador.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-34",
+   "q": "O erro mais comum no laboratório é:",
+   "o": [
+    "Descrever demais",
+    "Interpretar antes de descrever",
+    "Anotar dúvidas",
+    "Registrar o método",
+    "Citar a tradição"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-35",
+   "q": "Como classificar: \"A rubrica final dá 20 pontos à integração e coerência.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Regra do curso."
+  },
+  {
+   "id": "q13-36",
+   "q": "Quantos pontos valem ética, limites e comunicação?",
+   "o": [
+    "20",
+    "5",
+    "30",
+    "50",
+    "15"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-37",
+   "q": "Quantos pontos vale a tradição escolhida?",
+   "o": [
+    "15",
+    "20",
+    "5",
+    "30",
+    "50"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-38",
+   "q": "Como classificar: \"Leituras de dois estudantes diferem pelo caráter interpretativo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-39",
+   "q": "O que se registra de cada marca?",
+   "o": [
+    "Só o nome",
+    "Só a data",
+    "Só a cor",
+    "Forma, localização e grau de confiança",
+    "Nada"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q13-40",
+   "q": "Como classificar: \"A tradição oferece categorias de formato.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

@@ -1,0 +1,836 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Consentimento e privacidade.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consentimento e privacidade"
+    },
+    {
+     "type": "p",
+     "text": "Toda leitura exige consentimento livre, informado e revogável. A pessoa deve saber que a leitura é simbólica e sem validade preditiva, poder recusar ou interromper, e saber o que será registrado. Imagens e registros de mãos são dados pessoais: mãos podem ser identificáveis (cicatrizes, anéis, tatuagens, impressões). Não guarde imagem de terceiros sem autorização, não publique registros e apague-os a pedido. Nos exercícios do curso, use casos fictícios e identificadores inventados. Menores exigem autorização dos responsáveis."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Princípio",
+      "Em prática"
+     ],
+     "rows": [
+      [
+       "Livre e informado",
+       "Explicar a natureza da leitura"
+      ],
+      [
+       "Revogável",
+       "Pode interromper a qualquer momento"
+      ],
+      [
+       "Privacidade de imagens",
+       "Sem guardar ou publicar sem autorização"
+      ],
+      [
+       "Menores",
+       "Autorização dos responsáveis"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Dado pessoal",
+       "Informação sobre pessoa identificável."
+      ],
+      [
+       "Impressão digital",
+       "Marca individual identificável."
+      ],
+      [
+       "Consentimento revogável",
+       "Pode ser retirado."
+      ],
+      [
+       "Identificador fictício",
+       "Nome inventado em exercícios."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Imagens de mãos podem ser identificáveis."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais éticos recomendam consentimento informado."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O curso usa casos fictícios nos exercícios."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registros devem ser apagados a pedido."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é aceitável publicar imagens de mãos de consulentes sem autorização é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tipo de caso se usa nos exercícios?",
+     "o": [
+      "Reais",
+      "Clínicos",
+      "Jurídicos",
+      "Fictícios",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Dado pessoal",
+       "Informação sobre pessoa identificável."
+      ],
+      [
+       "Impressão digital",
+       "Marca individual identificável."
+      ],
+      [
+       "Consentimento revogável",
+       "Pode ser retirado."
+      ],
+      [
+       "Identificador fictício",
+       "Nome inventado em exercícios."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É aceitável publicar imagens de mãos de consulentes sem autorização: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Explicar",
+      "Pedir consentimento",
+      "Registrar com cuidado",
+      "Apagar a pedido"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linguagem responsável.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linguagem responsável"
+    },
+    {
+     "type": "p",
+     "text": "Use linguagem de hipótese e de tradição: 'na tradição clássica, esta linha é lida como...'. Evite frases categóricas ('você é...', 'você vai...'), evite induzir medo (anunciar perdas, doenças, mortes ou fracassos) e não explore vulnerabilidades (luto, solidão, desespero, vícios, pressão por resultados). Se a pessoa mostrar sofrimento, interrompa a leitura simbólica, acolha e sugira apoio profissional. Nunca condicione conselhos a pagamento adicional para 'proteger' ou 'limpar' algo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Evitar",
+      "Preferir"
+     ],
+     "rows": [
+      [
+       "Você vai...",
+       "Na tradição, isto é lido como..."
+      ],
+      [
+       "Induzir medo",
+       "Descrever com neutralidade"
+      ],
+      [
+       "Explorar vulnerabilidade",
+       "Acolher e sugerir apoio"
+      ],
+      [
+       "Cobrar para proteger",
+       "Nunca condicionar a pagamento"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Indução de medo",
+       "Anunciar desgraças."
+      ],
+      [
+       "Exploração de vulnerabilidade",
+       "Aproveitar fragilidade."
+      ],
+      [
+       "Linguagem de hipótese",
+       "Expressões condicionais."
+      ],
+      [
+       "Acolher",
+       "Escutar sem julgar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A linguagem categórica pode induzir medo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais éticos pedem linguagem de hipótese."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Explorar vulnerabilidades é conduta antiética."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em sofrimento, o correto é acolher e sugerir apoio."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é aceitável cobrar para remover um mau agouro é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer diante de sofrimento?",
+     "o": [
+      "Prever o desfecho",
+      "Acolher e sugerir apoio profissional",
+      "Cobrar mais",
+      "Prosseguir sem pausa",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Indução de medo",
+       "Anunciar desgraças."
+      ],
+      [
+       "Exploração de vulnerabilidade",
+       "Aproveitar fragilidade."
+      ],
+      [
+       "Linguagem de hipótese",
+       "Expressões condicionais."
+      ],
+      [
+       "Acolher",
+       "Escutar sem julgar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É aceitável cobrar para remover um mau agouro: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Perceber o sofrimento",
+      "Interromper",
+      "Acolher",
+      "Sugerir apoio"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Limites: diagnóstico, expectativa de vida e decisões.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limites: diagnóstico, expectativa de vida e decisões"
+    },
+    {
+     "type": "p",
+     "text": "A leitura não diagnostica doenças médicas ou psicológicas, não afirma expectativa de vida a partir da mão (nem pelas linhas da Vida ou por braceletes), não orienta decisões financeiras, jurídicas ou médicas e não prevê acontecimentos. Certas alterações de unhas, pele e mãos podem ter causa médica, e a conduta correta é sugerir que a pessoa procure um profissional, sem afirmar diagnóstico. Em temas graves, a leitura simbólica deve ser interrompida."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Conduta"
+     ],
+     "rows": [
+      [
+       "Doença",
+       "Não diagnosticar; sugerir profissional"
+      ],
+      [
+       "Expectativa de vida",
+       "Não afirmar"
+      ],
+      [
+       "Finanças e direito",
+       "Não orientar com base na leitura"
+      ],
+      [
+       "Previsão",
+       "Não prever acontecimentos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Diagnóstico",
+       "Identificação de doença."
+      ],
+      [
+       "Expectativa de vida",
+       "Duração estimada da vida."
+      ],
+      [
+       "Orientação financeira",
+       "Conselho sobre dinheiro."
+      ],
+      [
+       "Encaminhar",
+       "Sugerir profissional."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há evidência de que linhas prevejam expectativa de vida."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Alterações de unha ou pele podem ter causa médica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura não deve orientar decisões financeiras, jurídicas ou médicas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Encaminhar a um profissional é conduta responsável."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha da Vida permite calcular a expectativa de vida é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer ao notar alteração de pele ou unha?",
+     "o": [
+      "Diagnosticar",
+      "Prever a cura",
+      "Prescrever",
+      "Sugerir que procure um profissional",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Diagnóstico",
+       "Identificação de doença."
+      ],
+      [
+       "Expectativa de vida",
+       "Duração estimada da vida."
+      ],
+      [
+       "Orientação financeira",
+       "Conselho sobre dinheiro."
+      ],
+      [
+       "Encaminhar",
+       "Sugerir profissional."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Vida permite calcular a expectativa de vida: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Notar",
+      "Não diagnosticar",
+      "Sugerir profissional",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Crença, tradição e evidência científica.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Crença, tradição e evidência científica"
+    },
+    {
+     "type": "p",
+     "text": "Crença é a confiança pessoal em algo; tradição é um conjunto de práticas e ideias transmitido por uma cultura; evidência científica é o resultado de métodos controlados e replicáveis. A quiromancia é uma tradição, e alguém pode crer nela, mas não há evidência científica robusta de que as linhas da mão prevejam personalidade, saúde ou destino. Conhecer a tradição e respeitar crenças é compatível com declarar essa diferença com clareza. Obras que usam 'leitura científica' no título devem ser avaliadas criticamente."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Categoria",
+      "Definição"
+     ],
+     "rows": [
+      [
+       "Crença",
+       "Confiança pessoal"
+      ],
+      [
+       "Tradição",
+       "Prática e ideias transmitidas"
+      ],
+      [
+       "Evidência científica",
+       "Método controlado e replicável"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Crença",
+       "Confiança pessoal."
+      ],
+      [
+       "Tradição",
+       "Conjunto cultural transmitido."
+      ],
+      [
+       "Evidência científica",
+       "Resultado de método controlado."
+      ],
+      [
+       "Replicável",
+       "Que pode ser repetido por outros."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há tradição documentada de leitura das mãos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Muitas pessoas creem na quiromancia."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Não há evidência científica robusta de que linhas prevejam personalidade, saúde ou destino."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Declarar a diferença entre crença, tradição e evidência é prática responsável."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma tradição antiga é uma evidência científica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe evidência robusta de que linhas prevejam o destino?",
+     "o": [
+      "Sim",
+      "Sim, em parte",
+      "Não",
+      "Sim, para a Vida",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Crença",
+       "Confiança pessoal."
+      ],
+      [
+       "Tradição",
+       "Conjunto cultural transmitido."
+      ],
+      [
+       "Evidência científica",
+       "Resultado de método controlado."
+      ],
+      [
+       "Replicável",
+       "Que pode ser repetido por outros."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma tradição antiga é uma evidência científica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Conhecer a tradição",
+      "Respeitar a crença",
+      "Distinguir evidência",
+      "Declarar com clareza"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Revisão e avaliação final.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão e avaliação final"
+    },
+    {
+     "type": "p",
+     "text": "A avaliação final do curso tem prova teórica de 40 questões (história e fundamentos 5; anatomia e preparação 5; formatos, dedos e polegar 6; montes 5; linhas principais e secundárias 9; escolas e sistemas 4; método, ética e limites 6) e uma prova prática com rubrica de 100 pontos (observação e descrição anatômica 15; formatos, dedos e montes 15; linhas e marcas 20; tradição escolhida 15; integração e coerência 20; ética, limites e comunicação 15). A aprovação exige 70% em cada parte. Revise: história com limites das evidências, anatomia, vocabulário, tradições, método integrado e ética."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parte",
+      "Critério"
+     ],
+     "rows": [
+      [
+       "Prova teórica",
+       "40 questões, 70% para aprovar"
+      ],
+      [
+       "Prova prática",
+       "Rubrica de 100 pontos, 70% para aprovar"
+      ],
+      [
+       "Revisão",
+       "História, anatomia, tradições, método e ética"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Prova teórica",
+       "40 questões."
+      ],
+      [
+       "Prova prática",
+       "Relatório com rubrica."
+      ],
+      [
+       "Aprovação",
+       "70% em cada parte."
+      ],
+      [
+       "Postura final",
+       "Rigor, respeito e responsabilidade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A prova teórica tem 40 questões."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A prática soma 100 pontos pela rubrica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A aprovação exige 70% em cada parte."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A revisão cobre história, anatomia, tradições, método e ética."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a aprovação habilita a prever o futuro de outras pessoas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quanto é exigido para aprovar?",
+     "o": [
+      "50%",
+      "90%",
+      "70% em cada parte",
+      "100%",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Prova teórica",
+       "40 questões."
+      ],
+      [
+       "Prova prática",
+       "Relatório com rubrica."
+      ],
+      [
+       "Aprovação",
+       "70% em cada parte."
+      ],
+      [
+       "Postura final",
+       "Rigor, respeito e responsabilidade."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A aprovação habilita a prever o futuro de outras pessoas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Revisar",
+      "Fazer a prova",
+      "Fazer a prática",
+      "Concluir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

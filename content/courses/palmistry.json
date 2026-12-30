@@ -439,16 +439,74 @@
     {
       "id": "ch13",
       "title": "Laboratório de quiromancia",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Exercícios com mãos fictícias: anatomia e formatos, montes e linhas, marcas, comparação, leitura guiada e relatório com rubrica de 100 pontos.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Laboratório 1: anatomia e formatos",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Laboratório 2: montes e linhas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Laboratório 3: marcas e comparação das mãos",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Laboratório 4: leitura guiada de um caso fictício",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Laboratório 5: relatório, comparação entre leituras e revisão crítica",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-13.json",
+      "questionsFile": "content/questions/palmistry-chapter-13.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-13-classify.json"
     },
     {
       "id": "ch14",
       "title": "Ética, limites e avaliação final",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Consentimento e privacidade, linguagem responsável, limites (diagnóstico, expectativa de vida, decisões), crença, tradição e evidência, e revisão para a avaliação final.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Consentimento e privacidade",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Linguagem responsável",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Limites: diagnóstico, expectativa de vida e decisões",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Crença, tradição e evidência científica",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Revisão e avaliação final",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-14.json",
+      "questionsFile": "content/questions/palmistry-chapter-14.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-14-classify.json"
     }
   ]
 }
