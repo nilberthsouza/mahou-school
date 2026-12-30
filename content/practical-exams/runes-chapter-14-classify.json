@@ -1,0 +1,307 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre ética e responsabilidade",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Alguns símbolos têm uso disputado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: A aprovação prova domínio da arte de prever.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Praticantes responsáveis rejeitam usos racistas de símbolos rúnicos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: Thorsson e Blum são autores de esoterismo moderno.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Interpretar o contexto de cada símbolo exige cuidado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Obras esotéricas modernas são pesquisa acadêmica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Sigilo e consentimento fazem parte da prática responsável.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: É seguro afirmar uma gravidez pela leitura.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: O estudo crítico exige distinguir tipos de afirmação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: A prova teórica final tem 40 questões.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Regra do curso."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Não há evidência de que runas informem saúde, gravidez ou infidelidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A tradição moderna recomenda cautela em temas graves.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: A decisão final é do consulente.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Houve apropriação nazista de símbolos rúnicos no século XX.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Encaminhar a profissional é parte da responsabilidade do consultor.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: A consulta pode remover maldições mediante pagamento.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Cada comunidade tem seus critérios de autoridade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: As runas são símbolos de uma raça.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Rotular a natureza de cada obra é prática do curso.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Explicar o histórico a quem usa símbolos é prática responsável.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Düwel, Birkett e MacLeod e Mees são pesquisa acadêmica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  }
+ ]
+}

@@ -72,10 +72,10 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - [x] Catálogo dos 72 conferido contra Mathers (1904) e Sloane 3825; 4 erros de legiões corrigidos.
 - [ ] Conferir citações bibliográficas dos Cap. 8 a 14 e a Pseudomonarchia de Weyer.
 
-## Runas (branch feat/runas) — **Em andamento (Cap. 1–12 prontos)**
+## Runas (branch feat/runas) — **Cursos completos (14 capítulos); faltam ferramentas**
 - [x] Curso `runes` com 14 capítulos; Módulo I (Cap. 1 a 3).
 - [x] Módulo II (Cap. 4 a 7) e enciclopédia das 24 runas (`#/runes`).
 - [x] Módulo III (Cap. 8 a 12).
-- [ ] Módulo IV (Cap. 13 e 14): laboratório de práticas, ética e avaliação final (prova de 40 questões e rubrica de 100 pontos).
-- [ ] Ferramentas restantes: laboratório de consulta, construtor de bindrunes, decodificador e diário rúnico.
+- [x] Módulo IV (Cap. 13 e 14) e decodificador de runas (`#/runes-decoder`).
+- [ ] Ferramentas restantes: construtor de bindrunes, diário rúnico e laboratório de consulta com correção automática.
 - [ ] Conferir datas e citações do Módulo I em fontes.

@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch14",
+ "questions": [
+  {
+   "id": "r14-01",
+   "q": "Thorsson e Blum são:",
+   "o": [
+    "Pesquisa acadêmica",
+    "Fontes primárias",
+    "Esoterismo moderno",
+    "Poemas rúnicos",
+    "Inscrições"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-02",
+   "q": "Rotular a natureza da obra serve para:",
+   "o": [
+    "Distinguir pesquisa de esoterismo",
+    "Esconder a fonte",
+    "Decorar",
+    "Cobrar",
+    "Evitar a leitura"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-03",
+   "q": "Como classificar: \"Praticantes responsáveis rejeitam usos racistas de símbolos rúnicos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-04",
+   "q": "Como classificar: \"Alguns símbolos têm uso disputado.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-05",
+   "q": "Como classificar: \"A decisão final é do consulente.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-06",
+   "q": "Qual é um compromisso ético da consulta?",
+   "o": [
+    "Honestidade sobre os limites",
+    "Prometer resultados",
+    "Cobrar por remoção de males",
+    "Esconder limites",
+    "Induzir retorno"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-07",
+   "q": "A apropriação política invalida todo o estudo das runas?",
+   "o": [
+    "Sim",
+    "Sim, em toda parte",
+    "Não, mas exige responsabilidade",
+    "Sim, no Futhorc",
+    "Sim, em Kylver"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-08",
+   "q": "Como classificar: \"Houve apropriação nazista de símbolos rúnicos no século XX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-09",
+   "q": "Como classificar: \"Sigilo e consentimento fazem parte da prática responsável.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-10",
+   "q": "Como classificar: \"Düwel, Birkett e MacLeod e Mees são pesquisa acadêmica.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-11",
+   "q": "Düwel, Birkett e MacLeod e Mees são:",
+   "o": [
+    "Esoterismo moderno",
+    "Fontes primárias",
+    "Poemas",
+    "Inscrições",
+    "Pesquisa acadêmica"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-12",
+   "q": "Como classificar: \"Encaminhar a profissional é parte da responsabilidade do consultor.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-13",
+   "q": "Como classificar: \"A consulta pode remover maldições mediante pagamento.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r14-15",
+   "q": "Como classificar: \"A tradição moderna recomenda cautela em temas graves.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-16",
+   "q": "Como classificar: \"Obras esotéricas modernas são pesquisa acadêmica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-17",
+   "q": "Como classificar: \"Explicar o histórico a quem usa símbolos é prática responsável.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-18",
+   "q": "De quem é a decisão final?",
+   "o": [
+    "Do consulente",
+    "Do consultor",
+    "Das runas",
+    "De um deus",
+    "De terceiros"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-19",
+   "q": "Como classificar: \"É seguro afirmar uma gravidez pela leitura.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-20",
+   "q": "Como classificar: \"Rotular a natureza de cada obra é prática do curso.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "r14-21",
+   "q": "Qual runa foi usada em duplicata nos emblemas da SS?",
+   "o": [
+    "Fehu",
+    "Sowilo",
+    "Dagaz",
+    "Laguz",
+    "Othala"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-22",
+   "q": "Quantos pontos soma a rubrica prática?",
+   "o": [
+    "40",
+    "70",
+    "200",
+    "100",
+    "50"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-23",
+   "q": "Como classificar: \"A prova teórica final tem 40 questões.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Regra do curso."
+  },
+  {
+   "id": "r14-24",
+   "q": "As citações do curso devem ser:",
+   "o": [
+    "Aceitas sem checagem",
+    "Citadas como definitivas",
+    "Copiadas",
+    "Ignoradas",
+    "Conferidas em suas edições"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-25",
+   "q": "A postura final do curso é:",
+   "o": [
+    "Rigor, curiosidade e responsabilidade",
+    "Crença cega",
+    "Ceticismo vazio",
+    "Segredo",
+    "Previsão"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-26",
+   "q": "Diante de sinais de abuso:",
+   "o": [
+    "Prever o desfecho",
+    "Ignorar",
+    "Cobrar mais",
+    "Sugerir apoio especializado",
+    "Prometer proteção"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-27",
+   "q": "Diante de tema de saúde:",
+   "o": [
+    "Dar diagnóstico",
+    "Encaminhar a profissional",
+    "Prever a cura",
+    "Prescrever",
+    "Ignorar"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-28",
+   "q": "Como classificar: \"A aprovação prova domínio da arte de prever.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-29",
+   "q": "Quantas questões tem a prova teórica final?",
+   "o": [
+    "40",
+    "20",
+    "100",
+    "10",
+    "70"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-30",
+   "q": "Cobrar para 'remover' males é:",
+   "o": [
+    "Recomendável",
+    "Obrigatório",
+    "Tradição viking",
+    "Atestado em Rök",
+    "Eticamente inadequado"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "r14-32",
+   "q": "Como classificar: \"Thorsson e Blum são autores de esoterismo moderno.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-33",
+   "q": "Como classificar: \"As runas são símbolos de uma raça.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r14-35",
+   "q": "A apropriação nazista de símbolos rúnicos é:",
+   "o": [
+    "Mito",
+    "Dado de Kylver",
+    "Fato histórico documentado",
+    "Poema",
+    "Lenda viking"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r14-37",
+   "q": "Qual a nota mínima em cada parte?",
+   "o": [
+    "70%",
+    "50%",
+    "90%",
+    "100%",
+    "30%"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-38",
+   "q": "Sigilo e consentimento são parte da:",
+   "o": [
+    "Previsão",
+    "Prática responsável",
+    "Magia",
+    "Poesia",
+    "Inscrição"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-39",
+   "q": "Como classificar: \"Não há evidência de que runas informem saúde, gravidez ou infidelidade.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r14-40",
+   "q": "Como classificar: \"Interpretar o contexto de cada símbolo exige cuidado.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

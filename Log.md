@@ -472,3 +472,11 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Sorteio de estudo da enciclopédia agora mostra o nome da posição (`SPREADS` em `js/core/runes.js`, convenções modernas para 1, 3, 5 e 9 runas).
 - **A conferir:** Ljóðatal como Hávamál 146 a 163; MacLeod e Mees (2006) como ano; Tácito, Germânia 10; "merkstave" como termo; classificação de runas simétricas por forma (usei só Gebo, Isa, Ingwaz e Dagaz como exemplos); detalhes sobre o Armanen (18 runas) e o ambiente völkisch.
 - 473 testes passando.
+
+## 2026-12-30 (53) — Runas: Módulo IV (Cap. 13–14), curso com 14 capítulos
+- Cap. 13 (laboratório de práticas: identificar, transliterar, leitura individual e combinada em camadas, registro e autoavaliação) e Cap. 14 (ética da consulta, responsabilidade e limites, uso político de símbolos rúnicos, natureza das fontes, revisão e avaliação final). Os 14 capítulos estão `ready`.
+- A rubrica de 100 pontos da especificação (execução 15, identificação 15, conhecimento simbólico 20, interpretação individual 15, combinada 20, coerência e responsabilidade 15) está descrita nas aulas do Cap. 13 e 14. **Decisão:** a prática avaliada de cada capítulo segue sendo a classificação em cinco categorias (contrato `classify`), e não uma correção automática da leitura; a rubrica serve de autoavaliação guiada. Um laboratório com correção automática, como o do I Ching e o da Geomancia, fica como evolução possível.
+- Ferramenta nova: Decodificador de runas (`js/core/runes-decoder.js`, rota `#/runes-decoder`): transliteração didática latim↔Elder Futhark, com th→ᚦ, ng→ᛜ, x→ᚲᛊ; lista letras sem equivalente; não reproduz a ortografia histórica.
+- **Pendentes da especificação:** Construtor de bindrunes e Diário rúnico (a aula 5 do Cap. 13 avisa que o diário ainda não existe); laboratório de consulta com correção automática.
+- **A conferir** (de memória): emblema da SS com Sowilo em duplicata (nas aulas do Cap. 14), natureza e título das obras citadas, e as marcações de "a conferir" dos módulos anteriores.
+- 476 testes passando.

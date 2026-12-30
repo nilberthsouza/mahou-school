@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: ética da consulta.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ética da consulta"
+    },
+    {
+     "type": "p",
+     "text": "A ética da consulta rúnica se resume em poucos compromissos: honestidade sobre os limites (a consulta não prevê o futuro), respeito à autonomia do consulente (a decisão é dele), confidencialidade, consentimento para perguntas sobre terceiros, e não induzir dependência ou gasto. Não se deve cobrar para 'remover' males nem prometer resultados. A leitura é um recurso de reflexão e de estudo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Compromisso",
+      "Em prática"
+     ],
+     "rows": [
+      [
+       "Honestidade",
+       "Dizer o que a consulta não faz"
+      ],
+      [
+       "Autonomia",
+       "A decisão é do consulente"
+      ],
+      [
+       "Confidencialidade",
+       "Não expor a consulta"
+      ],
+      [
+       "Sem dependência",
+       "Não induzir gasto ou retorno"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Honestidade",
+       "Declarar limites."
+      ],
+      [
+       "Autonomia",
+       "Decisão do consulente."
+      ],
+      [
+       "Confidencialidade",
+       "Sigilo da consulta."
+      ],
+      [
+       "Dependência",
+       "Retorno compulsivo evitado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A consulta rúnica não tem eficácia comprovada como previsão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos recomendam postura ética e reflexiva."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A decisão final é do consulente."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Sigilo e consentimento fazem parte da prática responsável."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a consulta pode remover maldições mediante pagamento é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De quem é a decisão final?",
+     "o": [
+      "Do consultor",
+      "Das runas",
+      "Do consulente",
+      "De um deus",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Honestidade",
+       "Declarar limites."
+      ],
+      [
+       "Autonomia",
+       "Decisão do consulente."
+      ],
+      [
+       "Confidencialidade",
+       "Sigilo da consulta."
+      ],
+      [
+       "Dependência",
+       "Retorno compulsivo evitado."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A consulta pode remover maldições mediante pagamento: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Declarar limites",
+      "Ouvir",
+      "Refletir",
+      "Deixar a decisão"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: responsabilidade e limites.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Responsabilidade e limites"
+    },
+    {
+     "type": "p",
+     "text": "O consultor tem responsabilidade pelo que diz. Evitar afirmações sobre saúde, morte, gravidez, infidelidade e processos judiciais. Reconhecer sinais de vulnerabilidade (luto, depressão, abuso) e encaminhar a apoio adequado. Não consultar para decisões que exijam profissional. Em caso de dúvida, recuar. Esses limites protegem o consulente e quem consulta, e são parte da avaliação do curso (15 pontos em 'coerência e responsabilidade')."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Situação",
+      "Resposta responsável"
+     ],
+     "rows": [
+      [
+       "Saúde",
+       "Encaminhar a profissional"
+      ],
+      [
+       "Violência ou abuso",
+       "Sugerir apoio especializado"
+      ],
+      [
+       "Decisão jurídica",
+       "Orientar a buscar advogado"
+      ],
+      [
+       "Luto e sofrimento",
+       "Acolher e indicar apoio"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Responsabilidade",
+       "Zelar pelo que se diz."
+      ],
+      [
+       "Vulnerabilidade",
+       "Sinal de fragilidade do consulente."
+      ],
+      [
+       "Encaminhamento",
+       "Indicar profissional."
+      ],
+      [
+       "Recuar",
+       "Não prosseguir em dúvida."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há evidência de que runas informem saúde, gravidez ou infidelidade."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna recomenda cautela em temas graves."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Encaminhar é parte da responsabilidade do consultor."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em dúvida, recuar protege o consulente."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é seguro afirmar uma gravidez pela leitura é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer em tema de saúde?",
+     "o": [
+      "Dar diagnóstico",
+      "Encaminhar a profissional",
+      "Prever a cura",
+      "Prescrever",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Responsabilidade",
+       "Zelar pelo que se diz."
+      ],
+      [
+       "Vulnerabilidade",
+       "Sinal de fragilidade do consulente."
+      ],
+      [
+       "Encaminhamento",
+       "Indicar profissional."
+      ],
+      [
+       "Recuar",
+       "Não prosseguir em dúvida."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É seguro afirmar uma gravidez pela leitura: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reconhecer o tema",
+      "Acolher",
+      "Encaminhar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: uso político de símbolos rúnicos.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Uso político de símbolos rúnicos"
+    },
+    {
+     "type": "p",
+     "text": "Símbolos rúnicos foram apropriados por ideologias extremistas, em especial pelo nazismo e por grupos neonazistas, que usaram runas (como a Sowilo, em duplicata, nos emblemas da SS) como marcas de poder. Alguns símbolos hoje são ligados a esses grupos, e outros são adotados por praticantes não racistas; há ainda símbolos disputados. Quem estuda runas deve conhecer esse contexto, rejeitar usos racistas e explicar o histórico a quem usa símbolos sem saber. A história da apropriação não invalida o estudo das runas, mas exige responsabilidade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Apropriação nazista",
+       "Fato histórico documentado"
+      ],
+      [
+       "Uso por grupos atuais",
+       "Há símbolos disputados"
+      ],
+      [
+       "Postura do curso",
+       "Rejeita uso racista e explica o histórico"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Apropriação",
+       "Uso de símbolos por ideologias."
+      ],
+      [
+       "Símbolo disputado",
+       "Símbolo com uso plural."
+      ],
+      [
+       "Rejeição",
+       "Postura do curso."
+      ],
+      [
+       "Contexto",
+       "Conhecer o histórico."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Houve apropriação nazista de símbolos rúnicos no século XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Praticantes atuais podem rejeitar e denunciar esses usos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Interpretar o contexto de cada símbolo exige cuidado."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Explicar o histórico a quem usa símbolos é prática responsável."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as runas são símbolos de uma raça é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A apropriação política invalida todo o estudo das runas?",
+     "o": [
+      "Não, mas exige responsabilidade",
+      "Sim, completamente",
+      "Sim, em todo o mundo",
+      "Sim, apenas em Rök",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Apropriação",
+       "Uso de símbolos por ideologias."
+      ],
+      [
+       "Símbolo disputado",
+       "Símbolo com uso plural."
+      ],
+      [
+       "Rejeição",
+       "Postura do curso."
+      ],
+      [
+       "Contexto",
+       "Conhecer o histórico."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As runas são símbolos de uma raça: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Conhecer o contexto",
+      "Rejeitar o uso racista",
+      "Explicar o histórico",
+      "Estudar com responsabilidade"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: fontes, bibliografia e natureza das obras.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Fontes, bibliografia e natureza das obras"
+    },
+    {
+     "type": "p",
+     "text": "Ao citar uma obra, declare a sua natureza. Pesquisa acadêmica: Klaus Düwel (escrita rúnica), Tom Birkett (Runes: A Concise History), MacLeod e Mees (Runic Amulets and Magic Objects). Fontes primárias: inscrições e edições dos poemas rúnicos, Eddas, Germânia. Esoterismo moderno: Edred Thorsson (Runelore), Ralph Blum (The Book of Runes). Registre sempre autor, obra e ano, e rotule a natureza de cada uma. Todas as obras citadas no curso devem ser conferidas em suas edições."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Natureza",
+      "Exemplos"
+     ],
+     "rows": [
+      [
+       "Pesquisa acadêmica",
+       "Düwel; Birkett; MacLeod e Mees"
+      ],
+      [
+       "Fontes primárias",
+       "Inscrições, poemas rúnicos, Eddas"
+      ],
+      [
+       "Esoterismo moderno",
+       "Thorsson; Blum"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Pesquisa acadêmica",
+       "Estudos de runologia."
+      ],
+      [
+       "Fonte primária",
+       "Texto ou objeto antigo."
+      ],
+      [
+       "Esoterismo moderno",
+       "Sistemas criados recentemente."
+      ],
+      [
+       "Natureza da obra",
+       "Rótulo declarado na citação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Düwel, Birkett e MacLeod e Mees são pesquisa acadêmica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Thorsson e Blum são autores de esoterismo moderno."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Rotular a natureza da obra é prática do curso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "As citações do curso devem ser conferidas em suas edições."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que obras esotéricas modernas são pesquisa acadêmica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Runelore é obra de que natureza?",
+     "o": [
+      "Esoterismo moderno",
+      "Pesquisa acadêmica",
+      "Fonte primária",
+      "Inscrição",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Pesquisa acadêmica",
+       "Estudos de runologia."
+      ],
+      [
+       "Fonte primária",
+       "Texto ou objeto antigo."
+      ],
+      [
+       "Esoterismo moderno",
+       "Sistemas criados recentemente."
+      ],
+      [
+       "Natureza da obra",
+       "Rótulo declarado na citação."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Obras esotéricas modernas são pesquisa acadêmica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o autor",
+      "Registrar a obra",
+      "Rotular a natureza",
+      "Conferir a edição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: revisão e avaliação final.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão e avaliação final"
+    },
+    {
+     "type": "p",
+     "text": "A avaliação final do curso tem prova teórica de 40 questões (história e runologia, sistemas, mitologia, Elder Futhark, magia e correspondências, métodos, interpretação e ética) e prática com rubrica de 100 pontos. A aprovação exige 70% em cada. Revise: as três camadas, os 24 nomes e valores, os três Ættir, o que é atestado e o que é moderno, o método de leitura em camadas e os limites éticos. Ao concluir, o curso mantém a postura: estudar runas com rigor, curiosidade e responsabilidade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parte",
+      "Critério"
+     ],
+     "rows": [
+      [
+       "Prova teórica",
+       "40 questões, 70% para aprovar"
+      ],
+      [
+       "Prática",
+       "Rubrica de 100 pontos, 70% para aprovar"
+      ],
+      [
+       "Revisão",
+       "Camadas, 24 runas, Ættir, ética"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Prova final",
+       "40 questões."
+      ],
+      [
+       "Rubrica",
+       "100 pontos."
+      ],
+      [
+       "Aprovação",
+       "70% em cada parte."
+      ],
+      [
+       "Postura",
+       "Rigor, curiosidade e responsabilidade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A prova teórica tem 40 questões."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A rubrica prática soma 100 pontos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A aprovação exige 70% em cada parte."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A revisão cobre as camadas, as 24 runas e a ética."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a aprovação prova domínio da arte de prever é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quanto é exigido para aprovar?",
+     "o": [
+      "50%",
+      "90%",
+      "70% em cada parte",
+      "100%",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Prova final",
+       "40 questões."
+      ],
+      [
+       "Rubrica",
+       "100 pontos."
+      ],
+      [
+       "Aprovação",
+       "70% em cada parte."
+      ],
+      [
+       "Postura",
+       "Rigor, curiosidade e responsabilidade."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A aprovação prova domínio da arte de prever: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Revisar",
+      "Fazer a prova",
+      "Fazer a prática",
+      "Concluir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

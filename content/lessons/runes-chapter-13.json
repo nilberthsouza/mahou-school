@@ -1,0 +1,848 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: laboratório 1: identificar runas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 1: identificar runas"
+    },
+    {
+     "type": "p",
+     "text": "Exercício de identificação: dado o símbolo, nomeie a runa (nome reconstruído), diga o valor, o Ætt e o significado do nome. Exemplo: ᚦ é Thurisaz (*þurisaz), valor /θ/ ou /ð/, Primeiro Ætt, nome 'gigante' (nórdico) ou 'espinho' (inglês antigo). Use a Enciclopédia rúnica para conferir. A rubrica final do curso dá 15 pontos à identificação: nome, valor e Ætt sem consulta ao final."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Resultado esperado"
+     ],
+     "rows": [
+      [
+       "Símbolo",
+       "Reconhecer a forma"
+      ],
+      [
+       "Nome e valor",
+       "Dados de runologia"
+      ],
+      [
+       "Ætt",
+       "Posição na ordem"
+      ],
+      [
+       "Significado do nome",
+       "Fonte tardia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Identificação",
+       "Dar nome, valor e Ætt."
+      ],
+      [
+       "Conferência",
+       "Usar a enciclopédia."
+      ],
+      [
+       "Variante de forma",
+       "Outra grafia da mesma runa."
+      ],
+      [
+       "Rubrica",
+       "Critérios da avaliação final."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Nome, valor e Ætt são dados da runologia."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos associam palavras-chave a cada runa."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A conferência com a enciclopédia é prática de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A rubrica final dá peso à identificação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a identificação de uma runa dispensa conferir fontes é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que valor tem ᚦ?",
+     "o": [
+      "/θ/ ou /ð/",
+      "/k/",
+      "/m/",
+      "/s/",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Identificação",
+       "Dar nome, valor e Ætt."
+      ],
+      [
+       "Conferência",
+       "Usar a enciclopédia."
+      ],
+      [
+       "Variante de forma",
+       "Outra grafia da mesma runa."
+      ],
+      [
+       "Rubrica",
+       "Critérios da avaliação final."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A identificação de uma runa dispensa conferir fontes: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ver o símbolo",
+      "Dar o nome",
+      "Dar o valor",
+      "Dar o Ætt"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: laboratório 2: transliterar e decodificar.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 2: transliterar e decodificar"
+    },
+    {
+     "type": "p",
+     "text": "Use o Decodificador de runas (#/runes-decoder) para transliterar nomes e palavras. Regras didáticas: th vira ᚦ, ng vira ᛜ, c e k viram ᚲ, x vira ᚲᛊ, v vira ᚢ. Esse esquema é um exercício e não reproduz a ortografia de inscrições, que varia com a língua e a época. Exercício: transliterar o seu nome, ler de volta e anotar o que não tem equivalente direto. Na runologia, a transliteração costuma usar negrito e a normalização, itálico."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Letra",
+      "Runa didática"
+     ],
+     "rows": [
+      [
+       "th",
+       "ᚦ"
+      ],
+      [
+       "ng",
+       "ᛜ"
+      ],
+      [
+       "c, k",
+       "ᚲ"
+      ],
+      [
+       "x",
+       "ᚲᛊ"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Decodificador",
+       "Ferramenta do curso."
+      ],
+      [
+       "Esquema didático",
+       "Regras simples de transliteração."
+      ],
+      [
+       "Sem equivalente",
+       "Letra sem runa direta."
+      ],
+      [
+       "Ortografia histórica",
+       "Varia com língua e época."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A ortografia das inscrições varia com a língua e a época."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O decodificador do curso usa regras didáticas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Transliterar o próprio nome é exercício de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Letras sem equivalente direto são listadas pela ferramenta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o decodificador reproduz a ortografia histórica é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que o decodificador reproduz?",
+     "o": [
+      "A ortografia de Kylver",
+      "A ortografia de Rök",
+      "A grafia de Vimose",
+      "Um esquema didático",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Decodificador",
+       "Ferramenta do curso."
+      ],
+      [
+       "Esquema didático",
+       "Regras simples de transliteração."
+      ],
+      [
+       "Sem equivalente",
+       "Letra sem runa direta."
+      ],
+      [
+       "Ortografia histórica",
+       "Varia com língua e época."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O decodificador reproduz a ortografia histórica: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escrever o nome",
+      "Transliterar",
+      "Ler de volta",
+      "Anotar diferenças"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: laboratório 3: leitura individual em camadas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 3: leitura individual em camadas"
+    },
+    {
+     "type": "p",
+     "text": "Escolha uma runa no sorteio de estudo. Redija a leitura em três blocos: (1) dado: nome, valor, Ætt e significado do nome; (2) fonte: o que dizem os poemas rúnicos ou a mitologia (com a camada indicada); (3) interpretação: a leitura moderna aplicada à pergunta, em tom de reflexão. A rubrica dá 15 pontos à interpretação individual: ela deve separar camadas, citar o limite das fontes e evitar previsão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Bloco",
+      "Camada"
+     ],
+     "rows": [
+      [
+       "Dado",
+       "Runologia"
+      ],
+      [
+       "Fonte",
+       "Histórica ou mitológica"
+      ],
+      [
+       "Interpretação",
+       "Esotérica moderna"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Leitura em camadas",
+       "Dado, fonte e interpretação."
+      ],
+      [
+       "Reflexão",
+       "Tom da interpretação."
+      ],
+      [
+       "Limite das fontes",
+       "Dizer o que não se sabe."
+      ],
+      [
+       "Previsão",
+       "Evitada na leitura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os poemas rúnicos são fontes tardias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A leitura moderna associa palavras-chave às runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A interpretação é reflexão aplicada à pergunta."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A leitura deve declarar os limites das fontes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma boa leitura individual prevê o desfecho é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que tom a interpretação deve ter?",
+     "o": [
+      "De previsão",
+      "De reflexão",
+      "De ordem",
+      "De sentença",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Leitura em camadas",
+       "Dado, fonte e interpretação."
+      ],
+      [
+       "Reflexão",
+       "Tom da interpretação."
+      ],
+      [
+       "Limite das fontes",
+       "Dizer o que não se sabe."
+      ],
+      [
+       "Previsão",
+       "Evitada na leitura."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma boa leitura individual prevê o desfecho: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Dado",
+      "Fonte",
+      "Interpretação",
+      "Limites"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: laboratório 4: leitura combinada.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 4: leitura combinada"
+    },
+    {
+     "type": "p",
+     "text": "Sorteie três runas (situação, desafio, caminho). Faça a leitura individual de cada uma, depois observe as relações (complemento, tensão, repetição) e proponha uma síntese em duas ou três frases, terminando com perguntas de reflexão. A rubrica dá 20 pontos à leitura combinada: coerência entre as runas, uso das posições como convenção declarada, atenção a vieses e ausência de previsão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Entrega"
+     ],
+     "rows": [
+      [
+       "Leitura individual",
+       "Três blocos por runa"
+      ],
+      [
+       "Relações",
+       "Complemento, tensão, repetição"
+      ],
+      [
+       "Síntese",
+       "Duas a três frases"
+      ],
+      [
+       "Fecho",
+       "Perguntas de reflexão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Leitura combinada",
+       "Síntese de várias runas."
+      ],
+      [
+       "Convenção declarada",
+       "Posições nomeadas como moderna."
+      ],
+      [
+       "Vieses",
+       "Observar a projeção."
+      ],
+      [
+       "Fecho reflexivo",
+       "Perguntas e não decisões."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As posições usadas são convenções modernas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais modernos propõem leituras em três posições."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A síntese é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar e rever a leitura é prática recomendada."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a síntese decide o que o consulente fará é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a síntese deve terminar?",
+     "o": [
+      "Com uma ordem",
+      "Com perguntas de reflexão",
+      "Com uma previsão",
+      "Com um prazo",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Leitura combinada",
+       "Síntese de várias runas."
+      ],
+      [
+       "Convenção declarada",
+       "Posições nomeadas como moderna."
+      ],
+      [
+       "Vieses",
+       "Observar a projeção."
+      ],
+      [
+       "Fecho reflexivo",
+       "Perguntas e não decisões."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A síntese decide o que o consulente fará: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler cada runa",
+      "Ver as relações",
+      "Sintetizar",
+      "Fechar com perguntas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: laboratório 5: registro e autoavaliação.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Laboratório 5: registro e autoavaliação"
+    },
+    {
+     "type": "p",
+     "text": "Registre a leitura: data, pergunta, método, runas e síntese. Depois, autoavalie com a rubrica de 100 pontos: execução (15), identificação (15), conhecimento simbólico (20), interpretação individual (15), interpretação combinada (20) e coerência e responsabilidade (15). O Diário rúnico, previsto na plataforma, guardará registros localmente, sem servidor. Enquanto não está pronto, mantenha o registro em um caderno ou arquivo seu."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério",
+      "Pontos"
+     ],
+     "rows": [
+      [
+       "Execução",
+       "15"
+      ],
+      [
+       "Identificação",
+       "15"
+      ],
+      [
+       "Conhecimento simbólico",
+       "20"
+      ],
+      [
+       "Interpretação individual",
+       "15"
+      ],
+      [
+       "Interpretação combinada",
+       "20"
+      ],
+      [
+       "Coerência e responsabilidade",
+       "15"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Rubrica",
+       "Critérios com pontuação."
+      ],
+      [
+       "Autoavaliação",
+       "Avaliar a própria leitura."
+      ],
+      [
+       "Registro",
+       "Memória do estudo."
+      ],
+      [
+       "Responsabilidade",
+       "Cuidado com o consulente."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A rubrica final soma 100 pontos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O estudo recomenda registrar leituras."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A autoavaliação é uma prática reflexiva."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso exige 70% para aprovar a avaliação prática."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o registro prova que a leitura acertou é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos pontos tem a rubrica no total?",
+     "o": [
+      "50",
+      "70",
+      "100",
+      "200",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Rubrica",
+       "Critérios com pontuação."
+      ],
+      [
+       "Autoavaliação",
+       "Avaliar a própria leitura."
+      ],
+      [
+       "Registro",
+       "Memória do estudo."
+      ],
+      [
+       "Responsabilidade",
+       "Cuidado com o consulente."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O registro prova que a leitura acertou: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Registrar",
+      "Autoavaliar",
+      "Revisar",
+      "Refazer"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch13",
+ "questions": [
+  {
+   "id": "r13-01",
+   "q": "Qual é a soma dos pontos da rubrica?",
+   "o": [
+    "70",
+    "50",
+    "100",
+    "200",
+    "150"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-02",
+   "q": "Como classificar: \"O decodificador do curso lista as letras sem equivalente.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Prática."
+  },
+  {
+   "id": "r13-03",
+   "q": "As posições da leitura combinada são:",
+   "o": [
+    "Dados de Kylver",
+    "Regras de Rök",
+    "Normas de Tácito",
+    "Lei nórdica",
+    "Convenções modernas"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-04",
+   "q": "Como classificar: \"A rubrica final soma 100 pontos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-05",
+   "q": "Que runa vem depois de Fehu?",
+   "o": [
+    "Ansuz",
+    "Raidho",
+    "Gebo",
+    "Uruz",
+    "Dagaz"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-06",
+   "q": "A leitura individual tem três blocos:",
+   "o": [
+    "Dado, fonte e interpretação",
+    "Dia, noite e sorte",
+    "Pergunta, sorte e dinheiro",
+    "Passado, presente e futuro",
+    "Nome, cor e pedra"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-07",
+   "q": "Como classificar: \"O decodificador reproduz a ortografia histórica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-08",
+   "q": "Como classificar: \"Manuais modernos propõem leituras em três posições.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-09",
+   "q": "Como o decodificador transliterará 'ng'?",
+   "o": [
+    "Como ᚦ",
+    "Como ᛜ",
+    "Como ᚾ",
+    "Como ᚷ",
+    "Como ᛗ"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-10",
+   "q": "A síntese da leitura combinada termina com:",
+   "o": [
+    "Ordem",
+    "Previsão",
+    "Prazo",
+    "Perguntas de reflexão",
+    "Sentença"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "r13-12",
+   "q": "Qual é o valor de Fehu?",
+   "o": [
+    "/k/",
+    "/m/",
+    "/f/ ou /ɸ/",
+    "/s/",
+    "/t/"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-13",
+   "q": "Como classificar: \"Transliterar o próprio nome é exercício de estudo.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-14",
+   "q": "Que valor tem Thurisaz?",
+   "o": [
+    "/m/",
+    "/k/",
+    "/s/",
+    "/θ/ ou /ð/",
+    "/r/"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r13-16",
+   "q": "Como classificar: \"A ortografia das inscrições varia com a língua e a época.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-17",
+   "q": "Como classificar: \"A tradição moderna usa a leitura em camadas como método de estudo.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-18",
+   "q": "Como classificar: \"Uma boa leitura individual prevê o desfecho.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-19",
+   "q": "Como classificar: \"Registrar e rever a leitura é prática recomendada.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-20",
+   "q": "Como classificar: \"A interpretação individual deve ser reflexão aplicada à pergunta.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-21",
+   "q": "Como classificar: \"Nome, valor e Ætt de uma runa são dados da runologia.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-22",
+   "q": "Como classificar: \"A síntese decide o que o consulente fará.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-23",
+   "q": "Como o decodificador transliterará 'th'?",
+   "o": [
+    "Como ᚲ",
+    "Como ᛏ",
+    "Como ᚦ",
+    "Como ᛜ",
+    "Como ᚺ"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-24",
+   "q": "Como classificar: \"O decodificador do curso usa regras didáticas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r13-26",
+   "q": "O Diário rúnico guardará registros:",
+   "o": [
+    "Em servidor",
+    "Na nuvem",
+    "Em redes sociais",
+    "Localmente",
+    "Por e-mail"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-27",
+   "q": "Quantos pontos vale a interpretação combinada?",
+   "o": [
+    "15",
+    "20",
+    "5",
+    "30",
+    "50"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-28",
+   "q": "Quantos pontos vale a identificação na rubrica?",
+   "o": [
+    "20",
+    "5",
+    "15",
+    "30",
+    "50"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-29",
+   "q": "Como classificar: \"O registro prova que a leitura acertou.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-30",
+   "q": "A conferência de identificação usa:",
+   "o": [
+    "Um palpite",
+    "Uma previsão",
+    "A sorte",
+    "Um boato",
+    "A enciclopédia rúnica"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-31",
+   "q": "Como classificar: \"A identificação de uma runa dispensa conferir fontes.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "r13-33",
+   "q": "Como classificar: \"A síntese da leitura é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-34",
+   "q": "Qual a nota mínima para aprovar a prática?",
+   "o": [
+    "50%",
+    "70%",
+    "90%",
+    "100%",
+    "30%"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-35",
+   "q": "Como classificar: \"A rubrica final dá 15 pontos à execução.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Regra do curso."
+  },
+  {
+   "id": "r13-36",
+   "q": "Qual critério vale 15 pontos?",
+   "o": [
+    "Conhecimento simbólico",
+    "Interpretação combinada",
+    "Nenhum",
+    "Todos",
+    "Execução"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-37",
+   "q": "Quantos pontos vale o conhecimento simbólico?",
+   "o": [
+    "20",
+    "15",
+    "5",
+    "30",
+    "50"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-38",
+   "q": "Como classificar: \"A leitura deve declarar os limites das fontes.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-39",
+   "q": "A transliteração do decodificador:",
+   "o": [
+    "Reproduz Kylver",
+    "É uma prova de leitura",
+    "É a ortografia viking",
+    "É um esquema didático",
+    "É um oráculo"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r13-40",
+   "q": "Como classificar: \"Manuais modernos associam palavras-chave a cada runa.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

@@ -439,16 +439,74 @@
     {
       "id": "ch13",
       "title": "Laboratório de práticas",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Identificar e transliterar runas, leitura individual e combinada em camadas, registro e autoavaliação pela rubrica de 100 pontos.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Laboratório 1: identificar runas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Laboratório 2: transliterar e decodificar",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Laboratório 3: leitura individual em camadas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Laboratório 4: leitura combinada",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Laboratório 5: registro e autoavaliação",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-13.json",
+      "questionsFile": "content/questions/runes-chapter-13.json",
+      "practicalFile": "content/practical-exams/runes-chapter-13-classify.json"
     },
     {
       "id": "ch14",
       "title": "Ética, responsabilidade e avaliação",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Ética da consulta, responsabilidade e limites, uso político de símbolos rúnicos, natureza das fontes e revisão para a avaliação final.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Ética da consulta",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Responsabilidade e limites",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Uso político de símbolos rúnicos",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Fontes, bibliografia e natureza das obras",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Revisão e avaliação final",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-14.json",
+      "questionsFile": "content/questions/runes-chapter-14.json",
+      "practicalFile": "content/practical-exams/runes-chapter-14-classify.json"
     }
   ]
 }
