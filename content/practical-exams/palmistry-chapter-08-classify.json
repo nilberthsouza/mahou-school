@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre linhas secundárias e marcas",
+ "instructions": "Classifique cada afirmação como fato histórico ou anatômico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Os braceletes são pregas de flexão do punho.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado anatômico."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Os braceletes do pulso permitem calcular a expectativa de vida.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Praticantes que estudam linha de Marte (ou de apoio) declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A tradição clássica atribui a cinturão de Vênus um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A leitura de linhas de união (relacionamento) varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Praticantes que estudam cinturão de Vênus declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Linha da Intuição: arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Uma ilha na linha da Vida indica uma doença.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A leitura de linha de Marte (ou de apoio) varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: O número de linhas de união mostra quantos casamentos haverá.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: A leitura de linha da Intuição varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: O registro de uma marca inclui forma, localização, linha afetada e grau de confiança.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método do curso."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linhas de união (relacionamento) um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Linha de Marte (ou de apoio): linha curta paralela e interna à linha da Vida, no monte de Vênus.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Cinturão de Vênus: arco curvo acima da linha do Coração, sob os dedos médio e anelar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A leitura de cinturão de Vênus varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha de Marte (ou de apoio) um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Uma cruz anuncia desgraça.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Linhas de união (relacionamento): pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha da Intuição um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Praticantes que estudam linha da Intuição declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: A linha da Intuição prova poderes paranormais.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  }
+ ]
+}

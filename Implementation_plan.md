@@ -80,9 +80,10 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - [ ] Ferramentas restantes: construtor de bindrunes, diário rúnico e laboratório de consulta com correção automática.
 - [ ] Conferir datas e citações do Módulo I em fontes.
 
-## Quiromancia (branch feat/quiromancia) — **Em andamento (Cap. 1–7 prontos)**
+## Quiromancia (branch feat/quiromancia) — **Em andamento (Cap. 1–12 prontos)**
 - [x] Curso `palmistry` com 14 capítulos; Módulo I (Cap. 1 a 3).
 - [x] Módulo II (Cap. 4 a 7) e enciclopédia da mão (`#/palmistry`).
-- [ ] Módulo III (Cap. 8 a 12) e IV (Cap. 13 e 14).
+- [x] Módulo III (Cap. 8 a 12); enciclopédia com 42 verbetes (linhas secundárias e marcas).
+- [ ] Módulo IV (Cap. 13 e 14): laboratório, ética e avaliação final.
 - [ ] Ferramentas restantes: atlas visual da mão, construtor de mapas palmares, laboratório de leitura e diário (a enciclopédia e o comparador de verbetes estão prontos).
 - [ ] Conferir dados históricos e anatômicos do Módulo I.

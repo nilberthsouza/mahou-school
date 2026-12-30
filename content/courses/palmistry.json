@@ -259,37 +259,182 @@
     {
       "id": "ch08",
       "title": "Linhas secundárias e marcas",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Linhas da Intuição e de Marte, cinturão de Vênus, união, viagem, influência, braceletes e marcas (estrela, cruz, quadrado, triângulo, grade, ilha, ponto, ramificações).",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Linha da Intuição e linha de Marte",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Cinturão e anel de Vênus",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "União, viagem, influência e braceletes",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Estrela, cruz, quadrado e triângulo",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Grade, ilha, ponto e ramificações",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-08.json",
+      "questionsFile": "content/questions/palmistry-chapter-08.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-08-classify.json"
     },
     {
       "id": "ch09",
       "title": "As duas mãos e a comparação",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Mão dominante e não dominante, comparação de linhas e montes, alterações no tempo, modelos de leitura e limites da inferência.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Mão dominante e não dominante",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Comparar linhas e montes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Alterações ao longo do tempo",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Modelos que privilegiam uma das mãos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Limites da inferência",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-09.json",
+      "questionsFile": "content/questions/palmistry-chapter-09.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-09-classify.json"
     },
     {
       "id": "ch10",
       "title": "Sistemas e escolas de quiromancia",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Escola ocidental clássica, tradição indiana, astrologia e correspondências planetárias, quatro elementos e como documentar a tradição escolhida.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Quiromancia ocidental clássica",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Tradições indianas de leitura da mão",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Astrologia e correspondências planetárias",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Quatro elementos e sistemas modernos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Escolher e documentar uma tradição",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-10.json",
+      "questionsFile": "content/questions/palmistry-chapter-10.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-10-classify.json"
     },
     {
       "id": "ch11",
       "title": "Método integrado de leitura",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Entrevista e consentimento, observação, linhas e marcas, integração dos elementos, comunicação e registro.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Entrevista inicial e consentimento",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Observação geral, formato, dedos e montes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Linhas principais, secundárias e marcas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Comparação e integração dos elementos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Comunicação, registro e fechamento",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-11.json",
+      "questionsFile": "content/questions/palmistry-chapter-11.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-11-classify.json"
     },
     {
       "id": "ch12",
       "title": "Interpretação avançada e estudos comparativos",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Combinações, convergência e contradição, efeito Forer, avaliação retrospectiva e a diferença entre interpretação simbólica e afirmação factual.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Combinações entre linhas e montes",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Interpretações convergentes e contraditórias",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Efeito Forer, viés de confirmação e leituras genéricas",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Registro de previsões e avaliação retrospectiva",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Casos fictícios, mãos incomuns e interpretação versus fato",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-12.json",
+      "questionsFile": "content/questions/palmistry-chapter-12.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-12-classify.json"
     },
     {
       "id": "ch13",

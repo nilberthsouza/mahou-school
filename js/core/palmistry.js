@@ -1,7 +1,7 @@
 // Enciclopédia de formatos, dedos, montes e linhas da quiromancia. Puro, sem DOM.
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-export const CATEGORIES = { format: 'Formato de mão', finger: 'Dedo', mount: 'Monte', line: 'Linha' };
+export const CATEGORIES = { format: 'Formato de mão', finger: 'Dedo', mount: 'Monte', line: 'Linha', secondary: 'Linha secundária', mark: 'Marca' };
 
 export function filterItems(list, { query = '', kind = '' } = {}) {
   const q = norm(query).trim();

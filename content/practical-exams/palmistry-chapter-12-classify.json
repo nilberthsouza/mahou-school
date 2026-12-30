@@ -1,0 +1,307 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre interpretação avançada",
+ "instructions": "Classifique cada afirmação como fato histórico ou anatômico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Os casos do curso são fictícios e didáticos.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Contradições devem ser resolvidas escolhendo o que agrada.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Anotar previsões com data permite revisão.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: Ancorar afirmações em observações é prática recomendada.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Quem não registra costuma lembrar só dos acertos.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Princípio."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A tradição oferece leituras simbólicas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Leituras podem ser convergentes ou contraditórias, segundo a interpretação.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Ancorar afirmações em observações reduz o viés.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: Linhas podem ser descritas como dominantes ou secundárias.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A tradição lê uma linha que termina em monte desenvolvido como reforço do tema.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Descrições genéricas provam a precisão da leitura.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Viés de confirmação é descrito pela psicologia.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Descrever a tensão é conduta de método.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: A tradição permite afirmar fatos sobre a vida da pessoa.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A hierarquia de pesos é convenção de escola.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: O efeito Forer foi descrito em experimento de 1949.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Lembrar só dos acertos mostra que o método funciona.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A tradição dá mais peso às linhas dominantes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Cada comunidade tem seus critérios de autoridade.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: O estudo crítico exige distinguir tipos de afirmação.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: A hierarquia entre linhas é uma lei natural.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  }
+ ]
+}

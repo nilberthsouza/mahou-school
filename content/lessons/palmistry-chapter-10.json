@@ -1,0 +1,840 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Quiromancia ocidental clássica.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Quiromancia ocidental clássica"
+    },
+    {
+     "type": "p",
+     "text": "A tradição ocidental clássica do século XIX reúne a classificação de formatos de d'Arpentigny, a sistematização de Desbarolles e as obras populares de Benham e Cheiro, em língua inglesa. Em geral, usa os montes planetários, as seis linhas principais e a leitura de dedos e polegar. Esses autores citam-se mutuamente e diferem em detalhes, como a extensão de cada monte e o significado de certos sinais. A bibliografia do curso rotula cada obra como sistema histórico de interpretação, e não como ciência."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Autor",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "d'Arpentigny",
+       "Formatos de mão"
+      ],
+      [
+       "Desbarolles",
+       "Sistematização francesa"
+      ],
+      [
+       "Benham",
+       "Obra de língua inglesa"
+      ],
+      [
+       "Cheiro",
+       "Obra popular e influente"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Tradição clássica",
+       "Autores do século XIX e começo do XX."
+      ],
+      [
+       "Sistematização",
+       "Organização de um conjunto de regras."
+      ],
+      [
+       "Citação mútua",
+       "Autores que se citam."
+      ],
+      [
+       "Sistema histórico",
+       "Rótulo da natureza da obra."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A tradição clássica ocidental é do século XIX e início do XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Autores clássicos se citam e divergem em detalhes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os autores usam montes planetários e linhas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A bibliografia do curso rotula as obras como sistemas históricos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a quiromancia ocidental clássica é uma ciência é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como o curso classifica as obras clássicas?",
+     "o": [
+      "Como ciência preditiva",
+      "Como diagnóstico",
+      "Como fato",
+      "Como sistemas históricos de interpretação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tradição clássica",
+       "Autores do século XIX e começo do XX."
+      ],
+      [
+       "Sistematização",
+       "Organização de um conjunto de regras."
+      ],
+      [
+       "Citação mútua",
+       "Autores que se citam."
+      ],
+      [
+       "Sistema histórico",
+       "Rótulo da natureza da obra."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A quiromancia ocidental clássica é uma ciência: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler o autor",
+      "Anotar o sistema",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Tradições indianas de leitura da mão.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Tradições indianas de leitura da mão"
+    },
+    {
+     "type": "p",
+     "text": "Na Índia existe uma tradição antiga de leitura de sinais do corpo, conhecida como Samudrika Shastra, que inclui a leitura das mãos, com vocabulário e regras próprias. As correspondências planetárias e os nomes de linhas e montes diferem da tradição ocidental em vários pontos e, em alguns casos, as leituras de uma mesma linha se opõem. Por isso, não se deve traduzir uma tradição pela outra sem avisar. O curso trata a tradição indiana como sistema distinto e recomenda estudar fontes específicas, sem simplificar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Samudrika Shastra",
+       "Tradição indiana de leitura de sinais do corpo"
+      ],
+      [
+       "Vocabulário",
+       "Próprio, com diferenças"
+      ],
+      [
+       "Tradução entre sistemas",
+       "Não deve ser feita sem aviso"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Samudrika Shastra",
+       "Tradição indiana de leitura de sinais."
+      ],
+      [
+       "Sistema distinto",
+       "Com regras próprias."
+      ],
+      [
+       "Tradução entre sistemas",
+       "Equivalência proposta."
+      ],
+      [
+       "Simplificar",
+       "Reduzir diferenças."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há tradição indiana própria de leitura de sinais do corpo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As leituras de uma linha podem diferir entre tradições."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Traduzir sistemas sem aviso causa erros."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Estudar fontes específicas evita simplificações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a tradição indiana é igual à ocidental é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar a tradição indiana?",
+     "o": [
+      "Como cópia da ocidental",
+      "Como ciência",
+      "Como mito",
+      "Como sistema distinto",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Samudrika Shastra",
+       "Tradição indiana de leitura de sinais."
+      ],
+      [
+       "Sistema distinto",
+       "Com regras próprias."
+      ],
+      [
+       "Tradução entre sistemas",
+       "Equivalência proposta."
+      ],
+      [
+       "Simplificar",
+       "Reduzir diferenças."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A tradição indiana é igual à ocidental: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a tradição",
+      "Ler fontes próprias",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Astrologia e correspondências planetárias.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Astrologia e correspondências planetárias"
+    },
+    {
+     "type": "p",
+     "text": "Os nomes dos montes e dedos vêm de planetas da astrologia clássica (Vênus, Júpiter, Saturno, Sol/Apolo, Mercúrio, Marte, Lua). Isso une a quiromancia ao sistema simbólico astrológico, e a leitura costuma usar as qualidades tradicionais de cada planeta. Essas correspondências são convenções simbólicas e não implicam influência física dos astros sobre as linhas. A astrologia é, ela mesma, uma prática simbólica sem validação científica como preditor de personalidade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Planeta",
+      "Região na tradição"
+     ],
+     "rows": [
+      [
+       "Vênus",
+       "Monte de Vênus"
+      ],
+      [
+       "Júpiter",
+       "Indicador e seu monte"
+      ],
+      [
+       "Saturno",
+       "Dedo médio e seu monte"
+      ],
+      [
+       "Sol (Apolo)",
+       "Anelar e seu monte"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Planeta clássico",
+       "Astro da astrologia tradicional."
+      ],
+      [
+       "Correspondência planetária",
+       "Ligação simbólica entre região e planeta."
+      ],
+      [
+       "Convenção simbólica",
+       "Regra de uma tradição."
+      ],
+      [
+       "Validação",
+       "Teste empírico."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os nomes de montes e dedos vêm de planetas da astrologia clássica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição atribui qualidades planetárias a regiões da mão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As correspondências são convenções simbólicas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A astrologia não tem validação científica como preditor."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os planetas influenciam fisicamente as linhas da mão é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De onde vêm os nomes planetários?",
+     "o": [
+      "Da anatomia",
+      "Da astrologia clássica",
+      "Da medicina moderna",
+      "Da física",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Planeta clássico",
+       "Astro da astrologia tradicional."
+      ],
+      [
+       "Correspondência planetária",
+       "Ligação simbólica entre região e planeta."
+      ],
+      [
+       "Convenção simbólica",
+       "Regra de uma tradição."
+      ],
+      [
+       "Validação",
+       "Teste empírico."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os planetas influenciam fisicamente as linhas da mão: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Planeta",
+      "Região da mão",
+      "Qualidade",
+      "Leitura"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Quatro elementos e sistemas modernos.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Quatro elementos e sistemas modernos"
+    },
+    {
+     "type": "p",
+     "text": "Manuais modernos propõem classificar mãos pelos quatro elementos (terra, ar, fogo, água), geralmente por proporção entre palma e dedos e por formato. Essa classificação não vem dos autores clássicos do século XIX, e há várias versões que diferem entre si. Existem ainda sistemas modernos que misturam psicologia popular, tipologias de personalidade e leitura de mãos. Sempre se deve perguntar: quem propôs, quando e com que base."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Característica proposta em manuais"
+     ],
+     "rows": [
+      [
+       "Terra",
+       "Palma quadrada e dedos curtos"
+      ],
+      [
+       "Ar",
+       "Palma quadrada e dedos longos"
+      ],
+      [
+       "Fogo",
+       "Palma longa e dedos curtos"
+      ],
+      [
+       "Água",
+       "Palma longa e dedos longos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão de elemento",
+       "Classificação moderna por elementos."
+      ],
+      [
+       "Psicologia popular",
+       "Tipologias sem validação."
+      ],
+      [
+       "Versão",
+       "Variante de classificação."
+      ],
+      [
+       "Quem propôs",
+       "Pergunta de checagem."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuais modernos propõem classificar mãos por elementos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Há várias versões desses sistemas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A classificação por elementos não é dos clássicos do século XIX."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A pergunta de método é: quem propôs e quando."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a classificação por elementos é antiga e unânime é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A classificação por elementos é:",
+     "o": [
+      "Proposta de manuais modernos",
+      "Antiga e unânime",
+      "Comprovada",
+      "Anatômica",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão de elemento",
+       "Classificação moderna por elementos."
+      ],
+      [
+       "Psicologia popular",
+       "Tipologias sem validação."
+      ],
+      [
+       "Versão",
+       "Variante de classificação."
+      ],
+      [
+       "Quem propôs",
+       "Pergunta de checagem."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A classificação por elementos é antiga e unânime: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Medir proporção",
+      "Classificar",
+      "Citar o manual",
+      "Registrar a versão"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Escolher e documentar uma tradição.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Escolher e documentar uma tradição"
+    },
+    {
+     "type": "p",
+     "text": "Para ler com rigor, escolha uma tradição de referência (por exemplo, a clássica ocidental de Benham, ou uma tradição indiana específica) e declare-a no início do registro. Quando houver divergência entre escolas sobre uma mesma linha, documente as duas leituras com a fonte de cada uma, sem escolher a 'verdadeira'. Registre: tradição, autor, obra, edição e interpretação. Misturar tradições sem avisar é erro de método."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Prática"
+     ],
+     "rows": [
+      [
+       "1",
+       "Declarar a tradição"
+      ],
+      [
+       "2",
+       "Registrar autor, obra e edição"
+      ],
+      [
+       "3",
+       "Documentar divergências"
+      ],
+      [
+       "4",
+       "Não misturar sem avisar"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Tradição de referência",
+       "Escola usada na leitura."
+      ],
+      [
+       "Divergência",
+       "Leituras diferentes da mesma marca."
+      ],
+      [
+       "Documentar",
+       "Registrar fonte e leitura."
+      ],
+      [
+       "Misturar",
+       "Combinar sem avisar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Escolas divergem sobre linhas, montes e marcas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Documentar as duas leituras é prática de rigor."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Misturar tradições sem avisar é erro de método."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Declarar a tradição no início ajuda a revisar a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma tradição verdadeira que anula as outras é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer diante de leituras divergentes?",
+     "o": [
+      "Escolher a 'verdadeira'",
+      "Ignorar uma",
+      "Misturar",
+      "Documentar as duas com suas fontes",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tradição de referência",
+       "Escola usada na leitura."
+      ],
+      [
+       "Divergência",
+       "Leituras diferentes da mesma marca."
+      ],
+      [
+       "Documentar",
+       "Registrar fonte e leitura."
+      ],
+      [
+       "Misturar",
+       "Combinar sem avisar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe uma tradição verdadeira que anula as outras: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher a tradição",
+      "Declarar",
+      "Documentar divergências",
+      "Registrar fontes"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

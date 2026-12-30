@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch10",
+ "questions": [
+  {
+   "id": "q10-01",
+   "q": "Os nomes planetários dos montes vêm da:",
+   "o": [
+    "Anatomia",
+    "Medicina",
+    "Astrologia clássica",
+    "Física",
+    "Química"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-02",
+   "q": "Como classificar: \"Misturar tradições sem avisar é erro de método.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "q10-03",
+   "q": "Diante de leituras divergentes:",
+   "o": [
+    "Escolher a verdadeira",
+    "Ignorar",
+    "Apagar",
+    "Misturar",
+    "Documentar ambas com fontes"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-04",
+   "q": "Como classificar: \"Os nomes de montes e dedos vêm de planetas da astrologia clássica.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-05",
+   "q": "Como o curso classifica as obras clássicas?",
+   "o": [
+    "Ciência preditiva",
+    "Diagnóstico",
+    "Fato",
+    "Sistemas históricos de interpretação",
+    "Lei"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-06",
+   "q": "Qual elemento, em manuais, tem palma longa e dedos longos?",
+   "o": [
+    "Água",
+    "Terra",
+    "Fogo",
+    "Ar",
+    "Éter"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-07",
+   "q": "Como classificar: \"A tradição indiana é igual à ocidental.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-08",
+   "q": "Como classificar: \"A Samudrika Shastra tem vocabulário próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-09",
+   "q": "A classificação por elementos é:",
+   "o": [
+    "Dos clássicos",
+    "Proposta de manuais modernos",
+    "Anatômica",
+    "Comprovada",
+    "Universal"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-10",
+   "q": "Ao escolher uma tradição:",
+   "o": [
+    "Esconder",
+    "Misturar",
+    "Trocar",
+    "Declará-la no início",
+    "Ignorar"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "q10-12",
+   "q": "A quiromancia clássica ocidental é do século:",
+   "o": [
+    "II",
+    "VII",
+    "XIX e início do XX",
+    "XII",
+    "XV"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-13",
+   "q": "Como classificar: \"Declarar a tradição no início ajuda a revisar a leitura.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-14",
+   "q": "O que registrar de uma tradição?",
+   "o": [
+    "Só a cor",
+    "Só a data",
+    "Só o nome",
+    "Autor, obra, edição e interpretação",
+    "Nada"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q10-16",
+   "q": "Como classificar: \"A tradição clássica ocidental é do século XIX e início do XX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-17",
+   "q": "Como classificar: \"Os clássicos ocidentais usam montes planetários e seis linhas principais.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-18",
+   "q": "Como classificar: \"Os planetas influenciam fisicamente as linhas da mão.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-19",
+   "q": "Como classificar: \"Documentar divergências é prática de rigor.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-20",
+   "q": "Como classificar: \"As correspondências planetárias são convenções simbólicas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-21",
+   "q": "Como classificar: \"Há tradição indiana própria de leitura de sinais do corpo.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-22",
+   "q": "Como classificar: \"A classificação por elementos é antiga e unânime.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-23",
+   "q": "A astrologia tem validação científica como preditor?",
+   "o": [
+    "Sim",
+    "Sim, a clássica",
+    "Não",
+    "Sim, a moderna",
+    "Sim, parcialmente"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-24",
+   "q": "Como classificar: \"Manuais modernos propõem classificar mãos por elementos.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q10-26",
+   "q": "Misturar tradições sem avisar é:",
+   "o": [
+    "Boa prática",
+    "Obrigatório",
+    "Tradição",
+    "Erro de método",
+    "Recomendado"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-27",
+   "q": "Quem classificou os formatos de mão?",
+   "o": [
+    "Cheiro",
+    "D'Arpentigny",
+    "Benham",
+    "Odin",
+    "Tácito"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-28",
+   "q": "Quem sistematizou a quiromancia francesa do século XIX?",
+   "o": [
+    "Cheiro",
+    "Benham",
+    "Desbarolles",
+    "Aristóteles",
+    "Hermes"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-29",
+   "q": "Como classificar: \"Existe uma tradição verdadeira que anula as outras.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-30",
+   "q": "Quem escreveu Language of the Hand?",
+   "o": [
+    "Benham",
+    "D'Arpentigny",
+    "Desbarolles",
+    "Aristóteles",
+    "Cheiro"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-31",
+   "q": "Como classificar: \"A quiromancia ocidental clássica é uma ciência.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "q10-33",
+   "q": "Como classificar: \"As leituras de uma mesma linha podem diferir entre tradições.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-34",
+   "q": "Os planetas influenciam fisicamente as linhas?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, Saturno",
+    "Sim, Vênus",
+    "Sim, a Lua"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-35",
+   "q": "Como classificar: \"A astrologia clássica usa sete planetas tradicionais.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "q10-36",
+   "q": "Tradições diferentes:",
+   "o": [
+    "Concordam sempre",
+    "São iguais",
+    "Usam a mesma tabela",
+    "São a mesma",
+    "Podem divergir na mesma linha"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-37",
+   "q": "Qual é uma tradição indiana de leitura de sinais?",
+   "o": [
+    "Samudrika Shastra",
+    "Hávamál",
+    "Edda",
+    "Tarot",
+    "I Ching"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-38",
+   "q": "Como classificar: \"Escolas divergem sobre linhas, montes e marcas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-39",
+   "q": "Qual elemento, em manuais, tem palma quadrada e dedos curtos?",
+   "o": [
+    "Ar",
+    "Fogo",
+    "Água",
+    "Terra",
+    "Éter"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q10-40",
+   "q": "Como classificar: \"A tradição atribui qualidades planetárias a regiões da mão.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

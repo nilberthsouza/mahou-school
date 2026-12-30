@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Combinações entre linhas e montes.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Combinações entre linhas e montes"
+    },
+    {
+     "type": "p",
+     "text": "Linhas e montes se combinam: por exemplo, uma linha que termina em um monte desenvolvido é lida, na tradição clássica, como reforço do tema desse monte. Distinga linhas dominantes (profundas, contínuas e claras) de secundárias (finas, curtas ou interrompidas), e atribua mais peso às primeiras dentro do próprio sistema simbólico. Essa hierarquia é convenção de escola. Anote a relação (a linha toca, cruza ou termina em um monte) e use linguagem de hipótese."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Relação",
+      "Leitura tradicional"
+     ],
+     "rows": [
+      [
+       "Linha termina em monte desenvolvido",
+       "Reforço do tema do monte, na tradição"
+      ],
+      [
+       "Linha dominante",
+       "Peso maior, por convenção"
+      ],
+      [
+       "Linha secundária",
+       "Peso menor"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha dominante",
+       "Profunda e contínua."
+      ],
+      [
+       "Linha secundária",
+       "Fina ou curta."
+      ],
+      [
+       "Hierarquia de evidências",
+       "Peso relativo dentro do sistema."
+      ],
+      [
+       "Combinação",
+       "Leitura de linha com monte."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linhas podem ser descritas como dominantes ou secundárias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição dá mais peso às dominantes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A hierarquia de pesos é convenção de escola."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Descrever a relação entre linha e monte organiza a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a hierarquia entre linhas é uma lei natural é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A hierarquia de pesos é:",
+     "o": [
+      "Convenção de escola",
+      "Lei natural",
+      "Fato anatômico",
+      "Comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha dominante",
+       "Profunda e contínua."
+      ],
+      [
+       "Linha secundária",
+       "Fina ou curta."
+      ],
+      [
+       "Hierarquia de evidências",
+       "Peso relativo dentro do sistema."
+      ],
+      [
+       "Combinação",
+       "Leitura de linha com monte."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A hierarquia entre linhas é uma lei natural: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever a linha",
+      "Ver o monte",
+      "Ver a relação",
+      "Hipótese"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Interpretações convergentes e contraditórias.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Interpretações convergentes e contraditórias"
+    },
+    {
+     "type": "p",
+     "text": "Quando vários elementos apontam para o mesmo tema simbólico, a leitura é dita convergente. Quando se opõem, é contraditória. Em ambos os casos, é preciso registrar a fonte de cada atribuição e as divergências entre autores. Contradições não devem ser 'resolvidas' escolhendo à vontade: podem ser descritas como tensão simbólica. Pergunte: a contradição vem da mão, da tradição ou do meu viés?"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo",
+      "Conduta"
+     ],
+     "rows": [
+      [
+       "Convergente",
+       "Registrar os elementos que convergem"
+      ],
+      [
+       "Contraditória",
+       "Descrever a tensão"
+      ],
+      [
+       "Divergência entre autores",
+       "Registrar as fontes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Convergência",
+       "Elementos no mesmo sentido."
+      ],
+      [
+       "Contradição",
+       "Elementos em sentidos opostos."
+      ],
+      [
+       "Tensão simbólica",
+       "Descrição de oposição."
+      ],
+      [
+       "Viés",
+       "Tendência que distorce a leitura."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Leituras podem ser convergentes ou contraditórias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Autores divergem sobre vários sinais."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Descrever a tensão é conduta de método."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Perguntar de onde vem a contradição ajuda a controlar o viés."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que contradições devem ser resolvidas escolhendo o que agrada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer diante de contradições?",
+     "o": [
+      "Escolher o que agrada",
+      "Ignorar",
+      "Apagar",
+      "Descrever a tensão simbólica",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Convergência",
+       "Elementos no mesmo sentido."
+      ],
+      [
+       "Contradição",
+       "Elementos em sentidos opostos."
+      ],
+      [
+       "Tensão simbólica",
+       "Descrição de oposição."
+      ],
+      [
+       "Viés",
+       "Tendência que distorce a leitura."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Contradições devem ser resolvidas escolhendo o que agrada: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Notar a contradição",
+      "Registrar fontes",
+      "Descrever a tensão",
+      "Fechar em hipótese"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Efeito Forer, viés de confirmação e leituras genéricas.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Efeito Forer, viés de confirmação e leituras genéricas"
+    },
+    {
+     "type": "p",
+     "text": "O efeito Forer é a tendência a aceitar descrições vagas e genéricas como se fossem pessoais; foi demonstrado em experimento de B. Forer (1949), no qual alunos avaliaram um mesmo texto genérico como muito preciso para si. O viés de confirmação leva a notar o que confirma e ignorar o resto. Para evitar leituras genéricas, ancore cada afirmação em um elemento observado, evite frases que servem a qualquer pessoa e peça feedback específico, anotando também o que não se confirmou."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Viés",
+      "Contramedida"
+     ],
+     "rows": [
+      [
+       "Forer",
+       "Ancorar em elementos observados"
+      ],
+      [
+       "Confirmação",
+       "Anotar o que não se confirmou"
+      ],
+      [
+       "Generalização",
+       "Evitar frases para qualquer pessoa"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Efeito Forer",
+       "Aceitar texto vago como pessoal."
+      ],
+      [
+       "Viés de confirmação",
+       "Notar só o que confirma."
+      ],
+      [
+       "Ancorar",
+       "Ligar a afirmação a uma observação."
+      ],
+      [
+       "Feedback específico",
+       "Pedir retorno detalhado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O efeito Forer foi descrito em experimento de 1949."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Viés de confirmação é descrito pela psicologia."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Ancorar afirmações em observações reduz o viés."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Anotar o que não se confirmou melhora a revisão."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que descrições genéricas provam a precisão da leitura é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como reduzir o efeito Forer?",
+     "o": [
+      "Ancorando cada afirmação em um elemento observado",
+      "Usando frases amplas",
+      "Evitando registro",
+      "Ignorando feedback",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Efeito Forer",
+       "Aceitar texto vago como pessoal."
+      ],
+      [
+       "Viés de confirmação",
+       "Notar só o que confirma."
+      ],
+      [
+       "Ancorar",
+       "Ligar a afirmação a uma observação."
+      ],
+      [
+       "Feedback específico",
+       "Pedir retorno detalhado."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Descrições genéricas provam a precisão da leitura: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Ancorar",
+      "Pedir feedback",
+      "Registrar o que falhou"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Registro de previsões e avaliação retrospectiva.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Registro de previsões e avaliação retrospectiva"
+    },
+    {
+     "type": "p",
+     "text": "Se o estudante insistir em registrar previsões em exercícios fictícios, o método é: anotar a afirmação com data, formular de modo verificável, definir um prazo e revisar depois, contando acertos e erros, inclusive os que não se verificaram. Sem esse procedimento, é comum lembrar apenas dos acertos. Mesmo com acertos, o curso não considera as leituras como previsões validadas; a avaliação serve ao aprendizado crítico."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Prática"
+     ],
+     "rows": [
+      [
+       "1",
+       "Anotar a afirmação com data"
+      ],
+      [
+       "2",
+       "Formular de modo verificável"
+      ],
+      [
+       "3",
+       "Definir prazo"
+      ],
+      [
+       "4",
+       "Revisar acertos e erros"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Verificável",
+       "Pode ser confirmado ou refutado."
+      ],
+      [
+       "Prazo",
+       "Data de revisão."
+      ],
+      [
+       "Avaliação retrospectiva",
+       "Revisão depois do prazo."
+      ],
+      [
+       "Acerto",
+       "Afirmação confirmada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Anotar previsões com data permite revisão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Quem não registra costuma lembrar só dos acertos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Formular de modo verificável permite avaliação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A avaliação serve ao aprendizado crítico."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que lembrar só dos acertos mostra que o método funciona é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Por que registrar também os erros?",
+     "o": [
+      "Para esconder falhas",
+      "Para impressionar",
+      "Para evitar lembrar só dos acertos",
+      "Para cobrar",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Verificável",
+       "Pode ser confirmado ou refutado."
+      ],
+      [
+       "Prazo",
+       "Data de revisão."
+      ],
+      [
+       "Avaliação retrospectiva",
+       "Revisão depois do prazo."
+      ],
+      [
+       "Acerto",
+       "Afirmação confirmada."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Lembrar só dos acertos mostra que o método funciona: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Anotar com data",
+      "Definir prazo",
+      "Revisar",
+      "Contar acertos e erros"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Casos fictícios, mãos incomuns e interpretação versus fato.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Casos fictícios, mãos incomuns e interpretação versus fato"
+    },
+    {
+     "type": "p",
+     "text": "Em estudos de caso fictícios, aplique o método completo e registre limites. Mãos incomuns (dedos ausentes, deformidades, cicatrizes extensas, condições médicas) exigem cautela redobrada: a leitura simbólica não deve se apoiar em características clínicas, e o consulente não deve ser exposto. Diferencie sempre interpretação simbólica ('a tradição lê isto como...') de afirmação factual ('isto indica que...'). A primeira é aceitável como exercício cultural; a segunda não tem base."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tipo",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Interpretação simbólica",
+       "A tradição lê isto como..."
+      ],
+      [
+       "Afirmação factual",
+       "Isto indica que..."
+      ],
+      [
+       "Mão incomum",
+       "Cautela e respeito"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Caso fictício",
+       "Exemplo didático."
+      ],
+      [
+       "Mão incomum",
+       "Característica fora do usual."
+      ],
+      [
+       "Interpretação simbólica",
+       "Leitura de tradição."
+      ],
+      [
+       "Afirmação factual",
+       "Afirmação sobre a pessoa."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os casos do curso são fictícios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição oferece leituras simbólicas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A afirmação factual a partir da mão não tem base."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Mãos incomuns pedem cautela e respeito."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a tradição permite afirmar fatos sobre a vida da pessoa é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que fórmula marca interpretação simbólica?",
+     "o": [
+      "Isto prova que...",
+      "Isto indica que você...",
+      "A tradição lê isto como...",
+      "Você vai...",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Caso fictício",
+       "Exemplo didático."
+      ],
+      [
+       "Mão incomum",
+       "Característica fora do usual."
+      ],
+      [
+       "Interpretação simbólica",
+       "Leitura de tradição."
+      ],
+      [
+       "Afirmação factual",
+       "Afirmação sobre a pessoa."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A tradição permite afirmar fatos sobre a vida da pessoa: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever",
+      "Declarar a tradição",
+      "Interpretar em hipótese",
+      "Fechar com ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

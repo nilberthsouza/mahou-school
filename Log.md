@@ -498,3 +498,11 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Objetivos das aulas da Quiromancia corrigidos para "anatomia e observação, tradição e interpretação" (vinham com o texto das camadas de Runas); Cap. 1 a 3 regenerados.
 - **A conferir** (de memória): localizações aproximadas dos montes e das linhas e suas variações entre escolas; atribuições por dedo e por monte nas obras clássicas; razão 2D:4D como tema de pesquisa; origem dos nomes "psíquica" e "filosófica".
 - 484 testes passando.
+
+## 2026-12-30 (56) — Quiromancia: Módulo III (Cap. 8–12)
+- Cap. 8 (linhas secundárias e marcas), 9 (as duas mãos e a comparação), 10 (sistemas e escolas), 11 (método integrado de leitura) e 12 (interpretação avançada e estudos comparativos) `ready`: 12 de 14 capítulos prontos, cada um com 5 aulas, 40 questões e prática de classificação.
+- A enciclopédia da mão (`#/palmistry`) passou de 26 para 42 verbetes: 8 linhas secundárias e 8 marcas (estrela, cruz, quadrado, triângulo, grade, ilha, ponto, ramificações), com observação, atribuição e variação entre escolas. Categorias novas: "Linha secundária" e "Marca".
+- Pontos tratados com cuidado: Anel e Cinturão de Vênus (o uso dos nomes varia, e o verbete diz isso); braceletes do pulso são pregas de flexão e não medem expectativa de vida; marca duvidosa pode ser lesão ou dobra; grau de confiança da leitura registrado por marca; tradição indiana (Samudrika Shastra) tratada como sistema distinto, sem tradução entre sistemas; classificação por elementos tratada como proposta de manuais modernos; efeito Forer (1949) e viés de confirmação; registro e revisão de previsões.
+- **A conferir** (de memória): localizações e atribuições das linhas secundárias e marcas; Samudrika Shastra e suas regras; convenções por sexo em tradições indianas (citadas só como algo "em certas tradições" de manuais); descrições da classificação por elementos; ano e autor do experimento de Forer.
+- Decisão: a prática de cada capítulo segue sendo classificação; o laboratório da especificação (leitura guiada de imagens didáticas, relatório e rubrica de 100 pontos) fica para o Módulo IV, e dependerá de imagens ou esquemas com autoria livre.
+- 484 testes passando.

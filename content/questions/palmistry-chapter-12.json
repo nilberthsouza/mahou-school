@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch12",
+ "questions": [
+  {
+   "id": "q12-01",
+   "q": "O que é contradição?",
+   "o": [
+    "Elementos iguais",
+    "Marca",
+    "Elementos em sentidos opostos",
+    "Erro de impressão",
+    "Linha"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-02",
+   "q": "Como classificar: \"Viés de confirmação é descrito pela psicologia.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-03",
+   "q": "A hierarquia entre linhas é:",
+   "o": [
+    "Lei natural",
+    "Dado anatômico",
+    "Comprovada",
+    "Anatômica",
+    "Convenção de escola"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-04",
+   "q": "Como classificar: \"A hierarquia entre linhas é uma lei natural.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-05",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "q12-06",
+   "q": "Os casos do curso são:",
+   "o": [
+    "Fictícios",
+    "Reais",
+    "Clínicos",
+    "Jurídicos",
+    "Secretos"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-07",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q12-08",
+   "q": "Como classificar: \"Anotar previsões com data permite revisão.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-09",
+   "q": "Por que registrar também os erros?",
+   "o": [
+    "Para esconder falhas",
+    "Para evitar lembrar só dos acertos",
+    "Para impressionar",
+    "Para cobrar",
+    "Para prever"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-10",
+   "q": "Quem registra apenas os acertos tende a:",
+   "o": [
+    "Avaliar bem",
+    "Corrigir vieses",
+    "Provar a quiromancia",
+    "Superestimar o método",
+    "Prever melhor"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "q12-12",
+   "q": "O efeito Forer é:",
+   "o": [
+    "Um tipo de mão",
+    "Uma linha",
+    "Aceitar descrições vagas como pessoais",
+    "Um monte",
+    "Uma marca"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-13",
+   "q": "Como classificar: \"A hierarquia de pesos é convenção de escola.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-14",
+   "q": "Como classificar: \"O efeito Forer foi descrito em experimento de 1949.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-15",
+   "q": "Como classificar: \"Lembrar só dos acertos mostra que o método funciona.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-16",
+   "q": "Como classificar: \"A tradição permite afirmar fatos sobre a vida da pessoa.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-17",
+   "q": "Como classificar: \"Contradições devem ser resolvidas escolhendo o que agrada.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-18",
+   "q": "A afirmação factual a partir da mão:",
+   "o": [
+    "Não tem base",
+    "Tem comprovação",
+    "É recomendada",
+    "É obrigatória",
+    "É científica"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-19",
+   "q": "O que é uma linha dominante?",
+   "o": [
+    "Fina e curta",
+    "Interrompida",
+    "Ausente",
+    "Profunda e contínua",
+    "Apagada"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-20",
+   "q": "Como classificar: \"A tradição dá mais peso às linhas dominantes.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-21",
+   "q": "Como classificar: \"Ancorar afirmações em observações é prática recomendada.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "q12-22",
+   "q": "Como classificar: \"Descrever a tensão é conduta de método.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-23",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q12-24",
+   "q": "O que é convergência?",
+   "o": [
+    "Elementos opostos",
+    "Marca duvidosa",
+    "Erro",
+    "Monte",
+    "Elementos no mesmo sentido"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-25",
+   "q": "Como tratar contradições?",
+   "o": [
+    "Descrever a tensão simbólica",
+    "Escolher o que agrada",
+    "Ignorar",
+    "Apagar",
+    "Prever"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-26",
+   "q": "O viés de confirmação é:",
+   "o": [
+    "Um dedo",
+    "Um monte",
+    "Uma linha",
+    "Notar só o que confirma",
+    "Uma tradição"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-27",
+   "q": "Mãos incomuns exigem:",
+   "o": [
+    "Interpretação dramática",
+    "Cautela e respeito",
+    "Exposição",
+    "Previsão",
+    "Diagnóstico"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-28",
+   "q": "Como classificar: \"A tradição oferece leituras simbólicas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-29",
+   "q": "A avaliação retrospectiva serve para:",
+   "o": [
+    "O aprendizado crítico",
+    "Provar a quiromancia",
+    "Cobrar",
+    "Impressionar",
+    "Prever"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-30",
+   "q": "A fórmula adequada é:",
+   "o": [
+    "Isto prova que...",
+    "Você vai...",
+    "Você sofreu...",
+    "Isto indica doença",
+    "A tradição lê isto como..."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-31",
+   "q": "Como classificar: \"A tradição lê uma linha que termina em monte desenvolvido como reforço do tema.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-32",
+   "q": "Como classificar: \"Quem não registra costuma lembrar só dos acertos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Princípio."
+  },
+  {
+   "id": "q12-33",
+   "q": "Como classificar: \"Ancorar afirmações em observações reduz o viés.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-34",
+   "q": "Para reduzir o Forer:",
+   "o": [
+    "Usar frases amplas",
+    "Ancorar afirmações em elementos observados",
+    "Ignorar feedback",
+    "Evitar registros",
+    "Prever"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-35",
+   "q": "Como classificar: \"Linhas podem ser descritas como dominantes ou secundárias.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-36",
+   "q": "Como classificar: \"Leituras podem ser convergentes ou contraditórias, segundo a interpretação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-37",
+   "q": "Como classificar: \"Os casos do curso são fictícios e didáticos.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-38",
+   "q": "Uma previsão registrada deve ser:",
+   "o": [
+    "Vaga",
+    "Verificável e com prazo",
+    "Secreta",
+    "Sem data",
+    "Sem prazo"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-39",
+   "q": "O efeito Forer foi descrito em:",
+   "o": [
+    "1349",
+    "1649",
+    "1849",
+    "1949",
+    "1949 a.C."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q12-40",
+   "q": "Como classificar: \"Descrições genéricas provam a precisão da leitura.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

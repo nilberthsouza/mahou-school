@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch11",
+ "questions": [
+  {
+   "id": "q11-01",
+   "q": "Tensão é:",
+   "o": [
+    "Elementos iguais",
+    "Erro",
+    "Elementos que apontam em direções opostas",
+    "Marca",
+    "Linha"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-02",
+   "q": "Como encerrar uma leitura?",
+   "o": [
+    "Com perguntas de reflexão",
+    "Com previsão",
+    "Com ordem",
+    "Com diagnóstico",
+    "Com cobrança"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-03",
+   "q": "Como classificar: \"A tradição fornece as categorias de formato.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-04",
+   "q": "Como classificar: \"A tensão entre elementos pode fazer parte da leitura.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-05",
+   "q": "Como classificar: \"Interpretar só depois de descrever evita viés.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-06",
+   "q": "O que a entrevista inicial explica?",
+   "o": [
+    "Que a leitura é simbólica e sem validade preditiva",
+    "Que a leitura é exata",
+    "Que prevê a morte",
+    "Que cura doenças",
+    "Que é obrigatória"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-07",
+   "q": "Marcas duvidosas devem ser:",
+   "o": [
+    "Escondidas",
+    "Interpretadas com certeza",
+    "Sinalizadas",
+    "Apagadas",
+    "Ignoradas"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-08",
+   "q": "Como classificar: \"A entrevista inicial explica a natureza simbólica da leitura.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-09",
+   "q": "Como classificar: \"O registro deve ser guardado com sigilo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-10",
+   "q": "Como classificar: \"Cada marca deve ter forma, localização e linha afetada registradas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-11",
+   "q": "Convergência é:",
+   "o": [
+    "Elementos opostos",
+    "Marcas duvidosas",
+    "Linhas",
+    "Erro",
+    "Elementos que apontam na mesma direção"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-12",
+   "q": "Como classificar: \"A revisão posterior ajuda a melhorar a leitura.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-13",
+   "q": "Como classificar: \"A entrevista deve prometer precisão ao consulente.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "q11-15",
+   "q": "Como classificar: \"A tradição propõe pesos diferentes aos elementos da mão.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-16",
+   "q": "Como classificar: \"A leitura integrada deve eliminar toda contradição.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-17",
+   "q": "Como classificar: \"Manuais éticos recomendam consentimento informado e encerramento com perguntas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-18",
+   "q": "O consentimento deve ser:",
+   "o": [
+    "Livre, informado e revogável",
+    "Obrigatório e secreto",
+    "Dado por terceiros",
+    "Único para tudo",
+    "Verbal sem explicação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-19",
+   "q": "Como classificar: \"É melhor interpretar durante a observação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-20",
+   "q": "Como classificar: \"Convergência é quando elementos apontam na mesma direção.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Definição."
+  },
+  {
+   "id": "q11-21",
+   "q": "Cicatrizes devem ser:",
+   "o": [
+    "Lidas como linhas",
+    "Anotadas à parte",
+    "Ignoradas",
+    "Interpretadas como destino",
+    "Apagadas"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-22",
+   "q": "Alarmismo é:",
+   "o": [
+    "Registrar",
+    "Observar",
+    "Descrever",
+    "Anunciar desgraça",
+    "Medir"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-23",
+   "q": "Como classificar: \"Cicatrizes são anotadas à parte.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "q11-24",
+   "q": "O registro deve ser guardado:",
+   "o": [
+    "Em redes sociais",
+    "Em e-mail público",
+    "Na nuvem pública",
+    "Sem proteção",
+    "Com sigilo e localmente"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-25",
+   "q": "A leitura integrada:",
+   "o": [
+    "Cita os elementos que sustentam cada afirmação",
+    "Dispensa justificativas",
+    "Prevê o futuro",
+    "Ignora ambiguidades",
+    "Evita registro"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-26",
+   "q": "A observação deve ser:",
+   "o": [
+    "Interpretada durante",
+    "Ignorada",
+    "Prevista",
+    "Descrita sem interpretar",
+    "Escondida"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-27",
+   "q": "Qual é a ordem de trabalho?",
+   "o": [
+    "Interpretar, descrever e prever",
+    "Descrever, atribuir e interpretar",
+    "Prever, atribuir e descrever",
+    "Atribuir e prever",
+    "Prever e interpretar"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-28",
+   "q": "Como classificar: \"É aceitável anunciar uma doença ao consulente.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-29",
+   "q": "A linguagem da leitura deve ser:",
+   "o": [
+    "De hipótese",
+    "De certeza",
+    "De sentença",
+    "De previsão",
+    "De ordem"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-30",
+   "q": "O registro é apagado:",
+   "o": [
+    "Nunca",
+    "Sempre em 1 dia",
+    "Por sorteio",
+    "Por sinal",
+    "A pedido do consulente"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "q11-32",
+   "q": "Como classificar: \"A tradição atribui sentido a cada marca.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-33",
+   "q": "Como classificar: \"Uma marca isolada sustenta uma conclusão forte.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q11-35",
+   "q": "O grau de confiança da leitura é, em geral:",
+   "o": [
+    "Sempre alto",
+    "Absoluto",
+    "Baixo ou médio",
+    "Nulo sempre",
+    "Desnecessário"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q11-37",
+   "q": "Fatalismo é:",
+   "o": [
+    "Tratar o futuro como inevitável",
+    "Registrar",
+    "Descrever",
+    "Medir",
+    "Comparar"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-38",
+   "q": "Uma marca isolada de leitura incerta:",
+   "o": [
+    "Sustenta tudo",
+    "Não deve sustentar conclusões",
+    "Define o destino",
+    "É sempre confiável",
+    "É lei"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-39",
+   "q": "Como classificar: \"A observação padronizada exige descrição neutra.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q11-40",
+   "q": "Como classificar: \"A leitura integrada propõe hipóteses de interpretação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

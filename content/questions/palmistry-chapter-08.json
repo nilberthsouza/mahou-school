@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch08",
+ "questions": [
+  {
+   "id": "q08-01",
+   "q": "A que a tradição associa linhas de viagem?",
+   "o": [
+    "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas.",
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+    "Associadas, na tradição, a deslocamentos e mudanças.",
+    "Associada a reforço de vitalidade e a períodos de maior energia.",
+    "Associadas, na tradição, a vínculos afetivos importantes."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-02",
+   "q": "Como classificar: \"Cinturão de Vênus: arco curvo acima da linha do Coração, sob os dedos médio e anelar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-03",
+   "q": "Como se descreve a observação de linha da Intuição?",
+   "o": [
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam.",
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+    "Linhas curtas na borda externa da palma, na região do monte da Lua.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-04",
+   "q": "Como se descreve a observação de linhas de união (relacionamento)?",
+   "o": [
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+    "Linha curta paralela e interna à linha da Vida, no monte de Vênus.",
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-05",
+   "q": "A que a tradição associa anel de Vênus?",
+   "o": [
+    "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+    "Associadas, na tradição, a deslocamentos e mudanças."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-06",
+   "q": "Como se descreve a observação de cruz?",
+   "o": [
+    "Duas linhas curtas que se cruzam.",
+    "Rede de pequenas linhas cruzadas sobre um monte.",
+    "Pequena figura de três lados formada por linhas.",
+    "Pequeno cruzamento de três ou mais linhas, em forma de estrela.",
+    "Ramos que partem de uma linha, para cima ou para baixo."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-07",
+   "q": "A que a tradição associa braceletes (linhas do pulso)?",
+   "o": [
+    "Associadas, na tradição, a vínculos afetivos importantes.",
+    "Associada a reforço de vitalidade e a períodos de maior energia.",
+    "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas.",
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-08",
+   "q": "A que a tradição associa ponto ou mancha?",
+   "o": [
+    "Associada à dispersão ou ao excesso de energia do monte.",
+    "Associado a aptidão ou talento específico.",
+    "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica.",
+    "Associada a um período de fragilidade ou dificuldade na linha afetada.",
+    "Associado a um evento pontual, na tradição."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-09",
+   "q": "Como se descreve a observação de triângulo?",
+   "o": [
+    "Pequena marca isolada sobre uma linha ou monte.",
+    "Pequena figura de três lados formada por linhas.",
+    "Pequeno oval formado quando uma linha se divide e volta a se juntar.",
+    "Duas linhas curtas que se cruzam.",
+    "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-10",
+   "q": "Qual planeta a tradição associa a cinturão de Vênus?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Vênus",
+    "Mercúrio"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-11",
+   "q": "A que a tradição associa ilha?",
+   "o": [
+    "Associado a aptidão ou talento específico.",
+    "Associada à dispersão ou ao excesso de energia do monte.",
+    "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica.",
+    "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local.",
+    "Associada a um período de fragilidade ou dificuldade na linha afetada."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-12",
+   "q": "Como classificar: \"Linha de Marte (ou de apoio): linha curta paralela e interna à linha da Vida, no monte de Vênus.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-13",
+   "q": "A que a tradição associa triângulo?",
+   "o": [
+    "Associado a aptidão ou talento específico.",
+    "Associado a um evento pontual, na tradição.",
+    "Associada a um período de fragilidade ou dificuldade na linha afetada.",
+    "Associada a obstáculo ou advertência, segundo a tradição.",
+    "Associado a proteção ou reparo de uma interrupção."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-14",
+   "q": "A que a tradição associa linhas de influência?",
+   "o": [
+    "Associado à sensibilidade emocional e à intensidade afetiva.",
+    "Associadas, na tradição, a vínculos afetivos importantes.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-15",
+   "q": "A que a tradição associa linha da Intuição?",
+   "o": [
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+    "Associadas, na tradição, a vínculos afetivos importantes.",
+    "Associadas, na tradição, a deslocamentos e mudanças."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-16",
+   "q": "Como classificar: \"Linhas de união (relacionamento): pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-17",
+   "q": "A que a tradição associa linhas de união (relacionamento)?",
+   "o": [
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+    "Associada a reforço de vitalidade e a períodos de maior energia.",
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associadas, na tradição, a vínculos afetivos importantes."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-18",
+   "q": "A que a tradição associa estrela?",
+   "o": [
+    "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local.",
+    "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica.",
+    "Associado a um evento pontual, na tradição.",
+    "Associado a proteção ou reparo de uma interrupção.",
+    "Associada a obstáculo ou advertência, segundo a tradição."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-19",
+   "q": "A que a tradição associa cinturão de Vênus?",
+   "o": [
+    "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associadas, na tradição, a deslocamentos e mudanças.",
+    "Associado à sensibilidade emocional e à intensidade afetiva.",
+    "Associadas, na tradição, a vínculos afetivos importantes."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-20",
+   "q": "Como se descreve a observação de ilha?",
+   "o": [
+    "Pequena figura de três lados formada por linhas.",
+    "Pequeno oval formado quando uma linha se divide e volta a se juntar.",
+    "Rede de pequenas linhas cruzadas sobre um monte.",
+    "Ramos que partem de uma linha, para cima ou para baixo.",
+    "Pequeno cruzamento de três ou mais linhas, em forma de estrela."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-21",
+   "q": "Qual planeta a tradição associa a linhas de união (relacionamento)?",
+   "o": [
+    "Júpiter",
+    "Mercúrio",
+    "Lua",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-22",
+   "q": "Como se descreve a observação de braceletes (linhas do pulso)?",
+   "o": [
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+    "Linha curta paralela e interna à linha da Vida, no monte de Vênus.",
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam.",
+    "Dobras horizontais na região do punho, junto à base da palma.",
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-23",
+   "q": "Como se descreve a observação de grade?",
+   "o": [
+    "Pequena marca isolada sobre uma linha ou monte.",
+    "Pequeno oval formado quando uma linha se divide e volta a se juntar.",
+    "Rede de pequenas linhas cruzadas sobre um monte.",
+    "Ramos que partem de uma linha, para cima ou para baixo.",
+    "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-24",
+   "q": "Como se descreve a observação de linhas de influência?",
+   "o": [
+    "Arco curvo acima da linha do Coração, sob os dedos médio e anelar.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.",
+    "Dobras horizontais na região do punho, junto à base da palma.",
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-25",
+   "q": "A que a tradição associa cruz?",
+   "o": [
+    "Associada a obstáculo ou advertência, segundo a tradição.",
+    "Associada à dispersão ou ao excesso de energia do monte.",
+    "Associado a aptidão ou talento específico.",
+    "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local.",
+    "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-26",
+   "q": "Qual planeta a tradição associa a linha de Marte (ou de apoio)?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Mercúrio",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-27",
+   "q": "Como se descreve a observação de cinturão de Vênus?",
+   "o": [
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto.",
+    "Arco curvo acima da linha do Coração, sob os dedos médio e anelar.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.",
+    "Linhas curtas na borda externa da palma, na região do monte da Lua.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-28",
+   "q": "Como classificar: \"Linha da Intuição: arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-29",
+   "q": "Qual planeta a tradição associa a anel de Vênus?",
+   "o": [
+    "Vênus",
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-30",
+   "q": "Como classificar: \"A tradição clássica atribui a linha da Intuição um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-31",
+   "q": "A que a tradição associa quadrado?",
+   "o": [
+    "Associado a proteção ou reparo de uma interrupção.",
+    "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local.",
+    "Associada a obstáculo ou advertência, segundo a tradição.",
+    "Associado a um evento pontual, na tradição.",
+    "Associada a um período de fragilidade ou dificuldade na linha afetada."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-32",
+   "q": "Como classificar: \"A tradição clássica atribui a linha de Marte (ou de apoio) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-33",
+   "q": "Como se descreve a observação de linha de Marte (ou de apoio)?",
+   "o": [
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.",
+    "Linha curta paralela e interna à linha da Vida, no monte de Vênus.",
+    "Linhas curtas na borda externa da palma, na região do monte da Lua."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-34",
+   "q": "Como se descreve a observação de anel de Vênus?",
+   "o": [
+    "Dobras horizontais na região do punho, junto à base da palma.",
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto.",
+    "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio.",
+    "Linhas curtas que correm ao lado de uma linha principal ou a cruzam.",
+    "Linhas curtas na borda externa da palma, na região do monte da Lua."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-35",
+   "q": "Como se descreve a observação de quadrado?",
+   "o": [
+    "Pequeno cruzamento de três ou mais linhas, em forma de estrela.",
+    "Duas linhas curtas que se cruzam.",
+    "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte.",
+    "Pequena marca isolada sobre uma linha ou monte.",
+    "Pequeno oval formado quando uma linha se divide e volta a se juntar."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-36",
+   "q": "A que a tradição associa grade?",
+   "o": [
+    "Associado a um evento pontual, na tradição.",
+    "Associada a um período de fragilidade ou dificuldade na linha afetada.",
+    "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica.",
+    "Associado a proteção ou reparo de uma interrupção.",
+    "Associada à dispersão ou ao excesso de energia do monte."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-37",
+   "q": "Qual planeta a tradição associa a linhas de viagem?",
+   "o": [
+    "Lua",
+    "Júpiter",
+    "Marte",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-38",
+   "q": "Como se descreve a observação de estrela?",
+   "o": [
+    "Ramos que partem de uma linha, para cima ou para baixo.",
+    "Pequeno cruzamento de três ou mais linhas, em forma de estrela.",
+    "Pequena marca isolada sobre uma linha ou monte.",
+    "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte.",
+    "Duas linhas curtas que se cruzam."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-39",
+   "q": "Como se descreve a observação de linhas de viagem?",
+   "o": [
+    "Dobras horizontais na região do punho, junto à base da palma.",
+    "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto.",
+    "Linha curta paralela e interna à linha da Vida, no monte de Vênus.",
+    "Linhas curtas na borda externa da palma, na região do monte da Lua.",
+    "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q08-40",
+   "q": "A que a tradição associa linha de Marte (ou de apoio)?",
+   "o": [
+    "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+    "Associadas, na tradição, a vínculos afetivos importantes.",
+    "Associada a reforço de vitalidade e a períodos de maior energia.",
+    "Associada à sensibilidade e à percepção intuitiva.",
+    "Associadas, na tradição, a deslocamentos e mudanças."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

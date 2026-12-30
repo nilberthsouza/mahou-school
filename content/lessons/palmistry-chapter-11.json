@@ -1,0 +1,840 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Entrevista inicial e consentimento.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Entrevista inicial e consentimento"
+    },
+    {
+     "type": "p",
+     "text": "A leitura começa com uma conversa breve: explicar o que é a quiromancia (tradição simbólica, sem validade preditiva), obter consentimento livre e informado, perguntar a mão dominante, avisar que a pessoa pode interromper, e combinar o que será registrado. Não pergunte sobre saúde, e não peça informações pessoais desnecessárias. A entrevista serve também para alinhar expectativas: a leitura é uma conversa reflexiva, não uma previsão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Conteúdo"
+     ],
+     "rows": [
+      [
+       "Explicação",
+       "Tradição simbólica, sem validade preditiva"
+      ],
+      [
+       "Consentimento",
+       "Livre, informado e revogável"
+      ],
+      [
+       "Dominância",
+       "Perguntar a mão dominante"
+      ],
+      [
+       "Registro",
+       "Combinar o que será guardado"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Entrevista",
+       "Conversa inicial."
+      ],
+      [
+       "Expectativa",
+       "O que o consulente espera."
+      ],
+      [
+       "Consentimento",
+       "Autorização informada."
+      ],
+      [
+       "Revogável",
+       "Pode ser retirado."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A entrevista inicial explica a natureza simbólica da leitura."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais éticos recomendam consentimento informado."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Alinhar expectativas faz parte do método."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A pessoa pode interromper a qualquer momento."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a entrevista deve prometer precisão ao consulente é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a entrevista deve explicar?",
+     "o": [
+      "Que a leitura é exata",
+      "Que a leitura é simbólica e sem validade preditiva",
+      "Que prevê a morte",
+      "Que cura doenças",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Entrevista",
+       "Conversa inicial."
+      ],
+      [
+       "Expectativa",
+       "O que o consulente espera."
+      ],
+      [
+       "Consentimento",
+       "Autorização informada."
+      ],
+      [
+       "Revogável",
+       "Pode ser retirado."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A entrevista deve prometer precisão ao consulente: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Explicar",
+      "Pedir consentimento",
+      "Perguntar a dominância",
+      "Combinar o registro"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Observação geral, formato, dedos e montes.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Observação geral, formato, dedos e montes"
+    },
+    {
+     "type": "p",
+     "text": "Primeiro, observe em condições padronizadas e descreva sem interpretar: formato geral, proporções, textura, cor, temperatura aparente, unhas, dedos e polegar, e montes. Anote cicatrizes e alterações temporárias à parte. Só depois de registrar a descrição, atribua o formato (se for útil) e a interpretação de dedos e montes na tradição declarada. Essa ordem (descrever, atribuir, interpretar) evita que a expectativa guie a observação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ordem",
+      "Passo"
+     ],
+     "rows": [
+      [
+       "1",
+       "Descrever sem interpretar"
+      ],
+      [
+       "2",
+       "Atribuir categorias da tradição"
+      ],
+      [
+       "3",
+       "Interpretar na tradição declarada"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Descrição neutra",
+       "Sem interpretar."
+      ],
+      [
+       "Atribuição",
+       "Dar o nome da categoria."
+      ],
+      [
+       "Interpretação",
+       "Aplicar o sentido da tradição."
+      ],
+      [
+       "Ordem de trabalho",
+       "Descrever, atribuir, interpretar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A observação padronizada exige descrição neutra."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição fornece as categorias de formato."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Interpretar só depois evita viés."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Cicatrizes são anotadas à parte."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é melhor interpretar durante a observação é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é a ordem correta?",
+     "o": [
+      "Interpretar, descrever e atribuir",
+      "Atribuir, prever e descrever",
+      "Prever e interpretar",
+      "Descrever, atribuir e interpretar",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Descrição neutra",
+       "Sem interpretar."
+      ],
+      [
+       "Atribuição",
+       "Dar o nome da categoria."
+      ],
+      [
+       "Interpretação",
+       "Aplicar o sentido da tradição."
+      ],
+      [
+       "Ordem de trabalho",
+       "Descrever, atribuir, interpretar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É melhor interpretar durante a observação: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever",
+      "Atribuir",
+      "Interpretar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linhas principais, secundárias e marcas.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linhas principais, secundárias e marcas"
+    },
+    {
+     "type": "p",
+     "text": "Descreva as linhas principais uma a uma (início, término, profundidade, curvatura, ramificações), depois as secundárias e as marcas, indicando a forma, a localização e o grau de confiança da leitura simbólica (baixo, médio ou alto), que na prática costuma ser baixo ou médio. Marque o que for duvidoso (por exemplo, marcas que podem ser lesões ou dobras de flexão). Marcas isoladas de leitura incerta não devem sustentar conclusões."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Registro",
+      "Campo"
+     ],
+     "rows": [
+      [
+       "Forma",
+       "Como é o sinal"
+      ],
+      [
+       "Localização",
+       "Onde está"
+      ],
+      [
+       "Linha ou monte",
+       "O que afeta"
+      ],
+      [
+       "Grau de confiança",
+       "Baixo, médio ou alto"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Grau de confiança",
+       "Quanto se confia na leitura."
+      ],
+      [
+       "Marca duvidosa",
+       "Pode ser lesão ou dobra."
+      ],
+      [
+       "Forma",
+       "Aspecto do sinal."
+      ],
+      [
+       "Localização",
+       "Posição na mão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada marca deve ter forma, localização e linha afetada registradas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição atribui sentido a cada marca."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O grau de confiança deve ser baixo ou médio na maioria dos casos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Marcas duvidosas devem ser sinalizadas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma marca isolada sustenta uma conclusão forte é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que registrar de cada marca?",
+     "o": [
+      "Só o nome",
+      "Só a cor",
+      "Forma, localização, linha ou monte e grau de confiança",
+      "Só a data",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Grau de confiança",
+       "Quanto se confia na leitura."
+      ],
+      [
+       "Marca duvidosa",
+       "Pode ser lesão ou dobra."
+      ],
+      [
+       "Forma",
+       "Aspecto do sinal."
+      ],
+      [
+       "Localização",
+       "Posição na mão."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma marca isolada sustenta uma conclusão forte: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever",
+      "Localizar",
+      "Atribuir a leitura",
+      "Atribuir o grau de confiança"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Comparação e integração dos elementos.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparação e integração dos elementos"
+    },
+    {
+     "type": "p",
+     "text": "Compare as duas mãos descrevendo diferenças observáveis. Em seguida, integre: veja se formato, dedos, montes e linhas apontam na mesma direção simbólica (convergência) ou em direções diferentes (tensão), e dê mais peso a elementos mais claros e a repetições. Construa a interpretação em linguagem de hipótese ('na tradição X, este conjunto é lido como...'), cite os elementos que sustentam cada afirmação e aponte as ambiguidades. Uma leitura integrada não precisa ser harmoniosa: a tensão pode ser parte dela."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Entrega"
+     ],
+     "rows": [
+      [
+       "Comparação",
+       "Diferenças observáveis"
+      ],
+      [
+       "Integração",
+       "Convergências e tensões"
+      ],
+      [
+       "Hipótese",
+       "Linguagem condicional"
+      ],
+      [
+       "Ambiguidades",
+       "Pontos duvidosos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Convergência",
+       "Elementos que apontam na mesma direção."
+      ],
+      [
+       "Tensão",
+       "Elementos que apontam em direções opostas."
+      ],
+      [
+       "Linguagem de hipótese",
+       "Expressões condicionais."
+      ],
+      [
+       "Ambiguidade",
+       "Ponto de leitura duvidosa."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A integração combina elementos de formato, dedos, montes e linhas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição propõe pesos diferentes aos elementos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura deve citar os elementos que sustentam cada afirmação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A tensão pode fazer parte da leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a leitura integrada deve eliminar toda contradição é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como a interpretação deve ser redigida?",
+     "o": [
+      "Em tom de certeza",
+      "Como sentença",
+      "Como previsão",
+      "Em linguagem de hipótese",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Convergência",
+       "Elementos que apontam na mesma direção."
+      ],
+      [
+       "Tensão",
+       "Elementos que apontam em direções opostas."
+      ],
+      [
+       "Linguagem de hipótese",
+       "Expressões condicionais."
+      ],
+      [
+       "Ambiguidade",
+       "Ponto de leitura duvidosa."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A leitura integrada deve eliminar toda contradição: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Comparar",
+      "Integrar",
+      "Redigir em hipótese",
+      "Apontar ambiguidades"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Comunicação, registro e fechamento.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comunicação, registro e fechamento"
+    },
+    {
+     "type": "p",
+     "text": "Ao comunicar, use linguagem acessível e responsável: evite alarmismo, fatalismo e termos clínicos. Pergunte como a pessoa recebeu a leitura e encerre com perguntas de reflexão. Registre: data, identificador (fictício, nos exercícios), consentimento, mão analisada, características observadas, tradição usada, interpretação, ambiguidades e revisão posterior. Guarde o registro com sigilo, no armazenamento local, e apague-o a pedido."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "Conteúdo"
+     ],
+     "rows": [
+      [
+       "Data e identificador",
+       "Fictício nos exercícios"
+      ],
+      [
+       "Tradição",
+       "Declarada"
+      ],
+      [
+       "Interpretação",
+       "Em hipótese"
+      ],
+      [
+       "Revisão",
+       "Posterior"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Alarmismo",
+       "Anunciar desgraça."
+      ],
+      [
+       "Fatalismo",
+       "Tratar como inevitável."
+      ],
+      [
+       "Registro",
+       "Memória da leitura."
+      ],
+      [
+       "Revisão posterior",
+       "Reler depois."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A comunicação responsável evita alarmismo e fatalismo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais éticos recomendam encerrar com perguntas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O registro deve ser sigiloso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A revisão posterior ajuda a melhorar a leitura."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é aceitável anunciar uma doença ao consulente é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como encerrar uma leitura?",
+     "o": [
+      "Com uma previsão",
+      "Com uma ordem",
+      "Com perguntas de reflexão",
+      "Com uma sentença",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Alarmismo",
+       "Anunciar desgraça."
+      ],
+      [
+       "Fatalismo",
+       "Tratar como inevitável."
+      ],
+      [
+       "Registro",
+       "Memória da leitura."
+      ],
+      [
+       "Revisão posterior",
+       "Reler depois."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É aceitável anunciar uma doença ao consulente: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Comunicar",
+      "Perguntar",
+      "Registrar",
+      "Revisar depois"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

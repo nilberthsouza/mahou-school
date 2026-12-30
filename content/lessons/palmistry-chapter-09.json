@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Mão dominante e não dominante.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Mão dominante e não dominante"
+    },
+    {
+     "type": "p",
+     "text": "A mão dominante é a usada para escrever; a outra é a não dominante. Na prática de observação, registre qual é qual e se há dúvida (por exemplo, ambidestria). O uso cotidiano desgasta mais a mão dominante, o que pode mudar volume, calosidades e profundidade de pregas, sem relação com destino. Várias escolas associam uma mão ao potencial (nascença) e a outra ao vivido, mas essa divisão é convenção e não é consensual."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Mão dominante",
+       "Usada para escrever"
+      ],
+      [
+       "Mão não dominante",
+       "A outra mão"
+      ],
+      [
+       "Ambidestria",
+       "Registrar a dúvida"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Dominância",
+       "Mão de uso principal."
+      ],
+      [
+       "Ambidestria",
+       "Uso das duas mãos."
+      ],
+      [
+       "Desgaste",
+       "Marca do uso diário."
+      ],
+      [
+       "Potencial e vivido",
+       "Convenção de algumas escolas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mão dominante e não dominante têm diferenças de uso e de desgaste."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas escolas dividem as mãos em potencial e vivido."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A divisão potencial e vivido é convenção, não consensual."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar a dominância faz parte do protocolo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a mão não dominante mostra o que a pessoa trouxe ao nascer é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é a mão dominante?",
+     "o": [
+      "A usada para escrever",
+      "A mais forte",
+      "A direita sempre",
+      "A mais escura",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Dominância",
+       "Mão de uso principal."
+      ],
+      [
+       "Ambidestria",
+       "Uso das duas mãos."
+      ],
+      [
+       "Desgaste",
+       "Marca do uso diário."
+      ],
+      [
+       "Potencial e vivido",
+       "Convenção de algumas escolas."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A mão não dominante mostra o que a pessoa trouxe ao nascer: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Perguntar a dominância",
+      "Observar uma",
+      "Observar a outra",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Comparar linhas e montes.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparar linhas e montes"
+    },
+    {
+     "type": "p",
+     "text": "Para comparar as mãos, descreva cada linha principal nas duas (início, término, profundidade, curvatura), depois cada monte (desenvolvido, plano, pouco definido) e registre as diferenças observáveis em uma tabela, sem interpretar ainda. Só depois, se desejar, aplique a atribuição de uma tradição declarada. É comum encontrar diferenças entre mãos de qualquer pessoa, porque as pregas e o volume variam naturalmente entre as duas mãos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Etapa",
+      "Entrega"
+     ],
+     "rows": [
+      [
+       "Descrever linhas nas duas mãos",
+       "Tabela de diferenças observáveis"
+      ],
+      [
+       "Descrever montes",
+       "Desenvolvido, plano, pouco definido"
+      ],
+      [
+       "Interpretar",
+       "Só depois, com tradição declarada"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Tabela de diferenças",
+       "Registro lado a lado."
+      ],
+      [
+       "Diferença natural",
+       "Variação normal entre mãos."
+      ],
+      [
+       "Tradição declarada",
+       "Escola usada na leitura."
+      ],
+      [
+       "Observável",
+       "O que se vê, sem interpretar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Toda pessoa tem diferenças entre as duas mãos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê certas diferenças como sinais."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de diferenças é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A tabela de diferenças padroniza a observação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que toda diferença entre as mãos indica uma mudança de personalidade é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é o primeiro passo ao comparar mãos?",
+     "o": [
+      "Interpretar a mudança",
+      "Descrever as diferenças observáveis",
+      "Prever o futuro",
+      "Escolher uma mão e esquecer a outra",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tabela de diferenças",
+       "Registro lado a lado."
+      ],
+      [
+       "Diferença natural",
+       "Variação normal entre mãos."
+      ],
+      [
+       "Tradição declarada",
+       "Escola usada na leitura."
+      ],
+      [
+       "Observável",
+       "O que se vê, sem interpretar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Toda diferença entre as mãos indica uma mudança de personalidade: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever a mão A",
+      "Descrever a mão B",
+      "Montar a tabela",
+      "Interpretar com tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Alterações ao longo do tempo.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Alterações ao longo do tempo"
+    },
+    {
+     "type": "p",
+     "text": "Pregas e volumes de mão mudam com a idade, o peso, o trabalho manual, a hidratação e lesões. Fotografias datadas e desenhos padronizados permitem registrar mudanças observáveis em intervalos de tempo. Algumas escolas associam mudanças de linhas a mudanças de vida, mas não há estudo que valide essa leitura. O curso permite registrar mudanças observáveis, mas não autoriza concluir que a pessoa mudou por causa delas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fator",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Idade",
+       "Pele e pregas mudam"
+      ],
+      [
+       "Trabalho manual",
+       "Calosidades e desgaste"
+      ],
+      [
+       "Hidratação e peso",
+       "Volume e aparência"
+      ],
+      [
+       "Lesões",
+       "Cicatrizes e alterações"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Alteração temporária",
+       "Muda com o tempo."
+      ],
+      [
+       "Registro datado",
+       "Foto ou desenho com data."
+      ],
+      [
+       "Correlação",
+       "Relação entre dois fatos."
+      ],
+      [
+       "Causa",
+       "Fator que produz um efeito."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Pregas e volumes mudam com idade, peso, trabalho e lesões."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas escolas associam mudança de linhas a mudanças de vida."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Registrar datas permite observar mudanças."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Correlação não prova causa."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a mudança de uma linha mostra uma mudança de vida é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que não se pode concluir de uma mudança observada?",
+     "o": [
+      "Que a pessoa mudou por causa dela",
+      "Que a mão mudou",
+      "Que a data existe",
+      "Que há um registro",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Alteração temporária",
+       "Muda com o tempo."
+      ],
+      [
+       "Registro datado",
+       "Foto ou desenho com data."
+      ],
+      [
+       "Correlação",
+       "Relação entre dois fatos."
+      ],
+      [
+       "Causa",
+       "Fator que produz um efeito."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A mudança de uma linha mostra uma mudança de vida: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Registrar com data",
+      "Comparar depois",
+      "Descrever a mudança",
+      "Evitar conclusões causais"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Modelos que privilegiam uma das mãos.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Modelos que privilegiam uma das mãos"
+    },
+    {
+     "type": "p",
+     "text": "Há modelos que privilegiam a mão dominante (o 'vivido'), outros a não dominante (o 'potencial'), outros as duas combinadas, e alguns que distinguem por sexo (em certas tradições citadas em manuais). Como as convenções divergem, a regra do curso é declarar o modelo usado antes de ler e não misturar modelos na mesma leitura sem aviso."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Modelo",
+      "Descrição"
+     ],
+     "rows": [
+      [
+       "Dominante privilegiada",
+       "Lê o vivido"
+      ],
+      [
+       "Não dominante privilegiada",
+       "Lê o potencial"
+      ],
+      [
+       "Duas mãos combinadas",
+       "Compara ambas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Modelo de leitura",
+       "Convenção de que mão ler."
+      ],
+      [
+       "Declarar",
+       "Informar o modelo usado."
+      ],
+      [
+       "Misturar",
+       "Combinar modelos sem avisar."
+      ],
+      [
+       "Convenção",
+       "Regra de escola."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Escolas usam modelos diferentes sobre qual mão ler."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais citam convenções por sexo em certas tradições."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os modelos são convenções."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Declarar o modelo evita contradições."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que há um modelo correto único para qual mão ler é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer ao escolher um modelo?",
+     "o": [
+      "Misturar sem avisar",
+      "Esconder",
+      "Declará-lo antes de ler",
+      "Trocar durante a leitura",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Modelo de leitura",
+       "Convenção de que mão ler."
+      ],
+      [
+       "Declarar",
+       "Informar o modelo usado."
+      ],
+      [
+       "Misturar",
+       "Combinar modelos sem avisar."
+      ],
+      [
+       "Convenção",
+       "Regra de escola."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Há um modelo correto único para qual mão ler: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher o modelo",
+      "Declarar",
+      "Aplicar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Limites da inferência.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limites da inferência"
+    },
+    {
+     "type": "p",
+     "text": "Diferenças anatômicas entre mãos não permitem inferir mudanças psicológicas ou biográficas como fatos. A leitura simbólica pode propor perguntas de reflexão (por exemplo, 'o que mudou na sua rotina?'), mas não afirmar causas. Evite expressões como 'você mudou' ou 'sua vida vai mudar'. Prefira: 'a tradição lê esta diferença como... ; isso é uma interpretação e não um fato sobre você'."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Em vez de",
+      "Prefira"
+     ],
+     "rows": [
+      [
+       "Você mudou",
+       "A tradição lê esta diferença como..."
+      ],
+      [
+       "Sua vida vai mudar",
+       "Isso é interpretação, não previsão"
+      ],
+      [
+       "Isso prova",
+       "Isso sugere, na tradição"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linguagem de hipótese",
+       "Expressões que marcam interpretação."
+      ],
+      [
+       "Fato biográfico",
+       "Dado da vida da pessoa."
+      ],
+      [
+       "Inferência",
+       "Conclusão a partir de um indício."
+      ],
+      [
+       "Pergunta de reflexão",
+       "Fecho sem afirmação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Diferenças entre mãos são observáveis."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição propõe leituras de potencial e vivido."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Inferir fatos biográficos a partir da mão não tem base."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Perguntas de reflexão são um fecho seguro."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as mãos provam o que aconteceu na vida da pessoa é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que linguagem é adequada?",
+     "o": [
+      "Isto prova que...",
+      "A tradição lê isto como..., o que é uma interpretação",
+      "Você vai...",
+      "Você sofreu...",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linguagem de hipótese",
+       "Expressões que marcam interpretação."
+      ],
+      [
+       "Fato biográfico",
+       "Dado da vida da pessoa."
+      ],
+      [
+       "Inferência",
+       "Conclusão a partir de um indício."
+      ],
+      [
+       "Pergunta de reflexão",
+       "Fecho sem afirmação."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As mãos provam o que aconteceu na vida da pessoa: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Descrever",
+      "Formular como hipótese",
+      "Fechar com pergunta"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

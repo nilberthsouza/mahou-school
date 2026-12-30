@@ -4,7 +4,9 @@
   "format": "Formato de mão",
   "finger": "Dedo",
   "mount": "Monte",
-  "line": "Linha"
+  "line": "Linha",
+  "secondary": "Linha secundária",
+  "mark": "Marca"
  },
  "items": [
   {
@@ -240,6 +242,150 @@
    "planet": "Mercúrio",
    "symbol": "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica",
    "schools": "Os significados variam muito entre escolas"
+  },
+  {
+   "kind": "secondary",
+   "id": "intuicao",
+   "name": "Linha da Intuição",
+   "where": "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio",
+   "planet": "—",
+   "symbol": "Associada à sensibilidade e à percepção intuitiva",
+   "schools": "É considerada rara; muitas escolas a omitem"
+  },
+  {
+   "kind": "secondary",
+   "id": "apoio",
+   "name": "Linha de Marte (ou de apoio)",
+   "where": "Linha curta paralela e interna à linha da Vida, no monte de Vênus",
+   "planet": "Marte",
+   "symbol": "Associada a reforço de vitalidade e a períodos de maior energia",
+   "schools": "Alguns autores a tratam como duplicação da linha da Vida"
+  },
+  {
+   "kind": "secondary",
+   "id": "cinturao",
+   "name": "Cinturão de Vênus",
+   "where": "Arco curvo acima da linha do Coração, sob os dedos médio e anelar",
+   "planet": "Vênus",
+   "symbol": "Associado à sensibilidade emocional e à intensidade afetiva",
+   "schools": "O nome é usado de modos diferentes entre autores"
+  },
+  {
+   "kind": "secondary",
+   "id": "anel-venus",
+   "name": "Anel de Vênus",
+   "where": "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto",
+   "planet": "Vênus",
+   "symbol": "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo",
+   "schools": "A sinonímia com o cinturão não é consensual"
+  },
+  {
+   "kind": "secondary",
+   "id": "uniao",
+   "name": "Linhas de união (relacionamento)",
+   "where": "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração",
+   "planet": "Mercúrio",
+   "symbol": "Associadas, na tradição, a vínculos afetivos importantes",
+   "schools": "Número e profundidade são lidos de modos diferentes; não indicam fatos sobre relacionamentos"
+  },
+  {
+   "kind": "secondary",
+   "id": "viagem",
+   "name": "Linhas de viagem",
+   "where": "Linhas curtas na borda externa da palma, na região do monte da Lua",
+   "planet": "Lua",
+   "symbol": "Associadas, na tradição, a deslocamentos e mudanças",
+   "schools": "Nada permite relacionar o traçado a viagens reais"
+  },
+  {
+   "kind": "secondary",
+   "id": "influencia",
+   "name": "Linhas de influência",
+   "where": "Linhas curtas que correm ao lado de uma linha principal ou a cruzam",
+   "planet": "—",
+   "symbol": "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente",
+   "schools": "Nome e leitura variam entre autores"
+  },
+  {
+   "kind": "secondary",
+   "id": "bracelete",
+   "name": "Braceletes (linhas do pulso)",
+   "where": "Dobras horizontais na região do punho, junto à base da palma",
+   "planet": "—",
+   "symbol": "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas",
+   "schools": "São pregas de flexão do punho; a leitura de expectativa de vida não tem base"
+  },
+  {
+   "kind": "mark",
+   "id": "estrela",
+   "name": "Estrela",
+   "where": "Pequeno cruzamento de três ou mais linhas, em forma de estrela",
+   "planet": "—",
+   "symbol": "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local",
+   "schools": "A valência (boa ou má) depende do autor"
+  },
+  {
+   "kind": "mark",
+   "id": "cruz",
+   "name": "Cruz",
+   "where": "Duas linhas curtas que se cruzam",
+   "planet": "—",
+   "symbol": "Associada a obstáculo ou advertência, segundo a tradição",
+   "schools": "Alguns autores a leem como sinal neutro"
+  },
+  {
+   "kind": "mark",
+   "id": "quadrado",
+   "name": "Quadrado",
+   "where": "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte",
+   "planet": "—",
+   "symbol": "Associado a proteção ou reparo de uma interrupção",
+   "schools": "Poucos autores concordam sobre seu efeito"
+  },
+  {
+   "kind": "mark",
+   "id": "triangulo",
+   "name": "Triângulo",
+   "where": "Pequena figura de três lados formada por linhas",
+   "planet": "—",
+   "symbol": "Associado a aptidão ou talento específico",
+   "schools": "A leitura depende do monte ou da linha em que aparece"
+  },
+  {
+   "kind": "mark",
+   "id": "grade",
+   "name": "Grade",
+   "where": "Rede de pequenas linhas cruzadas sobre um monte",
+   "planet": "—",
+   "symbol": "Associada à dispersão ou ao excesso de energia do monte",
+   "schools": "A leitura varia muito entre autores"
+  },
+  {
+   "kind": "mark",
+   "id": "ilha",
+   "name": "Ilha",
+   "where": "Pequeno oval formado quando uma linha se divide e volta a se juntar",
+   "planet": "—",
+   "symbol": "Associada a um período de fragilidade ou dificuldade na linha afetada",
+   "schools": "Não permite diagnóstico; é apenas atribuição simbólica"
+  },
+  {
+   "kind": "mark",
+   "id": "ponto",
+   "name": "Ponto ou mancha",
+   "where": "Pequena marca isolada sobre uma linha ou monte",
+   "planet": "—",
+   "symbol": "Associado a um evento pontual, na tradição",
+   "schools": "Pode ser lesão, pinta ou sujeira; registre antes de interpretar"
+  },
+  {
+   "kind": "mark",
+   "id": "ramificacao",
+   "name": "Ramificações (ascendentes e descendentes)",
+   "where": "Ramos que partem de uma linha, para cima ou para baixo",
+   "planet": "—",
+   "symbol": "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica",
+   "schools": "A valência é convenção de escola"
   }
  ]
 }

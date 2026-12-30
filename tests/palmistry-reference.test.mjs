@@ -6,10 +6,10 @@ import { filterItems, countByKind, compareItems, validateReference, CATEGORIES }
 const d = JSON.parse(readFileSync(new URL('../content/data/palmistry-reference.json', import.meta.url), 'utf8'));
 const L = d.items;
 
-test('referência: 6 formatos, 5 dedos, 9 montes e 6 linhas, com campos completos', () => {
+test('referência: 6 formatos, 5 dedos, 9 montes, 6 linhas, 8 secundárias e 8 marcas, com campos completos', () => {
   assert.deepEqual(validateReference(d), []);
-  assert.deepEqual(countByKind(L), { format: 6, finger: 5, mount: 9, line: 6 });
-  assert.deepEqual(Object.keys(CATEGORIES), ['format', 'finger', 'mount', 'line']);
+  assert.deepEqual(countByKind(L), { format: 6, finger: 5, mount: 9, line: 6, secondary: 8, mark: 8 });
+  assert.deepEqual(Object.keys(CATEGORIES), ['format', 'finger', 'mount', 'line', 'secondary', 'mark']);
 });
 
 test('referência: avisos críticos sobre a linha da Vida e a linha da Saúde', () => {

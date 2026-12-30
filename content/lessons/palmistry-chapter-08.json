@@ -1,0 +1,1009 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linha da Intuição e Linha de Marte (ou de apoio).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linha da Intuição e Linha de Marte (ou de apoio)"
+    },
+    {
+     "type": "p",
+     "text": "Linha da Intuição. Observação: Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio. Atribuição da tradição clássica: associada à sensibilidade e à percepção intuitiva. Variação entre escolas: é considerada rara; muitas escolas a omitem."
+    },
+    {
+     "type": "p",
+     "text": "Linha de Marte (ou de apoio). Observação: Linha curta paralela e interna à linha da Vida, no monte de Vênus. Atribuição da tradição clássica: associada a reforço de vitalidade e a períodos de maior energia. Variação entre escolas: alguns autores a tratam como duplicação da linha da Vida."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linha da Intuição",
+       "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio",
+       "Associada à sensibilidade e à percepção intuitiva"
+      ],
+      [
+       "Linha de Marte (ou de apoio)",
+       "Linha curta paralela e interna à linha da Vida, no monte de Vênus",
+       "Associada a reforço de vitalidade e a períodos de maior energia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha da Intuição",
+       "Associada à sensibilidade e à percepção intuitiva."
+      ],
+      [
+       "Linha de Marte (ou de apoio)",
+       "Associada a reforço de vitalidade e a períodos de maior energia."
+      ],
+      [
+       "Observação: Linha da Intuição",
+       "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio."
+      ],
+      [
+       "Observação: Linha de Marte (ou de apoio)",
+       "Linha curta paralela e interna à linha da Vida, no monte de Vênus."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linha da Intuição: arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linha da Intuição assim: associada à sensibilidade e à percepção intuitiva."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de linha de Marte (ou de apoio) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha da Intuição prova poderes paranormais é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linha da Intuição?",
+     "o": [
+      "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas.",
+      "Associadas, na tradição, a vínculos afetivos importantes.",
+      "Associado à sensibilidade emocional e à intensidade afetiva.",
+      "Associada à sensibilidade e à percepção intuitiva.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha da Intuição",
+       "Associada à sensibilidade e à percepção intuitiva."
+      ],
+      [
+       "Linha de Marte (ou de apoio)",
+       "Associada a reforço de vitalidade e a períodos de maior energia."
+      ],
+      [
+       "Observação: Linha da Intuição",
+       "Arco raro na parte baixa da palma, do lado do monte da Lua em direção ao monte de Mercúrio."
+      ],
+      [
+       "Observação: Linha de Marte (ou de apoio)",
+       "Linha curta paralela e interna à linha da Vida, no monte de Vênus."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Intuição prova poderes paranormais: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linha da Intuição",
+      "Linha de Marte (ou de apoio)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Cinturão de Vênus e Anel de Vênus.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Cinturão de Vênus e Anel de Vênus"
+    },
+    {
+     "type": "p",
+     "text": "Cinturão de Vênus. Observação: Arco curvo acima da linha do Coração, sob os dedos médio e anelar. Atribuição da tradição clássica: associado à sensibilidade emocional e à intensidade afetiva. Variação entre escolas: o nome é usado de modos diferentes entre autores."
+    },
+    {
+     "type": "p",
+     "text": "Anel de Vênus. Observação: Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto. Atribuição da tradição clássica: associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo. Variação entre escolas: a sinonímia com o cinturão não é consensual."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Cinturão de Vênus",
+       "Arco curvo acima da linha do Coração, sob os dedos médio e anelar",
+       "Associado à sensibilidade emocional e à intensidade afetiva"
+      ],
+      [
+       "Anel de Vênus",
+       "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto",
+       "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Cinturão de Vênus",
+       "Associado à sensibilidade emocional e à intensidade afetiva."
+      ],
+      [
+       "Anel de Vênus",
+       "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo."
+      ],
+      [
+       "Observação: Cinturão de Vênus",
+       "Arco curvo acima da linha do Coração, sob os dedos médio e anelar."
+      ],
+      [
+       "Observação: Anel de Vênus",
+       "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cinturão de Vênus: arco curvo acima da linha do Coração, sob os dedos médio e anelar."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve cinturão de Vênus assim: associado à sensibilidade emocional e à intensidade afetiva."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de anel de Vênus é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o cinturão de Vênus indica uma pessoa instável é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa cinturão de Vênus?",
+     "o": [
+      "Associadas, na tradição, a vínculos afetivos importantes.",
+      "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo.",
+      "Associadas, na tradição, a deslocamentos e mudanças.",
+      "Associado à sensibilidade emocional e à intensidade afetiva.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Cinturão de Vênus",
+       "Associado à sensibilidade emocional e à intensidade afetiva."
+      ],
+      [
+       "Anel de Vênus",
+       "Associado à sensibilidade e à intensidade afetiva, segundo quem usa o termo."
+      ],
+      [
+       "Observação: Cinturão de Vênus",
+       "Arco curvo acima da linha do Coração, sob os dedos médio e anelar."
+      ],
+      [
+       "Observação: Anel de Vênus",
+       "Para alguns autores, outro nome do cinturão de Vênus; para outros, designa um arco distinto."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O cinturão de Vênus indica uma pessoa instável: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Cinturão de Vênus",
+      "Anel de Vênus",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linhas de união (relacionamento) e Linhas de viagem e Linhas de influência e Braceletes (linhas do pulso).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linhas de união (relacionamento) e Linhas de viagem e Linhas de influência e Braceletes (linhas do pulso)"
+    },
+    {
+     "type": "p",
+     "text": "Linhas de união (relacionamento). Observação: Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração. Atribuição da tradição clássica: associadas, na tradição, a vínculos afetivos importantes. Variação entre escolas: número e profundidade são lidos de modos diferentes; não indicam fatos sobre relacionamentos."
+    },
+    {
+     "type": "p",
+     "text": "Linhas de viagem. Observação: Linhas curtas na borda externa da palma, na região do monte da Lua. Atribuição da tradição clássica: associadas, na tradição, a deslocamentos e mudanças. Variação entre escolas: nada permite relacionar o traçado a viagens reais."
+    },
+    {
+     "type": "p",
+     "text": "Linhas de influência. Observação: Linhas curtas que correm ao lado de uma linha principal ou a cruzam. Atribuição da tradição clássica: associadas a pessoas ou circunstâncias que acompanham a vida do consulente. Variação entre escolas: nome e leitura variam entre autores."
+    },
+    {
+     "type": "p",
+     "text": "Braceletes (linhas do pulso). Observação: Dobras horizontais na região do punho, junto à base da palma. Atribuição da tradição clássica: na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas. Variação entre escolas: são pregas de flexão do punho; a leitura de expectativa de vida não tem base."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linhas de união (relacionamento)",
+       "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração",
+       "Associadas, na tradição, a vínculos afetivos importantes"
+      ],
+      [
+       "Linhas de viagem",
+       "Linhas curtas na borda externa da palma, na região do monte da Lua",
+       "Associadas, na tradição, a deslocamentos e mudanças"
+      ],
+      [
+       "Linhas de influência",
+       "Linhas curtas que correm ao lado de uma linha principal ou a cruzam",
+       "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente"
+      ],
+      [
+       "Braceletes (linhas do pulso)",
+       "Dobras horizontais na região do punho, junto à base da palma",
+       "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linhas de união (relacionamento)",
+       "Associadas, na tradição, a vínculos afetivos importantes."
+      ],
+      [
+       "Linhas de viagem",
+       "Associadas, na tradição, a deslocamentos e mudanças."
+      ],
+      [
+       "Linhas de influência",
+       "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente."
+      ],
+      [
+       "Braceletes (linhas do pulso)",
+       "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas."
+      ],
+      [
+       "Observação: Linhas de união (relacionamento)",
+       "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração."
+      ],
+      [
+       "Observação: Linhas de viagem",
+       "Linhas curtas na borda externa da palma, na região do monte da Lua."
+      ],
+      [
+       "Observação: Linhas de influência",
+       "Linhas curtas que correm ao lado de uma linha principal ou a cruzam."
+      ],
+      [
+       "Observação: Braceletes (linhas do pulso)",
+       "Dobras horizontais na região do punho, junto à base da palma."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linhas de união (relacionamento): pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linhas de união (relacionamento) assim: associadas, na tradição, a vínculos afetivos importantes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de braceletes (linhas do pulso) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o número de linhas de união mostra quantos casamentos haverá é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linhas de união (relacionamento)?",
+     "o": [
+      "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente.",
+      "Associadas, na tradição, a deslocamentos e mudanças.",
+      "Associadas, na tradição, a vínculos afetivos importantes.",
+      "Associado à sensibilidade emocional e à intensidade afetiva.",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linhas de união (relacionamento)",
+       "Associadas, na tradição, a vínculos afetivos importantes."
+      ],
+      [
+       "Linhas de viagem",
+       "Associadas, na tradição, a deslocamentos e mudanças."
+      ],
+      [
+       "Linhas de influência",
+       "Associadas a pessoas ou circunstâncias que acompanham a vida do consulente."
+      ],
+      [
+       "Braceletes (linhas do pulso)",
+       "Na tradição, ligadas à vitalidade; o número de braceletes é lido por algumas escolas."
+      ],
+      [
+       "Observação: Linhas de união (relacionamento)",
+       "Pequenas linhas horizontais na lateral externa da mão, entre a base do mínimo e a linha do Coração."
+      ],
+      [
+       "Observação: Linhas de viagem",
+       "Linhas curtas na borda externa da palma, na região do monte da Lua."
+      ],
+      [
+       "Observação: Linhas de influência",
+       "Linhas curtas que correm ao lado de uma linha principal ou a cruzam."
+      ],
+      [
+       "Observação: Braceletes (linhas do pulso)",
+       "Dobras horizontais na região do punho, junto à base da palma."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O número de linhas de união mostra quantos casamentos haverá: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linhas de união (relacionamento)",
+      "Linhas de viagem",
+      "Linhas de influência",
+      "Braceletes (linhas do pulso)"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Estrela e Cruz e Quadrado e Triângulo.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estrela e Cruz e Quadrado e Triângulo"
+    },
+    {
+     "type": "p",
+     "text": "Estrela. Observação: Pequeno cruzamento de três ou mais linhas, em forma de estrela. Atribuição da tradição clássica: associada a intensidade ou evento marcante, positivo ou negativo conforme o local. Variação entre escolas: a valência (boa ou má) depende do autor."
+    },
+    {
+     "type": "p",
+     "text": "Cruz. Observação: Duas linhas curtas que se cruzam. Atribuição da tradição clássica: associada a obstáculo ou advertência, segundo a tradição. Variação entre escolas: alguns autores a leem como sinal neutro."
+    },
+    {
+     "type": "p",
+     "text": "Quadrado. Observação: Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte. Atribuição da tradição clássica: associado a proteção ou reparo de uma interrupção. Variação entre escolas: poucos autores concordam sobre seu efeito."
+    },
+    {
+     "type": "p",
+     "text": "Triângulo. Observação: Pequena figura de três lados formada por linhas. Atribuição da tradição clássica: associado a aptidão ou talento específico. Variação entre escolas: a leitura depende do monte ou da linha em que aparece."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Estrela",
+       "Pequeno cruzamento de três ou mais linhas, em forma de estrela",
+       "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local"
+      ],
+      [
+       "Cruz",
+       "Duas linhas curtas que se cruzam",
+       "Associada a obstáculo ou advertência, segundo a tradição"
+      ],
+      [
+       "Quadrado",
+       "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte",
+       "Associado a proteção ou reparo de uma interrupção"
+      ],
+      [
+       "Triângulo",
+       "Pequena figura de três lados formada por linhas",
+       "Associado a aptidão ou talento específico"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Estrela",
+       "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local."
+      ],
+      [
+       "Cruz",
+       "Associada a obstáculo ou advertência, segundo a tradição."
+      ],
+      [
+       "Quadrado",
+       "Associado a proteção ou reparo de uma interrupção."
+      ],
+      [
+       "Triângulo",
+       "Associado a aptidão ou talento específico."
+      ],
+      [
+       "Observação: Estrela",
+       "Pequeno cruzamento de três ou mais linhas, em forma de estrela."
+      ],
+      [
+       "Observação: Cruz",
+       "Duas linhas curtas que se cruzam."
+      ],
+      [
+       "Observação: Quadrado",
+       "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte."
+      ],
+      [
+       "Observação: Triângulo",
+       "Pequena figura de três lados formada por linhas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Estrela: pequeno cruzamento de três ou mais linhas, em forma de estrela."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve estrela assim: associada a intensidade ou evento marcante, positivo ou negativo conforme o local."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de triângulo é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma cruz anuncia desgraça é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa estrela?",
+     "o": [
+      "Associado a aptidão ou talento específico.",
+      "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local.",
+      "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica.",
+      "Associada a um período de fragilidade ou dificuldade na linha afetada.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Estrela",
+       "Associada a intensidade ou evento marcante, positivo ou negativo conforme o local."
+      ],
+      [
+       "Cruz",
+       "Associada a obstáculo ou advertência, segundo a tradição."
+      ],
+      [
+       "Quadrado",
+       "Associado a proteção ou reparo de uma interrupção."
+      ],
+      [
+       "Triângulo",
+       "Associado a aptidão ou talento específico."
+      ],
+      [
+       "Observação: Estrela",
+       "Pequeno cruzamento de três ou mais linhas, em forma de estrela."
+      ],
+      [
+       "Observação: Cruz",
+       "Duas linhas curtas que se cruzam."
+      ],
+      [
+       "Observação: Quadrado",
+       "Pequeno retângulo formado por quatro linhas, junto a uma linha ou monte."
+      ],
+      [
+       "Observação: Triângulo",
+       "Pequena figura de três lados formada por linhas."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma cruz anuncia desgraça: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Estrela",
+      "Cruz",
+      "Quadrado",
+      "Triângulo"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Grade e Ilha e Ponto ou mancha e Ramificações (ascendentes e descendentes).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Grade e Ilha e Ponto ou mancha e Ramificações (ascendentes e descendentes)"
+    },
+    {
+     "type": "p",
+     "text": "Grade. Observação: Rede de pequenas linhas cruzadas sobre um monte. Atribuição da tradição clássica: associada à dispersão ou ao excesso de energia do monte. Variação entre escolas: a leitura varia muito entre autores."
+    },
+    {
+     "type": "p",
+     "text": "Ilha. Observação: Pequeno oval formado quando uma linha se divide e volta a se juntar. Atribuição da tradição clássica: associada a um período de fragilidade ou dificuldade na linha afetada. Variação entre escolas: não permite diagnóstico; é apenas atribuição simbólica."
+    },
+    {
+     "type": "p",
+     "text": "Ponto ou mancha. Observação: Pequena marca isolada sobre uma linha ou monte. Atribuição da tradição clássica: associado a um evento pontual, na tradição. Variação entre escolas: pode ser lesão, pinta ou sujeira; registre antes de interpretar."
+    },
+    {
+     "type": "p",
+     "text": "Ramificações (ascendentes e descendentes). Observação: Ramos que partem de uma linha, para cima ou para baixo. Atribuição da tradição clássica: ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica. Variação entre escolas: a valência é convenção de escola."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Grade",
+       "Rede de pequenas linhas cruzadas sobre um monte",
+       "Associada à dispersão ou ao excesso de energia do monte"
+      ],
+      [
+       "Ilha",
+       "Pequeno oval formado quando uma linha se divide e volta a se juntar",
+       "Associada a um período de fragilidade ou dificuldade na linha afetada"
+      ],
+      [
+       "Ponto ou mancha",
+       "Pequena marca isolada sobre uma linha ou monte",
+       "Associado a um evento pontual, na tradição"
+      ],
+      [
+       "Ramificações (ascendentes e descendentes)",
+       "Ramos que partem de uma linha, para cima ou para baixo",
+       "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Grade",
+       "Associada à dispersão ou ao excesso de energia do monte."
+      ],
+      [
+       "Ilha",
+       "Associada a um período de fragilidade ou dificuldade na linha afetada."
+      ],
+      [
+       "Ponto ou mancha",
+       "Associado a um evento pontual, na tradição."
+      ],
+      [
+       "Ramificações (ascendentes e descendentes)",
+       "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica."
+      ],
+      [
+       "Observação: Grade",
+       "Rede de pequenas linhas cruzadas sobre um monte."
+      ],
+      [
+       "Observação: Ilha",
+       "Pequeno oval formado quando uma linha se divide e volta a se juntar."
+      ],
+      [
+       "Observação: Ponto ou mancha",
+       "Pequena marca isolada sobre uma linha ou monte."
+      ],
+      [
+       "Observação: Ramificações (ascendentes e descendentes)",
+       "Ramos que partem de uma linha, para cima ou para baixo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Grade: rede de pequenas linhas cruzadas sobre um monte."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve grade assim: associada à dispersão ou ao excesso de energia do monte."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de ramificações (ascendentes e descendentes) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma ilha na linha da Vida indica uma doença é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa grade?",
+     "o": [
+      "Associado a proteção ou reparo de uma interrupção.",
+      "Associada a um período de fragilidade ou dificuldade na linha afetada.",
+      "Associado a um evento pontual, na tradição.",
+      "Associada à dispersão ou ao excesso de energia do monte.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Grade",
+       "Associada à dispersão ou ao excesso de energia do monte."
+      ],
+      [
+       "Ilha",
+       "Associada a um período de fragilidade ou dificuldade na linha afetada."
+      ],
+      [
+       "Ponto ou mancha",
+       "Associado a um evento pontual, na tradição."
+      ],
+      [
+       "Ramificações (ascendentes e descendentes)",
+       "Ramos ascendentes são lidos como favoráveis e descendentes como desfavoráveis, na tradição clássica."
+      ],
+      [
+       "Observação: Grade",
+       "Rede de pequenas linhas cruzadas sobre um monte."
+      ],
+      [
+       "Observação: Ilha",
+       "Pequeno oval formado quando uma linha se divide e volta a se juntar."
+      ],
+      [
+       "Observação: Ponto ou mancha",
+       "Pequena marca isolada sobre uma linha ou monte."
+      ],
+      [
+       "Observação: Ramificações (ascendentes e descendentes)",
+       "Ramos que partem de uma linha, para cima ou para baixo."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma ilha na linha da Vida indica uma doença: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Grade",
+      "Ilha",
+      "Ponto ou mancha",
+      "Ramificações (ascendentes e descendentes)"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

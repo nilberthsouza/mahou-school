@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch09",
+ "questions": [
+  {
+   "id": "q09-01",
+   "q": "Como classificar: \"Há um modelo correto único para qual mão ler.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-02",
+   "q": "Existem diferenças entre as duas mãos de qualquer pessoa?",
+   "o": [
+    "Sim, normalmente",
+    "Não",
+    "Só em canhotos",
+    "Só em idosos",
+    "Só em trabalhadores"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-03",
+   "q": "Correlação:",
+   "o": [
+    "Prova causa",
+    "Substitui estudo",
+    "É lei",
+    "É destino",
+    "Não prova causa"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-04",
+   "q": "Como classificar: \"A tabela de diferenças padroniza a observação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-05",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura."
+  },
+  {
+   "id": "q09-06",
+   "q": "Algumas escolas dividem as mãos em:",
+   "o": [
+    "Potencial e vivido",
+    "Ossos e músculos",
+    "Direita e certa",
+    "Alta e baixa",
+    "Fria e quente"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-07",
+   "q": "O primeiro passo ao comparar mãos é:",
+   "o": [
+    "Interpretar",
+    "Prever",
+    "Descrever as diferenças observáveis",
+    "Escolher o destino",
+    "Fotografar sem consentimento"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-08",
+   "q": "Qual é um bom fecho de leitura?",
+   "o": [
+    "Previsão",
+    "Sentença",
+    "Diagnóstico",
+    "Prazo",
+    "Pergunta de reflexão"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-09",
+   "q": "Como classificar: \"A divisão potencial e vivido é convenção de escola.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-10",
+   "q": "Pregas mudam com:",
+   "o": [
+    "Planetas",
+    "Sorte",
+    "Destino",
+    "Idade, trabalho, hidratação e lesões",
+    "Signos"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-11",
+   "q": "A mudança de uma linha mostra uma mudança de vida?",
+   "o": [
+    "Sim",
+    "Sim, sempre",
+    "Sim, a da Vida",
+    "Sim, a do Coração",
+    "Não há comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-12",
+   "q": "Ambidestria pede:",
+   "o": [
+    "Ignorar",
+    "Prever",
+    "Registrar a dúvida",
+    "Trocar de mão",
+    "Cobrar mais"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-13",
+   "q": "A divisão potencial e vivido é:",
+   "o": [
+    "Convenção de algumas escolas",
+    "Dado anatômico",
+    "Fato comprovado",
+    "Lei",
+    "Teste"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-14",
+   "q": "Como classificar: \"Manuais citam convenções por sexo em certas tradições.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-15",
+   "q": "Como classificar: \"A mão não dominante mostra o que a pessoa trouxe ao nascer.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-16",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q09-17",
+   "q": "Inferir fatos biográficos a partir da mão:",
+   "o": [
+    "É comprovado",
+    "É recomendado",
+    "É obrigatório",
+    "É científico",
+    "Não tem base"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-18",
+   "q": "Como classificar: \"Mão dominante é a usada para escrever.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-19",
+   "q": "Como classificar: \"Escolas usam modelos diferentes sobre qual mão ler.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-20",
+   "q": "Como classificar: \"Registrar datas permite observar mudanças.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-21",
+   "q": "Como classificar: \"As mãos provam o que aconteceu na vida da pessoa.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-22",
+   "q": "Como classificar: \"Algumas escolas dividem as mãos em potencial e vivido.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-23",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "q09-24",
+   "q": "Antes de ler, é preciso:",
+   "o": [
+    "Misturar modelos",
+    "Trocar de modelo",
+    "Esconder o modelo",
+    "Prever",
+    "Declarar o modelo de leitura"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-25",
+   "q": "A tabela de diferenças serve para:",
+   "o": [
+    "Padronizar a observação",
+    "Prever",
+    "Cobrar",
+    "Esconder",
+    "Impressionar"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-26",
+   "q": "Como classificar: \"Declarar o modelo evita contradições.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-27",
+   "q": "Como classificar: \"Correlação não prova causa.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Princípio."
+  },
+  {
+   "id": "q09-28",
+   "q": "Manuais citam convenções por sexo em:",
+   "o": [
+    "Todas as tradições",
+    "Nenhuma tradição",
+    "Certas tradições",
+    "Estudos científicos",
+    "Livros de anatomia"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-29",
+   "q": "Registro datado serve para:",
+   "o": [
+    "Observar mudanças",
+    "Prever",
+    "Cobrar",
+    "Esconder",
+    "Diagnosticar"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-30",
+   "q": "Como classificar: \"A leitura de diferenças entre mãos é interpretação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-31",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q09-32",
+   "q": "Como classificar: \"Toda diferença entre as mãos indica mudança de personalidade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-33",
+   "q": "Qual é a mão dominante?",
+   "o": [
+    "A direita",
+    "A esquerda",
+    "A maior",
+    "A usada para escrever",
+    "A mais forte"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-34",
+   "q": "Qual expressão é adequada?",
+   "o": [
+    "Isto prova que...",
+    "A tradição lê isto como...",
+    "Você vai...",
+    "Você sofreu...",
+    "Sua vida vai mudar"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-35",
+   "q": "Como classificar: \"A tradição lê certas diferenças como sinais.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-36",
+   "q": "Como classificar: \"Pregas e volumes mudam com idade, peso, trabalho e lesões.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-37",
+   "q": "Por que as mãos de uma pessoa diferem?",
+   "o": [
+    "Variação natural e desgaste de uso",
+    "Porque o destino mudou",
+    "Por causa dos planetas",
+    "Por sorte",
+    "Por castigo"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-38",
+   "q": "Como classificar: \"A mudança de uma linha mostra uma mudança de vida.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-39",
+   "q": "Como classificar: \"Toda pessoa tem diferenças entre as duas mãos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q09-40",
+   "q": "Como classificar: \"Descrever as diferenças antes de interpretá-las é método do curso.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  }
+ ]
+}
