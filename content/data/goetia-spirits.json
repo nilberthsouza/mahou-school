@@ -1,9 +1,9 @@
 {
- "source": "Lista tradicional de 72 espíritos da Ars Goetia (Lemegeton), na ordem das edições modernas. Patentes e legiões conferem com a edição de Mathers e Crowley (1904) segundo a transcrição do curso; variantes de nome são indicativas e variam entre manuscritos. A coluna \"described\" resume em linguagem neutra o que o grimório atribui ao espírito, como informação textual, sem valor operacional. Selos não são reproduzidos: as edições modernas redesenham e há variantes manuscritas.",
+ "source": "Lista dos 72 espíritos da Ars Goetia na ordem das edições modernas. Numeração, patentes, legiões e nomes conferidos em 2026-12-30 contra a edição de Mathers e Crowley (1904), transcrita na Wikisource e no sacred-texts.com, e contra a transcrição de Joseph H. Peterson do manuscrito Sloane 3825 (CC BY 4.0). Onde os testemunhos divergem, vale Mathers (1904) e o valor do manuscrito Sloane fica em legionsSloane3825. As patentes seguem o texto de cada entrada; Ipos (conde e príncipe) e Murmur (duque e conde) aparecem na lista classificada de 1904 com uma patente só. A coluna described resume em linguagem neutra o que o texto atribui ao espírito, conferida contra a frase 'Office' de cada entrada, sem valor operacional. Selos não são reproduzidos. Bael (66), Paimon (200) e Gremory (26) foram conferidos no manuscrito Sloane, e não na transcrição de 1904, cuja extração automática não os alcançou.",
  "verifyAgainst": [
-  "Mathers e Crowley, The Book of the Goetia of Solomon the King, 1904",
-  "Peterson, The Lesser Key of Solomon, 2001",
-  "Weyer, Pseudomonarchia Daemonum"
+  "Mathers e Crowley, The Book of the Goetia of Solomon the King, 1904 (Wikisource; sacred-texts.com): conferido",
+  "Peterson, Lemegeton Part 1: Goetia, transcrição de Sloane 3825 (esotericarchives.com, CC BY 4.0): conferido",
+  "Weyer, Pseudomonarchia Daemonum: não conferido"
  ],
  "spirits": [
   {
@@ -55,7 +55,7 @@
     "marquês"
    ],
    "legions": 30,
-   "described": "ciências liberais e informações sobre almas de afogados"
+   "described": "ciências liberais e informações sobre almas de mortos"
   },
   {
    "n": 5,
@@ -142,7 +142,7 @@
     "duque"
    ],
    "legions": 40,
-   "described": "passado, presente e futuro"
+   "described": "passado, presente e futuro; honras e dignidades"
   },
   {
    "n": 12,
@@ -228,7 +228,8 @@
    "id": "bathin",
    "name": "Bathin",
    "variants": [
-    "Mathim"
+    "Mathim",
+    "Bathim"
    ],
    "ranks": [
     "duque"
@@ -274,7 +275,8 @@
     "presidente"
    ],
    "legions": 30,
-   "described": "astronomia e artes liberais"
+   "described": "astronomia e artes liberais",
+   "legionsSloane3825": 36
   },
   {
    "n": 22,
@@ -533,7 +535,8 @@
     "duque"
    ],
    "legions": 30,
-   "described": "ventos e mares"
+   "described": "ventos e mares",
+   "legionsSloane3825": 348
   },
   {
    "n": 42,
@@ -568,7 +571,8 @@
    "name": "Shax",
    "variants": [
     "Chax",
-    "Scox"
+    "Scox",
+    "Shan"
    ],
    "ranks": [
     "marquês"
@@ -588,7 +592,8 @@
     "conde"
    ],
    "legions": 36,
-   "described": "coisas ocultas, bruxas e construção de torres"
+   "described": "coisas ocultas, bruxas e construção de torres",
+   "legionsSloane3825": 35
   },
   {
    "n": 46,
@@ -598,7 +603,7 @@
    "ranks": [
     "conde"
    ],
-   "legions": 26,
+   "legions": 6,
    "described": "astrologia, geometria e artes"
   },
   {
@@ -661,7 +666,7 @@
     "rei"
    ],
    "legions": 40,
-   "described": "passado, presente e futuro"
+   "described": "invisibilidade, engenho e respostas sobre passado, presente e futuro"
   },
   {
    "n": 52,
@@ -732,13 +737,16 @@
    "id": "ose",
    "name": "Ose",
    "variants": [
-    "Oso"
+    "Oso",
+    "Osé",
+    "Voso"
    ],
    "ranks": [
     "presidente"
    ],
-   "legions": 3,
-   "described": "artes liberais e transformação"
+   "legions": 30,
+   "described": "artes liberais e transformação",
+   "legionsSloane3825": 3
   },
   {
    "n": 58,
@@ -796,13 +804,15 @@
    "id": "valac",
    "name": "Valac",
    "variants": [
-    "Ualac"
+    "Ualac",
+    "Volac"
    ],
    "ranks": [
     "presidente"
    ],
-   "legions": 30,
-   "described": "serpentes e tesouros"
+   "legions": 38,
+   "described": "serpentes e tesouros",
+   "legionsSloane3825": 30
   },
   {
    "n": 63,
@@ -825,7 +835,7 @@
    "ranks": [
     "duque"
    ],
-   "legions": 20,
+   "legions": 36,
    "described": "passado, presente e futuro"
   },
   {
@@ -844,7 +854,8 @@
    "id": "cimejes",
    "name": "Cimejes",
    "variants": [
-    "Kimaris"
+    "Kimaris",
+    "Cimeies"
    ],
    "ranks": [
     "marquês"
@@ -874,7 +885,8 @@
     "rei"
    ],
    "legions": 50,
-   "described": "favor de amigos e cargos"
+   "described": "favor de amigos e cargos",
+   "legionsSloane3825": 80
   },
   {
    "n": 69,

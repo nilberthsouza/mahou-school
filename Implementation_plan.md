@@ -60,9 +60,10 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 3. M11 — Bibliomancia (`Downloads/estrutura_curricular_bibliomancia.md`)
 4. M12 — Goécia (`docs/goecia-spec.md`; 14 capítulos, 4 módulos, 72 espíritos da Ars Goetia; estudo histórico, textual e simbólico, sem instruções operacionais de evocação)
 
-## Goécia (branch feat/goecia) — **Concluída em conteúdo (Cap. 1–14 prontos); falta conferência de dados**
+## Goécia (branch feat/goecia) — **Concluída em conteúdo (Cap. 1–14 prontos); citações bibliográficas por conferir**
 - [x] Curso `goetia` com 14 capítulos; Cap. 1 a 3 (Módulo I — História e fundamentos).
 - [x] Módulo II (Cap. 4 a 7): cosmologia, hierarquia, catálogo dos 72 (`#/goetia-spirits`) e selos. Falta conferir os dados do catálogo nas edições.
 - [x] Módulo III (Cap. 8 a 11): instrumentos, estrutura, fórmulas e interpretações, em chave histórica.
 - [x] Módulo IV (Cap. 12 a 14): correspondências, recepção moderna, ética, revisão e avaliação final.
-- [ ] Conferir catálogo e citações nas edições e estudos.
+- [x] Catálogo dos 72 conferido contra Mathers (1904) e Sloane 3825; 4 erros de legiões corrigidos.
+- [ ] Conferir citações bibliográficas dos Cap. 8 a 14 e a Pseudomonarchia de Weyer.

@@ -337,14 +337,14 @@ async function viewGoetiaSpirits() {
   const list = d.spirits; const cnt = countByRank(list);
   crumbs([['Catálogo dos 72 espíritos da Goécia']]);
   show(`<h1>Catálogo dos 72 espíritos da Ars Goetia</h1><p class="lead">Lista de referência para estudo histórico e textual. Cada atribuição é um resumo neutro do que o texto diz, e não uma promessa verificável.</p>
-   <div class="banner">${esc(d.source)} Conferir em: ${d.verifyAgainst.map(esc).join('; ')}.</div>
+   <div class="banner">${esc(d.source)} Fontes: ${d.verifyAgainst.map(esc).join('; ')}.</div>
    <div class="filters"><label for="gq" class="meta">Buscar por nome, variante ou atribuição (ex.: Asmodai, astronomia)</label><input id="gq" type="search" autocomplete="off">
    <label for="gr" class="meta">Patente</label><select id="gr"><option value="">Todas</option>${GOETIA_RANKS.map(r => `<option value="${r}">${r} (${cnt[r]})</option>`).join('')}</select></div>
    <p class="meta" id="gcount" aria-live="polite"></p>
    <div class="table-wrap"><table class="data"><thead><tr><th>Nº</th><th>Nome</th><th>Patente</th><th>Legiões</th><th>Atribuição segundo o texto</th></tr></thead><tbody id="gbody"></tbody></table></div>`);
   const paint = () => {
     const f = filterSpirits(list, { query: $('gq').value, rank: $('gr').value });
-    $('gbody').innerHTML = f.map(s => `<tr><td>${s.n}</td><td>${esc(s.name)}${s.variants.length ? `<br><small class="meta">também: ${s.variants.map(esc).join(', ')}</small>` : ''}</td><td>${s.ranks.map(esc).join(' e ')}</td><td>${s.legions}</td><td>${esc(s.described)}</td></tr>`).join('');
+    $('gbody').innerHTML = f.map(s => `<tr><td>${s.n}</td><td>${esc(s.name)}${s.variants.length ? `<br><small class="meta">também: ${s.variants.map(esc).join(', ')}</small>` : ''}</td><td>${s.ranks.map(esc).join(' e ')}</td><td>${s.legions}${s.legionsSloane3825 ? `<br><small class="meta">Sloane 3825: ${s.legionsSloane3825}</small>` : ''}</td><td>${esc(s.described)}</td></tr>`).join('');
     $('gcount').textContent = `${f.length} de ${list.length} espíritos${f.length ? ` · ${totalLegions(f)} legiões na seleção` : ''}`;
   };
   $('gq').oninput = paint; $('gr').oninput = paint; paint();
