@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre as linhas principais",
+ "instructions": "Classifique cada afirmação como fato histórico ou anatômico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha do Coração um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Praticantes que estudam linha do Coração declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha do Destino um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A linha da Saúde permite avaliar condições médicas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A leitura de linha do Destino varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha da Cabeça um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: A tradição clássica atribui a linha da Vida um simbolismo próprio.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A linha do Coração prevê o amor.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: A linha da Cabeça mede a inteligência.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: A leitura de linha da Cabeça varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Linha do Destino: linha vertical que sobe do punho em direção ao monte de Saturno.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A linha do Destino mostra a carreira futura.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Linha da Cabeça: começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: A linha da Vida tem sua posição descrita entre o polegar e o indicador.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Descrição."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A linha da Vida determina a duração da vida.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Praticantes que estudam linha da Vida declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Nem todas as mãos têm a linha do Destino.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: Praticantes que estudam linha da Cabeça declaram a tradição de referência antes de interpretar.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A leitura de linha do Coração varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Linha da Vida: começa entre o polegar e o indicador e contorna o monte de Vênus.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Linha do Coração: percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: A leitura de linha da Vida varia entre escolas.",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

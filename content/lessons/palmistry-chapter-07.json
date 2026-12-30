@@ -1,0 +1,752 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linha da Vida.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linha da Vida"
+    },
+    {
+     "type": "p",
+     "text": "Linha da Vida. Observação: Começa entre o polegar e o indicador e contorna o monte de Vênus. Atribuição da tradição clássica: associada à vitalidade e à experiência física, e não à duração da vida. Variação entre escolas: algumas escolas ligam o comprimento à vitalidade, o que é interpretação sem base clínica."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linha da Vida",
+       "Começa entre o polegar e o indicador e contorna o monte de Vênus",
+       "Associada à vitalidade e à experiência física, e não à duração da vida"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha da Vida",
+       "Associada à vitalidade e à experiência física, e não à duração da vida."
+      ],
+      [
+       "Observação: Linha da Vida",
+       "Começa entre o polegar e o indicador e contorna o monte de Vênus."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linha da Vida: começa entre o polegar e o indicador e contorna o monte de Vênus."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linha da Vida assim: associada à vitalidade e à experiência física, e não à duração da vida."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de linha da Vida é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha da Vida determina a duração da vida é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linha da Vida?",
+     "o": [
+      "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+      "Associada à expressão, ao reconhecimento e à criatividade.",
+      "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+      "Associada à vitalidade e à experiência física, e não à duração da vida.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha da Vida",
+       "Associada à vitalidade e à experiência física, e não à duração da vida."
+      ],
+      [
+       "Observação: Linha da Vida",
+       "Começa entre o polegar e o indicador e contorna o monte de Vênus."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Vida determina a duração da vida: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linha da Vida",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linha da Cabeça.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linha da Cabeça"
+    },
+    {
+     "type": "p",
+     "text": "Linha da Cabeça. Observação: Começa perto da linha da Vida e atravessa a palma em direção ao lado externo. Atribuição da tradição clássica: associada ao pensamento, ao raciocínio e à tomada de decisão. Variação entre escolas: o ponto de origem junto à linha da Vida ou afastado é lido de modos diferentes."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linha da Cabeça",
+       "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo",
+       "Associada ao pensamento, ao raciocínio e à tomada de decisão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha da Cabeça",
+       "Associada ao pensamento, ao raciocínio e à tomada de decisão."
+      ],
+      [
+       "Observação: Linha da Cabeça",
+       "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linha da Cabeça: começa perto da linha da Vida e atravessa a palma em direção ao lado externo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linha da Cabeça assim: associada ao pensamento, ao raciocínio e à tomada de decisão."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de linha da Cabeça é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha da Cabeça mede a inteligência é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linha da Cabeça?",
+     "o": [
+      "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+      "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+      "Associada à direção de vida e à carreira.",
+      "Associada à afetividade e aos vínculos.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha da Cabeça",
+       "Associada ao pensamento, ao raciocínio e à tomada de decisão."
+      ],
+      [
+       "Observação: Linha da Cabeça",
+       "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Cabeça mede a inteligência: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linha da Cabeça",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linha do Coração.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linha do Coração"
+    },
+    {
+     "type": "p",
+     "text": "Linha do Coração. Observação: Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador. Atribuição da tradição clássica: associada à afetividade e aos vínculos. Variação entre escolas: escolas orientais e ocidentais divergem sobre o ponto final."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linha do Coração",
+       "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador",
+       "Associada à afetividade e aos vínculos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha do Coração",
+       "Associada à afetividade e aos vínculos."
+      ],
+      [
+       "Observação: Linha do Coração",
+       "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linha do Coração: percorre a palma abaixo dos dedos, do lado externo em direção ao indicador."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linha do Coração assim: associada à afetividade e aos vínculos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de linha do Coração é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha do Coração prevê o amor é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linha do Coração?",
+     "o": [
+      "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+      "Associada à direção de vida e à carreira.",
+      "Associada à afetividade e aos vínculos.",
+      "Associada à vitalidade e à experiência física, e não à duração da vida.",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha do Coração",
+       "Associada à afetividade e aos vínculos."
+      ],
+      [
+       "Observação: Linha do Coração",
+       "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha do Coração prevê o amor: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linha do Coração",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linha do Destino.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linha do Destino"
+    },
+    {
+     "type": "p",
+     "text": "Linha do Destino. Observação: Linha vertical que sobe do punho em direção ao monte de Saturno. Atribuição da tradição clássica: associada à direção de vida e à carreira. Variação entre escolas: muitas mãos não a têm; escolas diferem sobre o que isso significaria."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Linha do Destino",
+       "Linha vertical que sobe do punho em direção ao monte de Saturno",
+       "Associada à direção de vida e à carreira"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha do Destino",
+       "Associada à direção de vida e à carreira."
+      ],
+      [
+       "Observação: Linha do Destino",
+       "Linha vertical que sobe do punho em direção ao monte de Saturno."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Linha do Destino: linha vertical que sobe do punho em direção ao monte de Saturno."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve linha do Destino assim: associada à direção de vida e à carreira."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de linha do Destino é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha do Destino mostra a carreira futura é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa linha do Destino?",
+     "o": [
+      "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+      "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+      "Associada à direção de vida e à carreira.",
+      "Associada à vitalidade e à experiência física, e não à duração da vida.",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha do Destino",
+       "Associada à direção de vida e à carreira."
+      ],
+      [
+       "Observação: Linha do Destino",
+       "Linha vertical que sobe do punho em direção ao monte de Saturno."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha do Destino mostra a carreira futura: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Linha do Destino",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Linhas do Sol e de Mercúrio, e leitura crítica.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Linhas do Sol e de Mercúrio, e leitura crítica"
+    },
+    {
+     "type": "p",
+     "text": "A linha do Sol (ou de Apolo) e a linha de Mercúrio (também chamada de linha da Saúde) são linhas menos constantes e de leitura muito variável entre escolas. A chamada linha da Saúde não permite avaliar condições médicas, e a linha da Vida não determina a duração da vida: essas são notas críticas centrais do curso. Para cada linha, registre: ponto de início e término, traçado e direção, profundidade e continuidade, comprimento, curvatura, ramificações, interrupções, ilhas e cruzamentos, relação com outras linhas e variações entre escolas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto a registrar",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Início e término",
+       "Onde começa e acaba"
+      ],
+      [
+       "Profundidade e continuidade",
+       "Funda, fraca, interrompida"
+      ],
+      [
+       "Ramificações",
+       "Ramos ascendentes e descendentes"
+      ],
+      [
+       "Relação com outras linhas",
+       "Cruzamentos e contatos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Linha do Sol",
+       "Linha vertical sob o anelar."
+      ],
+      [
+       "Linha de Mercúrio",
+       "Também chamada linha da Saúde."
+      ],
+      [
+       "Interrupção",
+       "Quebra no traçado."
+      ],
+      [
+       "Ramificação",
+       "Ramo que parte da linha."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Nem todas as mãos têm as linhas do Sol e de Mercúrio."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição atribui significados a ramificações e interrupções."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura médica de uma linha não tem base científica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar início, término e profundidade padroniza a descrição."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a linha da Saúde permite avaliar condições médicas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Saúde permite avaliar saúde?",
+     "o": [
+      "Sim",
+      "Sim, parcialmente",
+      "Sim, em estudos antigos",
+      "Não",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Linha do Sol",
+       "Linha vertical sob o anelar."
+      ],
+      [
+       "Linha de Mercúrio",
+       "Também chamada linha da Saúde."
+      ],
+      [
+       "Interrupção",
+       "Quebra no traçado."
+      ],
+      [
+       "Ramificação",
+       "Ramo que parte da linha."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Saúde permite avaliar condições médicas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar",
+      "Descrever",
+      "Declarar a tradição",
+      "Ressalvar os limites"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

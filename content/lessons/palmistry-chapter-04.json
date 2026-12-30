@@ -1,0 +1,845 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Mão elementar (primitiva) e Mão quadrada (prática).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Mão elementar (primitiva) e Mão quadrada (prática)"
+    },
+    {
+     "type": "p",
+     "text": "Mão elementar (primitiva). Observação: Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas. Atribuição da tradição clássica: associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto. Variação entre escolas: algumas escolas a tratam como categoria rara e dão pouco peso a ela."
+    },
+    {
+     "type": "p",
+     "text": "Mão quadrada (prática). Observação: Palma quadrada, dedos de base e pontas retas, proporção equilibrada. Atribuição da tradição clássica: associada à praticidade, à ordem e à regularidade. Variação entre escolas: escolas divergem sobre os limites entre quadrada e filosófica."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Mão elementar (primitiva)",
+       "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas",
+       "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto"
+      ],
+      [
+       "Mão quadrada (prática)",
+       "Palma quadrada, dedos de base e pontas retas, proporção equilibrada",
+       "Associada à praticidade, à ordem e à regularidade"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão elementar (primitiva)",
+       "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto."
+      ],
+      [
+       "Mão quadrada (prática)",
+       "Associada à praticidade, à ordem e à regularidade."
+      ],
+      [
+       "Observação: Mão elementar (primitiva)",
+       "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas."
+      ],
+      [
+       "Observação: Mão quadrada (prática)",
+       "Palma quadrada, dedos de base e pontas retas, proporção equilibrada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mão elementar (primitiva): palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve mão elementar (primitiva) assim: associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de mão quadrada (prática) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a forma da mão determina a personalidade é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa mão elementar (primitiva)?",
+     "o": [
+      "Associada à praticidade, à ordem e à regularidade.",
+      "Associada à sensibilidade, ao gosto estético e ao impulso.",
+      "Associada à reflexão, à análise e ao pensamento abstrato.",
+      "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão elementar (primitiva)",
+       "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto."
+      ],
+      [
+       "Mão quadrada (prática)",
+       "Associada à praticidade, à ordem e à regularidade."
+      ],
+      [
+       "Observação: Mão elementar (primitiva)",
+       "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas."
+      ],
+      [
+       "Observação: Mão quadrada (prática)",
+       "Palma quadrada, dedos de base e pontas retas, proporção equilibrada."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A forma da mão determina a personalidade: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Mão elementar (primitiva)",
+      "Mão quadrada (prática)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Mão cônica (artística) e Mão psíquica (pontuda).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Mão cônica (artística) e Mão psíquica (pontuda)"
+    },
+    {
+     "type": "p",
+     "text": "Mão cônica (artística). Observação: Palma de proporção média, dedos que afunilam, pontas arredondadas. Atribuição da tradição clássica: associada à sensibilidade, ao gosto estético e ao impulso. Variação entre escolas: alguns autores a veem como a forma mais comum."
+    },
+    {
+     "type": "p",
+     "text": "Mão psíquica (pontuda). Observação: Palma estreita e delicada, dedos longos e finos, pontas afiladas. Atribuição da tradição clássica: associada ao idealismo e à intuição. Variação entre escolas: o termo 'psíquica' é de autores do século XIX, sem base anatômica."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Mão cônica (artística)",
+       "Palma de proporção média, dedos que afunilam, pontas arredondadas",
+       "Associada à sensibilidade, ao gosto estético e ao impulso"
+      ],
+      [
+       "Mão psíquica (pontuda)",
+       "Palma estreita e delicada, dedos longos e finos, pontas afiladas",
+       "Associada ao idealismo e à intuição"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão cônica (artística)",
+       "Associada à sensibilidade, ao gosto estético e ao impulso."
+      ],
+      [
+       "Mão psíquica (pontuda)",
+       "Associada ao idealismo e à intuição."
+      ],
+      [
+       "Observação: Mão cônica (artística)",
+       "Palma de proporção média, dedos que afunilam, pontas arredondadas."
+      ],
+      [
+       "Observação: Mão psíquica (pontuda)",
+       "Palma estreita e delicada, dedos longos e finos, pontas afiladas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mão cônica (artística): palma de proporção média, dedos que afunilam, pontas arredondadas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve mão cônica (artística) assim: associada à sensibilidade, ao gosto estético e ao impulso."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de mão psíquica (pontuda) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a mão psíquica prova sensibilidade espiritual é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa mão cônica (artística)?",
+     "o": [
+      "Associada à sensibilidade, ao gosto estético e ao impulso.",
+      "Associada ao idealismo e à intuição.",
+      "Associada à reflexão, à análise e ao pensamento abstrato.",
+      "Associada à praticidade, à ordem e à regularidade.",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão cônica (artística)",
+       "Associada à sensibilidade, ao gosto estético e ao impulso."
+      ],
+      [
+       "Mão psíquica (pontuda)",
+       "Associada ao idealismo e à intuição."
+      ],
+      [
+       "Observação: Mão cônica (artística)",
+       "Palma de proporção média, dedos que afunilam, pontas arredondadas."
+      ],
+      [
+       "Observação: Mão psíquica (pontuda)",
+       "Palma estreita e delicada, dedos longos e finos, pontas afiladas."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A mão psíquica prova sensibilidade espiritual: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Mão cônica (artística)",
+      "Mão psíquica (pontuda)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Mão filosófica (nodosa) e Mão mista.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Mão filosófica (nodosa) e Mão mista"
+    },
+    {
+     "type": "p",
+     "text": "Mão filosófica (nodosa). Observação: Dedos longos com articulações salientes. Atribuição da tradição clássica: associada à reflexão, à análise e ao pensamento abstrato. Variação entre escolas: nodosidades podem ter causas clínicas, como artrose, e não devem ser lidas como traço."
+    },
+    {
+     "type": "p",
+     "text": "Mão mista. Observação: Combina traços de dois ou mais formatos. Atribuição da tradição clássica: associada, em tradições, à versatilidade e à adaptação. Variação entre escolas: quase toda mão real é mista; por isso o sistema é pouco discriminante."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Mão filosófica (nodosa)",
+       "Dedos longos com articulações salientes",
+       "Associada à reflexão, à análise e ao pensamento abstrato"
+      ],
+      [
+       "Mão mista",
+       "Combina traços de dois ou mais formatos",
+       "Associada, em tradições, à versatilidade e à adaptação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão filosófica (nodosa)",
+       "Associada à reflexão, à análise e ao pensamento abstrato."
+      ],
+      [
+       "Mão mista",
+       "Associada, em tradições, à versatilidade e à adaptação."
+      ],
+      [
+       "Observação: Mão filosófica (nodosa)",
+       "Dedos longos com articulações salientes."
+      ],
+      [
+       "Observação: Mão mista",
+       "Combina traços de dois ou mais formatos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Mão filosófica (nodosa): dedos longos com articulações salientes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve mão filosófica (nodosa) assim: associada à reflexão, à análise e ao pensamento abstrato."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de mão mista é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que mãos nodosas revelam um pensador é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa mão filosófica (nodosa)?",
+     "o": [
+      "Associada à sensibilidade, ao gosto estético e ao impulso.",
+      "Associada à reflexão, à análise e ao pensamento abstrato.",
+      "Associada ao idealismo e à intuição.",
+      "Associada, em tradições, à versatilidade e à adaptação.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão filosófica (nodosa)",
+       "Associada à reflexão, à análise e ao pensamento abstrato."
+      ],
+      [
+       "Mão mista",
+       "Associada, em tradições, à versatilidade e à adaptação."
+      ],
+      [
+       "Observação: Mão filosófica (nodosa)",
+       "Dedos longos com articulações salientes."
+      ],
+      [
+       "Observação: Mão mista",
+       "Combina traços de dois ou mais formatos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Mãos nodosas revelam um pensador: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Mão filosófica (nodosa)",
+      "Mão mista",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Proporção, pontas e consistência.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Proporção, pontas e consistência"
+    },
+    {
+     "type": "p",
+     "text": "Além do formato geral, a tradição observa a proporção entre a palma e os dedos (dedos mais longos ou mais curtos que a palma), o formato das pontas (quadradas, cônicas, espatuladas, pontudas) e a espessura e a consistência da palma (firme, mole, elástica). São observações descritivas que dependem de idade, trabalho manual, hidratação e saúde. Para comparar mãos, meça sempre da mesma maneira (por exemplo, da dobra do punho à base do dedo médio, comparada ao comprimento do dedo médio) e registre o método."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Observação",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Proporção palma e dedos",
+       "Medir sempre do mesmo modo"
+      ],
+      [
+       "Ponta do dedo",
+       "Quadrada, cônica, espatulada, pontuda"
+      ],
+      [
+       "Consistência da palma",
+       "Varia com idade, trabalho e hidratação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Proporção",
+       "Relação entre palma e dedos."
+      ],
+      [
+       "Consistência",
+       "Firmeza da palma."
+      ],
+      [
+       "Espatulada",
+       "Ponta larga."
+      ],
+      [
+       "Medida padronizada",
+       "Mesmo método em toda mão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A proporção entre palma e dedos pode ser medida de forma padronizada."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição associa a consistência da palma à energia ou à sensibilidade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura da consistência é interpretação de escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar o método de medida permite comparar mãos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a firmeza da palma indica força de caráter é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como comparar proporções de mãos diferentes?",
+     "o": [
+      "Medindo sempre do mesmo modo",
+      "A olho nu, sem método",
+      "Pelo signo",
+      "Pela cor",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Proporção",
+       "Relação entre palma e dedos."
+      ],
+      [
+       "Consistência",
+       "Firmeza da palma."
+      ],
+      [
+       "Espatulada",
+       "Ponta larga."
+      ],
+      [
+       "Medida padronizada",
+       "Mesmo método em toda mão."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A firmeza da palma indica força de caráter: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher o método",
+      "Medir",
+      "Registrar",
+      "Comparar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Limitações dos sistemas de classificação.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limitações dos sistemas de classificação"
+    },
+    {
+     "type": "p",
+     "text": "Os formatos clássicos foram propostos no século XIX e hoje não têm validação científica como indicadores de personalidade. As categorias são discretas, mas as mãos reais variam de modo contínuo; a maioria das mãos é mista e a escolha de um rótulo depende do avaliador. Estudos de psicologia mostram que descrições de personalidade genéricas são aceitas como pessoais (efeito Forer). Por isso, o curso trata os formatos como vocabulário descritivo de uma tradição, não como teste psicológico."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Limitação",
+      "Consequência"
+     ],
+     "rows": [
+      [
+       "Categorias discretas, mãos contínuas",
+       "Rótulo depende do avaliador"
+      ],
+      [
+       "Sem validação científica",
+       "Não é teste de personalidade"
+      ],
+      [
+       "Efeito Forer",
+       "Descrições vagas parecem pessoais"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Efeito Forer",
+       "Aceitar descrição vaga como pessoal."
+      ],
+      [
+       "Categoria discreta",
+       "Rótulo fixo para algo contínuo."
+      ],
+      [
+       "Validação",
+       "Teste empírico de um método."
+      ],
+      [
+       "Vocabulário descritivo",
+       "Uso didático dos formatos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os formatos clássicos foram propostos no século XIX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A psicologia descreve o efeito Forer."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A classificação em tipos é convenção de escola."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso usa os formatos como vocabulário descritivo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os formatos de mão foram validados como teste psicológico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os formatos são testes psicológicos validados?",
+     "o": [
+      "Sim",
+      "Sim, os de d'Arpentigny",
+      "Não",
+      "Sim, os de Cheiro",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Efeito Forer",
+       "Aceitar descrição vaga como pessoal."
+      ],
+      [
+       "Categoria discreta",
+       "Rótulo fixo para algo contínuo."
+      ],
+      [
+       "Validação",
+       "Teste empírico de um método."
+      ],
+      [
+       "Vocabulário descritivo",
+       "Uso didático dos formatos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os formatos de mão foram validados como teste psicológico: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Descrever",
+      "Rotular",
+      "Declarar a tradição",
+      "Ressalvar os limites"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -115,30 +115,146 @@
     {
       "id": "ch04",
       "title": "Formatos de mão",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Elementar, quadrada, cônica, psíquica, filosófica e mista; proporção, pontas e os limites dos sistemas de classificação.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Elementar e quadrada",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Cônica e psíquica",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Filosófica e mista",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Proporção, pontas e consistência",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Limitações dos sistemas de classificação",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-04.json",
+      "questionsFile": "content/questions/palmistry-chapter-04.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-04-classify.json"
     },
     {
       "id": "ch05",
       "title": "Dedos e polegar",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Indicador, médio, anelar, mínimo e polegar; comprimento, inclinação, articulações e comparação entre sistemas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Indicador e dedo médio",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Anelar e mínimo",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Polegar",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Comprimento, inclinação e espaçamento",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Articulações, pontas e comparação de sistemas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-05.json",
+      "questionsFile": "content/questions/palmistry-chapter-05.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-05-classify.json"
     },
     {
       "id": "ch06",
       "title": "Montes da mão",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Vênus, Júpiter, Saturno, Apolo, Mercúrio, os dois Martes, a Planície de Marte e a Lua, com volume e interação entre montes.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Vênus e Júpiter",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Saturno e Apolo",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Mercúrio e Marte positivo",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Marte negativo, Planície de Marte e Lua",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Volume, interação entre montes e escolas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-06.json",
+      "questionsFile": "content/questions/palmistry-chapter-06.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-06-classify.json"
     },
     {
       "id": "ch07",
       "title": "As principais linhas da mão",
-      "status": "planned",
-      "summary": "Em planejamento.",
-      "lessons": []
+      "status": "ready",
+      "summary": "Vida, Cabeça, Coração, Destino, Sol e Mercúrio, com as notas críticas sobre a linha da Saúde e a duração da vida.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Linha da Vida",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Linha da Cabeça",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Linha do Coração",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Linha do Destino",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Linhas do Sol e de Mercúrio, e leitura crítica",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-07.json",
+      "questionsFile": "content/questions/palmistry-chapter-07.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-07-classify.json"
     },
     {
       "id": "ch08",

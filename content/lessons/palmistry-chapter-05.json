@@ -1,0 +1,819 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Dedo indicador (de Júpiter) e Dedo médio (de Saturno).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Dedo indicador (de Júpiter) e Dedo médio (de Saturno)"
+    },
+    {
+     "type": "p",
+     "text": "Dedo indicador (de Júpiter). Observação: Dedo ao lado do polegar. Atribuição da tradição clássica: associado à ambição, à liderança e à autoconfiança. Variação entre escolas: comprimento relativo ao anelar é lido de modos diferentes por escolas."
+    },
+    {
+     "type": "p",
+     "text": "Dedo médio (de Saturno). Observação: Dedo central, em geral o mais longo. Atribuição da tradição clássica: associado à seriedade, à prudência e ao senso de responsabilidade. Variação entre escolas: alguns autores veem nele solidão, outros disciplina."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Dedo indicador (de Júpiter)",
+       "Dedo ao lado do polegar",
+       "Associado à ambição, à liderança e à autoconfiança"
+      ],
+      [
+       "Dedo médio (de Saturno)",
+       "Dedo central, em geral o mais longo",
+       "Associado à seriedade, à prudência e ao senso de responsabilidade"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Dedo indicador (de Júpiter)",
+       "Associado à ambição, à liderança e à autoconfiança."
+      ],
+      [
+       "Dedo médio (de Saturno)",
+       "Associado à seriedade, à prudência e ao senso de responsabilidade."
+      ],
+      [
+       "Observação: Dedo indicador (de Júpiter)",
+       "Dedo ao lado do polegar."
+      ],
+      [
+       "Observação: Dedo médio (de Saturno)",
+       "Dedo central, em geral o mais longo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dedo indicador (de Júpiter): dedo ao lado do polegar."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve dedo indicador (de Júpiter) assim: associado à ambição, à liderança e à autoconfiança."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de dedo médio (de Saturno) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o dedo indicador longo revela um líder é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa dedo indicador (de Júpiter)?",
+     "o": [
+      "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+      "Associado à ambição, à liderança e à autoconfiança.",
+      "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+      "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Dedo indicador (de Júpiter)",
+       "Associado à ambição, à liderança e à autoconfiança."
+      ],
+      [
+       "Dedo médio (de Saturno)",
+       "Associado à seriedade, à prudência e ao senso de responsabilidade."
+      ],
+      [
+       "Observação: Dedo indicador (de Júpiter)",
+       "Dedo ao lado do polegar."
+      ],
+      [
+       "Observação: Dedo médio (de Saturno)",
+       "Dedo central, em geral o mais longo."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O dedo indicador longo revela um líder: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Dedo indicador (de Júpiter)",
+      "Dedo médio (de Saturno)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Dedo anelar (de Apolo ou do Sol) e Dedo mínimo (de Mercúrio).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Dedo anelar (de Apolo ou do Sol) e Dedo mínimo (de Mercúrio)"
+    },
+    {
+     "type": "p",
+     "text": "Dedo anelar (de Apolo ou do Sol). Observação: Dedo ao lado do mínimo. Atribuição da tradição clássica: associado à criatividade, ao brilho pessoal e ao reconhecimento. Variação entre escolas: comparações de comprimento com o indicador são interpretações modernas."
+    },
+    {
+     "type": "p",
+     "text": "Dedo mínimo (de Mercúrio). Observação: O menor dedo, no lado externo da mão. Atribuição da tradição clássica: associado à comunicação, à habilidade verbal e aos negócios. Variação entre escolas: a inserção baixa ou alta tem leituras divergentes."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Dedo anelar (de Apolo ou do Sol)",
+       "Dedo ao lado do mínimo",
+       "Associado à criatividade, ao brilho pessoal e ao reconhecimento"
+      ],
+      [
+       "Dedo mínimo (de Mercúrio)",
+       "O menor dedo, no lado externo da mão",
+       "Associado à comunicação, à habilidade verbal e aos negócios"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Dedo anelar (de Apolo ou do Sol)",
+       "Associado à criatividade, ao brilho pessoal e ao reconhecimento."
+      ],
+      [
+       "Dedo mínimo (de Mercúrio)",
+       "Associado à comunicação, à habilidade verbal e aos negócios."
+      ],
+      [
+       "Observação: Dedo anelar (de Apolo ou do Sol)",
+       "Dedo ao lado do mínimo."
+      ],
+      [
+       "Observação: Dedo mínimo (de Mercúrio)",
+       "O menor dedo, no lado externo da mão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Dedo anelar (de Apolo ou do Sol): dedo ao lado do mínimo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve dedo anelar (de Apolo ou do Sol) assim: associado à criatividade, ao brilho pessoal e ao reconhecimento."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de dedo mínimo (de Mercúrio) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o dedo mínimo curto indica falta de talento é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa dedo anelar (de Apolo ou do Sol)?",
+     "o": [
+      "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+      "Associado à comunicação, à habilidade verbal e aos negócios.",
+      "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+      "Associado à ambição, à liderança e à autoconfiança.",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Dedo anelar (de Apolo ou do Sol)",
+       "Associado à criatividade, ao brilho pessoal e ao reconhecimento."
+      ],
+      [
+       "Dedo mínimo (de Mercúrio)",
+       "Associado à comunicação, à habilidade verbal e aos negócios."
+      ],
+      [
+       "Observação: Dedo anelar (de Apolo ou do Sol)",
+       "Dedo ao lado do mínimo."
+      ],
+      [
+       "Observação: Dedo mínimo (de Mercúrio)",
+       "O menor dedo, no lado externo da mão."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O dedo mínimo curto indica falta de talento: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Dedo anelar (de Apolo ou do Sol)",
+      "Dedo mínimo (de Mercúrio)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Polegar.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Polegar"
+    },
+    {
+     "type": "p",
+     "text": "Polegar. Observação: Dedo com duas falanges, de grande mobilidade e oposição. Atribuição da tradição clássica: associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas. Variação entre escolas: escolas divergem sobre a flexibilidade do polegar e seu significado."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Polegar",
+       "Dedo com duas falanges, de grande mobilidade e oposição",
+       "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Polegar",
+       "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas."
+      ],
+      [
+       "Observação: Polegar",
+       "Dedo com duas falanges, de grande mobilidade e oposição."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Polegar: dedo com duas falanges, de grande mobilidade e oposição."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve polegar assim: associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de polegar é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o polegar flexível indica uma pessoa instável é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa polegar?",
+     "o": [
+      "Associado à ambição, à liderança e à autoconfiança.",
+      "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+      "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+      "Associado à comunicação, à habilidade verbal e aos negócios.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Polegar",
+       "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas."
+      ],
+      [
+       "Observação: Polegar",
+       "Dedo com duas falanges, de grande mobilidade e oposição."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O polegar flexível indica uma pessoa instável: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Polegar",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Comprimento, inclinação e espaçamento.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comprimento, inclinação e espaçamento"
+    },
+    {
+     "type": "p",
+     "text": "A tradição observa o comprimento relativo dos dedos (por exemplo, indicador comparado ao anelar), a inclinação em direção a outro dedo e o espaçamento entre eles quando a mão está relaxada. Medidas de comprimento também são estudadas pela ciência (como a razão entre indicador e anelar, relacionada em pesquisas à exposição hormonal pré-natal, com resultados modestos e debatidos), mas isso não valida as leituras de personalidade da quiromancia. Dedos podem se curvar por artrose, lesões ou hábito. Meça sempre com a mão relaxada e anote a posição."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Observação",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Comprimento relativo",
+       "Medir do mesmo modo"
+      ],
+      [
+       "Inclinação",
+       "Pode vir de lesão ou artrose"
+      ],
+      [
+       "Espaçamento",
+       "Depende do relaxamento"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Comprimento relativo",
+       "Um dedo em relação a outro."
+      ],
+      [
+       "Inclinação",
+       "Curvatura lateral do dedo."
+      ],
+      [
+       "Espaçamento",
+       "Distância entre dedos relaxados."
+      ],
+      [
+       "Razão 2D:4D",
+       "Medida estudada em pesquisas, de alcance debatido."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Medidas de comprimento de dedos são estudadas em pesquisas, com resultados debatidos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição lê o comprimento relativo como traço de caráter."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A relação entre comprimento e personalidade não está estabelecida."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Medir com a mão relaxada reduz erros."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o comprimento do indicador revela a personalidade é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a ciência diz sobre comprimento e personalidade?",
+     "o": [
+      "Está comprovada",
+      "Prevê o destino",
+      "A relação não está estabelecida",
+      "Define o caráter",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Comprimento relativo",
+       "Um dedo em relação a outro."
+      ],
+      [
+       "Inclinação",
+       "Curvatura lateral do dedo."
+      ],
+      [
+       "Espaçamento",
+       "Distância entre dedos relaxados."
+      ],
+      [
+       "Razão 2D:4D",
+       "Medida estudada em pesquisas, de alcance debatido."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O comprimento do indicador revela a personalidade: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Relaxar a mão",
+      "Medir",
+      "Registrar",
+      "Comparar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Articulações, pontas e comparação de sistemas.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Articulações, pontas e comparação de sistemas"
+    },
+    {
+     "type": "p",
+     "text": "Dedos nodosos (articulações salientes) e lisos, flexíveis e rígidos, e pontas quadradas, cônicas, espatuladas e pontudas são descritos de modos semelhantes pelas escolas, mas as associações variam: alguns autores veem em dedos nodosos reflexão e método, outros apenas variação física. Compare sistemas colocando lado a lado o que cada autor diz sobre o mesmo dedo e anote concordâncias e divergências. O polegar aberto, fechado ou flexível é descrito com vocabulário comum, mas o significado atribuído muda."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Característica",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Nodoso ou liso",
+       "Articulações salientes ou não"
+      ],
+      [
+       "Flexível ou rígido",
+       "Mobilidade"
+      ],
+      [
+       "Ponta",
+       "Quadrada, cônica, espatulada, pontuda"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Nodoso",
+       "Com articulações salientes."
+      ],
+      [
+       "Liso",
+       "Sem articulações salientes."
+      ],
+      [
+       "Flexível",
+       "Com grande amplitude."
+      ],
+      [
+       "Divergência",
+       "Autores atribuem sentidos diferentes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O vocabulário descritivo dos dedos é compartilhado entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Os sentidos atribuídos variam entre autores."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Comparar autores mostra o caráter interpretativo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar divergências é prática do curso."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que todos os autores atribuem o mesmo sentido a dedos nodosos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer ao comparar sistemas?",
+     "o": [
+      "Escolher o mais bonito",
+      "Anotar concordâncias e divergências",
+      "Ignorar as diferenças",
+      "Misturar sem avisar",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Nodoso",
+       "Com articulações salientes."
+      ],
+      [
+       "Liso",
+       "Sem articulações salientes."
+      ],
+      [
+       "Flexível",
+       "Com grande amplitude."
+      ],
+      [
+       "Divergência",
+       "Autores atribuem sentidos diferentes."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Todos os autores atribuem o mesmo sentido a dedos nodosos: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Escolher o dedo",
+      "Ler o autor A",
+      "Ler o autor B",
+      "Anotar diferenças"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

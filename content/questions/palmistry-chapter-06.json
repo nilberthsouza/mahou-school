@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch06",
+ "questions": [
+  {
+   "id": "q06-01",
+   "q": "Como classificar: \"Monte de Júpiter: sob a base do indicador.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-02",
+   "q": "Como classificar: \"Monte de Apolo (ou do Sol): sob a base do anelar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-03",
+   "q": "A que a tradição associa monte de Apolo (ou do Sol)?",
+   "o": [
+    "Associado à prudência, à seriedade e à reserva.",
+    "Associado à imaginação, à intuição e à fantasia.",
+    "Associado à coragem ativa e à combatividade.",
+    "Associado ao afeto, à vitalidade e ao prazer.",
+    "Associado à criatividade e ao reconhecimento."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-04",
+   "q": "A que a tradição associa monte de Júpiter?",
+   "o": [
+    "Associado ao afeto, à vitalidade e ao prazer.",
+    "Associado à ambição, à liderança e ao orgulho.",
+    "Associado à criatividade e ao reconhecimento.",
+    "Associado à imaginação, à intuição e à fantasia.",
+    "Associado à comunicação, à agilidade e ao comércio."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-05",
+   "q": "Como se descreve a observação de monte de Marte positivo?",
+   "o": [
+    "Entre o monte de Mercúrio e o da Lua, no lado externo da palma.",
+    "Sob a base do dedo médio.",
+    "Sob a base do indicador.",
+    "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida.",
+    "Centro da palma, entre os dois montes de Marte."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-06",
+   "q": "Como classificar: \"Praticantes que estudam monte de Vênus declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-07",
+   "q": "Como se descreve a observação de monte de Saturno?",
+   "o": [
+    "Entre o monte de Mercúrio e o da Lua, no lado externo da palma.",
+    "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar.",
+    "Sob a base do dedo médio.",
+    "Sob a base do anelar.",
+    "Sob a base do dedo mínimo."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-08",
+   "q": "Como classificar: \"A leitura de monte de Apolo (ou do Sol) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-09",
+   "q": "Como classificar: \"Monte de Vênus: base do polegar, correspondente à eminência tenar.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-10",
+   "q": "Como se descreve a observação de monte de Vênus?",
+   "o": [
+    "Centro da palma, entre os dois montes de Marte.",
+    "Sob a base do indicador.",
+    "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida.",
+    "Base do polegar, correspondente à eminência tenar.",
+    "Entre o monte de Mercúrio e o da Lua, no lado externo da palma."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-11",
+   "q": "Como classificar: \"A tradição clássica atribui a monte de Júpiter um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-12",
+   "q": "A que a tradição associa monte de Vênus?",
+   "o": [
+    "Associada à energia geral e à combatividade.",
+    "Associado à ambição, à liderança e ao orgulho.",
+    "Associado ao afeto, à vitalidade e ao prazer.",
+    "Associado à coragem ativa e à combatividade.",
+    "Associado à resistência e ao autocontrole."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-13",
+   "q": "Como se descreve a observação de monte de Apolo (ou do Sol)?",
+   "o": [
+    "Sob a base do anelar.",
+    "Sob a base do dedo médio.",
+    "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar.",
+    "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida.",
+    "Base do polegar, correspondente à eminência tenar."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-14",
+   "q": "Como classificar: \"A tradição clássica atribui a monte de Saturno um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-15",
+   "q": "Como classificar: \"A leitura de monte de Júpiter varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-16",
+   "q": "Qual planeta a tradição associa a monte de Vênus?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Vênus",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-17",
+   "q": "Qual planeta a tradição associa a monte da Lua?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Mercúrio",
+    "Saturno",
+    "Lua"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-18",
+   "q": "Como classificar: \"Um monte de Vênus alto revela uma pessoa afetuosa.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-19",
+   "q": "A que a tradição associa monte de Marte positivo?",
+   "o": [
+    "Associado à resistência e ao autocontrole.",
+    "Associado à prudência, à seriedade e à reserva.",
+    "Associado à ambição, à liderança e ao orgulho.",
+    "Associado à coragem ativa e à combatividade.",
+    "Associada à energia geral e à combatividade."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-20",
+   "q": "Como classificar: \"A tradição clássica atribui a monte de Vênus um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-21",
+   "q": "A que a tradição associa monte de Mercúrio?",
+   "o": [
+    "Associado à criatividade e ao reconhecimento.",
+    "Associado à comunicação, à agilidade e ao comércio.",
+    "Associado à resistência e ao autocontrole.",
+    "Associado à coragem ativa e à combatividade.",
+    "Associado à imaginação, à intuição e à fantasia."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-22",
+   "q": "Como se descreve a observação de monte de Marte negativo?",
+   "o": [
+    "Sob a base do anelar.",
+    "Centro da palma, entre os dois montes de Marte.",
+    "Base do polegar, correspondente à eminência tenar.",
+    "Entre o monte de Mercúrio e o da Lua, no lado externo da palma.",
+    "Sob a base do dedo médio."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-23",
+   "q": "Qual planeta a tradição associa a monte de Júpiter?",
+   "o": [
+    "Lua",
+    "Marte",
+    "Júpiter",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-24",
+   "q": "Como se descreve a observação de monte de Júpiter?",
+   "o": [
+    "Base do polegar, correspondente à eminência tenar.",
+    "Sob a base do anelar.",
+    "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar.",
+    "Sob a base do dedo mínimo.",
+    "Sob a base do indicador."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-25",
+   "q": "Qual planeta a tradição associa a monte de Mercúrio?",
+   "o": [
+    "Mercúrio",
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-26",
+   "q": "Qual planeta a tradição associa a monte de Apolo (ou do Sol)?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Sol (Apolo)",
+    "Mercúrio"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-27",
+   "q": "Qual planeta a tradição associa a monte de Marte positivo?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Lua",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-28",
+   "q": "Qual planeta a tradição associa a monte de Marte negativo?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-29",
+   "q": "Como classificar: \"Praticantes que estudam monte de Júpiter declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-30",
+   "q": "Como classificar: \"A tradição clássica atribui a monte de Apolo (ou do Sol) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-31",
+   "q": "Como se descreve a observação de monte de Mercúrio?",
+   "o": [
+    "Sob a base do dedo mínimo.",
+    "Sob a base do anelar.",
+    "Entre o monte de Mercúrio e o da Lua, no lado externo da palma.",
+    "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida.",
+    "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-32",
+   "q": "Como classificar: \"Monte de Saturno: sob a base do dedo médio.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-33",
+   "q": "Qual planeta a tradição associa a monte de Saturno?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Saturno",
+    "Mercúrio"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-34",
+   "q": "Como se descreve a observação de monte da Lua?",
+   "o": [
+    "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida.",
+    "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar.",
+    "Sob a base do indicador.",
+    "Sob a base do dedo mínimo.",
+    "Centro da palma, entre os dois montes de Marte."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-35",
+   "q": "Como classificar: \"Praticantes que estudam monte de Saturno declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-36",
+   "q": "A que a tradição associa monte da Lua?",
+   "o": [
+    "Associado à coragem ativa e à combatividade.",
+    "Associado à ambição, à liderança e ao orgulho.",
+    "Associado à comunicação, à agilidade e ao comércio.",
+    "Associada à energia geral e à combatividade.",
+    "Associado à imaginação, à intuição e à fantasia."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-37",
+   "q": "Como classificar: \"A leitura de monte de Vênus varia entre escolas.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-38",
+   "q": "Como classificar: \"A leitura de monte de Saturno varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-39",
+   "q": "A que a tradição associa monte de Marte negativo?",
+   "o": [
+    "Associado à criatividade e ao reconhecimento.",
+    "Associada à energia geral e à combatividade.",
+    "Associado ao afeto, à vitalidade e ao prazer.",
+    "Associado à resistência e ao autocontrole.",
+    "Associado à prudência, à seriedade e à reserva."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q06-40",
+   "q": "A que a tradição associa monte de Saturno?",
+   "o": [
+    "Associado à resistência e ao autocontrole.",
+    "Associado à imaginação, à intuição e à fantasia.",
+    "Associado à prudência, à seriedade e à reserva.",
+    "Associado à criatividade e ao reconhecimento.",
+    "Associado à comunicação, à agilidade e ao comércio."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

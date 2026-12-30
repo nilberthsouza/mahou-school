@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "q04-01",
+   "q": "Como se descreve a observação de mão quadrada (prática)?",
+   "o": [
+    "Dedos longos com articulações salientes.",
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas.",
+    "Palma quadrada, dedos de base e pontas retas, proporção equilibrada.",
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-02",
+   "q": "A que a tradição associa mão psíquica (pontuda)?",
+   "o": [
+    "Associada ao idealismo e à intuição.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso.",
+    "Associada, em tradições, à versatilidade e à adaptação.",
+    "Associada à reflexão, à análise e ao pensamento abstrato.",
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-03",
+   "q": "A maioria das mãos reais é:",
+   "o": [
+    "Elementar",
+    "Psíquica",
+    "Quadrada",
+    "Filosófica",
+    "Mista"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-04",
+   "q": "Como classificar: \"Mão elementar (primitiva): palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-05",
+   "q": "Como classificar: \"A tradição clássica atribui a mão quadrada (prática) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-06",
+   "q": "Como se descreve a observação de mão elementar (primitiva)?",
+   "o": [
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.",
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas.",
+    "Palma quadrada, dedos de base e pontas retas, proporção equilibrada.",
+    "Combina traços de dois ou mais formatos.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-07",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "q04-08",
+   "q": "Como classificar: \"A leitura de mão quadrada (prática) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-09",
+   "q": "Como classificar: \"Mãos nodosas revelam um pensador.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-10",
+   "q": "Como classificar: \"Mão quadrada (prática): palma quadrada, dedos de base e pontas retas, proporção equilibrada.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-11",
+   "q": "Como classificar: \"A leitura de mão psíquica (pontuda) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-12",
+   "q": "Os formatos têm validação científica como teste?",
+   "o": [
+    "Sim",
+    "Sim, todos",
+    "Não",
+    "Sim, os quatro",
+    "Sim, em estudos antigos"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-13",
+   "q": "Como se descreve a observação de mão psíquica (pontuda)?",
+   "o": [
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas.",
+    "Combina traços de dois ou mais formatos.",
+    "Dedos longos com articulações salientes.",
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-14",
+   "q": "Como classificar: \"A leitura de mão cônica (artística) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-15",
+   "q": "Como classificar: \"Praticantes que estudam mão elementar (primitiva) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-16",
+   "q": "Como classificar: \"Praticantes que estudam mão quadrada (prática) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-17",
+   "q": "Como classificar: \"A tradição clássica atribui a mão cônica (artística) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-18",
+   "q": "Como classificar: \"A mão psíquica prova sensibilidade espiritual.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-19",
+   "q": "Como classificar: \"A tradição clássica atribui a mão psíquica (pontuda) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-20",
+   "q": "Como classificar: \"Praticantes que estudam mão cônica (artística) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-21",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q04-22",
+   "q": "Como classificar: \"A forma da mão determina a personalidade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-23",
+   "q": "Como se descreve a observação de mão filosófica (nodosa)?",
+   "o": [
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas.",
+    "Dedos longos com articulações salientes.",
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.",
+    "Combina traços de dois ou mais formatos."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-24",
+   "q": "A que a tradição associa mão mista?",
+   "o": [
+    "Associada ao idealismo e à intuição.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso.",
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+    "Associada à reflexão, à análise e ao pensamento abstrato.",
+    "Associada, em tradições, à versatilidade e à adaptação."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-25",
+   "q": "A que a tradição associa mão quadrada (prática)?",
+   "o": [
+    "Associada à praticidade, à ordem e à regularidade.",
+    "Associada à reflexão, à análise e ao pensamento abstrato.",
+    "Associada ao idealismo e à intuição.",
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-26",
+   "q": "A que a tradição associa mão filosófica (nodosa)?",
+   "o": [
+    "Associada ao idealismo e à intuição.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso.",
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+    "Associada à reflexão, à análise e ao pensamento abstrato.",
+    "Associada, em tradições, à versatilidade e à adaptação."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-27",
+   "q": "A que a tradição associa mão cônica (artística)?",
+   "o": [
+    "Associada, em tradições, à versatilidade e à adaptação.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso.",
+    "Associada à praticidade, à ordem e à regularidade.",
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+    "Associada ao idealismo e à intuição."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-28",
+   "q": "Como se descreve a observação de mão cônica (artística)?",
+   "o": [
+    "Combina traços de dois ou mais formatos.",
+    "Palma quadrada, dedos de base e pontas retas, proporção equilibrada.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas.",
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.",
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-29",
+   "q": "Como classificar: \"A firmeza da palma indica força de caráter.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-30",
+   "q": "Como classificar: \"Os formatos clássicos foram propostos no século XIX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "q04-31",
+   "q": "A que a tradição associa mão elementar (primitiva)?",
+   "o": [
+    "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto.",
+    "Associada ao idealismo e à intuição.",
+    "Associada à praticidade, à ordem e à regularidade.",
+    "Associada, em tradições, à versatilidade e à adaptação.",
+    "Associada à sensibilidade, ao gosto estético e ao impulso."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-32",
+   "q": "Como classificar: \"Mão psíquica (pontuda): palma estreita e delicada, dedos longos e finos, pontas afiladas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-33",
+   "q": "Como classificar: \"A leitura de mão elementar (primitiva) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-34",
+   "q": "Como classificar: \"A psicologia descreve o efeito Forer.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "q04-35",
+   "q": "Como se descreve a observação de mão mista?",
+   "o": [
+    "Palma estreita e delicada, dedos longos e finos, pontas afiladas.",
+    "Palma de proporção média, dedos que afunilam, pontas arredondadas.",
+    "Combina traços de dois ou mais formatos.",
+    "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas.",
+    "Dedos longos com articulações salientes."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-36",
+   "q": "O efeito Forer é:",
+   "o": [
+    "Um formato de mão",
+    "Um dedo",
+    "Um monte",
+    "Uma linha",
+    "Aceitar descrições vagas como pessoais"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-37",
+   "q": "Como classificar: \"Os formatos de mão foram validados como teste psicológico.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-38",
+   "q": "Os formatos clássicos foram propostos em que século?",
+   "o": [
+    "II",
+    "XIX",
+    "VII",
+    "XII",
+    "XV"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-39",
+   "q": "Como classificar: \"A tradição clássica atribui a mão elementar (primitiva) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q04-40",
+   "q": "Como classificar: \"Mão cônica (artística): palma de proporção média, dedos que afunilam, pontas arredondadas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

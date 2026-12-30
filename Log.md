@@ -488,3 +488,13 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Correção de interface: os exercícios de associação estouravam a largura da tela quando as opções eram longas (`.matchrow` com colunas `minmax(0,1fr)` em `css/app.css`).
 - **A conferir** (escrito de memória, sem fonte): Aristóteles (Historia Animalium) e a avaliação sobre a passagem; Cocles (Bartolomeo della Rocca) e a data; d'Arpentigny e Desbarolles; datas de Benham e Cheiro; contagem de 27 ossos e demais dados anatômicos (conferir em livro de anatomia); prega simiesca e relações clínicas.
 - Pendente: Módulos II a IV; Atlas interativo, enciclopédia de linhas e marcas, construtor de mapas palmares, comparador de mãos e diário (imagens didáticas precisam de autoria livre).
+
+## 2026-12-30 (55) — Quiromancia: Módulo II (Cap. 4–7) e enciclopédia da mão
+- Cap. 4 (formatos de mão), Cap. 5 (dedos e polegar), Cap. 6 (montes da mão) e Cap. 7 (linhas principais) `ready`; 7 de 14 capítulos prontos. Cada um com 5 aulas, 40 questões e prática de classificação de 24 itens.
+- `content/data/palmistry-reference.json`: 26 verbetes (6 formatos, 5 dedos, 9 montes, 6 linhas), cada um com observação (onde fica), planeta na tradição, atribuição simbólica e variação entre escolas. `js/core/palmistry.js` (filtros, contagem, comparação, validação) e rota `#/palmistry` (Enciclopédia da mão, com busca, filtro por categoria e comparador).
+- Tradição de referência: a clássica de língua inglesa e francesa (d'Arpentigny, Cheiro, Benham). A fonte do arquivo declara que as atribuições não são achados anatômicos nem evidência sobre personalidade, saúde ou destino.
+- Notas críticas aplicadas como pede a especificação: a linha da Saúde não permite avaliar condições médicas; a linha da Vida não determina a duração da vida; formatos de mão não são teste psicológico (efeito Forer); nodosidades podem ter causa clínica; comprimento de dedos como tema de pesquisa debatida, sem validar a leitura.
+- Bug evitado nos testes: dois verbetes com o mesmo id (monte e linha de Mercúrio); a linha agora é `linha-mercurio`.
+- Objetivos das aulas da Quiromancia corrigidos para "anatomia e observação, tradição e interpretação" (vinham com o texto das camadas de Runas); Cap. 1 a 3 regenerados.
+- **A conferir** (de memória): localizações aproximadas dos montes e das linhas e suas variações entre escolas; atribuições por dedo e por monte nas obras clássicas; razão 2D:4D como tema de pesquisa; origem dos nomes "psíquica" e "filosófica".
+- 484 testes passando.

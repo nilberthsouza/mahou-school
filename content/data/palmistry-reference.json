@@ -1,0 +1,245 @@
+{
+ "source": "Descrições da tradição clássica de língua inglesa e francesa (a linha de d'Arpentigny, Cheiro e Benham), resumidas e escritas de memória pelo editor do curso, com localização aproximada. Os significados são atribuições simbólicas de escolas: não são achados anatômicos nem evidência de personalidade, saúde ou destino. A conferir nas edições citadas na bibliografia do curso.",
+ "categories": {
+  "format": "Formato de mão",
+  "finger": "Dedo",
+  "mount": "Monte",
+  "line": "Linha"
+ },
+ "items": [
+  {
+   "kind": "format",
+   "id": "elementar",
+   "name": "Mão elementar (primitiva)",
+   "where": "Palma larga e espessa, dedos curtos e rígidos, pouca definição das linhas",
+   "planet": "—",
+   "symbol": "Associada, na tradição clássica, ao instinto, à ação física e ao apego ao concreto",
+   "schools": "Algumas escolas a tratam como categoria rara e dão pouco peso a ela"
+  },
+  {
+   "kind": "format",
+   "id": "quadrada",
+   "name": "Mão quadrada (prática)",
+   "where": "Palma quadrada, dedos de base e pontas retas, proporção equilibrada",
+   "planet": "—",
+   "symbol": "Associada à praticidade, à ordem e à regularidade",
+   "schools": "Escolas divergem sobre os limites entre quadrada e filosófica"
+  },
+  {
+   "kind": "format",
+   "id": "conica",
+   "name": "Mão cônica (artística)",
+   "where": "Palma de proporção média, dedos que afunilam, pontas arredondadas",
+   "planet": "—",
+   "symbol": "Associada à sensibilidade, ao gosto estético e ao impulso",
+   "schools": "Alguns autores a veem como a forma mais comum"
+  },
+  {
+   "kind": "format",
+   "id": "psiquica",
+   "name": "Mão psíquica (pontuda)",
+   "where": "Palma estreita e delicada, dedos longos e finos, pontas afiladas",
+   "planet": "—",
+   "symbol": "Associada ao idealismo e à intuição",
+   "schools": "O termo 'psíquica' é de autores do século XIX, sem base anatômica"
+  },
+  {
+   "kind": "format",
+   "id": "filosofica",
+   "name": "Mão filosófica (nodosa)",
+   "where": "Dedos longos com articulações salientes",
+   "planet": "—",
+   "symbol": "Associada à reflexão, à análise e ao pensamento abstrato",
+   "schools": "Nodosidades podem ter causas clínicas, como artrose, e não devem ser lidas como traço"
+  },
+  {
+   "kind": "format",
+   "id": "mista",
+   "name": "Mão mista",
+   "where": "Combina traços de dois ou mais formatos",
+   "planet": "—",
+   "symbol": "Associada, em tradições, à versatilidade e à adaptação",
+   "schools": "Quase toda mão real é mista; por isso o sistema é pouco discriminante"
+  },
+  {
+   "kind": "finger",
+   "id": "indicador",
+   "name": "Dedo indicador (de Júpiter)",
+   "where": "Dedo ao lado do polegar",
+   "planet": "Júpiter",
+   "symbol": "Associado à ambição, à liderança e à autoconfiança",
+   "schools": "Comprimento relativo ao anelar é lido de modos diferentes por escolas"
+  },
+  {
+   "kind": "finger",
+   "id": "medio",
+   "name": "Dedo médio (de Saturno)",
+   "where": "Dedo central, em geral o mais longo",
+   "planet": "Saturno",
+   "symbol": "Associado à seriedade, à prudência e ao senso de responsabilidade",
+   "schools": "Alguns autores veem nele solidão, outros disciplina"
+  },
+  {
+   "kind": "finger",
+   "id": "anelar",
+   "name": "Dedo anelar (de Apolo ou do Sol)",
+   "where": "Dedo ao lado do mínimo",
+   "planet": "Sol (Apolo)",
+   "symbol": "Associado à criatividade, ao brilho pessoal e ao reconhecimento",
+   "schools": "Comparações de comprimento com o indicador são interpretações modernas"
+  },
+  {
+   "kind": "finger",
+   "id": "minimo",
+   "name": "Dedo mínimo (de Mercúrio)",
+   "where": "O menor dedo, no lado externo da mão",
+   "planet": "Mercúrio",
+   "symbol": "Associado à comunicação, à habilidade verbal e aos negócios",
+   "schools": "A inserção baixa ou alta tem leituras divergentes"
+  },
+  {
+   "kind": "finger",
+   "id": "polegar",
+   "name": "Polegar",
+   "where": "Dedo com duas falanges, de grande mobilidade e oposição",
+   "planet": "—",
+   "symbol": "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas",
+   "schools": "Escolas divergem sobre a flexibilidade do polegar e seu significado"
+  },
+  {
+   "kind": "mount",
+   "id": "venus",
+   "name": "Monte de Vênus",
+   "where": "Base do polegar, correspondente à eminência tenar",
+   "planet": "Vênus",
+   "symbol": "Associado ao afeto, à vitalidade e ao prazer",
+   "schools": "A extensão do monte é delimitada de modos distintos por escolas"
+  },
+  {
+   "kind": "mount",
+   "id": "jupiter",
+   "name": "Monte de Júpiter",
+   "where": "Sob a base do indicador",
+   "planet": "Júpiter",
+   "symbol": "Associado à ambição, à liderança e ao orgulho",
+   "schools": "O deslocamento do monte em relação ao dedo é lido de modos distintos"
+  },
+  {
+   "kind": "mount",
+   "id": "saturno",
+   "name": "Monte de Saturno",
+   "where": "Sob a base do dedo médio",
+   "planet": "Saturno",
+   "symbol": "Associado à prudência, à seriedade e à reserva",
+   "schools": "Costuma ser pouco marcado; muitas escolas o veem como 'discreto'"
+  },
+  {
+   "kind": "mount",
+   "id": "apolo",
+   "name": "Monte de Apolo (ou do Sol)",
+   "where": "Sob a base do anelar",
+   "planet": "Sol (Apolo)",
+   "symbol": "Associado à criatividade e ao reconhecimento",
+   "schools": "Há escolas que o chamam só de Sol"
+  },
+  {
+   "kind": "mount",
+   "id": "mercurio",
+   "name": "Monte de Mercúrio",
+   "where": "Sob a base do dedo mínimo",
+   "planet": "Mercúrio",
+   "symbol": "Associado à comunicação, à agilidade e ao comércio",
+   "schools": "A leitura do volume varia entre autores"
+  },
+  {
+   "kind": "mount",
+   "id": "marte-pos",
+   "name": "Monte de Marte positivo",
+   "where": "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida",
+   "planet": "Marte",
+   "symbol": "Associado à coragem ativa e à combatividade",
+   "schools": "Há escolas que o localizam de modo ligeiramente diferente"
+  },
+  {
+   "kind": "mount",
+   "id": "marte-neg",
+   "name": "Monte de Marte negativo",
+   "where": "Entre o monte de Mercúrio e o da Lua, no lado externo da palma",
+   "planet": "Marte",
+   "symbol": "Associado à resistência e ao autocontrole",
+   "schools": "Em algumas escolas é chamado de monte de Marte externo"
+  },
+  {
+   "kind": "mount",
+   "id": "planicie",
+   "name": "Planície de Marte",
+   "where": "Centro da palma, entre os dois montes de Marte",
+   "planet": "Marte",
+   "symbol": "Associada à energia geral e à combatividade",
+   "schools": "Nem todas as escolas tratam a planície como monte"
+  },
+  {
+   "kind": "mount",
+   "id": "lua",
+   "name": "Monte da Lua",
+   "where": "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar",
+   "planet": "Lua",
+   "symbol": "Associado à imaginação, à intuição e à fantasia",
+   "schools": "A extensão do monte varia entre autores"
+  },
+  {
+   "kind": "line",
+   "id": "vida",
+   "name": "Linha da Vida",
+   "where": "Começa entre o polegar e o indicador e contorna o monte de Vênus",
+   "planet": "—",
+   "symbol": "Associada à vitalidade e à experiência física, e não à duração da vida",
+   "schools": "Algumas escolas ligam o comprimento à vitalidade, o que é interpretação sem base clínica"
+  },
+  {
+   "kind": "line",
+   "id": "cabeca",
+   "name": "Linha da Cabeça",
+   "where": "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo",
+   "planet": "—",
+   "symbol": "Associada ao pensamento, ao raciocínio e à tomada de decisão",
+   "schools": "O ponto de origem junto à linha da Vida ou afastado é lido de modos diferentes"
+  },
+  {
+   "kind": "line",
+   "id": "coracao",
+   "name": "Linha do Coração",
+   "where": "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador",
+   "planet": "—",
+   "symbol": "Associada à afetividade e aos vínculos",
+   "schools": "Escolas orientais e ocidentais divergem sobre o ponto final"
+  },
+  {
+   "kind": "line",
+   "id": "destino",
+   "name": "Linha do Destino",
+   "where": "Linha vertical que sobe do punho em direção ao monte de Saturno",
+   "planet": "Saturno",
+   "symbol": "Associada à direção de vida e à carreira",
+   "schools": "Muitas mãos não a têm; escolas diferem sobre o que isso significaria"
+  },
+  {
+   "kind": "line",
+   "id": "sol",
+   "name": "Linha do Sol (ou de Apolo)",
+   "where": "Linha vertical sob o dedo anelar",
+   "planet": "Sol (Apolo)",
+   "symbol": "Associada à expressão, ao reconhecimento e à criatividade",
+   "schools": "Seu aparecimento é variável e interpretado de modos distintos"
+  },
+  {
+   "kind": "line",
+   "id": "linha-mercurio",
+   "name": "Linha de Mercúrio (ou da Saúde)",
+   "where": "Linha diagonal que sobe da base da palma em direção ao monte de Mercúrio",
+   "planet": "Mercúrio",
+   "symbol": "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica",
+   "schools": "Os significados variam muito entre escolas"
+  }
+ ]
+}

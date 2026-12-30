@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch07",
+ "questions": [
+  {
+   "id": "q07-01",
+   "q": "Como se descreve a observação de linha da Vida?",
+   "o": [
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.",
+    "Começa entre o polegar e o indicador e contorna o monte de Vênus.",
+    "Linha diagonal que sobe da base da palma em direção ao monte de Mercúrio.",
+    "Linha vertical sob o dedo anelar."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-02",
+   "q": "Como se descreve a observação de linha do Sol (ou de Apolo)?",
+   "o": [
+    "Linha vertical sob o dedo anelar.",
+    "Linha diagonal que sobe da base da palma em direção ao monte de Mercúrio.",
+    "Começa entre o polegar e o indicador e contorna o monte de Vênus.",
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-03",
+   "q": "Como classificar: \"A leitura de linha do Coração varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-04",
+   "q": "Como classificar: \"Praticantes que estudam linha da Cabeça declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-05",
+   "q": "Como classificar: \"Linha da Vida: começa entre o polegar e o indicador e contorna o monte de Vênus.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-06",
+   "q": "Como classificar: \"Linha da Cabeça: começa perto da linha da Vida e atravessa a palma em direção ao lado externo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-07",
+   "q": "Como se descreve a observação de linha da Cabeça?",
+   "o": [
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.",
+    "Linha vertical que sobe do punho em direção ao monte de Saturno.",
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Linha vertical sob o dedo anelar.",
+    "Começa entre o polegar e o indicador e contorna o monte de Vênus."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-08",
+   "q": "Como classificar: \"A linha da Cabeça mede a inteligência.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-09",
+   "q": "Como classificar: \"A linha da Vida determina a duração da vida.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-10",
+   "q": "Como se descreve a observação de linha do Coração?",
+   "o": [
+    "Começa entre o polegar e o indicador e contorna o monte de Vênus.",
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Linha vertical sob o dedo anelar.",
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.",
+    "Linha diagonal que sobe da base da palma em direção ao monte de Mercúrio."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-11",
+   "q": "Como classificar: \"A tradição clássica atribui a linha da Vida um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-12",
+   "q": "Qual planeta a tradição associa a linha do Destino?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Saturno",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-13",
+   "q": "Qual planeta a tradição associa a linha do Sol (ou de Apolo)?",
+   "o": [
+    "Sol (Apolo)",
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-14",
+   "q": "Como se descreve a observação de linha do Destino?",
+   "o": [
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Começa entre o polegar e o indicador e contorna o monte de Vênus.",
+    "Linha vertical sob o dedo anelar.",
+    "Linha vertical que sobe do punho em direção ao monte de Saturno.",
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-15",
+   "q": "Como classificar: \"Praticantes que estudam linha da Vida declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-16",
+   "q": "A que a tradição associa linha do Coração?",
+   "o": [
+    "Associada à vitalidade e à experiência física, e não à duração da vida.",
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+    "Associada à afetividade e aos vínculos.",
+    "Associada à expressão, ao reconhecimento e à criatividade.",
+    "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-17",
+   "q": "Como classificar: \"Linha do Destino: linha vertical que sobe do punho em direção ao monte de Saturno.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-18",
+   "q": "A linha da Vida determina a duração da vida?",
+   "o": [
+    "Não",
+    "Sim",
+    "Sim, o comprimento",
+    "Sim, a profundidade",
+    "Sim, as ilhas"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-19",
+   "q": "Como classificar: \"A tradição clássica atribui a linha do Coração um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-20",
+   "q": "Como classificar: \"Linha do Coração: percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-21",
+   "q": "Como se descreve a observação de linha de Mercúrio (ou da Saúde)?",
+   "o": [
+    "Linha vertical que sobe do punho em direção ao monte de Saturno.",
+    "Linha diagonal que sobe da base da palma em direção ao monte de Mercúrio.",
+    "Percorre a palma abaixo dos dedos, do lado externo em direção ao indicador.",
+    "Começa perto da linha da Vida e atravessa a palma em direção ao lado externo.",
+    "Linha vertical sob o dedo anelar."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-22",
+   "q": "Como classificar: \"A linha da Vida tem sua posição descrita entre o polegar e o indicador.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Descrição."
+  },
+  {
+   "id": "q07-23",
+   "q": "Como classificar: \"A leitura de linha da Cabeça varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-24",
+   "q": "A que a tradição associa linha da Cabeça?",
+   "o": [
+    "Associada à afetividade e aos vínculos.",
+    "Associada à direção de vida e à carreira.",
+    "Associada à expressão, ao reconhecimento e à criatividade.",
+    "Associada à vitalidade e à experiência física, e não à duração da vida.",
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-25",
+   "q": "Qual planeta a tradição associa a linha de Mercúrio (ou da Saúde)?",
+   "o": [
+    "Mercúrio",
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-26",
+   "q": "A que a tradição associa linha do Sol (ou de Apolo)?",
+   "o": [
+    "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+    "Associada à vitalidade e à experiência física, e não à duração da vida.",
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+    "Associada à expressão, ao reconhecimento e à criatividade.",
+    "Associada à afetividade e aos vínculos."
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-27",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q07-28",
+   "q": "Como classificar: \"A tradição clássica atribui a linha do Destino um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-29",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "q07-30",
+   "q": "Como classificar: \"A tradição clássica atribui a linha da Cabeça um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-31",
+   "q": "Como classificar: \"Nem todas as mãos têm a linha do Destino.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "q07-32",
+   "q": "Como classificar: \"A linha do Coração prevê o amor.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-33",
+   "q": "Como classificar: \"A leitura de linha da Vida varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-34",
+   "q": "Como classificar: \"Praticantes que estudam linha do Coração declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-35",
+   "q": "Como classificar: \"A linha da Saúde permite avaliar condições médicas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-36",
+   "q": "Como classificar: \"A leitura de linha do Destino varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-37",
+   "q": "A que a tradição associa linha da Vida?",
+   "o": [
+    "Associada à vitalidade e à experiência física, e não à duração da vida.",
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+    "Associada à afetividade e aos vínculos.",
+    "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+    "Associada à expressão, ao reconhecimento e à criatividade."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-38",
+   "q": "A que a tradição associa linha de Mercúrio (ou da Saúde)?",
+   "o": [
+    "Associada à direção de vida e à carreira.",
+    "Associada à comunicação e à atividade; o nome 'Saúde' não autoriza avaliação clínica.",
+    "Associada à afetividade e aos vínculos.",
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+    "Associada à expressão, ao reconhecimento e à criatividade."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-39",
+   "q": "Como classificar: \"A linha do Destino mostra a carreira futura.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q07-40",
+   "q": "A que a tradição associa linha do Destino?",
+   "o": [
+    "Associada ao pensamento, ao raciocínio e à tomada de decisão.",
+    "Associada à vitalidade e à experiência física, e não à duração da vida.",
+    "Associada à direção de vida e à carreira.",
+    "Associada à expressão, ao reconhecimento e à criatividade.",
+    "Associada à afetividade e aos vínculos."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

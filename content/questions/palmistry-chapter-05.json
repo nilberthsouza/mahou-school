@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch05",
+ "questions": [
+  {
+   "id": "q05-01",
+   "q": "A que a tradição associa polegar?",
+   "o": [
+    "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+    "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+    "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+    "Associado à ambição, à liderança e à autoconfiança.",
+    "Associado à comunicação, à habilidade verbal e aos negócios."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-02",
+   "q": "Qual planeta a tradição associa a dedo mínimo (de Mercúrio)?",
+   "o": [
+    "Mercúrio",
+    "Júpiter",
+    "Lua",
+    "Marte",
+    "Saturno"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-03",
+   "q": "Como classificar: \"Todos os autores atribuem o mesmo sentido a dedos nodosos.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-04",
+   "q": "Qual planeta a tradição associa a dedo anelar (de Apolo ou do Sol)?",
+   "o": [
+    "Júpiter",
+    "Sol (Apolo)",
+    "Lua",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-05",
+   "q": "Qual dedo a tradição liga a Saturno?",
+   "o": [
+    "Indicador",
+    "Anelar",
+    "Mínimo",
+    "Médio",
+    "Polegar"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-06",
+   "q": "Como classificar: \"Dedo indicador (de Júpiter): dedo ao lado do polegar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-07",
+   "q": "Como classificar: \"A tradição clássica atribui a dedo anelar (de Apolo ou do Sol) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-08",
+   "q": "A que a tradição associa dedo mínimo (de Mercúrio)?",
+   "o": [
+    "Associado à ambição, à liderança e à autoconfiança.",
+    "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+    "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+    "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+    "Associado à comunicação, à habilidade verbal e aos negócios."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-09",
+   "q": "Como se descreve a observação de dedo anelar (de Apolo ou do Sol)?",
+   "o": [
+    "Dedo central, em geral o mais longo.",
+    "Dedo ao lado do mínimo.",
+    "Dedo com duas falanges, de grande mobilidade e oposição.",
+    "Dedo ao lado do polegar.",
+    "O menor dedo, no lado externo da mão."
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-10",
+   "q": "Como classificar: \"A tradição clássica atribui a dedo mínimo (de Mercúrio) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-11",
+   "q": "Como classificar: \"Dedo anelar (de Apolo ou do Sol): dedo ao lado do mínimo.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-12",
+   "q": "Como classificar: \"O dedo mínimo curto indica falta de talento.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-13",
+   "q": "A que a tradição associa dedo indicador (de Júpiter)?",
+   "o": [
+    "Associado à ambição, à liderança e à autoconfiança.",
+    "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+    "Associado à comunicação, à habilidade verbal e aos negócios.",
+    "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+    "Associado à criatividade, ao brilho pessoal e ao reconhecimento."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-14",
+   "q": "Como classificar: \"O comprimento do indicador revela a personalidade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-15",
+   "q": "Como classificar: \"O dedo indicador longo revela um líder.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-16",
+   "q": "Como classificar: \"A leitura de dedo médio (de Saturno) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-17",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "q05-18",
+   "q": "A que a tradição associa dedo médio (de Saturno)?",
+   "o": [
+    "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+    "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+    "Associado à comunicação, à habilidade verbal e aos negócios.",
+    "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+    "Associado à ambição, à liderança e à autoconfiança."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-19",
+   "q": "Como classificar: \"Praticantes que estudam dedo anelar (de Apolo ou do Sol) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-20",
+   "q": "Como classificar: \"A tradição clássica atribui a dedo indicador (de Júpiter) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-21",
+   "q": "Como classificar: \"Dedo médio (de Saturno): dedo central, em geral o mais longo.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-22",
+   "q": "Como classificar: \"A leitura de dedo mínimo (de Mercúrio) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-23",
+   "q": "A que a tradição associa dedo anelar (de Apolo ou do Sol)?",
+   "o": [
+    "Associado à seriedade, à prudência e ao senso de responsabilidade.",
+    "Associado à vontade (falange da ponta) e à lógica (falange do meio), nas escolas clássicas.",
+    "Associado à criatividade, ao brilho pessoal e ao reconhecimento.",
+    "Associado à ambição, à liderança e à autoconfiança.",
+    "Associado à comunicação, à habilidade verbal e aos negócios."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-24",
+   "q": "Como se descreve a observação de dedo mínimo (de Mercúrio)?",
+   "o": [
+    "Dedo ao lado do polegar.",
+    "Dedo com duas falanges, de grande mobilidade e oposição.",
+    "Dedo ao lado do mínimo.",
+    "Dedo central, em geral o mais longo.",
+    "O menor dedo, no lado externo da mão."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-25",
+   "q": "Como classificar: \"O polegar tem duas falanges.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado anatômico."
+  },
+  {
+   "id": "q05-26",
+   "q": "Como classificar: \"A leitura de dedo anelar (de Apolo ou do Sol) varia entre escolas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-27",
+   "q": "Como classificar: \"Praticantes que estudam dedo médio (de Saturno) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-28",
+   "q": "Como se descreve a observação de dedo indicador (de Júpiter)?",
+   "o": [
+    "Dedo central, em geral o mais longo.",
+    "O menor dedo, no lado externo da mão.",
+    "Dedo ao lado do polegar.",
+    "Dedo com duas falanges, de grande mobilidade e oposição.",
+    "Dedo ao lado do mínimo."
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-29",
+   "q": "Como se descreve a observação de dedo médio (de Saturno)?",
+   "o": [
+    "Dedo central, em geral o mais longo.",
+    "Dedo com duas falanges, de grande mobilidade e oposição.",
+    "O menor dedo, no lado externo da mão.",
+    "Dedo ao lado do mínimo.",
+    "Dedo ao lado do polegar."
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-30",
+   "q": "Como se descreve a observação de polegar?",
+   "o": [
+    "Dedo central, em geral o mais longo.",
+    "Dedo ao lado do mínimo.",
+    "Dedo ao lado do polegar.",
+    "O menor dedo, no lado externo da mão.",
+    "Dedo com duas falanges, de grande mobilidade e oposição."
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-31",
+   "q": "Como classificar: \"Dedo mínimo (de Mercúrio): o menor dedo, no lado externo da mão.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-32",
+   "q": "Como classificar: \"Praticantes que estudam dedo indicador (de Júpiter) declaram a tradição de referência antes de interpretar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-33",
+   "q": "A inclinação de dedos pode vir de:",
+   "o": [
+    "Destino",
+    "Planetas",
+    "Signos",
+    "Artrose, lesão ou hábito",
+    "Sorte"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-34",
+   "q": "Como classificar: \"A tradição clássica atribui a dedo médio (de Saturno) um simbolismo próprio.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-35",
+   "q": "Quantas falanges tem o polegar?",
+   "o": [
+    "3",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-36",
+   "q": "Qual planeta a tradição associa a dedo indicador (de Júpiter)?",
+   "o": [
+    "Lua",
+    "Marte",
+    "Mercúrio",
+    "Saturno",
+    "Júpiter"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-37",
+   "q": "Como classificar: \"A leitura de dedo indicador (de Júpiter) varia entre escolas.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-38",
+   "q": "Como classificar: \"O polegar flexível indica uma pessoa instável.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q05-39",
+   "q": "Como classificar: \"Medidas de comprimento de dedos são estudadas em pesquisas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "q05-40",
+   "q": "Qual planeta a tradição associa a dedo médio (de Saturno)?",
+   "o": [
+    "Júpiter",
+    "Lua",
+    "Saturno",
+    "Marte",
+    "Mercúrio"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

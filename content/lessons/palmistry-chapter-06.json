@@ -1,0 +1,881 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Monte de Vênus e Monte de Júpiter.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Monte de Vênus e Monte de Júpiter"
+    },
+    {
+     "type": "p",
+     "text": "Monte de Vênus. Observação: Base do polegar, correspondente à eminência tenar. Atribuição da tradição clássica: associado ao afeto, à vitalidade e ao prazer. Variação entre escolas: a extensão do monte é delimitada de modos distintos por escolas."
+    },
+    {
+     "type": "p",
+     "text": "Monte de Júpiter. Observação: Sob a base do indicador. Atribuição da tradição clássica: associado à ambição, à liderança e ao orgulho. Variação entre escolas: o deslocamento do monte em relação ao dedo é lido de modos distintos."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Monte de Vênus",
+       "Base do polegar, correspondente à eminência tenar",
+       "Associado ao afeto, à vitalidade e ao prazer"
+      ],
+      [
+       "Monte de Júpiter",
+       "Sob a base do indicador",
+       "Associado à ambição, à liderança e ao orgulho"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Monte de Vênus",
+       "Associado ao afeto, à vitalidade e ao prazer."
+      ],
+      [
+       "Monte de Júpiter",
+       "Associado à ambição, à liderança e ao orgulho."
+      ],
+      [
+       "Observação: Monte de Vênus",
+       "Base do polegar, correspondente à eminência tenar."
+      ],
+      [
+       "Observação: Monte de Júpiter",
+       "Sob a base do indicador."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Monte de Vênus: base do polegar, correspondente à eminência tenar."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve monte de Vênus assim: associado ao afeto, à vitalidade e ao prazer."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de monte de Júpiter é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um monte de Vênus alto revela uma pessoa afetuosa é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa monte de Vênus?",
+     "o": [
+      "Associado ao afeto, à vitalidade e ao prazer.",
+      "Associado à resistência e ao autocontrole.",
+      "Associado à ambição, à liderança e ao orgulho.",
+      "Associado à prudência, à seriedade e à reserva.",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Monte de Vênus",
+       "Associado ao afeto, à vitalidade e ao prazer."
+      ],
+      [
+       "Monte de Júpiter",
+       "Associado à ambição, à liderança e ao orgulho."
+      ],
+      [
+       "Observação: Monte de Vênus",
+       "Base do polegar, correspondente à eminência tenar."
+      ],
+      [
+       "Observação: Monte de Júpiter",
+       "Sob a base do indicador."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um monte de Vênus alto revela uma pessoa afetuosa: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Monte de Vênus",
+      "Monte de Júpiter",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Monte de Saturno e Monte de Apolo (ou do Sol).",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Monte de Saturno e Monte de Apolo (ou do Sol)"
+    },
+    {
+     "type": "p",
+     "text": "Monte de Saturno. Observação: Sob a base do dedo médio. Atribuição da tradição clássica: associado à prudência, à seriedade e à reserva. Variação entre escolas: costuma ser pouco marcado; muitas escolas o veem como 'discreto'."
+    },
+    {
+     "type": "p",
+     "text": "Monte de Apolo (ou do Sol). Observação: Sob a base do anelar. Atribuição da tradição clássica: associado à criatividade e ao reconhecimento. Variação entre escolas: há escolas que o chamam só de Sol."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Monte de Saturno",
+       "Sob a base do dedo médio",
+       "Associado à prudência, à seriedade e à reserva"
+      ],
+      [
+       "Monte de Apolo (ou do Sol)",
+       "Sob a base do anelar",
+       "Associado à criatividade e ao reconhecimento"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Monte de Saturno",
+       "Associado à prudência, à seriedade e à reserva."
+      ],
+      [
+       "Monte de Apolo (ou do Sol)",
+       "Associado à criatividade e ao reconhecimento."
+      ],
+      [
+       "Observação: Monte de Saturno",
+       "Sob a base do dedo médio."
+      ],
+      [
+       "Observação: Monte de Apolo (ou do Sol)",
+       "Sob a base do anelar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Monte de Saturno: sob a base do dedo médio."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve monte de Saturno assim: associado à prudência, à seriedade e à reserva."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de monte de Apolo (ou do Sol) é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o monte de Saturno determina a solidão é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa monte de Saturno?",
+     "o": [
+      "Associado à imaginação, à intuição e à fantasia.",
+      "Associado à ambição, à liderança e ao orgulho.",
+      "Associado à prudência, à seriedade e à reserva.",
+      "Associada à energia geral e à combatividade.",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Monte de Saturno",
+       "Associado à prudência, à seriedade e à reserva."
+      ],
+      [
+       "Monte de Apolo (ou do Sol)",
+       "Associado à criatividade e ao reconhecimento."
+      ],
+      [
+       "Observação: Monte de Saturno",
+       "Sob a base do dedo médio."
+      ],
+      [
+       "Observação: Monte de Apolo (ou do Sol)",
+       "Sob a base do anelar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O monte de Saturno determina a solidão: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Monte de Saturno",
+      "Monte de Apolo (ou do Sol)",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Monte de Mercúrio e Monte de Marte positivo.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Monte de Mercúrio e Monte de Marte positivo"
+    },
+    {
+     "type": "p",
+     "text": "Monte de Mercúrio. Observação: Sob a base do dedo mínimo. Atribuição da tradição clássica: associado à comunicação, à agilidade e ao comércio. Variação entre escolas: a leitura do volume varia entre autores."
+    },
+    {
+     "type": "p",
+     "text": "Monte de Marte positivo. Observação: Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida. Atribuição da tradição clássica: associado à coragem ativa e à combatividade. Variação entre escolas: há escolas que o localizam de modo ligeiramente diferente."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Monte de Mercúrio",
+       "Sob a base do dedo mínimo",
+       "Associado à comunicação, à agilidade e ao comércio"
+      ],
+      [
+       "Monte de Marte positivo",
+       "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida",
+       "Associado à coragem ativa e à combatividade"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Monte de Mercúrio",
+       "Associado à comunicação, à agilidade e ao comércio."
+      ],
+      [
+       "Monte de Marte positivo",
+       "Associado à coragem ativa e à combatividade."
+      ],
+      [
+       "Observação: Monte de Mercúrio",
+       "Sob a base do dedo mínimo."
+      ],
+      [
+       "Observação: Monte de Marte positivo",
+       "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Monte de Mercúrio: sob a base do dedo mínimo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve monte de Mercúrio assim: associado à comunicação, à agilidade e ao comércio."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de monte de Marte positivo é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o monte de Mercúrio prevê sucesso nos negócios é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa monte de Mercúrio?",
+     "o": [
+      "Associado ao afeto, à vitalidade e ao prazer.",
+      "Associado à criatividade e ao reconhecimento.",
+      "Associado à ambição, à liderança e ao orgulho.",
+      "Associado à comunicação, à agilidade e ao comércio.",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Monte de Mercúrio",
+       "Associado à comunicação, à agilidade e ao comércio."
+      ],
+      [
+       "Monte de Marte positivo",
+       "Associado à coragem ativa e à combatividade."
+      ],
+      [
+       "Observação: Monte de Mercúrio",
+       "Sob a base do dedo mínimo."
+      ],
+      [
+       "Observação: Monte de Marte positivo",
+       "Entre o monte de Júpiter e o de Vênus, dentro da palma, acima da linha da Vida."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O monte de Mercúrio prevê sucesso nos negócios: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Monte de Mercúrio",
+      "Monte de Marte positivo",
+      "Observar",
+      "Declarar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Monte de Marte negativo e Planície de Marte e Monte da Lua.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Monte de Marte negativo e Planície de Marte e Monte da Lua"
+    },
+    {
+     "type": "p",
+     "text": "Monte de Marte negativo. Observação: Entre o monte de Mercúrio e o da Lua, no lado externo da palma. Atribuição da tradição clássica: associado à resistência e ao autocontrole. Variação entre escolas: em algumas escolas é chamado de monte de Marte externo."
+    },
+    {
+     "type": "p",
+     "text": "Planície de Marte. Observação: Centro da palma, entre os dois montes de Marte. Atribuição da tradição clássica: associada à energia geral e à combatividade. Variação entre escolas: nem todas as escolas tratam a planície como monte."
+    },
+    {
+     "type": "p",
+     "text": "Monte da Lua. Observação: Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar. Atribuição da tradição clássica: associado à imaginação, à intuição e à fantasia. Variação entre escolas: a extensão do monte varia entre autores."
+    },
+    {
+     "type": "p",
+     "text": "Regra do curso: descreva primeiro a estrutura em termos neutros (camada anatômica), depois diga qual tradição você segue e só então registre a atribuição simbólica, sem apresentá-la como fato sobre a pessoa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação",
+      "Atribuição tradicional"
+     ],
+     "rows": [
+      [
+       "Monte de Marte negativo",
+       "Entre o monte de Mercúrio e o da Lua, no lado externo da palma",
+       "Associado à resistência e ao autocontrole"
+      ],
+      [
+       "Planície de Marte",
+       "Centro da palma, entre os dois montes de Marte",
+       "Associada à energia geral e à combatividade"
+      ],
+      [
+       "Monte da Lua",
+       "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar",
+       "Associado à imaginação, à intuição e à fantasia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Monte de Marte negativo",
+       "Associado à resistência e ao autocontrole."
+      ],
+      [
+       "Planície de Marte",
+       "Associada à energia geral e à combatividade."
+      ],
+      [
+       "Monte da Lua",
+       "Associado à imaginação, à intuição e à fantasia."
+      ],
+      [
+       "Observação: Monte de Marte negativo",
+       "Entre o monte de Mercúrio e o da Lua, no lado externo da palma."
+      ],
+      [
+       "Observação: Planície de Marte",
+       "Centro da palma, entre os dois montes de Marte."
+      ],
+      [
+       "Observação: Monte da Lua",
+       "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Monte de Marte negativo: entre o monte de Mercúrio e o da Lua, no lado externo da palma."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição clássica descreve monte de Marte negativo assim: associado à resistência e ao autocontrole."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura de monte de Marte negativo é interpretação que varia entre escolas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Em estudo, registre a tradição de referência antes de interpretar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o monte da Lua indica problemas mentais é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A que a tradição associa monte de Marte negativo?",
+     "o": [
+      "Associado à comunicação, à agilidade e ao comércio.",
+      "Associado à resistência e ao autocontrole.",
+      "Associado ao afeto, à vitalidade e ao prazer.",
+      "Associado à coragem ativa e à combatividade.",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Monte de Marte negativo",
+       "Associado à resistência e ao autocontrole."
+      ],
+      [
+       "Planície de Marte",
+       "Associada à energia geral e à combatividade."
+      ],
+      [
+       "Monte da Lua",
+       "Associado à imaginação, à intuição e à fantasia."
+      ],
+      [
+       "Observação: Monte de Marte negativo",
+       "Entre o monte de Mercúrio e o da Lua, no lado externo da palma."
+      ],
+      [
+       "Observação: Planície de Marte",
+       "Centro da palma, entre os dois montes de Marte."
+      ],
+      [
+       "Observação: Monte da Lua",
+       "Base da palma, do lado oposto ao polegar, correspondente à eminência hipotênar."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O monte da Lua indica problemas mentais: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Monte de Marte negativo",
+      "Planície de Marte",
+      "Monte da Lua",
+      "Observar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o tema: Volume, interação entre montes e escolas.",
+      "Separar anatomia e observação, tradição e interpretação.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Volume, interação entre montes e escolas"
+    },
+    {
+     "type": "p",
+     "text": "A tradição classifica cada monte como desenvolvido (volume visível), plano (pouco volume) ou pouco definido, e lê sua combinação com os montes vizinhos e com as linhas que o tocam. Na prática, o volume depende de peso corporal, idade, atividade e iluminação, e as fronteiras entre montes são imprecisas. Escolas diferem sobre a extensão de cada monte e sobre o significado de montes deslocados. Para estudo, localize o monte, descreva-o em termos neutros e registre a tradição usada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Estado",
+      "Descrição"
+     ],
+     "rows": [
+      [
+       "Desenvolvido",
+       "Volume visível"
+      ],
+      [
+       "Plano",
+       "Pouco volume"
+      ],
+      [
+       "Pouco definido",
+       "Limites imprecisos"
+      ],
+      [
+       "Deslocado",
+       "Volume fora da posição usual"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Monte desenvolvido",
+       "Com volume visível."
+      ],
+      [
+       "Monte plano",
+       "Com pouco volume."
+      ],
+      [
+       "Deslocamento",
+       "Monte fora de posição."
+      ],
+      [
+       "Interação",
+       "Combinação com vizinhos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O volume dos montes varia com peso, idade e atividade."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As escolas diferem na extensão de cada monte."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura da interação entre montes é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar a tradição usada é parte do método."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o volume de um monte mede um traço de caráter é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O volume dos montes depende de:",
+     "o": [
+      "Apenas do destino",
+      "Apenas dos planetas",
+      "Apenas da sorte",
+      "Peso, idade e atividade, entre outros",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Monte desenvolvido",
+       "Com volume visível."
+      ],
+      [
+       "Monte plano",
+       "Com pouco volume."
+      ],
+      [
+       "Deslocamento",
+       "Monte fora de posição."
+      ],
+      [
+       "Interação",
+       "Combinação com vizinhos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O volume de um monte mede um traço de caráter: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar",
+      "Descrever",
+      "Classificar",
+      "Registrar a tradição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
