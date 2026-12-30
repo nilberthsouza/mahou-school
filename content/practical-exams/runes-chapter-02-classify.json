@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre os sistemas rúnicos",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: Há bancos de dados abertos de inscrições.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: O estudo crítico exige distinguir tipos de afirmação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Praticantes citam poemas rúnicos para sustentar interpretações.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: O Futhorc chegou a 33 caracteres.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: O Younger Futhark perdeu o poder do Elder.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: Na tradição moderna, os três Ættir são associados a deuses específicos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Cada comunidade tem seus critérios de autoridade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Os nomes das runas são reconstruções a partir de fontes tardias.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: Os poemas rúnicos são manuais de adivinhação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Os nomes das runas aparecem nas inscrições antigas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: O Elder Futhark tem 24 runas e a ordem é atestada em Kylver e Vadstena.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Cada leitura de inscrição é interpretação passível de revisão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: O Younger Futhark tem 16 runas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Cada runa tem um único som em todas as épocas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Estudiosos discutem as razões da redução para 16 runas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Existem ferramentas digitais de transliteração.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: A tradição divinatória moderna usa o Elder Futhark.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O Younger Futhark tem variantes de ramo longo e de ramo curto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: O poema rúnico anglo-saxão é conhecido por uma edição de 1705.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: A transliteração é uma convenção da runologia.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Poemas rúnicos preservam tradições sobre os nomes das runas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Só uma leitura de cada inscrição é possível.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  }
+ ]
+}

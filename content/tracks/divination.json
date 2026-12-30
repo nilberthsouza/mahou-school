@@ -1,98 +1,98 @@
 {
- "id": "divination",
- "order": "I",
- "title": "Trilha I — Sistemas Divinatórios",
- "symbol": "☉",
- "description": "Técnicas de leitura simbólica: do Tarot ao scrying.",
- "level": "Iniciante",
- "courses": [
-  {
-   "id": "tarot",
-   "title": "Tarot — Fundamentos e Prática Interpretativa",
-   "description": "Da história do Tarot à leitura interpretativa de tiragens, com provas teórica e prática.",
-   "level": "Iniciante",
-   "status": "ready",
-   "prerequisites": []
-  },
-  {
-   "id": "iching",
-   "title": "I Ching — O Livro das Mutações",
-   "description": "História, filosofia, estrutura matemática, trigramas, 64 hexagramas, métodos de consulta e interpretação do clássico chinês das mutações.",
-   "level": "Iniciante",
-   "status": "ready",
-   "prerequisites": []
-  },
-  {
-   "id": "geomancy",
-   "title": "Geomancia — A Ciência das Figuras",
-   "description": "História, matemática, as 16 figuras, o escudo geomântico, as doze casas e a interpretação da geomancia divinatória, com provas teórica e prática.",
-   "level": "Iniciante",
-   "status": "ready",
-   "prerequisites": []
-  },
-  {
-   "id": "runes",
-   "title": "Runas",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "astrology",
-   "title": "Astrologia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "palmistry",
-   "title": "Quiromancia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "bibliomancy",
-   "title": "Bibliomancia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "oneiromancy",
-   "title": "Oniromancia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "numerology",
-   "title": "Numerologia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "scrying",
-   "title": "Scrying",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  },
-  {
-   "id": "hydromancy",
-   "title": "Hidromancia",
-   "description": "Em planejamento. Conteúdo ainda não publicado.",
-   "level": "Iniciante",
-   "status": "planned",
-   "prerequisites": []
-  }
- ]
+  "id": "divination",
+  "order": "I",
+  "title": "Trilha I — Sistemas Divinatórios",
+  "symbol": "☉",
+  "description": "Técnicas de leitura simbólica: do Tarot ao scrying.",
+  "level": "Iniciante",
+  "courses": [
+    {
+      "id": "tarot",
+      "title": "Tarot — Fundamentos e Prática Interpretativa",
+      "description": "Da história do Tarot à leitura interpretativa de tiragens, com provas teórica e prática.",
+      "level": "Iniciante",
+      "status": "ready",
+      "prerequisites": []
+    },
+    {
+      "id": "iching",
+      "title": "I Ching — O Livro das Mutações",
+      "description": "História, filosofia, estrutura matemática, trigramas, 64 hexagramas, métodos de consulta e interpretação do clássico chinês das mutações.",
+      "level": "Iniciante",
+      "status": "ready",
+      "prerequisites": []
+    },
+    {
+      "id": "geomancy",
+      "title": "Geomancia — A Ciência das Figuras",
+      "description": "História, matemática, as 16 figuras, o escudo geomântico, as doze casas e a interpretação da geomancia divinatória, com provas teórica e prática.",
+      "level": "Iniciante",
+      "status": "ready",
+      "prerequisites": []
+    },
+    {
+      "id": "runes",
+      "title": "Runas — História, Simbolismo e Prática Divinatória",
+      "description": "Sistemas rúnicos, Elder Futhark e consulta divinatória com método e senso crítico, separando evidência histórica, tradição mitológica e esoterismo moderno.",
+      "level": "Iniciante",
+      "status": "ready",
+      "prerequisites": []
+    },
+    {
+      "id": "astrology",
+      "title": "Astrologia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "palmistry",
+      "title": "Quiromancia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "bibliomancy",
+      "title": "Bibliomancia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "oneiromancy",
+      "title": "Oniromancia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "numerology",
+      "title": "Numerologia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "scrying",
+      "title": "Scrying",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    },
+    {
+      "id": "hydromancy",
+      "title": "Hidromancia",
+      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "level": "Iniciante",
+      "status": "planned",
+      "prerequisites": []
+    }
+  ]
 }

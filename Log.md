@@ -449,3 +449,10 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Grafias: o catálogo mantém os nomes comuns (Gamigin, Bathin, Uvall, Camio, Cimejes) e agora registra as formas de Mathers como variantes (Samigina, Bathim, Vual, Caim, Cimeies). Três atribuições foram ajustadas (Gamigin, Gusion, Balam).
 - Divergências entre Mathers e Sloane ficam em `legionsSloane3825`: Marax 36, Focalor 348 (provável erro de cópia), Vine 35, Ose 3, Valac 30 e Belial 80. A página mostra o valor do Sloane sob o de Mathers.
 - Limites: Bael (66), Paimon (200) e Gremory (26) foram conferidos só no Sloane, porque a extração automática da transcrição de 1904 não os alcançou. A Pseudomonarchia de Weyer não foi conferida. As datas e obras dos Cap. 8 a 14 (Reuchlin, Liber 777, Kieckhefer, Davies, Klaassen) continuam sem conferência.
+
+## 2026-12-30 (50) — Runas: Módulo I (Cap. 1–3) (branch feat/runas)
+- Curso `runes` (Trilha Divinação) com os 14 capítulos da especificação (`Downloads/estrutura_curricular_runas.md`). Cap. 1 (história das runas), Cap. 2 (sistemas rúnicos) e Cap. 3 (mitologia e cosmologia nórdica) `ready`; Cap. 4 a 14 `planned`.
+- Cada capítulo pronto: 5 aulas com 4 exercícios, 40 questões, prática de classificação (24 itens). Testes em `tests/runes.test.mjs`.
+- Diretriz da especificação aplicada: três camadas (histórica, mitológica/tradicional, esotérica moderna) mapeadas nas cinco categorias da prática; nenhuma correspondência moderna é tratada como histórica, e o Futhark Armanen, a runa em branco (Blum, 1982) e a apropriação nazista de símbolos aparecem com contexto crítico.
+- A conferir (escritos de memória, sem checagem em fonte): datas e peças do Cap. 1 (Vimose, Øvre Stabu, Kylver, Vadstena, Rök, Jelling, Bryggen), contagens de runas do Futhorc, estrofes do Hávamál e obras citadas (Birkett, MacLeod e Mees, Düwel, Thorsson, Blum).
+- Pendente de módulos seguintes: enciclopédia das 24 runas (dados e fichas), laboratório de consulta, construtor de bindrunes, decodificador de inscrições e diário rúnico.

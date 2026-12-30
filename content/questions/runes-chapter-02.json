@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch02",
+ "questions": [
+  {
+   "id": "r02-01",
+   "q": "Qual o problema do Younger Futhark?",
+   "o": [
+    "Não tinha vogais",
+    "Tinha 40 runas",
+    "Uma runa valia vários sons",
+    "Era só decorativo",
+    "Era secreto"
+   ],
+   "a": 2,
+   "e": "Ambiguidade."
+  },
+  {
+   "id": "r02-02",
+   "q": "Como classificar: \"O Younger Futhark tem variantes de ramo longo e de ramo curto.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-03",
+   "q": "Quem escreveu Runelore?",
+   "o": [
+    "Tom Birkett",
+    "Klaus Düwel",
+    "Ralph Blum",
+    "Ole Worm",
+    "Edred Thorsson"
+   ],
+   "a": 4,
+   "e": "Bibliografia."
+  },
+  {
+   "id": "r02-04",
+   "q": "Como classificar: \"A transliteração é uma convenção da runologia.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-05",
+   "q": "A runologia usa:",
+   "o": [
+    "Intuição",
+    "Boatos",
+    "Anúncios",
+    "Bancos de dados e edições comparadas",
+    "Lendas"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r02-06",
+   "q": "O que é normalização?",
+   "o": [
+    "Reconstrução da língua do texto",
+    "Desenho de runas",
+    "Cópia",
+    "Tradução",
+    "Edição"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "r02-07",
+   "q": "Como classificar: \"O Younger Futhark perdeu o poder do Elder.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-08",
+   "q": "Como classificar: \"Poemas rúnicos preservam tradições sobre os nomes das runas.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-09",
+   "q": "O que é transliteração?",
+   "o": [
+    "Tradução literal",
+    "Conversão de runas em letras convencionais",
+    "Adivinhação",
+    "Desenho",
+    "Edição"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "r02-10",
+   "q": "Quem escreveu Runes: A Concise History?",
+   "o": [
+    "Edred Thorsson",
+    "Ralph Blum",
+    "Guido von List",
+    "Tom Birkett",
+    "Odin"
+   ],
+   "a": 3,
+   "e": "Bibliografia."
+  },
+  {
+   "id": "r02-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "r02-12",
+   "q": "Quantas runas tem o Elder Futhark?",
+   "o": [
+    "16",
+    "18",
+    "24",
+    "26",
+    "33"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-13",
+   "q": "Como classificar: \"Praticantes citam poemas rúnicos para sustentar interpretações.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-14",
+   "q": "O que é runologia?",
+   "o": [
+    "Adivinhação",
+    "Poesia",
+    "Cartografia",
+    "Estudo acadêmico das inscrições rúnicas",
+    "Teologia"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "r02-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r02-16",
+   "q": "Como classificar: \"O Futhorc chegou a 33 caracteres.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-17",
+   "q": "Como classificar: \"A tradição divinatória moderna usa o Elder Futhark.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-18",
+   "q": "Como classificar: \"Os poemas rúnicos são manuais de adivinhação.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-19",
+   "q": "Como classificar: \"Existem ferramentas digitais de transliteração.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-20",
+   "q": "Como classificar: \"Estudiosos discutem as razões da redução para 16 runas.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-21",
+   "q": "Como classificar: \"O Younger Futhark tem 16 runas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-22",
+   "q": "Como classificar: \"Cada runa tem um único som em todas as épocas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-23",
+   "q": "O poema rúnico anglo-saxão é conhecido por:",
+   "o": [
+    "Pedra de Kylver",
+    "Pedra de Rök",
+    "Edição de 1705",
+    "Bracteado",
+    "Bryggen"
+   ],
+   "a": 2,
+   "e": "Hickes."
+  },
+  {
+   "id": "r02-24",
+   "q": "Como classificar: \"Há bancos de dados abertos de inscrições.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r02-26",
+   "q": "O que é Runic Amulets and Magic Objects?",
+   "o": [
+    "Livro de adivinhação",
+    "Poema",
+    "Pedra",
+    "Estudo acadêmico de MacLeod e Mees",
+    "Manuscrito"
+   ],
+   "a": 3,
+   "e": "Bibliografia."
+  },
+  {
+   "id": "r02-27",
+   "q": "Quem tem a divisão em três grupos de oito atestada?",
+   "o": [
+    "A pedra de Rök",
+    "O bracteado de Vadstena",
+    "Bryggen",
+    "Jelling",
+    "Vimose"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-28",
+   "q": "Em que períodos o Elder Futhark foi usado?",
+   "o": [
+    "Século XV",
+    "Século XX",
+    "Aproximadamente séculos II a VIII",
+    "Século XII",
+    "Século XVIII"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-29",
+   "q": "Como classificar: \"Só uma leitura de cada inscrição é possível.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-30",
+   "q": "Como classificar: \"O Elder Futhark tem 24 runas e a ordem é atestada em Kylver e Vadstena.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-31",
+   "q": "Como classificar: \"Os nomes das runas aparecem nas inscrições antigas.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "r02-33",
+   "q": "Como classificar: \"Os nomes das runas são reconstruções a partir de fontes tardias.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-34",
+   "q": "O Futhorc é:",
+   "o": [
+    "Alfabeto sueco",
+    "Alfabeto anglo-saxão",
+    "Alfabeto latino",
+    "Alfabeto grego",
+    "Alfabeto armanen"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-35",
+   "q": "Como classificar: \"O poema rúnico anglo-saxão é conhecido por uma edição de 1705.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-36",
+   "q": "Qual variante é mais simplificada?",
+   "o": [
+    "Ramo longo",
+    "Armanen",
+    "Futhorc",
+    "Elder",
+    "Ramo curto"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-37",
+   "q": "O Younger Futhark tem quantas runas?",
+   "o": [
+    "16",
+    "24",
+    "18",
+    "28",
+    "33"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r02-38",
+   "q": "Como classificar: \"Cada leitura de inscrição é interpretação passível de revisão.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r02-39",
+   "q": "Qual letra representa o som de 'th' em transliteração?",
+   "o": [
+    "k",
+    "r",
+    "f",
+    "þ",
+    "u"
+   ],
+   "a": 3,
+   "e": "Convenção."
+  },
+  {
+   "id": "r02-40",
+   "q": "Como classificar: \"Na tradição moderna, os três Ættir são associados a deuses específicos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

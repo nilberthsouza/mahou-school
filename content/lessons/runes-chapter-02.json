@@ -1,0 +1,844 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o Elder Futhark.",
+      "Explicar a ordem e a divisão em três grupos.",
+      "Reconhecer o nome 'futhark'."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Elder Futhark: 24 caracteres"
+    },
+    {
+     "type": "p",
+     "text": "O Elder Futhark é o sistema de 24 runas usado aproximadamente entre os séculos II e VIII em línguas germânicas antigas, em geral chamadas de proto-nórdico no norte. O nome vem das seis primeiras runas: f, u, þ, a, r, k. A ordem tradicional é atestada em poucas peças, como a pedra de Kylver e o bracteado de Vadstena, e a divisão em três grupos de oito, os Ættir, aparece neste último e em fontes posteriores. Os nomes das runas não estão em inscrições antigas: são reconstruídos a partir de fontes tardias."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Característica",
+      "Dado"
+     ],
+     "rows": [
+      [
+       "Número de runas",
+       "24"
+      ],
+      [
+       "Período",
+       "Cerca dos séculos II a VIII"
+      ],
+      [
+       "Ordem",
+       "Atestada em Kylver (c. 400) e Vadstena (c. 500)"
+      ],
+      [
+       "Nomes",
+       "Reconstruídos a partir de fontes tardias"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Elder Futhark",
+       "Sistema de 24 runas."
+      ],
+      [
+       "Ættir",
+       "Os três grupos de oito runas."
+      ],
+      [
+       "Proto-nórdico",
+       "Língua das inscrições antigas do norte."
+      ],
+      [
+       "Nome reconstruído",
+       "Nome inferido de fontes tardias."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Elder Futhark tem 24 runas, e a ordem completa é atestada em Kylver e Vadstena."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição moderna ensina os três Ættir associados a deuses específicos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os nomes das runas são reconstruções a partir de poemas e manuscritos tardios."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje estudiosos e praticantes usam os mesmos nomes reconstruídos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os nomes das runas aparecem nas inscrições antigas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De onde vem o nome 'futhark'?",
+     "o": [
+      "Das seis primeiras runas",
+      "De um deus",
+      "De um rei",
+      "De um lugar",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Elder Futhark",
+       "24 runas"
+      ],
+      [
+       "Ættir",
+       "Três grupos"
+      ],
+      [
+       "Proto-nórdico",
+       "Língua antiga"
+      ],
+      [
+       "Reconstruído",
+       "Nome inferido"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os nomes das runas aparecem nas inscrições antigas?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em Kylver",
+      "Sim, em Vadstena",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Elder Futhark",
+      "Kylver",
+      "Vadstena",
+      "Poemas tardios"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o Younger Futhark.",
+      "Reconhecer as variantes de formas.",
+      "Explicar a redução de 24 para 16."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Younger Futhark: 16 caracteres"
+    },
+    {
+     "type": "p",
+     "text": "O Younger Futhark tem 16 runas e se difunde por volta de 800. Houve duas variantes principais de formas: as runas de ramo longo (usadas na Dinamarca e em pedras monumentais) e as de ramo curto, ou de varinha (usadas na Suécia e na Noruega, em uso mais corrido). Menos runas representavam mais sons, o que tornava a leitura ambígua: uma mesma runa podia valer por vários fonemas. Há ainda variantes locais, como as runas sem haste (Hälsinge)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Variante",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "Ramo longo",
+       "Formas mais completas, comuns na Dinamarca"
+      ],
+      [
+       "Ramo curto",
+       "Formas simplificadas, comuns na Suécia e na Noruega"
+      ],
+      [
+       "Sem haste (Hälsinge)",
+       "Variante local de uso restrito"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ramo longo",
+       "Variante do Younger Futhark."
+      ],
+      [
+       "Ramo curto",
+       "Variante simplificada."
+      ],
+      [
+       "Ambiguidade",
+       "Uma runa para vários sons."
+      ],
+      [
+       "Redução",
+       "Passagem de 24 para 16 runas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Younger Futhark tem 16 runas e tem variantes de ramo longo e de ramo curto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição divinatória moderna usa o Elder Futhark, e não o Younger."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem as razões da redução, ligadas a mudanças na língua."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos estudam o Younger Futhark em menor escala."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Younger Futhark 'perdeu' o poder do Elder é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas tem o Younger Futhark?",
+     "o": [
+      "16",
+      "24",
+      "26",
+      "33",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Ramo longo",
+       "Dinamarca"
+      ],
+      [
+       "Ramo curto",
+       "Suécia e Noruega"
+      ],
+      [
+       "Hälsinge",
+       "Sem haste"
+      ],
+      [
+       "Redução",
+       "24 para 16"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Younger Futhark perdeu o poder do Elder?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em 800",
+      "Sim, em Rök",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Elder Futhark",
+      "Reforma",
+      "Younger Futhark",
+      "Variantes"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o Futhorc anglo-saxão.",
+      "Comparar com o Elder Futhark.",
+      "Reconhecer os poemas rúnicos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O Futhorc anglo-saxão"
+    },
+    {
+     "type": "p",
+     "text": "Na Inglaterra e na Frísia, o Elder Futhark foi expandido para representar sons do inglês antigo, chegando de 26 a 33 caracteres conforme a época. O nome vem das primeiras runas, com o 'o' em lugar do 'a': f, u, þ, o, r, c. O poema rúnico anglo-saxão é um dos principais testemunhos dos nomes e significados das runas: o manuscrito perdeu-se num incêndio em 1731, e o texto é conhecido por uma edição de 1705."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sistema",
+      "Número de runas"
+     ],
+     "rows": [
+      [
+       "Elder Futhark",
+       "24"
+      ],
+      [
+       "Younger Futhark",
+       "16"
+      ],
+      [
+       "Futhorc anglo-saxão",
+       "26 a 33, conforme a época"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Futhorc",
+       "Alfabeto rúnico anglo-saxão."
+      ],
+      [
+       "Poema rúnico",
+       "Poema que explica nomes de runas."
+      ],
+      [
+       "Frísia",
+       "Região costeira com inscrições rúnicas."
+      ],
+      [
+       "Hickes",
+       "Editor de 1705 do poema anglo-saxão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Futhorc chegou a 33 caracteres; o poema rúnico anglo-saxão é conhecido por uma edição de 1705."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Poemas rúnicos preservam tradições sobre os nomes das runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos usam os poemas com cautela, por serem tardios e de estilo alusivo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos citam os poemas para sustentar interpretações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os poemas rúnicos são 'manuais de adivinhação' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas pode ter o Futhorc?",
+     "o": [
+      "De 26 a 33",
+      "16",
+      "24 sempre",
+      "12",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Futhorc",
+       "Anglo-saxão"
+      ],
+      [
+       "Poema",
+       "Explica nomes"
+      ],
+      [
+       "Frísia",
+       "Região"
+      ],
+      [
+       "Hickes",
+       "Edição de 1705"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os poemas rúnicos são manuais de adivinhação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, o anglo-saxão",
+      "Sim, o norueguês",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Elder Futhark",
+      "Frísia e Inglaterra",
+      "Futhorc de 26",
+      "Futhorc de 33"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever fonética e transliteração.",
+      "Reconhecer sinais de transliteração.",
+      "Aplicar a transliteração a um exemplo didático."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Fonética e transliteração"
+    },
+    {
+     "type": "p",
+     "text": "A transliteração converte cada runa em uma letra latina convencional, sem tentar reproduzir a pronúncia exata. Convenções: þ (thorn) para o som de 'th', ï, ŋ e z para valores específicos. A mesma runa pode ter valor diferente em línguas e épocas diferentes. Na runologia, a transliteração costuma ser escrita em negrito e a normalização (a reconstrução da língua) em itálico. Exemplo didático: ᚲᚨᛒᚨ é transliterado como k-a-b-a, que é só exercício e não representa inscrição histórica."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Runa",
+      "Transliteração convencional"
+     ],
+     "rows": [
+      [
+       "ᚠ",
+       "f"
+      ],
+      [
+       "ᚢ",
+       "u"
+      ],
+      [
+       "ᚦ",
+       "þ"
+      ],
+      [
+       "ᚨ",
+       "a"
+      ],
+      [
+       "ᚱ",
+       "r"
+      ],
+      [
+       "ᚲ",
+       "k"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Transliteração",
+       "Conversão de runas em letras latinas."
+      ],
+      [
+       "Normalização",
+       "Reconstrução da língua."
+      ],
+      [
+       "Þ",
+       "Thorn, som de 'th'."
+      ],
+      [
+       "Fonema",
+       "Unidade de som."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A transliteração é uma convenção da runologia, com letras como þ."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição divinatória moderna associa significados às letras."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Transliterar é uma leitura que pode ter alternativas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há ferramentas digitais de transliteração, como a do curso (decodificador)."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que cada runa tem um único som em todas as épocas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é transliteração?",
+     "o": [
+      "Converter runas em letras latinas convencionais",
+      "Traduzir o sentido",
+      "Ler o futuro",
+      "Desenhar runas",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Transliteração",
+       "Letras"
+      ],
+      [
+       "Normalização",
+       "Língua"
+      ],
+      [
+       "þ",
+       "Thorn"
+      ],
+      [
+       "Fonema",
+       "Som"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Cada runa tem um único som em todas as épocas?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, no Elder",
+      "Sim, no Younger",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reconhecer",
+      "Transliterar",
+      "Normalizar",
+      "Interpretar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Identificar o sistema usado em uma inscrição.",
+      "Aplicar critérios de datação e de leitura.",
+      "Reconhecer a runologia como disciplina."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Identificando sistemas e introdução à runologia"
+    },
+    {
+     "type": "p",
+     "text": "Para identificar o sistema de uma inscrição: contar e reconhecer os caracteres, ver quais formas aparecem (por exemplo, formas do Elder ou do Younger Futhark), considerar o suporte e o local, a língua e o período. A runologia é a disciplina acadêmica que estuda isso, com bancos de dados como o Samnordisk runtextdatabas, e autores como Klaus Düwel, Tom Birkett e Mindy MacLeod com Bernard Mees (estudo de amuletos e objetos mágicos). Sempre registre a edição e a fonte."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Caracteres",
+       "Quais formas aparecem?"
+      ],
+      [
+       "Suporte",
+       "Pedra, madeira, osso ou metal?"
+      ],
+      [
+       "Local",
+       "Onde foi encontrada?"
+      ],
+      [
+       "Língua e época",
+       "Que estágio da língua e que período?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Runologia",
+       "Estudo das inscrições rúnicas."
+      ],
+      [
+       "Düwel",
+       "Estudioso da escrita rúnica."
+      ],
+      [
+       "Birkett",
+       "Autor de Runes: A Concise History."
+      ],
+      [
+       "MacLeod e Mees",
+       "Autores de Runic Amulets and Magic Objects."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A runologia usa bancos de dados e edições comparadas de inscrições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições modernas ensinam sistemas de leitura próprios."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Cada leitura de inscrição é uma interpretação passível de revisão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há bancos de dados abertos para consulta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que só uma leitura de cada inscrição é possível é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que disciplina estuda inscrições rúnicas?",
+     "o": [
+      "Runologia",
+      "Astrologia",
+      "Cartografia",
+      "Heráldica",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Runologia",
+       "Estudo"
+      ],
+      [
+       "Düwel",
+       "Pesquisador"
+      ],
+      [
+       "Birkett",
+       "Concise History"
+      ],
+      [
+       "Mees",
+       "Amuletos"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Só uma leitura de cada inscrição é possível?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a primeira",
+      "Sim, a mais antiga",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reconhecer caracteres",
+      "Considerar suporte",
+      "Considerar língua",
+      "Registrar fonte"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

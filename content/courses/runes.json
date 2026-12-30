@@ -1,0 +1,193 @@
+{
+  "id": "runes",
+  "title": "Runas — História, Simbolismo e Prática Divinatória",
+  "description": "Sistemas rúnicos, Elder Futhark e consulta divinatória com método e senso crítico, separando evidência histórica, tradição mitológica e esoterismo moderno.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "História das Runas",
+      "status": "ready",
+      "summary": "Origem dos sistemas rúnicos, primeiras inscrições, Era das Migrações, Era Viking, cristianização e renascimento no ocultismo moderno.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O que são as runas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "As primeiras inscrições e a Era das Migrações",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "A Era Viking e o uso cotidiano",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Cristianização, declínio e sobrevivência",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Do antiquarismo ao ocultismo moderno",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-01.json",
+      "questionsFile": "content/questions/runes-chapter-01.json",
+      "practicalFile": "content/practical-exams/runes-chapter-01-classify.json"
+    },
+    {
+      "id": "ch02",
+      "title": "Sistemas Rúnicos",
+      "status": "ready",
+      "summary": "Elder Futhark, Younger Futhark e Futhorc anglo-saxão; transliteração, identificação de sistemas e introdução à runologia.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O Elder Futhark: 24 caracteres",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "O Younger Futhark: 16 caracteres",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "O Futhorc anglo-saxão",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Fonética e transliteração",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Identificando sistemas e introdução à runologia",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-02.json",
+      "questionsFile": "content/questions/runes-chapter-02.json",
+      "practicalFile": "content/practical-exams/runes-chapter-02-classify.json"
+    },
+    {
+      "id": "ch03",
+      "title": "Mitologia e cosmologia nórdica",
+      "status": "ready",
+      "summary": "Cosmologia nórdica, Yggdrasil, Æsir e Vanir, Nornas, Wyrd e Ørlög, e o Hávamál, com os limites das fontes mitológicas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Fontes da mitologia nórdica",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Ginnungagap, Yggdrasil e os nove mundos",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Æsir, Vanir e os deuses",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Nornas, Wyrd e Ørlög",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Odin e as runas no Hávamál",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/runes-chapter-03.json",
+      "questionsFile": "content/questions/runes-chapter-03.json",
+      "practicalFile": "content/practical-exams/runes-chapter-03-classify.json"
+    },
+    {
+      "id": "ch04",
+      "title": "Estrutura do Elder Futhark",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Primeiro Ætt: Freyr e Freyja",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "Segundo Ætt: Hagal",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "Terceiro Ætt: Tyr",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "Runas e magia germânica",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "Runas e correspondências",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Métodos de consulta",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Interpretação avançada",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Runas invertidas e sistemas alternativos",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch13",
+      "title": "Laboratório de práticas",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch14",
+      "title": "Ética, responsabilidade e avaliação",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    }
+  ]
+}

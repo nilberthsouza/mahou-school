@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "r01-01",
+   "q": "O que são bracteados?",
+   "o": [
+    "Pedras memoriais",
+    "Poemas",
+    "Medalhões de ouro com imagens e legendas rúnicas",
+    "Calendários",
+    "Navios"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "r01-02",
+   "q": "Como classificar: \"A apropriação nazista de símbolos rúnicos exige leitura crítica.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura historiográfica."
+  },
+  {
+   "id": "r01-03",
+   "q": "O Futhark Armanen é de:",
+   "o": [
+    "Odin",
+    "Vimose",
+    "Jelling",
+    "Bureus",
+    "Guido von List, início do século XX"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-04",
+   "q": "Como classificar: \"O Futhark Armanen é do início do século XX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-05",
+   "q": "Que camada trata de inscrições e manuscritos?",
+   "o": [
+    "Mitológica",
+    "Esotérica moderna",
+    "Comercial",
+    "Histórica",
+    "Literária apenas"
+   ],
+   "a": 3,
+   "e": "Metodologia do curso."
+  },
+  {
+   "id": "r01-06",
+   "q": "Bryggen é famoso por:",
+   "o": [
+    "Inscrições em madeira de Bergen",
+    "Pedras de Jelling",
+    "Pergaminhos",
+    "Bracteados",
+    "Moedas"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-07",
+   "q": "Como classificar: \"A maioria das inscrições antigas era mágica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-08",
+   "q": "Como classificar: \"Algumas tradições modernas falam de um saber rúnico secreto preservado.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-09",
+   "q": "A pedra de Rök data de:",
+   "o": [
+    "Cerca de 200",
+    "Cerca de 800",
+    "Cerca de 1500",
+    "Cerca de 1900",
+    "Cerca de 100 a.C."
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-10",
+   "q": "Ole Worm foi:",
+   "o": [
+    "Rei viking",
+    "Deus nórdico",
+    "Poeta medieval",
+    "Antiquário do século XVII que estudou runas",
+    "Nazista"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "r01-12",
+   "q": "O que é um futhark?",
+   "o": [
+    "Um tipo de pedra",
+    "Um deus",
+    "Alfabeto rúnico, nomeado pelas suas seis primeiras runas",
+    "Um poema",
+    "Um navio"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "r01-13",
+   "q": "Como classificar: \"Fotografias e catálogos de museus permitem estudar inscrições.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-14",
+   "q": "Qual atitude é crítica diante de 'o saber rúnico antigo'?",
+   "o": [
+    "Aceitar sem questionar",
+    "Citar como fato",
+    "Copiar do primeiro site",
+    "Perguntar pela fonte e pela data",
+    "Ignorar inscrições"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r01-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r01-16",
+   "q": "Como classificar: \"Há cerca de seiscentas inscrições rúnicas medievais em madeira de Bryggen.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-17",
+   "q": "Como classificar: \"Sistemas esotéricos apresentam seus significados como saber tradicional dos germânicos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-18",
+   "q": "Como classificar: \"Os vikings lançavam runas como oráculo, segundo as inscrições.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-19",
+   "q": "Como classificar: \"Há neopagãos germânicos que usam runas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-20",
+   "q": "Como classificar: \"A divisão em três grupos de oito é associada por leitores modernos aos Ættir.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-21",
+   "q": "Como classificar: \"O Younger Futhark tem 16 caracteres.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-22",
+   "q": "Como classificar: \"A Igreja destruiu todo o saber rúnico.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-23",
+   "q": "Quantas runas tem o Elder Futhark?",
+   "o": [
+    "16",
+    "18",
+    "24",
+    "28",
+    "33"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-24",
+   "q": "Como classificar: \"Hoje runas são usadas em joias, arte e consultas divinatórias.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r01-26",
+   "q": "The Book of Runes é de:",
+   "o": [
+    "Edred Thorsson, 1987",
+    "Guido von List, 1908",
+    "Snorri, 1220",
+    "Ralph Blum, 1982",
+    "Klaus Düwel, 1990"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-27",
+   "q": "Qual a origem do alfabeto rúnico?",
+   "o": [
+    "Revelação divina comprovada",
+    "Hipótese de alfabeto mediterrâneo, sem consenso",
+    "Invenção de Odin comprovada",
+    "Alfabeto chinês",
+    "Alfabeto indiano"
+   ],
+   "a": 1,
+   "e": "Debate."
+  },
+  {
+   "id": "r01-28",
+   "q": "A palavra 'runa' remete a:",
+   "o": [
+    "Pedra",
+    "Ouro",
+    "Segredo ou sussurro",
+    "Guerra",
+    "Água"
+   ],
+   "a": 2,
+   "e": "Etimologia."
+  },
+  {
+   "id": "r01-29",
+   "q": "Como classificar: \"Os significados esotéricos modernos são comprovadamente antigos.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-30",
+   "q": "Como classificar: \"A pedra de Kylver traz o futhark completo, c. 400.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-31",
+   "q": "Como classificar: \"As runas são o alfabeto mais antigo do mundo.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "r01-33",
+   "q": "Como classificar: \"A origem a partir de alfabeto mediterrâneo é hipótese de especialistas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-34",
+   "q": "Quando surge o Younger Futhark?",
+   "o": [
+    "No século II",
+    "Por volta de 800",
+    "No século XV",
+    "No século XIX",
+    "No século XX"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-35",
+   "q": "Como classificar: \"A pedra de Rök tem uma das inscrições mais longas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-36",
+   "q": "Em que século é o pente de Vimose?",
+   "o": [
+    "Século VII",
+    "Século X",
+    "Século XII",
+    "Século XV",
+    "Cerca do século II"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-37",
+   "q": "Onde está a pedra de Kylver?",
+   "o": [
+    "Gotlândia",
+    "Islândia",
+    "Groenlândia",
+    "Irlanda",
+    "Finlândia"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-38",
+   "q": "Como classificar: \"A longa sobrevivência das runas mostra uso prático e cultural.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r01-39",
+   "q": "As pedras de Jelling ligam-se ao rei:",
+   "o": [
+    "Ragnar Lodbrok",
+    "Canuto",
+    "Odin",
+    "Harald Dente Azul",
+    "Ole Worm"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "r01-40",
+   "q": "Como classificar: \"Na tradição nórdica, as runas são presente de Odin.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

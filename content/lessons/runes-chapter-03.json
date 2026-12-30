@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Citar as fontes da mitologia nórdica.",
+      "Reconhecer a data tardia e a natureza literária dessas fontes.",
+      "Distinguir poesia mitológica de documentação histórica direta."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Fontes da mitologia nórdica"
+    },
+    {
+     "type": "p",
+     "text": "As principais fontes são a Edda Poética (coletânea de poemas, no manuscrito Codex Regius, c. 1270) e a Edda em Prosa de Snorri Sturluson (c. 1220), além de poemas escáldicos, sagas e crônicas como a de Saxo Gramático. Todas foram escritas ou fixadas em período cristão, por vezes séculos depois do que descrevem. Fontes mais antigas incluem a Germânia de Tácito (98 d.C.), que descreve práticas dos germânicos sob o olhar de um romano. Por isso, mito e documentação histórica precisam ser separados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fonte",
+      "Natureza e período"
+     ],
+     "rows": [
+      [
+       "Edda Poética (Codex Regius)",
+       "Poemas, manuscrito c. 1270"
+      ],
+      [
+       "Edda em Prosa (Snorri)",
+       "Manual de poesia e mitos, c. 1220"
+      ],
+      [
+       "Germânia (Tácito)",
+       "Descrição romana, 98 d.C."
+      ],
+      [
+       "Saxo Gramático",
+       "Crônica latina, c. 1200"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Edda Poética",
+       "Coletânea de poemas nórdicos."
+      ],
+      [
+       "Edda em Prosa",
+       "Obra de Snorri Sturluson."
+      ],
+      [
+       "Codex Regius",
+       "Manuscrito da Edda Poética."
+      ],
+      [
+       "Tácito",
+       "Romano, autor da Germânia."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As Eddas foram fixadas por escrito no século XIII, em período cristão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A mitologia apresenta deuses, mundos e destinos em poemas e relatos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem quanto dessas fontes reflete crenças pré-cristãs e quanto é elaboração literária."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há edições e traduções acessíveis ao público."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as Eddas descrevem fielmente a religião viking é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que fonte romana descreve práticas dos germânicos?",
+     "o": [
+      "Germânia, de Tácito",
+      "Edda Poética",
+      "Edda em Prosa",
+      "Saxo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Edda Poética",
+       "Poemas"
+      ],
+      [
+       "Edda em Prosa",
+       "Snorri"
+      ],
+      [
+       "Codex Regius",
+       "Manuscrito"
+      ],
+      [
+       "Tácito",
+       "Germânia"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As Eddas descrevem fielmente a religião viking?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Snorri",
+      "Sim, por Saxo",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Tácito",
+      "Saxo",
+      "Snorri",
+      "Codex Regius"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a cosmologia: Ginnungagap, Yggdrasil e os nove mundos.",
+      "Citar as fontes dessas ideias.",
+      "Reconhecer os limites das fontes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ginnungagap, Yggdrasil e os nove mundos"
+    },
+    {
+     "type": "p",
+     "text": "Na Völuspá e na Edda em Prosa, o mundo começa no Ginnungagap, o vazio primordial entre regiões de gelo e de fogo. Yggdrasil é a árvore, ou freixo, que sustenta o cosmos; os poemas falam em nove mundos, mas as listas variam entre as fontes e a leitura exata é discutida. Hoje, ilustrações e esquemas costumam fixar uma lista que não aparece assim em todos os textos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Fonte principal"
+     ],
+     "rows": [
+      [
+       "Ginnungagap",
+       "Völuspá e Gylfaginning"
+      ],
+      [
+       "Yggdrasil",
+       "Völuspá, Grímnismál e Gylfaginning"
+      ],
+      [
+       "Nove mundos",
+       "Völuspá 2; listas variam"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ginnungagap",
+       "Vazio primordial."
+      ],
+      [
+       "Yggdrasil",
+       "Árvore do cosmos."
+      ],
+      [
+       "Völuspá",
+       "Poema da Edda Poética."
+      ],
+      [
+       "Gylfaginning",
+       "Parte da Edda em Prosa."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Ginnungagap e Yggdrasil aparecem na Edda Poética e na Edda em Prosa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A cosmologia nórdica ensina nove mundos ligados pela árvore."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A lista exata dos nove mundos é interpretação, pois varia entre fontes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há esquemas e ilustrações que fixam uma lista."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma lista única e antiga dos nove mundos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é o Ginnungagap?",
+     "o": [
+      "Vazio primordial",
+      "Árvore do cosmos",
+      "Deus",
+      "Poema",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Ginnungagap",
+       "Vazio"
+      ],
+      [
+       "Yggdrasil",
+       "Árvore"
+      ],
+      [
+       "Völuspá",
+       "Poema"
+      ],
+      [
+       "Gylfaginning",
+       "Edda em Prosa"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe lista única e antiga dos nove mundos?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, na Völuspá",
+      "Sim, em Snorri",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ginnungagap",
+      "Gelo e fogo",
+      "Yggdrasil",
+      "Nove mundos"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Identificar Æsir e Vanir e os principais deuses.",
+      "Descrever funções atribuídas nas fontes.",
+      "Distinguir os deuses das runas homônimas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Æsir, Vanir e os deuses"
+    },
+    {
+     "type": "p",
+     "text": "Os dois grupos de deuses são os Æsir (entre eles Odin, Thor e Tyr) e os Vanir (como Freyr e Freyja). Segundo a Völuspá, houve uma guerra entre os grupos, seguida de acordo e troca de reféns. Odin é associado a sabedoria, poesia, guerra e morte; Thor, ao trovão e à proteção; Tyr, à lei e à justiça (na fonte, ele perde a mão no lobo Fenrir); Freyr e Freyja, à fertilidade e à prosperidade. O Primeiro Ætt, no esoterismo moderno, é chamado de Ætt de Freyr e Freyja, e o Terceiro, de Tyr."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Deus",
+      "Função nas fontes"
+     ],
+     "rows": [
+      [
+       "Odin",
+       "Sabedoria, poesia, guerra, morte"
+      ],
+      [
+       "Thor",
+       "Trovão e proteção"
+      ],
+      [
+       "Tyr",
+       "Lei e justiça"
+      ],
+      [
+       "Freyr e Freyja",
+       "Fertilidade e prosperidade"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Æsir",
+       "Grupo de deuses de Odin, Thor e Tyr."
+      ],
+      [
+       "Vanir",
+       "Grupo de Freyr e Freyja."
+      ],
+      [
+       "Guerra Æsir-Vanir",
+       "Conflito narrado na Völuspá."
+      ],
+      [
+       "Tyr",
+       "Deus ligado à lei."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Völuspá narra a guerra entre Æsir e Vanir, e o acordo posterior."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição associa cada deus a funções como sabedoria, lei ou fertilidade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A ligação de cada Ætt a um deus é leitura moderna e não está em inscrições antigas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Neopagãos germânicos e praticantes modernos cultuam e homenageiam esses deuses."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os nomes dos Ættir são antigos e comprovados é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que grupo inclui Odin, Thor e Tyr?",
+     "o": [
+      "Æsir",
+      "Vanir",
+      "Nornas",
+      "Gigantes",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Æsir",
+       "Odin e Thor"
+      ],
+      [
+       "Vanir",
+       "Freyr e Freyja"
+      ],
+      [
+       "Tyr",
+       "Lei"
+      ],
+      [
+       "Guerra",
+       "Æsir e Vanir"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os nomes dos Ættir são antigos e comprovados?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em Kylver",
+      "Sim, em Vadstena",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Guerra Æsir-Vanir",
+      "Acordo",
+      "Troca de reféns",
+      "Fim do conflito"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever as Nornas, Wyrd e Ørlög.",
+      "Distinguir os termos em inglês antigo e nórdico antigo.",
+      "Reconhecer a ideia de destino nas fontes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nornas, Wyrd e Ørlög"
+    },
+    {
+     "type": "p",
+     "text": "Na Völuspá (20) e na Gylfaginning, as Nornas Urðr, Verðandi e Skuld habitam junto à fonte de Urðr, ao pé de Yggdrasil, e determinam o destino. Wyrd é o termo do inglês antigo ligado ao destino e cognato de Urðr. Ørlög, do nórdico antigo, é usado para a 'lei primordial' ou os 'estratos' do destino de alguém. Os conceitos modernos de 'camadas de Wyrd' e 'matriz' são reconstruções recentes e não aparecem nesses termos nas fontes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Língua e sentido"
+     ],
+     "rows": [
+      [
+       "Urðr",
+       "Norna e destino; nórdico antigo"
+      ],
+      [
+       "Wyrd",
+       "Destino; inglês antigo"
+      ],
+      [
+       "Ørlög",
+       "Lei primordial ou destino; nórdico antigo"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Norna",
+       "Ser que determina o destino."
+      ],
+      [
+       "Urðr",
+       "Norna do passado."
+      ],
+      [
+       "Wyrd",
+       "Destino em inglês antigo."
+      ],
+      [
+       "Ørlög",
+       "Destino em nórdico antigo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As Nornas Urðr, Verðandi e Skuld aparecem na Völuspá e na Edda em Prosa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As fontes apresentam o destino como dado pelas Nornas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Interpretar Wyrd e Ørlög como 'camadas' é leitura moderna."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes usam esses conceitos para organizar a consulta."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os conceitos modernos de camadas de Wyrd vêm de fontes antigas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual termo do inglês antigo se liga ao destino?",
+     "o": [
+      "Wyrd",
+      "Ørlög",
+      "Urðr",
+      "Skuld",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Urðr",
+       "Norna"
+      ],
+      [
+       "Wyrd",
+       "Inglês antigo"
+      ],
+      [
+       "Ørlög",
+       "Nórdico antigo"
+      ],
+      [
+       "Norna",
+       "Determina destino"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As camadas modernas de Wyrd vêm de fontes antigas?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, do Hávamál",
+      "Sim, da Völuspá",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte de Urðr",
+      "Nornas",
+      "Destino",
+      "Consulta moderna"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o sacrifício de Odin no Hávamál.",
+      "Reconhecer o Rúnatal e os limites da fonte.",
+      "Aplicar leitura crítica ao mito."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Odin e as runas no Hávamál"
+    },
+    {
+     "type": "p",
+     "text": "No Hávamál (estrofes 138 a 145, o chamado Rúnatal), Odin conta que ficou pendurado nove noites em uma árvore ventosa, ferido por uma lança, ofertado a si mesmo, sem comida nem bebida; então pegou as runas, gritando, e caiu. O poema é preservado no Codex Regius (c. 1270). Alguns estudiosos veem ecos cristãos na imagem do enforcado. O texto é fonte mitológica e não prova que runas foram usadas dessa forma no culto antigo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Hávamál 138 a 145",
+       "Rúnatal, sacrifício de Odin"
+      ],
+      [
+       "Codex Regius",
+       "Manuscrito, c. 1270"
+      ],
+      [
+       "Leitura crítica",
+       "Mito e história são camadas distintas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Hávamál",
+       "Poema atribuído a Odin."
+      ],
+      [
+       "Rúnatal",
+       "Parte do Hávamál sobre as runas."
+      ],
+      [
+       "Sacrifício de Odin",
+       "Mito da obtenção das runas."
+      ],
+      [
+       "Codex Regius",
+       "Manuscrito da Edda Poética."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Hávamál nos chegou no Codex Regius, de c. 1270."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "O poema apresenta Odin como descobridor das runas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem a data da composição e possíveis influências cristãs."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos usam o mito como inspiração de estudo e ritual."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o Hávamál prova que runas eram usadas em rituais de sacrifício é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que poema Odin se sacrifica e pega as runas?",
+     "o": [
+      "Hávamál",
+      "Völuspá",
+      "Grímnismál",
+      "Rök",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Hávamál",
+       "Poema de Odin"
+      ],
+      [
+       "Rúnatal",
+       "Runas"
+      ],
+      [
+       "Sacrifício",
+       "Mito"
+      ],
+      [
+       "Codex Regius",
+       "Manuscrito"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Hávamál prova rituais de sacrifício com runas?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Odin",
+      "Sim, por Tyr",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pendurado",
+      "Ferido",
+      "Pega as runas",
+      "Cai"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

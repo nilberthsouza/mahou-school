@@ -1,0 +1,526 @@
+{
+ "courseId": "runes",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "r03-01",
+   "q": "Tyr é associado a:",
+   "o": [
+    "Mar",
+    "Colheita",
+    "Lei e justiça",
+    "Música",
+    "Fogo"
+   ],
+   "a": 2,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-02",
+   "q": "Ørlög é do:",
+   "o": [
+    "Nórdico antigo",
+    "Inglês antigo",
+    "Latim",
+    "Grego",
+    "Hebraico"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "r03-03",
+   "q": "Como classificar: \"A tradição associa Odin a sabedoria, poesia, guerra e morte.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-04",
+   "q": "Como classificar: \"A lista dos nove mundos é interpretação e varia entre fontes.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-05",
+   "q": "Como classificar: \"Interpretar Wyrd e Ørlög como camadas é leitura moderna.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-06",
+   "q": "Quem escreveu a Edda em Prosa?",
+   "o": [
+    "Snorri Sturluson",
+    "Saxo",
+    "Tácito",
+    "Odin",
+    "Klaus Düwel"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r03-07",
+   "q": "Quais grupos de deuses existem?",
+   "o": [
+    "Nornas e gigantes",
+    "Elfos e anões",
+    "Æsir e Vanir",
+    "Valquírias e trolls",
+    "Gigantes e anões"
+   ],
+   "a": 2,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-08",
+   "q": "Como classificar: \"A Völuspá narra a guerra entre Æsir e Vanir.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-09",
+   "q": "Como classificar: \"Há esquemas modernos que fixam uma lista de mundos.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-10",
+   "q": "Como classificar: \"As Nornas Urðr, Verðandi e Skuld aparecem na Völuspá e na Gylfaginning.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-11",
+   "q": "Odin é associado a:",
+   "o": [
+    "Só colheita",
+    "Só mar",
+    "Só fogo",
+    "Só música",
+    "Sabedoria, poesia, guerra e morte"
+   ],
+   "a": 4,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-12",
+   "q": "Como classificar: \"Praticantes usam o mito de Odin como inspiração de estudo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-13",
+   "q": "Como classificar: \"As Eddas descrevem fielmente a religião viking.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "r03-15",
+   "q": "Como classificar: \"O mito conta que Odin pegou as runas após se sacrificar.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-16",
+   "q": "Como classificar: \"As camadas modernas de Wyrd vêm de fontes antigas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-17",
+   "q": "Como classificar: \"Neopagãos germânicos cultuam esses deuses.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-18",
+   "q": "O Codex Regius é de cerca de:",
+   "o": [
+    "1270",
+    "100 a.C.",
+    "800",
+    "1900",
+    "1500"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "r03-19",
+   "q": "Como classificar: \"Existe lista única e antiga dos nove mundos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-20",
+   "q": "Como classificar: \"Alguns estudiosos veem ecos cristãos na imagem do enforcado.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Debate."
+  },
+  {
+   "id": "r03-21",
+   "q": "Yggdrasil é:",
+   "o": [
+    "Vazio",
+    "Árvore do cosmos",
+    "Deus",
+    "Rio",
+    "Cidade"
+   ],
+   "a": 1,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-22",
+   "q": "Quais são as Nornas?",
+   "o": [
+    "Odin, Thor e Tyr",
+    "Freyr, Freyja e Njörðr",
+    "Hugin, Munin e Fenrir",
+    "Urðr, Verðandi e Skuld",
+    "Ymir, Búri e Bor"
+   ],
+   "a": 3,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-23",
+   "q": "Como classificar: \"A Germânia de Tácito é de 98 d.C.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "r03-24",
+   "q": "O Rúnatal está no:",
+   "o": [
+    "Völuspá",
+    "Grímnismál",
+    "Rök",
+    "Jelling",
+    "Hávamál"
+   ],
+   "a": 4,
+   "e": "Estrofes 138 a 145."
+  },
+  {
+   "id": "r03-25",
+   "q": "Como classificar: \"As Eddas foram fixadas por escrito no século XIII.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-26",
+   "q": "O Ginnungagap é:",
+   "o": [
+    "Árvore",
+    "Deus",
+    "Rio",
+    "Vazio primordial",
+    "Cidade"
+   ],
+   "a": 3,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-27",
+   "q": "A Germânia é de:",
+   "o": [
+    "Snorri, 1220",
+    "Tácito, 98 d.C.",
+    "Saxo, 1200",
+    "Thorsson, 1987",
+    "Blum, 1982"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "r03-28",
+   "q": "Como classificar: \"O Hávamál prova rituais de sacrifício com runas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-29",
+   "q": "Freyr e Freyja são:",
+   "o": [
+    "Vanir",
+    "Æsir",
+    "Gigantes",
+    "Nornas",
+    "Valquírias"
+   ],
+   "a": 0,
+   "e": "Mito."
+  },
+  {
+   "id": "r03-30",
+   "q": "Quanto tempo Odin ficou pendurado, no mito?",
+   "o": [
+    "Três dias",
+    "Um ano",
+    "Sete dias",
+    "Uma hora",
+    "Nove noites"
+   ],
+   "a": 4,
+   "e": "Hávamál."
+  },
+  {
+   "id": "r03-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "r03-32",
+   "q": "Como classificar: \"Os poemas apresentam o destino como dado pelas Nornas.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-33",
+   "q": "Como classificar: \"Os nomes dos Ættir são antigos e comprovados.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "r03-35",
+   "q": "Quantos mundos citam os poemas?",
+   "o": [
+    "Sete",
+    "Doze",
+    "Nove",
+    "Três",
+    "Vinte"
+   ],
+   "a": 2,
+   "e": "Völuspá."
+  },
+  {
+   "id": "r03-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "r03-37",
+   "q": "Wyrd é do:",
+   "o": [
+    "Inglês antigo",
+    "Latim",
+    "Grego",
+    "Hebraico",
+    "Árabe"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "r03-38",
+   "q": "O Hávamál prova rituais de sacrifício com runas?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, por Odin",
+    "Sim, por Tyr",
+    "Sim, por Snorri"
+   ],
+   "a": 1,
+   "e": "Alegação."
+  },
+  {
+   "id": "r03-39",
+   "q": "Como classificar: \"O Hávamál foi preservado no Codex Regius.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "r03-40",
+   "q": "Como classificar: \"A ligação de cada Ætt a um deus é leitura moderna.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

@@ -1,0 +1,840 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar o que são runas e de onde vem a palavra.",
+      "Distinguir escrita rúnica de simbolismo esotérico.",
+      "Resumir as principais hipóteses sobre a origem do alfabeto rúnico."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que são as runas"
+    },
+    {
+     "type": "p",
+     "text": "Runas são os caracteres de um conjunto de alfabetos usados por povos germânicos, da Escandinávia à Inglaterra, a partir dos primeiros séculos da nossa era. A palavra deriva de uma raiz germânica ligada a 'segredo' ou 'sussurro' (nórdico antigo rún, inglês antigo rún), e por isso muitos leitores a associam à magia. Mas a maior parte das inscrições conhecidas são nomes, dedicatórias, marcas de posse e memoriais. O curso separa sempre três camadas: a histórica, a mitológica e tradicional, e a esotérica moderna."
+    },
+    {
+     "type": "p",
+     "text": "Sobre a origem, os estudiosos propõem que o alfabeto rúnico se formou a partir de um alfabeto mediterrâneo. As hipóteses mais discutidas apontam para os alfabetos itálicos do Norte (de origem etrusca), para o latim e para o grego. Não há consenso."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Hipótese",
+      "Argumento principal"
+     ],
+     "rows": [
+      [
+       "Alfabetos itálicos do Norte",
+       "Semelhança de várias formas e contato dos povos germânicos com a região alpina"
+      ],
+      [
+       "Latim",
+       "Contato com o mundo romano e semelhança de formas"
+      ],
+      [
+       "Grego",
+       "Algumas formas e a ordem de certos sinais"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Runa",
+       "Caractere dos alfabetos rúnicos; a palavra remete a 'segredo'."
+      ],
+      [
+       "Futhark",
+       "Nome do alfabeto, das seis primeiras runas: f, u, þ, a, r, k."
+      ],
+      [
+       "Runologia",
+       "Estudo científico das inscrições rúnicas."
+      ],
+      [
+       "Alfabeto itálico do Norte",
+       "Alfabeto de origem etrusca, hipótese de origem."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A escrita rúnica aparece em inscrições germânicas a partir de cerca do século II d.C."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição nórdica, as runas são presente do deus Odin, o que é narrativa mitológica e não fato histórico."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A origem a partir de um alfabeto mediterrâneo é hipótese de especialistas, com mais de uma candidata."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje as runas são usadas também em joias, arte e consultas divinatórias."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as runas são 'o alfabeto mais antigo do mundo' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De onde vem a palavra 'runa'?",
+     "o": [
+      "De uma raiz germânica ligada a 'segredo' ou 'sussurro'",
+      "Do latim para 'pedra'",
+      "Do grego para 'letra'",
+      "Do árabe para 'sorte'",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Runa",
+       "Caractere rúnico"
+      ],
+      [
+       "Futhark",
+       "Nome do alfabeto"
+      ],
+      [
+       "Runologia",
+       "Estudo científico"
+      ],
+      [
+       "Itálico do Norte",
+       "Hipótese de origem"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As runas são o alfabeto mais antigo do mundo?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Odin",
+      "Sim, por Vimose",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Alfabeto mediterrâneo",
+      "Alfabeto rúnico",
+      "Inscrições germânicas",
+      "Estudos modernos"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Citar as primeiras inscrições rúnicas conhecidas.",
+      "Situar as runas na Era das Migrações.",
+      "Reconhecer o conteúdo comum das inscrições antigas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As primeiras inscrições e a Era das Migrações"
+    },
+    {
+     "type": "p",
+     "text": "Entre as inscrições mais antigas estão o pente de Vimose (Dinamarca, em torno do século II d.C.), a lança de Øvre Stabu (Noruega) e outras peças de madeira, osso e metal. A pedra de Kylver (Gotlândia, c. 400) traz o Elder Futhark completo em ordem. O bracteado de Vadstena (c. 500) também registra a série e a divide em três grupos de oito. A maioria das inscrições é curta: nomes de pessoas, de artesãos ou de donos de objetos."
+    },
+    {
+     "type": "p",
+     "text": "A Era das Migrações (séculos IV a VI) é o período em que o Elder Futhark circula por vastas áreas germânicas. Os bracteados, medalhões de ouro com imagens e legendas rúnicas, mostram um uso religioso e de prestígio, sem que o sentido de todas as legendas seja conhecido."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Objeto",
+      "Dado histórico"
+     ],
+     "rows": [
+      [
+       "Pente de Vimose",
+       "Dinamarca, cerca do século II; inscrição curta"
+      ],
+      [
+       "Lança de Øvre Stabu",
+       "Noruega; objeto de guerra com inscrição"
+      ],
+      [
+       "Pedra de Kylver",
+       "Gotlândia, c. 400; o futhark completo"
+      ],
+      [
+       "Bracteado de Vadstena",
+       "c. 500; futhark dividido em três grupos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Vimose",
+       "Pente dinamarquês com inscrição antiga."
+      ],
+      [
+       "Kylver",
+       "Pedra com o futhark completo, c. 400."
+      ],
+      [
+       "Bracteado",
+       "Medalhão de ouro com legenda rúnica."
+      ],
+      [
+       "Era das Migrações",
+       "Séculos IV a VI."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A pedra de Kylver e o bracteado de Vadstena registram o futhark completo; são testemunhos materiais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição posterior associa a divisão em três grupos aos três Ættir."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem se as séries completas tinham função de aprendizado, de ritual ou ambas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje fotografias e catálogos permitem estudar essas peças."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as inscrições antigas eram sobretudo mágicas é alegação sem comprovação, pois a maioria é de nomes e dedicatórias."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual objeto traz o futhark completo, c. 400?",
+     "o": [
+      "Pente de Vimose",
+      "Lança de Øvre Stabu",
+      "Pedra de Kylver",
+      "Pedra de Jelling",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Vimose",
+       "Pente"
+      ],
+      [
+       "Kylver",
+       "Futhark completo"
+      ],
+      [
+       "Bracteado",
+       "Medalhão de ouro"
+      ],
+      [
+       "Era das Migrações",
+       "Séculos IV a VI"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A maioria das inscrições antigas é mágica?",
+     "o": [
+      "Sim",
+      "Sim, as de pedra",
+      "Sim, as de ouro",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Vimose",
+      "Kylver",
+      "Vadstena",
+      "Rök"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a reforma do Futhark e a Era Viking.",
+      "Citar as pedras de Rök e de Jelling.",
+      "Reconhecer o uso cotidiano das runas na Idade Média."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A Era Viking e o uso cotidiano"
+    },
+    {
+     "type": "p",
+     "text": "Por volta do ano 800, o Elder Futhark de 24 caracteres foi reduzido a 16, o Younger Futhark. As runas passaram a ser muito usadas em pedras memoriais: a pedra de Rök (Östergötland, c. 800) tem uma das inscrições mais longas, e as pedras de Jelling (Dinamarca, século X) ligam-se ao rei Harald Dente Azul e à cristianização. Na Idade Média, cerca de seiscentas inscrições em madeira de Bryggen (Bergen) mostram runas em mensagens comerciais, pessoais e brincadeiras."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fonte",
+      "Tipo de uso"
+     ],
+     "rows": [
+      [
+       "Pedra de Rök",
+       "Inscrição longa, memorial e enigmática"
+      ],
+      [
+       "Pedras de Jelling",
+       "Memorial real e cristianização"
+      ],
+      [
+       "Madeiras de Bryggen",
+       "Mensagens do dia a dia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Younger Futhark",
+       "Alfabeto de 16 runas, de cerca de 800."
+      ],
+      [
+       "Rök",
+       "Pedra de c. 800 com inscrição longa."
+      ],
+      [
+       "Jelling",
+       "Pedras do século X ligadas a Harald."
+      ],
+      [
+       "Bryggen",
+       "Porto de Bergen com inscrições em madeira."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Younger Futhark tem 16 caracteres e se difunde a partir do século IX; as pedras de Jelling são do século X."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As sagas e poemas associam as runas a feitos e a poder, o que é tradição literária posterior."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem a pedra de Rök como texto memorial e de saber tradicional, com interpretações divergentes."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Museus e bancos de dados reúnem fotografias e leituras dessas inscrições."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os vikings 'lançavam runas' como oráculo é alegação sem comprovação direta nas inscrições."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas runas tem o Younger Futhark?",
+     "o": [
+      "16",
+      "24",
+      "18",
+      "33",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Rök",
+       "Inscrição longa"
+      ],
+      [
+       "Jelling",
+       "Harald"
+      ],
+      [
+       "Bryggen",
+       "Mensagens cotidianas"
+      ],
+      [
+       "Younger Futhark",
+       "16 runas"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os vikings lançavam runas como oráculo, segundo as inscrições?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em Rök",
+      "Sim, em Jelling",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Elder Futhark",
+      "Reforma de c. 800",
+      "Pedras de Rök",
+      "Pedras de Jelling"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a cristianização e o declínio do uso tradicional.",
+      "Reconhecer a sobrevivência tardia das runas.",
+      "Distinguir declínio de desaparecimento."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Cristianização, declínio e sobrevivência"
+    },
+    {
+     "type": "p",
+     "text": "Com a cristianização da Escandinávia (séculos X a XII), o alfabeto latino passou a dominar a escrita formal, mas as runas não desapareceram de repente: seguiram em pedras, calendários de madeira e usos populares, em partes da Suécia até o século XIX. Algumas pedras, como as de Jelling, mostram a convivência dos dois mundos religiosos, e muitas pedras tardias têm cruzes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Período",
+      "Situação das runas"
+     ],
+     "rows": [
+      [
+       "Séculos X a XII",
+       "Coexistência com o latim; pedras com cruz"
+      ],
+      [
+       "Idade Média tardia",
+       "Uso popular e cotidiano"
+      ],
+      [
+       "Séculos XVI a XIX",
+       "Sobrevivência regional, como em calendários de madeira"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Cristianização",
+       "Adoção do cristianismo pelos reinos escandinavos."
+      ],
+      [
+       "Calendário rúnico",
+       "Calendário de madeira com runas."
+      ],
+      [
+       "Latim",
+       "Alfabeto que dominou a escrita formal."
+      ],
+      [
+       "Coexistência",
+       "Uso simultâneo de dois sistemas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O uso de runas continuou em partes da Escandinávia depois da cristianização, inclusive em pedras com cruz."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições modernas falam de um 'saber rúnico secreto' preservado, o que é doutrina de grupos modernos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem na longa sobrevivência um uso prático e cultural, e não só religioso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Calendários e objetos tardios são estudados em museus."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a Igreja destruiu todo o saber rúnico é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que ocorreu com as runas após a cristianização?",
+     "o": [
+      "Seguiram em uso, em pedras, calendários e objetos",
+      "Desapareceram em um ano",
+      "Foram proibidas por lei",
+      "Viraram alfabeto latino",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Cristianização",
+       "Adoção do cristianismo"
+      ],
+      [
+       "Calendário",
+       "Madeira com runas"
+      ],
+      [
+       "Latim",
+       "Escrita formal"
+      ],
+      [
+       "Coexistência",
+       "Uso de dois sistemas"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Igreja destruiu todo o saber rúnico?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, no século X",
+      "Sim, em Jelling",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reinos pagãos",
+      "Cristianização",
+      "Coexistência",
+      "Sobrevivência regional"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o interesse renascentista e o revivalismo ocultista.",
+      "Reconhecer a apropriação política das runas no século XX.",
+      "Identificar a origem de sistemas esotéricos modernos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do antiquarismo ao ocultismo moderno"
+    },
+    {
+     "type": "p",
+     "text": "A partir do século XVII, antiquários como Ole Worm e Johannes Bureus estudaram as runas. No início do século XX, o austríaco Guido von List criou o chamado Futhark Armanen, de 18 runas, sem apoio em inscrições históricas. Algumas runas foram depois apropriadas pelo regime nazista e hoje certos símbolos são usados por grupos de extrema direita, o que exige cuidado de leitura histórica e crítica. Nos anos 1980, Ralph Blum (The Book of Runes, 1982), que popularizou a 'runa em branco', e Edred Thorsson (Futhark, 1984) difundiram sistemas divinatórios modernos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Autor ou grupo",
+      "Contribuição"
+     ],
+     "rows": [
+      [
+       "Ole Worm e Johannes Bureus",
+       "Estudo antiquário (século XVII)"
+      ],
+      [
+       "Guido von List",
+       "Futhark Armanen (início do século XX), invenção moderna"
+      ],
+      [
+       "Ralph Blum",
+       "The Book of Runes (1982), com a runa em branco"
+      ],
+      [
+       "Edred Thorsson",
+       "Futhark (1984) e Runelore (1987)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Guido von List",
+       "Criador do Futhark Armanen."
+      ],
+      [
+       "Ralph Blum",
+       "Autor de The Book of Runes, 1982."
+      ],
+      [
+       "Edred Thorsson",
+       "Autor de Runelore."
+      ],
+      [
+       "Apropriação",
+       "Uso de símbolos por ideologias."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Futhark Armanen é uma criação do início do século XX, e The Book of Runes é de 1982."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Sistemas esotéricos modernos apresentam seus significados como saber tradicional dos povos germânicos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos distinguem a história das inscrições da reconstrução esotérica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há hoje consulentes, artistas e neopagãos germânicos que usam runas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os significados esotéricos modernos são comprovadamente antigos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O Futhark Armanen tem origem:",
+     "o": [
+      "Moderna, de Guido von List",
+      "Em Vimose",
+      "Em Kylver",
+      "Em Jelling",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "List",
+       "Futhark Armanen"
+      ],
+      [
+       "Blum",
+       "The Book of Runes"
+      ],
+      [
+       "Thorsson",
+       "Runelore"
+      ],
+      [
+       "Apropriação",
+       "Uso por ideologias"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os significados esotéricos modernos são comprovadamente antigos?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, por Bureus",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Antiquários",
+      "Guido von List",
+      "Ralph Blum",
+      "Edred Thorsson"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
