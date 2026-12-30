@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch14",
+ "questions": [
+  {
+   "id": "x14-01",
+   "q": "Quantas entradas tem o catálogo?",
+   "o": [
+    "69",
+    "31",
+    "72",
+    "12",
+    "100"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-02",
+   "q": "Como classificar: \"A atribuição a Salomão é lendária.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-03",
+   "q": "O curso promete resultados?",
+   "o": [
+    "Sim",
+    "Sim, alguns",
+    "Sim, a médio prazo",
+    "Sim, a longo prazo",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Postura."
+  },
+  {
+   "id": "x14-04",
+   "q": "Como classificar: \"O estudo da Goécia garante proteção ou poder.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-05",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x14-06",
+   "q": "O que reúne a avaliação final?",
+   "o": [
+    "40 questões e laboratório",
+    "Só um ensaio",
+    "Só questões",
+    "Só laboratório",
+    "Um relatório"
+   ],
+   "a": 0,
+   "e": "Estrutura."
+  },
+  {
+   "id": "x14-07",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x14-08",
+   "q": "Como classificar: \"Fichas de fonte e classificações ajudam a estudar.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-09",
+   "q": "As leituras do curso são:",
+   "o": [
+    "Provas",
+    "Interpretações",
+    "Leis",
+    "Receitas",
+    "Promessas"
+   ],
+   "a": 1,
+   "e": "Postura."
+  },
+  {
+   "id": "x14-10",
+   "q": "Como classificar: \"O catálogo tem 72 entradas, e a Pseudomonarchia de Weyer, 69.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "x14-12",
+   "q": "A atribuição a Salomão é:",
+   "o": [
+    "Comprovada",
+    "Documentada",
+    "Lendária",
+    "Científica",
+    "Jurídica"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-13",
+   "q": "Como classificar: \"As leituras operacional, psicológica, cultural e performática são interpretações.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-14",
+   "q": "Como classificar: \"Existem edições críticas e estudos acadêmicos sobre grimórios.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-15",
+   "q": "Como classificar: \"Uma leitura foi comprovada.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-16",
+   "q": "Como classificar: \"Concluir o curso confere autoridade espiritual.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-17",
+   "q": "Como classificar: \"O método prova ou refuta crenças.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-18",
+   "q": "Para estudar mais, o curso sugere:",
+   "o": [
+    "Edições críticas e estudos acadêmicos",
+    "Anúncios",
+    "Fóruns",
+    "Réplicas",
+    "Boatos"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "x14-19",
+   "q": "Quais os três cuidados do estudo?",
+   "o": [
+    "Poder, segredo e sorte",
+    "Preço, fama e idade",
+    "Rapidez, volume e brilho",
+    "Saúde, respeito e honestidade intelectual",
+    "Idioma, cor e peso"
+   ],
+   "a": 3,
+   "e": "Postura."
+  },
+  {
+   "id": "x14-20",
+   "q": "Como classificar: \"A atribuição a Salomão é parte da doutrina da tradição.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-21",
+   "q": "Como classificar: \"Pessoas devem procurar ajuda profissional quando precisarem.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Cuidado."
+  },
+  {
+   "id": "x14-22",
+   "q": "Como classificar: \"As correspondências modernas são interpretações.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-23",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x14-24",
+   "q": "O curso recomenda práticas?",
+   "o": [
+    "Sim",
+    "Sim, simples",
+    "Sim, em grupo",
+    "Sim, em livros",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Postura."
+  },
+  {
+   "id": "x14-25",
+   "q": "Quantos demônios lista Weyer?",
+   "o": [
+    "69",
+    "72",
+    "31",
+    "12",
+    "100"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-26",
+   "q": "A edição de 1904 foi organizada por:",
+   "o": [
+    "Weyer",
+    "Scot",
+    "Josefo",
+    "Crowley",
+    "Agostinho"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-27",
+   "q": "Quem se sente mal deve:",
+   "o": [
+    "Ignorar",
+    "Procurar cuidado profissional",
+    "Intensificar",
+    "Isolar-se",
+    "Esperar"
+   ],
+   "a": 1,
+   "e": "Cuidado."
+  },
+  {
+   "id": "x14-28",
+   "q": "Como classificar: \"Cada tradição tem regras de conduta.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-29",
+   "q": "Qual categoria vale para crença sem prova?",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina verificada"
+   ],
+   "a": 0,
+   "e": "Classificação."
+  },
+  {
+   "id": "x14-30",
+   "q": "Concluir o curso confere autoridade espiritual?",
+   "o": [
+    "Sim",
+    "Sim, de clérigo",
+    "Sim, de mago",
+    "Sim, de editor",
+    "Não há comprovação"
+   ],
+   "a": 4,
+   "e": "Alegação."
+  },
+  {
+   "id": "x14-31",
+   "q": "Como classificar: \"Cada tradição propõe seus estudos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-32",
+   "q": "Como classificar: \"O método comparativo é padrão da pesquisa histórica.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x14-33",
+   "q": "Como classificar: \"O curso adota o estudo histórico e crítico.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-34",
+   "q": "A Golden Dawn foi fundada em:",
+   "o": [
+    "1563",
+    "1888",
+    "1584",
+    "1909",
+    "1998"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-35",
+   "q": "Como classificar: \"A Golden Dawn foi fundada em 1888.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-36",
+   "q": "Como classificar: \"A ética do curso é escolha editorial.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-37",
+   "q": "Como classificar: \"Outras disciplinas da escola ajudam a comparar métodos.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x14-38",
+   "q": "O primeiro passo do método é:",
+   "o": [
+    "Concluir",
+    "Identificar a fonte",
+    "Comprar",
+    "Traduzir",
+    "Copiar"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x14-39",
+   "q": "O Lemegeton é:",
+   "o": [
+    "Livro de Weyer",
+    "Papiro grego",
+    "Tratado médico",
+    "Coletânea de textos salomônicos",
+    "Mapa"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "x14-40",
+   "q": "Como classificar: \"O catálogo vem de Salomão.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

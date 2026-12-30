@@ -403,23 +403,110 @@
     {
       "id": "ch12",
       "title": "Correspondências e sistemas associados",
-      "status": "planned",
+      "status": "ready",
       "summary": "Planetas, elementos, cabala e sistemas modernos, com identificação da origem de cada associação.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O que é uma correspondência",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Os 72 nomes divinos e o número 72",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Astrologia: decanatos e quinários",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Sistemas modernos de correspondência",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Comparando quadros",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-12.json",
+      "questionsFile": "content/questions/goetia-chapter-12.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-12-classify.json"
     },
     {
       "id": "ch13",
       "title": "Goécia na magia moderna",
-      "status": "planned",
+      "status": "ready",
       "summary": "Golden Dawn, Mathers, Crowley, Regardie e práticas contemporâneas.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Do ocultismo vitoriano à edição de 1904",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Correntes contemporâneas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Cultura popular e simplificações",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Riscos, saúde mental e respeito",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Avaliando materiais contemporâneos",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-13.json",
+      "questionsFile": "content/questions/goetia-chapter-13.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-13-classify.json"
     },
     {
       "id": "ch14",
       "title": "Laboratório, ética e avaliação final",
-      "status": "planned",
+      "status": "ready",
       "summary": "Pesquisa documental, análise de selo, ficha catalográfica, ética, segurança e avaliações finais.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Ética e responsabilidade",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Método de leitura crítica",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Revisão: origens, fontes e catálogo",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Revisão: gênero, interpretações e recepção",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Avaliação final e próximos estudos",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-14.json",
+      "questionsFile": "content/questions/goetia-chapter-14.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-14-classify.json"
     }
   ]
 }

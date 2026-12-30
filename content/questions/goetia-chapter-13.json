@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch13",
+ "questions": [
+  {
+   "id": "x13-01",
+   "q": "Fatores de risco à saúde citados:",
+   "o": [
+    "Estudo de manuscritos",
+    "Leitura de edições",
+    "Privação de sono, substâncias e isolamento",
+    "Uso de bibliotecas",
+    "Visita a museus"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-02",
+   "q": "O que é popular é verdadeiro?",
+   "o": [
+    "Não há comprovação",
+    "Sim",
+    "Sim, se antigo",
+    "Sim, se caro",
+    "Sim, se citado"
+   ],
+   "a": 0,
+   "e": "Alegação."
+  },
+  {
+   "id": "x13-03",
+   "q": "Como classificar: \"A leitura literal faz parte da doutrina dos praticantes que a adotam.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-04",
+   "q": "Como classificar: \"A ficção é testemunho de recepção.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-05",
+   "q": "Como classificar: \"A leitura simbólica é interpretação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-06",
+   "q": "A Golden Dawn foi fundada em:",
+   "o": [
+    "1888",
+    "1904",
+    "1909",
+    "1563",
+    "1998"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-07",
+   "q": "A ficção que usa nomes do catálogo é:",
+   "o": [
+    "Fonte primária antiga",
+    "Prova",
+    "Testemunho de recepção",
+    "Manual",
+    "Edição crítica"
+   ],
+   "a": 2,
+   "e": "Classificação."
+  },
+  {
+   "id": "x13-08",
+   "q": "Como classificar: \"A edição de 1904 tornou a Ars Goetia conhecida em inglês.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-09",
+   "q": "Como classificar: \"Fichas de fonte ajudam a organizar a análise.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-10",
+   "q": "Como classificar: \"Nomes do catálogo aparecem em jogos, animações e música.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-11",
+   "q": "O curso recomenda práticas?",
+   "o": [
+    "Sim",
+    "Sim, as curtas",
+    "Sim, as simples",
+    "Sim, de grupo",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Limite."
+  },
+  {
+   "id": "x13-12",
+   "q": "Como classificar: \"Quem se sente mal deve procurar ajuda profissional.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-13",
+   "q": "Como classificar: \"A edição de 1904 é livre de interpretação.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x13-15",
+   "q": "Como classificar: \"Algumas tradições impõem regras de conduta aos praticantes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-16",
+   "q": "Como classificar: \"A prática cura doenças.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-17",
+   "q": "Como classificar: \"Há publicações de praticantes e acadêmicas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-18",
+   "q": "A edição de 1904 foi organizada por:",
+   "o": [
+    "Crowley",
+    "Weyer",
+    "Scot",
+    "Josefo",
+    "Kieckhefer"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-19",
+   "q": "Como classificar: \"Uma corrente tem a leitura certa.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-20",
+   "q": "Como classificar: \"Fãs e criadores adaptam nomes livremente.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Prática."
+  },
+  {
+   "id": "x13-21",
+   "q": "A leitura simbólica é:",
+   "o": [
+    "Fato demonstrado",
+    "Interpretação",
+    "Prova",
+    "Lei",
+    "Receita"
+   ],
+   "a": 1,
+   "e": "Classificação."
+  },
+  {
+   "id": "x13-22",
+   "q": "O respeito às crenças alheias significa:",
+   "o": [
+    "Aceitar todas como fato",
+    "Proibir",
+    "Ignorar",
+    "Não ridicularizar nem perseguir",
+    "Converter"
+   ],
+   "a": 3,
+   "e": "Postura."
+  },
+  {
+   "id": "x13-23",
+   "q": "Como classificar: \"Mathers e Crowley fizeram a edição de 1904.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-24",
+   "q": "O que é recepção?",
+   "o": [
+    "Cópia",
+    "Edição",
+    "Tradução",
+    "Selo",
+    "Uso e leitura posteriores"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x13-25",
+   "q": "Como classificar: \"A Golden Dawn foi fundada em 1888.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-26",
+   "q": "A magia do caos surgiu em:",
+   "o": [
+    "Antiguidade",
+    "Idade Média",
+    "Século XVII",
+    "Década de 1970 em diante",
+    "Século XIX"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-27",
+   "q": "Mathers foi:",
+   "o": [
+    "Rei",
+    "Fundador da Golden Dawn e tradutor",
+    "Médico de Cleves",
+    "Papa",
+    "Editor de 2001"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "x13-28",
+   "q": "Como classificar: \"O que é popular é verdadeiro.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-29",
+   "q": "Quem se sente mal deve:",
+   "o": [
+    "Procurar cuidado profissional",
+    "Ignorar",
+    "Intensificar",
+    "Isolar-se",
+    "Esperar"
+   ],
+   "a": 0,
+   "e": "Cuidado."
+  },
+  {
+   "id": "x13-30",
+   "q": "Qual a pergunta crítica inicial?",
+   "o": [
+    "Quanto custa?",
+    "Quem tem fama?",
+    "É bonito?",
+    "É popular?",
+    "Qual a fonte?"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x13-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "x13-32",
+   "q": "Como classificar: \"As ordens modernas se apresentam como herdeiras de uma tradição.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-33",
+   "q": "Como classificar: \"A ficção reproduz fielmente o catálogo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x13-35",
+   "q": "A leitura literal é:",
+   "o": [
+    "Fato científico",
+    "Prova",
+    "Doutrina de praticantes que a adotam",
+    "Lei",
+    "Consenso acadêmico"
+   ],
+   "a": 2,
+   "e": "Classificação."
+  },
+  {
+   "id": "x13-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x13-37",
+   "q": "Uma corrente tem a leitura certa?",
+   "o": [
+    "Não há comprovação",
+    "Sim",
+    "Sim, a literal",
+    "Sim, a simbólica",
+    "Sim, a de Crowley"
+   ],
+   "a": 0,
+   "e": "Alegação."
+  },
+  {
+   "id": "x13-38",
+   "q": "A pesquisa acadêmica é:",
+   "o": [
+    "A mesma",
+    "Literatura distinta da de praticantes",
+    "Proibida",
+    "Secreta",
+    "Pessoal"
+   ],
+   "a": 1,
+   "e": "Distinção."
+  },
+  {
+   "id": "x13-39",
+   "q": "Como classificar: \"Privação de sono e isolamento são fatores de risco à saúde.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x13-40",
+   "q": "Como classificar: \"A recepção moderna é reinterpretação criativa.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

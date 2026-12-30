@@ -1,0 +1,824 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Resumir a ética de estudo do curso.",
+      "Reconhecer limites: saúde, direito e respeito.",
+      "Aplicar a ética em casos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ética e responsabilidade"
+    },
+    {
+     "type": "p",
+     "text": "O estudo da Goécia exige três cuidados: cuidado com a saúde (própria e alheia), respeito às crenças e ao direito de cada pessoa, e honestidade intelectual (não afirmar o que não se sabe). O curso não promete resultados, não recomenda práticas e não trata crenças sobrenaturais como fatos científicos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cuidado",
+      "Aplicação"
+     ],
+     "rows": [
+      [
+       "Saúde",
+       "Procurar ajuda profissional quando necessário"
+      ],
+      [
+       "Respeito",
+       "Não ridicularizar nem perseguir crenças"
+      ],
+      [
+       "Honestidade",
+       "Citar fontes e marcar tipos de afirmação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Honestidade intelectual",
+       "Não afirmar o que não se sabe."
+      ],
+      [
+       "Respeito",
+       "Tratamento digno de crenças."
+      ],
+      [
+       "Saúde",
+       "Bem-estar físico e mental."
+      ],
+      [
+       "Fonte",
+       "Origem da afirmação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O curso cita fontes e separa tipos de afirmação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição tem suas regras de conduta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A ética de estudo do curso é escolha editorial."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Pessoas devem procurar ajuda profissional quando precisarem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o estudo da Goécia 'garante' proteção ou poder é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quais os três cuidados do estudo?",
+     "o": [
+      "Saúde, respeito e honestidade intelectual",
+      "Poder, segredo e sorte",
+      "Preço, fama e idade",
+      "Rapidez, volume e brilho",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Saúde",
+       "Procurar ajuda"
+      ],
+      [
+       "Respeito",
+       "Não ridicularizar"
+      ],
+      [
+       "Honestidade",
+       "Citar fontes"
+      ],
+      [
+       "Fonte",
+       "Origem"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O estudo garante proteção ou poder?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, aos estudiosos",
+      "Sim, aos clérigos",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Cuidar da saúde",
+      "Respeitar crenças",
+      "Citar fontes",
+      "Concluir com ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Resumir o método de leitura crítica.",
+      "Aplicar a ficha de fonte.",
+      "Praticar a classificação de afirmações."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Método de leitura crítica"
+    },
+    {
+     "type": "p",
+     "text": "O método do curso: identificar a fonte, datar, atribuir autoria, comparar variantes, contextualizar e classificar cada afirmação em fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Termine sempre com ressalvas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Fonte",
+       "Que obra, que edição?"
+      ],
+      [
+       "Data",
+       "De que época?"
+      ],
+      [
+       "Autoria",
+       "Quem escreveu ou copiou?"
+      ],
+      [
+       "Comparação",
+       "Que variantes existem?"
+      ],
+      [
+       "Classificação",
+       "Que tipo de afirmação é?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ficha de fonte",
+       "Registro padronizado."
+      ],
+      [
+       "Classificação",
+       "Atribuição de categoria."
+      ],
+      [
+       "Ressalva",
+       "Limite da conclusão."
+      ],
+      [
+       "Variante",
+       "Diferença entre fontes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O método comparativo é padrão da pesquisa histórica."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição tem seu método interno."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O curso combina método histórico e classificação de afirmações."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Fichas de fonte e classificações ajudam a estudar."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o método 'prova' ou 'refuta' crenças é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual o primeiro passo do método?",
+     "o": [
+      "Identificar a fonte",
+      "Concluir",
+      "Traduzir",
+      "Comprar",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Fonte",
+       "Que obra"
+      ],
+      [
+       "Data",
+       "Época"
+      ],
+      [
+       "Autoria",
+       "Quem escreveu"
+      ],
+      [
+       "Classificação",
+       "Tipo de afirmação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O método prova ou refuta crenças?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, refuta",
+      "Sim, prova",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte",
+      "Data",
+      "Autoria",
+      "Classificação"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar o Módulo I e II.",
+      "Relacionar origens, fontes e catálogo.",
+      "Identificar os principais conceitos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão: origens, fontes e catálogo"
+    },
+    {
+     "type": "p",
+     "text": "Origens: goēs e goēteia no mundo antigo, a tradição salomônica, a nigromancia medieval. Fontes: Lemegeton, manuscritos Sloane e Harley, Weyer, Scot, edição de 1904. Catálogo: 72 espíritos com patentes, legiões e selos nos manuscritos. Cada elemento deve ser tratado como dado textual, e as atribuições a Salomão como lendárias."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Módulo",
+      "Ideia central"
+     ],
+     "rows": [
+      [
+       "I",
+       "Origens e fontes, com cautela sobre atribuições"
+      ],
+      [
+       "II",
+       "Cosmologia, hierarquia, catálogo e selos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Lemegeton",
+       "Coletânea salomônica."
+      ],
+      [
+       "Weyer",
+       "Autor da Pseudomonarchia."
+      ],
+      [
+       "Catálogo",
+       "Lista dos 72."
+      ],
+      [
+       "Selo",
+       "Figura nas fontes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O catálogo tem 72 entradas, e a Pseudomonarchia de Weyer 69."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A atribuição a Salomão é parte da doutrina da tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As correspondências modernas são interpretações."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Edições comparadas são a base do estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o catálogo vem de Salomão é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas entradas tem o catálogo da Goetia?",
+     "o": [
+      "72",
+      "69",
+      "31",
+      "12",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Weyer",
+       "69"
+      ],
+      [
+       "Goetia",
+       "72"
+      ],
+      [
+       "Lemegeton",
+       "Chave Menor"
+      ],
+      [
+       "Salomão",
+       "Atribuição lendária"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O catálogo vem de Salomão?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Josefo",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Origens",
+      "Fontes",
+      "Catálogo",
+      "Selos"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Revisar o Módulo III e IV.",
+      "Relacionar gênero textual, fórmulas, interpretações e recepção.",
+      "Preparar a avaliação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Revisão: gênero, interpretações e recepção"
+    },
+    {
+     "type": "p",
+     "text": "Gênero textual: preâmbulo, preparação, rito e despedida, com paralelos litúrgicos. Fórmulas: filologia, nomes divinos, variantes. Interpretações: operacional, psicológica, cultural e performática. Correspondências: camadas posteriores, 72 nomes e quinários. Recepção: Golden Dawn, 1904, correntes contemporâneas, cultura popular e cuidado com a saúde."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Módulo",
+      "Ideia central"
+     ],
+     "rows": [
+      [
+       "III",
+       "Estrutura, fórmulas e leituras, sem uso operacional"
+      ],
+      [
+       "IV",
+       "Correspondências, recepção, ética e método"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Gênero textual",
+       "Tipo de texto com regras."
+      ],
+      [
+       "Filologia",
+       "Estudo de textos."
+      ],
+      [
+       "Recepção",
+       "Uso posterior."
+      ],
+      [
+       "Correspondência",
+       "Associação entre sistemas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A edição de 1904 e a Golden Dawn são marcos da recepção moderna."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada corrente tem sua leitura."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As leituras operacional, psicológica, cultural e performática são interpretações."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso adota o estudo histórico e crítico."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma leitura foi comprovada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que leituras o curso apresenta?",
+     "o": [
+      "Operacional, psicológica, cultural e performática",
+      "Só a literal",
+      "Só a científica",
+      "Nenhuma",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Gênero",
+       "Tipo de texto"
+      ],
+      [
+       "Filologia",
+       "Estudo de textos"
+      ],
+      [
+       "Recepção",
+       "Uso posterior"
+      ],
+      [
+       "Correspondência",
+       "Associação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma leitura foi comprovada?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a psicológica",
+      "Sim, a literal",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Estrutura",
+      "Fórmulas",
+      "Interpretações",
+      "Recepção"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Preparar a avaliação final.",
+      "Reconhecer próximos estudos.",
+      "Aplicar o método em novos materiais."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Avaliação final e próximos estudos"
+    },
+    {
+     "type": "p",
+     "text": "A avaliação final reúne as 40 questões teóricas e o laboratório de classificação. Para estudar mais, consulte edições críticas e estudos acadêmicos (Kieckhefer, Davies, Klaassen, Peterson), sempre com conferência. Disciplinas relacionadas na escola ajudam a ver contrastes: Geomancia, Tarot, I Ching."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Próximo passo",
+      "Sugestão"
+     ],
+     "rows": [
+      [
+       "Leitura",
+       "Edições críticas e estudos acadêmicos"
+      ],
+      [
+       "Comparação",
+       "Fichas de fonte"
+      ],
+      [
+       "Contraste",
+       "Outras disciplinas da escola"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Avaliação final",
+       "Prova teórica e prática."
+      ],
+      [
+       "Laboratório",
+       "Exercício de classificação."
+      ],
+      [
+       "Conferência",
+       "Verificação em edições."
+      ],
+      [
+       "Contraste",
+       "Comparação com outra disciplina."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Existem edições críticas e estudos acadêmicos sobre grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição propõe seus próprios estudos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O curso propõe leitura crítica como caminho."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Estudar outras disciplinas da escola ajuda a comparar métodos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que concluir o curso confere autoridade espiritual é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a avaliação final reúne?",
+     "o": [
+      "40 questões e laboratório de classificação",
+      "Só questões",
+      "Só laboratório",
+      "Um ensaio",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Avaliação",
+       "Teoria e prática"
+      ],
+      [
+       "Laboratório",
+       "Classificação"
+      ],
+      [
+       "Conferência",
+       "Verificação"
+      ],
+      [
+       "Contraste",
+       "Comparação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Concluir o curso confere autoridade espiritual?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a de clérigo",
+      "Sim, a de mago",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Estudar",
+      "Revisar",
+      "Fazer a prova",
+      "Seguir estudando"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

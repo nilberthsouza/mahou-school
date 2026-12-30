@@ -421,3 +421,9 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Decisão de escopo (Content_standards): os quatro capítulos tratam o material como **história, filologia e análise de gênero**. Não trazem fórmulas transcritas, medidas de círculo ou triângulo, ordem de procedimento, preparações recomendadas nem instruções de uso de selos. Os testes barram frases operacionais.
 - Cada capítulo: 5 aulas, 40 questões (parte delas gerada das afirmações classificadas) e prática de classificação com 24 itens.
 - Referências citadas e a conferir: Kieckhefer (Forbidden Rites, 1998), Davies (Grimoires, 2009), Klaassen (The Transformations of Magic, 2013), Manual de Munique (Clm 849), introdução de Crowley à edição de 1904. Conferir datas e títulos antes de publicar.
+
+## 2026-12-31 (48) — Goécia: Módulo IV (Cap. 12–14) e curso completo (branch feat/goecia)
+- Cap. 12 (correspondências e sistemas associados), Cap. 13 (Goécia na magia moderna) e Cap. 14 (laboratório, ética e avaliação final) `ready`. O curso `goetia` fica com os 14 capítulos prontos.
+- Prática do Cap. 14: laboratório de classificação (24 afirmações) sobre todo o curso, sem prática operacional. A avaliação final é a prova teórica de 40 questões.
+- Decisão: o Cap. 13 inclui cuidado com saúde mental e respeito a crenças; o curso não recomenda práticas nem promete resultados.
+- Pendências de conferência (nada foi checado contra as fontes): catálogo dos 72 espíritos; datas e obras citadas (Reuchlin, Liber 777 de 1909, Golden Dawn 1888, Kieckhefer, Davies, Klaassen); a tradição dos 72 nomes (Êxodo 14:19 a 21); usos em cultura popular, citados sem títulos específicos.

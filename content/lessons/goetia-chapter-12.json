@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir correspondência, fonte e sistema.",
+      "Reconhecer que correspondências variam por época e autor.",
+      "Registrar sempre a origem de cada associação."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que é uma correspondência"
+    },
+    {
+     "type": "p",
+     "text": "Correspondência é uma associação entre elementos de sistemas diferentes: espíritos e signos, planetas e metais, nomes e anjos. O núcleo do catálogo da Ars Goetia traz poucas correspondências explícitas; a maior parte vem de autores posteriores. Por isso cada correspondência deve ser acompanhada de sua fonte e de sua data."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Planetas e metais",
+       "Associação medieval comum"
+      ],
+      [
+       "Signos e decanatos",
+       "Variam entre autores"
+      ],
+      [
+       "Quadros modernos",
+       "Muitas vezes de séculos XIX e XX"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Correspondência",
+       "Associação entre sistemas."
+      ],
+      [
+       "Sistema",
+       "Conjunto organizado de associações."
+      ],
+      [
+       "Fonte",
+       "Origem de uma associação."
+      ],
+      [
+       "Camada",
+       "Acréscimo de uma época."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A maior parte das correspondências associadas ao catálogo vem de autores posteriores ao núcleo do texto."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição defende o seu quadro como o correto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem os quadros como camadas culturais sucessivas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se compilam tabelas comparativas com fontes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma tabela única e original é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De onde vem a maior parte das correspondências?",
+     "o": [
+      "De autores posteriores",
+      "Do manuscrito mais antigo",
+      "De Salomão",
+      "De Josefo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Correspondência",
+       "Associação"
+      ],
+      [
+       "Sistema",
+       "Conjunto"
+      ],
+      [
+       "Fonte",
+       "Origem"
+      ],
+      [
+       "Camada",
+       "Acréscimo"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe tabela única e original?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a mais antiga",
+      "Sim, a de 1904",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar",
+      "Registrar a fonte",
+      "Datar",
+      "Comparar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a tradição dos 72 nomes divinos.",
+      "Reconhecer a origem exegética dos nomes.",
+      "Distinguir essa tradição do catálogo da Goetia."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os 72 nomes divinos e o número 72"
+    },
+    {
+     "type": "p",
+     "text": "A tradição judaica medieval conhece uma lista de 72 nomes de três letras, formados a partir de três versículos do Êxodo (14:19 a 21), cada um com 72 letras. A cabala cristã renascentista, como em Reuchlin, e autores posteriores difundiram a lista. Associar os 72 espíritos da Goetia a esses 72 nomes é construção moderna: coincide o número, e a ligação é interpretação, não dado dos manuscritos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Item",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "72 nomes de três letras",
+       "Tradição exegética do Êxodo"
+      ],
+      [
+       "72 anjos associados",
+       "Tradição esotérica posterior"
+      ],
+      [
+       "Associação com os espíritos",
+       "Construção moderna"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Shemhamphorasch",
+       "Lista dos 72 nomes."
+      ],
+      [
+       "Êxodo",
+       "Livro bíblico de origem da exegese."
+      ],
+      [
+       "Reuchlin",
+       "Humanista da cabala cristã."
+      ],
+      [
+       "Coincidência numérica",
+       "Igualdade de número, sem prova de ligação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A tradição dos 72 nomes de três letras deriva de leitura de Êxodo 14:19 a 21."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição esotérica associa cada nome a um anjo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A ligação com os 72 espíritos é interpretação moderna baseada no número."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Autores modernos usam tabelas que ligam os dois conjuntos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os manuscritos da Goetia já ligavam os 72 espíritos aos 72 nomes é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De que livro bíblico deriva a tradição dos 72 nomes?",
+     "o": [
+      "Êxodo",
+      "Gênesis",
+      "Salmos",
+      "Jó",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Êxodo",
+       "Origem exegética"
+      ],
+      [
+       "Reuchlin",
+       "Cabala cristã"
+      ],
+      [
+       "72 nomes",
+       "Três letras"
+      ],
+      [
+       "Associação com os espíritos",
+       "Construção moderna"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os manuscritos ligavam os 72 espíritos aos 72 nomes?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, todos",
+      "Sim, os de 1572",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Êxodo",
+      "Tradição dos 72 nomes",
+      "Cabala cristã",
+      "Quadros modernos"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever correspondências astrológicas e planetárias.",
+      "Reconhecer o papel de decanatos e quinários.",
+      "Aplicar cautela com tabelas modernas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Astrologia: decanatos e quinários"
+    },
+    {
+     "type": "p",
+     "text": "Cada signo se divide em três decanatos de dez graus, e esses em quinários de cinco graus. Sistemas modernos ligam os 72 quinários do zodíaco (360 dividido por 5) aos 72 nomes e aos 72 espíritos. O cálculo explica por que o número 72 é atraente, mas a associação é invenção posterior e varia entre autores."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Divisão",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Zodíaco",
+       "360 graus"
+      ],
+      [
+       "Decanato",
+       "10 graus"
+      ],
+      [
+       "Quinário",
+       "5 graus; 72 no zodíaco"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Decanato",
+       "10 graus."
+      ],
+      [
+       "Quinário",
+       "5 graus."
+      ],
+      [
+       "Zodíaco",
+       "360 graus."
+      ],
+      [
+       "72",
+       "Resultado de 360 dividido por 5."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "360 graus divididos em quinários de 5 graus dão 72 partes, o que é aritmética verificável."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição esotérica liga cada parte a um nome e a um anjo."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem a coincidência numérica como motor de associações posteriores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos usam tabelas que ligam quinários e espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ligação é original e comprovada é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos quinários há no zodíaco?",
+     "o": [
+      "72",
+      "36",
+      "12",
+      "360",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Zodíaco",
+       "360 graus"
+      ],
+      [
+       "Decanato",
+       "10 graus"
+      ],
+      [
+       "Quinário",
+       "5 graus"
+      ],
+      [
+       "72",
+       "360 dividido por 5"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ligação entre quinários e espíritos é original?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em Weyer",
+      "Sim, em Scot",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "360 graus",
+      "Decanatos",
+      "Quinários",
+      "Associações modernas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever sistemas modernos de correspondência.",
+      "Reconhecer Golden Dawn e tabelas de Crowley.",
+      "Comparar quadros."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Sistemas modernos de correspondência"
+    },
+    {
+     "type": "p",
+     "text": "A Golden Dawn e, depois, Crowley compilaram quadros extensos de correspondências (por exemplo, o Liber 777, de 1909), integrando cabala, astrologia, tarot e outros sistemas. São sínteses do início do século XX, e não herança direta da Idade Média. Compará-las com as fontes antigas mostra o que foi acrescentado."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sistema",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "Golden Dawn",
+       "Síntese hermética do fim do século XIX"
+      ],
+      [
+       "Liber 777 (1909)",
+       "Tabelas de correspondências"
+      ],
+      [
+       "Tabelas recentes",
+       "Compilações de praticantes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Liber 777",
+       "Tabelas de correspondências de 1909."
+      ],
+      [
+       "Síntese",
+       "Combinação de sistemas."
+      ],
+      [
+       "Golden Dawn",
+       "Ordem hermética britânica."
+      ],
+      [
+       "Quadro",
+       "Tabela de correspondências."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Liber 777 foi publicado em 1909 e reúne tabelas de correspondências."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As ordens modernas apresentam suas sínteses como unidade da tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem nelas criações do início do século XX."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes usam essas tabelas como referência."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as tabelas modernas são medievais é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ano foi publicado o Liber 777?",
+     "o": [
+      "1909",
+      "1584",
+      "1904",
+      "1998",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Liber 777",
+       "Tabelas de 1909"
+      ],
+      [
+       "Golden Dawn",
+       "Síntese hermética"
+      ],
+      [
+       "Síntese",
+       "Combinação"
+      ],
+      [
+       "Quadro",
+       "Tabela"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As tabelas modernas são medievais?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, as de Crowley",
+      "Sim, as da Golden Dawn",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fontes antigas",
+      "Golden Dawn",
+      "Liber 777",
+      "Tabelas recentes"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Montar uma tabela comparativa de correspondências.",
+      "Registrar fonte e data de cada coluna.",
+      "Concluir com ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparando quadros"
+    },
+    {
+     "type": "p",
+     "text": "Para comparar, monte uma tabela com colunas: elemento, associação, fonte e data. Marque o que é do texto antigo e o que é acréscimo. Onde houver divergência entre autores, registre as duas posições. A conclusão deve dizer o que a evidência permite afirmar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Coluna",
+      "Conteúdo"
+     ],
+     "rows": [
+      [
+       "Elemento",
+       "Item estudado"
+      ],
+      [
+       "Associação",
+       "O que se liga a ele"
+      ],
+      [
+       "Fonte",
+       "Autor e obra"
+      ],
+      [
+       "Data",
+       "Época da fonte"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Tabela comparativa",
+       "Quadro de fontes e datas."
+      ],
+      [
+       "Divergência",
+       "Posições diferentes."
+      ],
+      [
+       "Acréscimo",
+       "Parte posterior."
+      ],
+      [
+       "Ressalva",
+       "Limite da conclusão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Tabelas comparativas com fonte e data tornam as associações conferíveis."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição prefere seu quadro."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador registra divergências em vez de escolher."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se publicam tabelas anotadas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a tabela mais completa é a mais verdadeira é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que colunas deve ter a tabela comparativa?",
+     "o": [
+      "Elemento, associação, fonte e data",
+      "Preço e cor",
+      "Fama e idade",
+      "Nome e peso",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Elemento",
+       "Item"
+      ],
+      [
+       "Associação",
+       "Ligação"
+      ],
+      [
+       "Fonte",
+       "Autor e obra"
+      ],
+      [
+       "Data",
+       "Época"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A tabela mais completa é a mais verdadeira?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a mais longa",
+      "Sim, a mais recente",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Montar colunas",
+      "Preencher fontes",
+      "Marcar acréscimos",
+      "Concluir com ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
