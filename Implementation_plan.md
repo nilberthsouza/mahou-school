@@ -65,5 +65,8 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - [ ] Cap. 3 (intolerância, direitos e respeito), Cap. 4 (cantos, pontos e cultura material), Cap. 5 (revisão e avaliação final).
 
 ## Goécia (branch feat/goecia) — **Em andamento (Cap. 1–3 prontos)**
+
+## Goécia (branch feat/goecia) — **Em andamento (Cap. 1–7 prontos)**
 - [x] Curso `goetia` com 14 capítulos; Cap. 1 a 3 (Módulo I — História e fundamentos).
-- [ ] Módulo II (Cap. 4 a 7, incluindo enciclopédia dos 72 espíritos e selos), Módulo III (Cap. 8 a 11), Módulo IV (Cap. 12 a 14, com laboratório e avaliação final).
+- [x] Módulo II (Cap. 4 a 7): cosmologia, hierarquia, catálogo dos 72 (`#/goetia-spirits`) e selos. Falta conferir os dados do catálogo nas edições.
+- [ ] Módulo III (Cap. 8 a 11), Módulo IV (Cap. 12 a 14, com laboratório e avaliação final).

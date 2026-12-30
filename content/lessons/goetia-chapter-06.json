@@ -1,0 +1,872 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a anatomia de uma entrada do catálogo.",
+      "Identificar nome, patente, legiões, atribuição e selo.",
+      "Ler cada campo como dado textual."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Anatomia de uma entrada"
+    },
+    {
+     "type": "p",
+     "text": "Uma entrada típica da Ars Goetia tem: número de ordem, nome, patente, número de legiões, uma descrição das atribuições e a figura do selo, além de instruções no preâmbulo. O catálogo do curso (#/goetia-spirits) traz nome, variantes, patente, legiões e um resumo neutro da atribuição, e remete às edições para conferência."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "Número de ordem",
+       "Posição na lista"
+      ],
+      [
+       "Nome e variantes",
+       "Forma do nome nas fontes"
+      ],
+      [
+       "Patente",
+       "Posto na hierarquia"
+      ],
+      [
+       "Legiões",
+       "Número no texto"
+      ],
+      [
+       "Atribuição",
+       "Resumo neutro do texto"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Entrada",
+       "Verbete do catálogo."
+      ],
+      [
+       "Atribuição",
+       "O que o texto diz do espírito."
+      ],
+      [
+       "Variante",
+       "Outra grafia do nome."
+      ],
+      [
+       "Selo",
+       "Figura associada à entrada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cada entrada da Ars Goetia segue um formato regular de nome, patente, legiões e atribuição."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição apresenta o catálogo como registro de espíritos com funções."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador lê o catálogo como convenção textual."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O catálogo do curso é ferramenta de estudo, com busca e filtros."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o catálogo do curso é 'a lista oficial' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que campo indica a posição na hierarquia?",
+     "o": [
+      "Patente",
+      "Selo",
+      "Variante",
+      "Número de ordem",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Entrada",
+       "Verbete"
+      ],
+      [
+       "Atribuição",
+       "O que o texto diz"
+      ],
+      [
+       "Variante",
+       "Outra grafia"
+      ],
+      [
+       "Selo",
+       "Figura"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O catálogo do curso é a lista oficial?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Mathers",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Número",
+      "Nome",
+      "Patente",
+      "Atribuição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar a ordem da lista.",
+      "Reconhecer que a numeração é de edições modernas.",
+      "Localizar espíritos por número."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Ordem e numeração"
+    },
+    {
+     "type": "p",
+     "text": "A numeração dos 72 espíritos vem das edições modernas; os manuscritos nem sempre numeram ou mantêm a mesma ordem. Na lista do curso: 1 Bael, 2 Agares, 3 Vassago, 4 Gamigin, 5 Marbas, 9 Paimon, 31 Asmoday, 72 Andromalius (a numeração segue as edições modernas; conferir nas fontes)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nº",
+      "Nome"
+     ],
+     "rows": [
+      [
+       "1",
+       "Bael"
+      ],
+      [
+       "2",
+       "Agares"
+      ],
+      [
+       "3",
+       "Vassago"
+      ],
+      [
+       "4",
+       "Gamigin"
+      ],
+      [
+       "5",
+       "Marbas"
+      ],
+      [
+       "9",
+       "Paimon"
+      ],
+      [
+       "32",
+       "Asmoday"
+      ],
+      [
+       "72",
+       "Andromalius"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Bael",
+       "Primeiro da lista."
+      ],
+      [
+       "Andromalius",
+       "Último da lista."
+      ],
+      [
+       "Numeração",
+       "Atribuída por edições modernas."
+      ],
+      [
+       "Ordem",
+       "Varia entre manuscritos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A numeração de 1 a 72 vem das edições modernas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições dão significado à ordem da lista."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador trata a ordem como convenção."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje a numeração facilita citações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ordem tem significado oculto comprovado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual o primeiro espírito da lista do curso?",
+     "o": [
+      "Agares",
+      "Paimon",
+      "Bael",
+      "Belial",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "1",
+       "Bael"
+      ],
+      [
+       "2",
+       "Agares"
+      ],
+      [
+       "3",
+       "Vassago"
+      ],
+      [
+       "72",
+       "Andromalius"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ordem tem significado oculto comprovado?",
+     "o": [
+      "Sim",
+      "Sim, por Salomão",
+      "Sim, por Scot",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Bael",
+      "Agares",
+      "Vassago",
+      "Gamigin"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer variantes de nome.",
+      "Comparar grafias entre Weyer, Scot e Goetia.",
+      "Registrar variantes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nomes e variantes"
+    },
+    {
+     "type": "p",
+     "text": "Os nomes aparecem com grafias distintas: Bael e Baël, Agares e Agreas, Sitri e Sytry, Ipos e Ayperos, Asmoday e Asmodai. As variantes resultam de cópia, tradução e leitura. Para citar um espírito, registre a grafia da fonte usada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nome na lista",
+      "Variantes registradas"
+     ],
+     "rows": [
+      [
+       "Bael",
+       "Bael, Baël"
+      ],
+      [
+       "Agares",
+       "Agreas"
+      ],
+      [
+       "Sitri",
+       "Sytry, Bitru"
+      ],
+      [
+       "Ipos",
+       "Ayperos, Ayporos"
+      ],
+      [
+       "Asmoday",
+       "Asmodai"
+      ],
+      [
+       "Gaap",
+       "Tap"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Variante",
+       "Grafia alternativa."
+      ],
+      [
+       "Grafia",
+       "Forma escrita do nome."
+      ],
+      [
+       "Citação",
+       "Referência à fonte."
+      ],
+      [
+       "Registro",
+       "Anotação da grafia usada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Os nomes dos espíritos têm variantes de grafia nas fontes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições dão valor a uma grafia específica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Variantes refletem o processo de cópia."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se registram variantes em tabelas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que só uma grafia é 'a verdadeira' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual é variante de Asmoday?",
+     "o": [
+      "Asmodai",
+      "Bael",
+      "Gaap",
+      "Ipos",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Asmoday",
+       "Asmodai"
+      ],
+      [
+       "Sitri",
+       "Sytry"
+      ],
+      [
+       "Agares",
+       "Agreas"
+      ],
+      [
+       "Ipos",
+       "Ayperos"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Só uma grafia é verdadeira?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por 1904",
+      "Sim, por Peterson",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a fonte",
+      "Anotar a grafia",
+      "Comparar",
+      "Citar com ressalva"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler as atribuições como resumo textual.",
+      "Distinguir o que o texto atribui do que é fato.",
+      "Evitar uso operacional das atribuições."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Atribuições: o que o texto diz"
+    },
+    {
+     "type": "p",
+     "text": "As atribuições dizem o que o texto afirma sobre cada espírito: conhecimento, artes, riquezas, amor, entre outras. O curso as resume em linguagem neutra, como informação textual. Elas são fonte para estudar o imaginário e a cultura material do grimório, e não promessas verificáveis."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Espírito",
+      "Atribuição no texto (resumo)"
+     ],
+     "rows": [
+      [
+       "Paimon",
+       "artes, ciências e assuntos secretos"
+      ],
+      [
+       "Asmoday",
+       "aritmética, geometria e tesouros ocultos"
+      ],
+      [
+       "Stolas",
+       "astronomia e propriedades de ervas e pedras"
+      ],
+      [
+       "Amdusias",
+       "música"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Atribuição",
+       "Afirmação do texto."
+      ],
+      [
+       "Resumo neutro",
+       "Descrição sem valor operacional."
+      ],
+      [
+       "Imaginário",
+       "Conjunto de representações."
+      ],
+      [
+       "Promessa",
+       "Afirmação não verificável."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O texto atribui a cada espírito conhecimentos, artes ou efeitos, em linguagem formular."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição trata as atribuições como funções do espírito."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O estudioso lê as atribuições como expressão de desejos e saberes da época."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso reproduz apenas resumos neutros e estudos de fonte."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as atribuições são resultados verificáveis é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que o curso reproduz das atribuições?",
+     "o": [
+      "Fórmulas",
+      "Instruções",
+      "Resumos neutros",
+      "Promessas",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Atribuição",
+       "Afirmação do texto"
+      ],
+      [
+       "Resumo neutro",
+       "Sem valor operacional"
+      ],
+      [
+       "Imaginário",
+       "Representações"
+      ],
+      [
+       "Promessa",
+       "Não verificável"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As atribuições são verificáveis?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Weyer",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a entrada",
+      "Resumir",
+      "Comparar",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Usar o catálogo como ferramenta de estudo.",
+      "Conferir dados nas edições.",
+      "Registrar ressalvas e limites."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Usando o catálogo"
+    },
+    {
+     "type": "p",
+     "text": "O catálogo do curso permite filtrar por patente e buscar por nome. Ele é uma lista de referência para estudo, com dados a conferir em Mathers e Crowley (1904), Peterson (2001) e Weyer. Quando houver divergência, a edição prevalece sobre o catálogo do curso."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Passo",
+      "Ação"
+     ],
+     "rows": [
+      [
+       "Buscar",
+       "Procurar por nome ou variante"
+      ],
+      [
+       "Filtrar",
+       "Escolher uma patente"
+      ],
+      [
+       "Conferir",
+       "Ver a edição"
+      ],
+      [
+       "Registrar",
+       "Anotar a ressalva"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Filtro",
+       "Seleção por patente."
+      ],
+      [
+       "Busca",
+       "Procura por nome."
+      ],
+      [
+       "Conferência",
+       "Verificação na edição."
+      ],
+      [
+       "Prevalência",
+       "A edição vale mais que o catálogo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O catálogo do curso é lista de referência a conferir nas edições."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição usa sua própria lista."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador mantém a conferência como prática."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje catálogos digitais facilitam a comparação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o catálogo do curso substitui as edições é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Se o catálogo divergir da edição, o que vale?",
+     "o": [
+      "A edição",
+      "O catálogo",
+      "Qualquer um",
+      "Nenhum",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Busca",
+       "Por nome"
+      ],
+      [
+       "Filtro",
+       "Por patente"
+      ],
+      [
+       "Conferência",
+       "Na edição"
+      ],
+      [
+       "Ressalva",
+       "Limite"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O catálogo substitui as edições?",
+     "o": [
+      "Sim",
+      "Não",
+      "Sim, para provas",
+      "Sim, em 1904",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Buscar",
+      "Filtrar",
+      "Conferir",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

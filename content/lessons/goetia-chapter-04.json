@@ -1,0 +1,836 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a cosmologia cristã medieval da queda dos anjos.",
+      "Situar os demônios nessa ordem cósmica.",
+      "Distinguir cosmologia de grimório e teologia oficial."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Anjos, queda e demônios"
+    },
+    {
+     "type": "p",
+     "text": "Na teologia cristã medieval, o cosmos era organizado em hierarquia: Deus, anjos em ordens, humanos, criaturas. Os demônios eram anjos que se afastaram de Deus e perderam seu lugar. Os grimórios herdam esse quadro, mas o usam de modo próprio: os espíritos têm nomes, patentes e funções, em listas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "No quadro cristão medieval"
+     ],
+     "rows": [
+      [
+       "Anjos",
+       "Seres criados, em ordens hierárquicas"
+      ],
+      [
+       "Queda",
+       "Parte dos anjos se afasta de Deus"
+      ],
+      [
+       "Demônios",
+       "Anjos caídos, sujeitos ao poder divino"
+      ],
+      [
+       "Humanos",
+       "Criaturas livres, expostas à tentação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Queda",
+       "Afastamento de parte dos anjos de Deus."
+      ],
+      [
+       "Demônio",
+       "Anjo caído, na teologia cristã."
+      ],
+      [
+       "Hierarquia",
+       "Ordem de patentes ou coros."
+      ],
+      [
+       "Cosmologia",
+       "Visão de conjunto da ordem do mundo."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A teologia cristã medieval ensinava que demônios eram anjos caídos sujeitos ao poder divino."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na doutrina cristã, o poder dos demônios é limitado por Deus."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem os catálogos de espíritos como adaptação de modelos hierárquicos cristãos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje leitores estudam esse quadro para compreender o contexto dos grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a Igreja medieval 'ensinava a invocar demônios' é alegação sem base."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que são demônios na teologia cristã medieval?",
+     "o": [
+      "Anjos caídos",
+      "Deuses planetários",
+      "Animais",
+      "Humanos",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Anjos",
+       "Seres criados em ordens"
+      ],
+      [
+       "Queda",
+       "Afastamento de Deus"
+      ],
+      [
+       "Demônio",
+       "Anjo caído"
+      ],
+      [
+       "Humanos",
+       "Criaturas livres"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A Igreja medieval ensinava a invocar demônios?",
+     "o": [
+      "Sim",
+      "Não",
+      "Sim, por decreto",
+      "Sim, em Roma",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Criação dos anjos",
+      "Queda",
+      "Surgimento dos demônios",
+      "Catálogos de grimórios"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Contar a lenda do vaso de latão.",
+      "Distinguir lenda e documento.",
+      "Reconhecer a função legitimadora da lenda."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Salomão e o vaso de latão"
+    },
+    {
+     "type": "p",
+     "text": "O texto da Ars Goetia traz uma lenda: Salomão teria aprisionado 72 reis de espíritos, com seus exércitos, num vaso de latão selado e lançado a um lago; babilônios o teriam aberto, e os espíritos escaparam, salvo Belial. É narrativa de grimório, de data incerta, ligada à tradição de que Salomão tinha poder sobre demônios (Testamento de Salomão, Josefo)."
+    },
+    {
+     "type": "p",
+     "text": "A função da lenda é dar autoridade ao texto e explicar o número 72. Não é fonte histórica sobre o rei Salomão."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento da lenda",
+      "Leitura crítica"
+     ],
+     "rows": [
+      [
+       "Vaso de latão",
+       "Motivo narrativo da tradição salomônica"
+      ],
+      [
+       "72 reis",
+       "Explica o número da lista"
+      ],
+      [
+       "Babilônios abrem o vaso",
+       "Explica por que os espíritos 'estão soltos'"
+      ],
+      [
+       "Belial",
+       "Exceção mencionada na própria lenda"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Vaso de latão",
+       "Lenda do aprisionamento dos espíritos."
+      ],
+      [
+       "Babilônios",
+       "Abrem o vaso, segundo a lenda."
+      ],
+      [
+       "72",
+       "Número da lista da Ars Goetia."
+      ],
+      [
+       "Legitimação",
+       "Dar autoridade a um texto."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A lenda do vaso de latão consta no texto da Ars Goetia, preservado em manuscritos modernos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição salomônica, Salomão recebeu poder sobre os espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A lenda explica o número 72 e dá autoridade ao catálogo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos citam a lenda como mito de origem."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a lenda 'prova' um fato histórico sobre Salomão é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Segundo a lenda, onde Salomão encerrou os espíritos?",
+     "o": [
+      "Numa torre",
+      "Num vaso de latão",
+      "Numa caverna",
+      "Num livro",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Vaso de latão",
+       "Aprisionamento"
+      ],
+      [
+       "Babilônios",
+       "Abrem o vaso"
+      ],
+      [
+       "72",
+       "Número da lista"
+      ],
+      [
+       "Belial",
+       "Exceção na lenda"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A lenda prova fatos sobre Salomão?",
+     "o": [
+      "Sim",
+      "Sim, por Josefo",
+      "Não, é narrativa de grimório",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Salomão prende os espíritos",
+      "Vaso lançado ao lago",
+      "Babilônios abrem o vaso",
+      "Espíritos escapam"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a hierarquia celeste de Pseudo-Dionísio.",
+      "Compará-la com a ordem dos espíritos da Goetia.",
+      "Reconhecer o modelo de corte."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Hierarquias celestes e infernais"
+    },
+    {
+     "type": "p",
+     "text": "Pseudo-Dionísio, o Areopagita (autor do fim do século V ou início do VI, sob pseudônimo), descreveu nove ordens de anjos em três tríades. Esse modelo influenciou a teologia medieval. Os catálogos de demônios usam patentes de corte e de nobreza: reis, duques, príncipes, marqueses, condes, presidentes, cavaleiros."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Modelo",
+      "Estrutura"
+     ],
+     "rows": [
+      [
+       "Pseudo-Dionísio",
+       "Nove ordens de anjos em três tríades"
+      ],
+      [
+       "Catálogos de demônios",
+       "Patentes de corte e nobreza"
+      ],
+      [
+       "Corte medieval",
+       "Rei, duques, marqueses, condes e cavaleiros"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Pseudo-Dionísio",
+       "Autor de A hierarquia celeste."
+      ],
+      [
+       "Tríade",
+       "Grupo de três ordens."
+      ],
+      [
+       "Patente",
+       "Posto na hierarquia."
+      ],
+      [
+       "Corte",
+       "Modelo social medieval."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O tratado A hierarquia celeste, atribuído a Pseudo-Dionísio, descreve nove ordens de anjos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na doutrina cristã, os anjos se organizam em coros."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem nas patentes dos catálogos um reflexo da sociedade feudal."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se compara a hierarquia dos catálogos com a celeste para estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os 72 espíritos correspondem aos nove coros é alegação sem base."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantas ordens de anjos descreve Pseudo-Dionísio?",
+     "o": [
+      "Três",
+      "Sete",
+      "Nove",
+      "Doze",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Pseudo-Dionísio",
+       "Nove ordens"
+      ],
+      [
+       "Tríade",
+       "Três ordens"
+      ],
+      [
+       "Patente",
+       "Posto"
+      ],
+      [
+       "Corte",
+       "Modelo social"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os 72 espíritos correspondem aos nove coros?",
+     "o": [
+      "Sim",
+      "Sim, por Dionísio",
+      "Sim, por Agrippa",
+      "Não há fundamento",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pseudo-Dionísio",
+      "Teologia medieval",
+      "Catálogos de demônios",
+      "Edição de 1904"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a relação entre espíritos, planetas e signos nos textos.",
+      "Reconhecer correspondências como acréscimo de épocas diversas.",
+      "Distinguir correspondência e fonte."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Astrologia e correspondências"
+    },
+    {
+     "type": "p",
+     "text": "Alguns textos associam espíritos a signos ou a decanatos, e a tradição moderna acrescentou associações com os 72 nomes divinos (Shemhamphorasch) e com planetas. Essas correspondências variam entre autores e são, em grande parte, posteriores ao núcleo do catálogo. Cada correspondência precisa ter sua fonte identificada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Correspondência",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Signos e decanatos",
+       "Variam entre manuscritos e autores"
+      ],
+      [
+       "72 nomes divinos",
+       "Associação da tradição moderna"
+      ],
+      [
+       "Planetas",
+       "Variam entre sistemas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Decanato",
+       "Dez graus de um signo."
+      ],
+      [
+       "Shemhamphorasch",
+       "Lista dos 72 nomes divinos."
+      ],
+      [
+       "Correspondência",
+       "Associação entre sistemas."
+      ],
+      [
+       "Fonte",
+       "Origem da associação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As listas de correspondências variam entre manuscritos e autores modernos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição defende o seu quadro de correspondências."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem as correspondências como camadas acrescentadas ao longo do tempo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos usam tabelas de correspondência de autores recentes."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma tabela 'original e única' de correspondências é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem define as correspondências com os 72 nomes divinos?",
+     "o": [
+      "Tradição moderna",
+      "Salomão",
+      "Josefo",
+      "Agostinho",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Decanato",
+       "Dez graus"
+      ],
+      [
+       "Shemhamphorasch",
+       "72 nomes"
+      ],
+      [
+       "Correspondência",
+       "Associação"
+      ],
+      [
+       "Fonte",
+       "Origem"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe tabela única e original?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Weyer",
+      "Sim, por Scot",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a fonte",
+      "Datar a associação",
+      "Comparar tabelas",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Ler criticamente a cosmologia dos catálogos.",
+      "Aplicar o roteiro de fonte.",
+      "Montar um resumo com ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Leitura crítica da cosmologia"
+    },
+    {
+     "type": "p",
+     "text": "Ao estudar a cosmologia de um grimório, convém perguntar: que modelo cristão ou antigo ele reaproveita? Que acréscimos são próprios do texto? O que a tradição moderna acrescentou? Registrar tudo em ficha com fonte e data."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Objetivo"
+     ],
+     "rows": [
+      [
+       "Que modelo é reaproveitado?",
+       "Identificar a origem"
+      ],
+      [
+       "Que acréscimo é próprio?",
+       "Isolar a novidade"
+      ],
+      [
+       "O que é moderno?",
+       "Separar camadas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Camada",
+       "Acréscimo de uma época."
+      ],
+      [
+       "Reaproveitamento",
+       "Uso de modelo anterior."
+      ],
+      [
+       "Ficha",
+       "Registro da fonte."
+      ],
+      [
+       "Ressalva",
+       "Limite da conclusão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cosmologias de grimórios reaproveitam modelos cristãos e antigos, o que se verifica por comparação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição afirma a validade do seu quadro."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador separa camadas históricas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje fichas comparativas são ferramenta de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a cosmologia da Goetia é 'revelação antiga intacta' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que faz uma ficha comparativa?",
+     "o": [
+      "Prova eficácia",
+      "Cria selos",
+      "Separa camadas do texto",
+      "Traduz",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Camada",
+       "Acréscimo de época"
+      ],
+      [
+       "Reaproveitamento",
+       "Modelo anterior"
+      ],
+      [
+       "Ficha",
+       "Registro"
+      ],
+      [
+       "Ressalva",
+       "Limite"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A cosmologia da Goetia é revelação antiga intacta?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Josefo",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar modelo",
+      "Isolar acréscimo",
+      "Separar camada moderna",
+      "Escrever ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch05",
+ "questions": [
+  {
+   "id": "x05-01",
+   "q": "Quantas legiões o texto atribui a Balam, na lista adotada pelo curso?",
+   "o": [
+    "47",
+    "31",
+    "40",
+    "80",
+    "60"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-02",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Amon?",
+   "o": [
+    "marquês",
+    "rei",
+    "duque",
+    "cavaleiro",
+    "príncipe"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-03",
+   "q": "Qual edição o curso usa como lista de referência?",
+   "o": [
+    "Apenas um blog",
+    "Apenas Wikipedia",
+    "Nenhuma",
+    "Uma tabela inventada",
+    "Lista conferida contra Mathers, Peterson e Weyer"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x05-04",
+   "q": "Weyer também usa patentes?",
+   "o": [
+    "Não",
+    "Sim",
+    "Só em 1904",
+    "Só em Scot",
+    "Só em Sloane"
+   ],
+   "a": 1,
+   "e": "Pseudomonarchia."
+  },
+  {
+   "id": "x05-05",
+   "q": "Quantas legiões o texto atribui a Belial, na lista adotada pelo curso?",
+   "o": [
+    "57",
+    "41",
+    "100",
+    "50",
+    "70"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-06",
+   "q": "Quantas legiões o texto atribui a Astaroth, na lista adotada pelo curso?",
+   "o": [
+    "40",
+    "47",
+    "31",
+    "80",
+    "60"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-07",
+   "q": "Quantas legiões o texto atribui a Marbas, na lista adotada pelo curso?",
+   "o": [
+    "43",
+    "27",
+    "36",
+    "72",
+    "56"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-08",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Stolas?",
+   "o": [
+    "rei",
+    "cavaleiro",
+    "marquês",
+    "conde",
+    "príncipe"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-09",
+   "q": "Por que conferir a lista com as edições?",
+   "o": [
+    "Porque é obrigatório",
+    "Porque os dados variam e podem ter erros",
+    "Porque prova eficácia",
+    "Porque define o preço",
+    "Porque Salomão pediu"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x05-10",
+   "q": "O que é uma legião no catálogo?",
+   "o": [
+    "Soldado romano",
+    "Dia do ano",
+    "Planeta",
+    "Unidade de espíritos sob um chefe",
+    "Cor"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x05-11",
+   "q": "Quantas legiões o texto atribui a Asmoday, na lista adotada pelo curso?",
+   "o": [
+    "79",
+    "63",
+    "144",
+    "92",
+    "72"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-12",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Astaroth?",
+   "o": [
+    "cavaleiro",
+    "conde",
+    "duque",
+    "marquês",
+    "rei"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-13",
+   "q": "Qual patente tem uma única entrada na lista do curso?",
+   "o": [
+    "Cavaleiro",
+    "Rei",
+    "Duque",
+    "Conde",
+    "Príncipe"
+   ],
+   "a": 0,
+   "e": "Contagem."
+  },
+  {
+   "id": "x05-14",
+   "q": "Quantas legiões o texto atribui a Vassago, na lista adotada pelo curso?",
+   "o": [
+    "33",
+    "17",
+    "52",
+    "26",
+    "46"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-15",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Halphas?",
+   "o": [
+    "presidente",
+    "conde",
+    "marquês",
+    "duque",
+    "príncipe"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-16",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Asmoday?",
+   "o": [
+    "marquês",
+    "cavaleiro",
+    "rei",
+    "conde",
+    "duque"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-17",
+   "q": "Quantos reis há na lista do curso?",
+   "o": [
+    "7",
+    "12",
+    "15",
+    "3",
+    "9"
+   ],
+   "a": 4,
+   "e": "Contagem."
+  },
+  {
+   "id": "x05-18",
+   "q": "As patentes seguem o modelo de:",
+   "o": [
+    "Corte medieval",
+    "Exército moderno",
+    "Escola",
+    "Fábrica",
+    "Hospital"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "x05-19",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Buer?",
+   "o": [
+    "príncipe",
+    "marquês",
+    "rei",
+    "presidente",
+    "conde"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-20",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Agares?",
+   "o": [
+    "conde",
+    "duque",
+    "cavaleiro",
+    "marquês",
+    "rei"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-21",
+   "q": "As patentes têm poder real?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, por Salomão",
+    "Sim, por Weyer",
+    "Sim, por Scot"
+   ],
+   "a": 1,
+   "e": "Alegação."
+  },
+  {
+   "id": "x05-22",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Vassago?",
+   "o": [
+    "duque",
+    "conde",
+    "cavaleiro",
+    "príncipe",
+    "presidente"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-23",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Purson?",
+   "o": [
+    "cavaleiro",
+    "marquês",
+    "rei",
+    "conde",
+    "príncipe"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-24",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Paimon?",
+   "o": [
+    "marquês",
+    "conde",
+    "príncipe",
+    "cavaleiro",
+    "rei"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-25",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Furfur?",
+   "o": [
+    "conde",
+    "rei",
+    "presidente",
+    "marquês",
+    "cavaleiro"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-26",
+   "q": "Os números de legiões são:",
+   "o": [
+    "Contagem real",
+    "Constante universal",
+    "Lei",
+    "Dado textual que varia entre fontes",
+    "Prova"
+   ],
+   "a": 3,
+   "e": "Convenção."
+  },
+  {
+   "id": "x05-27",
+   "q": "O que é patente composta?",
+   "o": [
+    "Duas entradas",
+    "Mais de uma patente na entrada",
+    "Dois selos",
+    "Duas legiões",
+    "Dois autores"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x05-28",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Balam?",
+   "o": [
+    "príncipe",
+    "marquês",
+    "rei",
+    "duque",
+    "conde"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-29",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Marbas?",
+   "o": [
+    "presidente",
+    "rei",
+    "cavaleiro",
+    "duque",
+    "conde"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-30",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Leraje?",
+   "o": [
+    "cavaleiro",
+    "duque",
+    "conde",
+    "rei",
+    "marquês"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-31",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Bael?",
+   "o": [
+    "rei",
+    "presidente",
+    "duque",
+    "cavaleiro",
+    "conde"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-32",
+   "q": "Quantas legiões o texto atribui a Beleth, na lista adotada pelo curso?",
+   "o": [
+    "92",
+    "76",
+    "170",
+    "105",
+    "85"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-33",
+   "q": "Quantas legiões o texto atribui a Agares, na lista adotada pelo curso?",
+   "o": [
+    "38",
+    "22",
+    "62",
+    "31",
+    "51"
+   ],
+   "a": 3,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-34",
+   "q": "Quantas legiões o texto atribui a Bael, na lista adotada pelo curso?",
+   "o": [
+    "73",
+    "66",
+    "57",
+    "132",
+    "86"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-35",
+   "q": "Quantos espíritos tem a Ars Goetia?",
+   "o": [
+    "69",
+    "31",
+    "72",
+    "12",
+    "100"
+   ],
+   "a": 2,
+   "e": "Número tradicional."
+  },
+  {
+   "id": "x05-36",
+   "q": "Quantas legiões o texto atribui a Paimon, na lista adotada pelo curso?",
+   "o": [
+    "207",
+    "191",
+    "400",
+    "220",
+    "200"
+   ],
+   "a": 4,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-37",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Belial?",
+   "o": [
+    "rei",
+    "marquês",
+    "cavaleiro",
+    "presidente",
+    "príncipe"
+   ],
+   "a": 0,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-38",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Beleth?",
+   "o": [
+    "príncipe",
+    "rei",
+    "marquês",
+    "conde",
+    "cavaleiro"
+   ],
+   "a": 1,
+   "e": "Dado do catálogo; conferir nas edições."
+  },
+  {
+   "id": "x05-39",
+   "q": "Qual patente tem mais entradas na lista do curso?",
+   "o": [
+    "Rei",
+    "Príncipe",
+    "Cavaleiro",
+    "Duque",
+    "Conde"
+   ],
+   "a": 3,
+   "e": "Contagem."
+  },
+  {
+   "id": "x05-40",
+   "q": "Que patente a Ars Goetia, na lista adotada pelo curso, atribui a Furcas?",
+   "o": [
+    "duque",
+    "príncipe",
+    "cavaleiro",
+    "rei",
+    "presidente"
+   ],
+   "a": 2,
+   "e": "Dado do catálogo; conferir nas edições."
+  }
+ ]
+}

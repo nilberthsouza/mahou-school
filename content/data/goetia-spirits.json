@@ -1,0 +1,929 @@
+{
+ "source": "Lista tradicional de 72 espíritos da Ars Goetia (Lemegeton), na ordem das edições modernas. Patentes e legiões conferem com a edição de Mathers e Crowley (1904) segundo a transcrição do curso; variantes de nome são indicativas e variam entre manuscritos. A coluna \"described\" resume em linguagem neutra o que o grimório atribui ao espírito, como informação textual, sem valor operacional. Selos não são reproduzidos: as edições modernas redesenham e há variantes manuscritas.",
+ "verifyAgainst": [
+  "Mathers e Crowley, The Book of the Goetia of Solomon the King, 1904",
+  "Peterson, The Lesser Key of Solomon, 2001",
+  "Weyer, Pseudomonarchia Daemonum"
+ ],
+ "spirits": [
+  {
+   "n": 1,
+   "id": "bael",
+   "name": "Bael",
+   "variants": [
+    "Bael",
+    "Baël"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 66,
+   "described": "invisibilidade e sabedoria"
+  },
+  {
+   "n": 2,
+   "id": "agares",
+   "name": "Agares",
+   "variants": [
+    "Agreas"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 31,
+   "described": "ensino de línguas e retorno de fugitivos"
+  },
+  {
+   "n": 3,
+   "id": "vassago",
+   "name": "Vassago",
+   "variants": [],
+   "ranks": [
+    "príncipe"
+   ],
+   "legions": 26,
+   "described": "conhecimento do passado, do futuro e de coisas perdidas"
+  },
+  {
+   "n": 4,
+   "id": "gamigin",
+   "name": "Gamigin",
+   "variants": [
+    "Samigina"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "ciências liberais e informações sobre almas de afogados"
+  },
+  {
+   "n": 5,
+   "id": "marbas",
+   "name": "Marbas",
+   "variants": [
+    "Barbas"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 36,
+   "described": "coisas ocultas e cura de doenças"
+  },
+  {
+   "n": 6,
+   "id": "valefor",
+   "name": "Valefor",
+   "variants": [
+    "Malephar"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 10,
+   "described": "furtos, na descrição do texto"
+  },
+  {
+   "n": 7,
+   "id": "amon",
+   "name": "Amon",
+   "variants": [
+    "Aamon"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 40,
+   "described": "passado, futuro e reconciliação de amigos"
+  },
+  {
+   "n": 8,
+   "id": "barbatos",
+   "name": "Barbatos",
+   "variants": [],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 30,
+   "described": "compreensão do canto das aves e tesouros ocultos"
+  },
+  {
+   "n": 9,
+   "id": "paimon",
+   "name": "Paimon",
+   "variants": [
+    "Paymon"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 200,
+   "described": "artes, ciências e assuntos secretos"
+  },
+  {
+   "n": 10,
+   "id": "buer",
+   "name": "Buer",
+   "variants": [],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 50,
+   "described": "filosofia, lógica e propriedades de ervas"
+  },
+  {
+   "n": 11,
+   "id": "gusion",
+   "name": "Gusion",
+   "variants": [
+    "Gusoin"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 40,
+   "described": "passado, presente e futuro"
+  },
+  {
+   "n": 12,
+   "id": "sitri",
+   "name": "Sitri",
+   "variants": [
+    "Sytry",
+    "Bitru"
+   ],
+   "ranks": [
+    "príncipe"
+   ],
+   "legions": 60,
+   "described": "amor e desejo"
+  },
+  {
+   "n": 13,
+   "id": "beleth",
+   "name": "Beleth",
+   "variants": [
+    "Bileth",
+    "Bilet"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 85,
+   "described": "amor"
+  },
+  {
+   "n": 14,
+   "id": "leraje",
+   "name": "Leraje",
+   "variants": [
+    "Leraikha"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "batalhas e ferimentos"
+  },
+  {
+   "n": 15,
+   "id": "eligos",
+   "name": "Eligos",
+   "variants": [
+    "Eligor"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 60,
+   "described": "coisas ocultas, guerras e soldados"
+  },
+  {
+   "n": 16,
+   "id": "zepar",
+   "name": "Zepar",
+   "variants": [],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 26,
+   "described": "amor"
+  },
+  {
+   "n": 17,
+   "id": "botis",
+   "name": "Botis",
+   "variants": [
+    "Otis"
+   ],
+   "ranks": [
+    "presidente",
+    "conde"
+   ],
+   "legions": 60,
+   "described": "passado, futuro e reconciliação"
+  },
+  {
+   "n": 18,
+   "id": "bathin",
+   "name": "Bathin",
+   "variants": [
+    "Mathim"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 30,
+   "described": "propriedades de ervas e pedras e transporte"
+  },
+  {
+   "n": 19,
+   "id": "sallos",
+   "name": "Sallos",
+   "variants": [
+    "Saleos"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 30,
+   "described": "amor"
+  },
+  {
+   "n": 20,
+   "id": "purson",
+   "name": "Purson",
+   "variants": [
+    "Curson"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 22,
+   "described": "coisas ocultas e tesouros"
+  },
+  {
+   "n": 21,
+   "id": "marax",
+   "name": "Marax",
+   "variants": [
+    "Morax"
+   ],
+   "ranks": [
+    "conde",
+    "presidente"
+   ],
+   "legions": 30,
+   "described": "astronomia e artes liberais"
+  },
+  {
+   "n": 22,
+   "id": "ipos",
+   "name": "Ipos",
+   "variants": [
+    "Ayperos",
+    "Ayporos"
+   ],
+   "ranks": [
+    "conde",
+    "príncipe"
+   ],
+   "legions": 36,
+   "described": "passado, futuro, ânimo e engenho"
+  },
+  {
+   "n": 23,
+   "id": "aim",
+   "name": "Aim",
+   "variants": [
+    "Haborym"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 26,
+   "described": "cidades e engenho"
+  },
+  {
+   "n": 24,
+   "id": "naberius",
+   "name": "Naberius",
+   "variants": [
+    "Cerberus"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 19,
+   "described": "artes e retórica"
+  },
+  {
+   "n": 25,
+   "id": "glasya-labolas",
+   "name": "Glasya-Labolas",
+   "variants": [
+    "Caacrinolaas",
+    "Classyalabolas"
+   ],
+   "ranks": [
+    "presidente",
+    "conde"
+   ],
+   "legions": 36,
+   "described": "artes e ciências"
+  },
+  {
+   "n": 26,
+   "id": "bune",
+   "name": "Bune",
+   "variants": [
+    "Bime"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 30,
+   "described": "riquezas e eloquência"
+  },
+  {
+   "n": 27,
+   "id": "ronove",
+   "name": "Ronove",
+   "variants": [
+    "Ronwe"
+   ],
+   "ranks": [
+    "marquês",
+    "conde"
+   ],
+   "legions": 19,
+   "described": "retórica e línguas"
+  },
+  {
+   "n": 28,
+   "id": "berith",
+   "name": "Berith",
+   "variants": [
+    "Beal",
+    "Bofry"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 26,
+   "described": "alquimia e honrarias"
+  },
+  {
+   "n": 29,
+   "id": "astaroth",
+   "name": "Astaroth",
+   "variants": [],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 40,
+   "described": "passado, presente, futuro e ciências liberais"
+  },
+  {
+   "n": 30,
+   "id": "forneus",
+   "name": "Forneus",
+   "variants": [],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 29,
+   "described": "retórica e línguas"
+  },
+  {
+   "n": 31,
+   "id": "foras",
+   "name": "Foras",
+   "variants": [
+    "Forcas",
+    "Forras"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 29,
+   "described": "ervas, pedras, lógica e ética"
+  },
+  {
+   "n": 32,
+   "id": "asmoday",
+   "name": "Asmoday",
+   "variants": [
+    "Asmodai"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 72,
+   "described": "aritmética, geometria e tesouros ocultos"
+  },
+  {
+   "n": 33,
+   "id": "gaap",
+   "name": "Gaap",
+   "variants": [
+    "Tap"
+   ],
+   "ranks": [
+    "presidente",
+    "príncipe"
+   ],
+   "legions": 66,
+   "described": "filosofia, amor e ódio"
+  },
+  {
+   "n": 34,
+   "id": "furfur",
+   "name": "Furfur",
+   "variants": [],
+   "ranks": [
+    "conde"
+   ],
+   "legions": 26,
+   "described": "amor"
+  },
+  {
+   "n": 35,
+   "id": "marchosias",
+   "name": "Marchosias",
+   "variants": [],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "combate e respostas verdadeiras, segundo o texto"
+  },
+  {
+   "n": 36,
+   "id": "stolas",
+   "name": "Stolas",
+   "variants": [
+    "Stolos"
+   ],
+   "ranks": [
+    "príncipe"
+   ],
+   "legions": 26,
+   "described": "astronomia e propriedades de ervas e pedras"
+  },
+  {
+   "n": 37,
+   "id": "phenex",
+   "name": "Phenex",
+   "variants": [
+    "Pheynix"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 20,
+   "described": "poesia e ciências"
+  },
+  {
+   "n": 38,
+   "id": "halphas",
+   "name": "Halphas",
+   "variants": [
+    "Malthus"
+   ],
+   "ranks": [
+    "conde"
+   ],
+   "legions": 26,
+   "described": "construção de torres e provisões de guerra"
+  },
+  {
+   "n": 39,
+   "id": "malphas",
+   "name": "Malphas",
+   "variants": [],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 40,
+   "described": "construção de casas e torres"
+  },
+  {
+   "n": 40,
+   "id": "raum",
+   "name": "Raum",
+   "variants": [
+    "Raim"
+   ],
+   "ranks": [
+    "conde"
+   ],
+   "legions": 30,
+   "described": "tesouros, amor e destruição de cidades"
+  },
+  {
+   "n": 41,
+   "id": "focalor",
+   "name": "Focalor",
+   "variants": [
+    "Forcalor",
+    "Furcalor"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 30,
+   "described": "ventos e mares"
+  },
+  {
+   "n": 42,
+   "id": "vepar",
+   "name": "Vepar",
+   "variants": [
+    "Separ",
+    "Vephar"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 29,
+   "described": "águas e navios"
+  },
+  {
+   "n": 43,
+   "id": "sabnock",
+   "name": "Sabnock",
+   "variants": [
+    "Savnok"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 50,
+   "described": "construção de fortificações"
+  },
+  {
+   "n": 44,
+   "id": "shax",
+   "name": "Shax",
+   "variants": [
+    "Chax",
+    "Scox"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "audição, visão e entendimento"
+  },
+  {
+   "n": 45,
+   "id": "vine",
+   "name": "Vine",
+   "variants": [
+    "Vinea"
+   ],
+   "ranks": [
+    "rei",
+    "conde"
+   ],
+   "legions": 36,
+   "described": "coisas ocultas, bruxas e construção de torres"
+  },
+  {
+   "n": 46,
+   "id": "bifrons",
+   "name": "Bifrons",
+   "variants": [],
+   "ranks": [
+    "conde"
+   ],
+   "legions": 26,
+   "described": "astrologia, geometria e artes"
+  },
+  {
+   "n": 47,
+   "id": "uvall",
+   "name": "Uvall",
+   "variants": [
+    "Vual",
+    "Voval"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 37,
+   "described": "amor"
+  },
+  {
+   "n": 48,
+   "id": "haagenti",
+   "name": "Haagenti",
+   "variants": [],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 33,
+   "described": "sabedoria e transformação de metais"
+  },
+  {
+   "n": 49,
+   "id": "crocell",
+   "name": "Crocell",
+   "variants": [
+    "Procel"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 48,
+   "described": "geometria e artes liberais"
+  },
+  {
+   "n": 50,
+   "id": "furcas",
+   "name": "Furcas",
+   "variants": [],
+   "ranks": [
+    "cavaleiro"
+   ],
+   "legions": 20,
+   "described": "filosofia, astrologia, retórica e lógica"
+  },
+  {
+   "n": 51,
+   "id": "balam",
+   "name": "Balam",
+   "variants": [
+    "Balaam"
+   ],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 40,
+   "described": "passado, presente e futuro"
+  },
+  {
+   "n": 52,
+   "id": "alloces",
+   "name": "Alloces",
+   "variants": [
+    "Alocas"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 36,
+   "described": "astronomia e artes liberais"
+  },
+  {
+   "n": 53,
+   "id": "camio",
+   "name": "Camio",
+   "variants": [
+    "Caim"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 30,
+   "described": "compreensão do canto das aves"
+  },
+  {
+   "n": 54,
+   "id": "murmur",
+   "name": "Murmur",
+   "variants": [
+    "Murmus"
+   ],
+   "ranks": [
+    "duque",
+    "conde"
+   ],
+   "legions": 30,
+   "described": "filosofia e almas dos mortos"
+  },
+  {
+   "n": 55,
+   "id": "orobas",
+   "name": "Orobas",
+   "variants": [],
+   "ranks": [
+    "príncipe"
+   ],
+   "legions": 20,
+   "described": "passado, futuro e divindade"
+  },
+  {
+   "n": 56,
+   "id": "gremory",
+   "name": "Gremory",
+   "variants": [
+    "Gamori"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 26,
+   "described": "passado, presente, futuro e amor"
+  },
+  {
+   "n": 57,
+   "id": "ose",
+   "name": "Ose",
+   "variants": [
+    "Oso"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 3,
+   "described": "artes liberais e transformação"
+  },
+  {
+   "n": 58,
+   "id": "amy",
+   "name": "Amy",
+   "variants": [
+    "Avnas"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 36,
+   "described": "astrologia e artes liberais"
+  },
+  {
+   "n": 59,
+   "id": "orias",
+   "name": "Orias",
+   "variants": [
+    "Oriax"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "astrologia e transformação"
+  },
+  {
+   "n": 60,
+   "id": "vapula",
+   "name": "Vapula",
+   "variants": [
+    "Naphula"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 36,
+   "described": "ofícios e ciências"
+  },
+  {
+   "n": 61,
+   "id": "zagan",
+   "name": "Zagan",
+   "variants": [],
+   "ranks": [
+    "rei",
+    "presidente"
+   ],
+   "legions": 33,
+   "described": "transformação de substâncias"
+  },
+  {
+   "n": 62,
+   "id": "valac",
+   "name": "Valac",
+   "variants": [
+    "Ualac"
+   ],
+   "ranks": [
+    "presidente"
+   ],
+   "legions": 30,
+   "described": "serpentes e tesouros"
+  },
+  {
+   "n": 63,
+   "id": "andras",
+   "name": "Andras",
+   "variants": [],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "discórdia, segundo o texto"
+  },
+  {
+   "n": 64,
+   "id": "haures",
+   "name": "Haures",
+   "variants": [
+    "Flauros"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 20,
+   "described": "passado, presente e futuro"
+  },
+  {
+   "n": 65,
+   "id": "andrealphus",
+   "name": "Andrealphus",
+   "variants": [],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "geometria e astronomia"
+  },
+  {
+   "n": 66,
+   "id": "cimejes",
+   "name": "Cimejes",
+   "variants": [
+    "Kimaris"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 20,
+   "described": "gramática, lógica e retórica"
+  },
+  {
+   "n": 67,
+   "id": "amdusias",
+   "name": "Amdusias",
+   "variants": [
+    "Amdukias"
+   ],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 29,
+   "described": "música"
+  },
+  {
+   "n": 68,
+   "id": "belial",
+   "name": "Belial",
+   "variants": [],
+   "ranks": [
+    "rei"
+   ],
+   "legions": 50,
+   "described": "favor de amigos e cargos"
+  },
+  {
+   "n": 69,
+   "id": "decarabia",
+   "name": "Decarabia",
+   "variants": [
+    "Carabia"
+   ],
+   "ranks": [
+    "marquês"
+   ],
+   "legions": 30,
+   "described": "propriedades de aves e pedras"
+  },
+  {
+   "n": 70,
+   "id": "seere",
+   "name": "Seere",
+   "variants": [
+    "Sear",
+    "Seir"
+   ],
+   "ranks": [
+    "príncipe"
+   ],
+   "legions": 26,
+   "described": "deslocamentos e entregas rápidas"
+  },
+  {
+   "n": 71,
+   "id": "dantalion",
+   "name": "Dantalion",
+   "variants": [],
+   "ranks": [
+    "duque"
+   ],
+   "legions": 36,
+   "described": "artes e ciências e conhecimento de pensamentos"
+  },
+  {
+   "n": 72,
+   "id": "andromalius",
+   "name": "Andromalius",
+   "variants": [],
+   "ranks": [
+    "conde"
+   ],
+   "legions": 36,
+   "described": "descoberta de ladrões e de coisas ocultas"
+  }
+ ]
+}

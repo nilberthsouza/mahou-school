@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch04",
+ "questions": [
+  {
+   "id": "x04-01",
+   "q": "A lenda é fonte histórica sobre Salomão?",
+   "o": [
+    "Sim",
+    "Sim, por Josefo",
+    "Não, é narrativa de grimório",
+    "Sim, por Weyer",
+    "Sim, por Scot"
+   ],
+   "a": 2,
+   "e": "Função legitimadora."
+  },
+  {
+   "id": "x04-02",
+   "q": "Por que importa separar camadas?",
+   "o": [
+    "Para não confundir núcleo antigo e acréscimo",
+    "Para vender",
+    "Para provar eficácia",
+    "Para esconder fontes",
+    "Para traduzir"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "x04-03",
+   "q": "As tabelas de correspondências:",
+   "o": [
+    "São idênticas",
+    "São de Salomão",
+    "Estão em Platão",
+    "São única fonte",
+    "Variam entre autores"
+   ],
+   "a": 4,
+   "e": "Variação."
+  },
+  {
+   "id": "x04-04",
+   "q": "Qual afirmação é histórica?",
+   "o": [
+    "Salomão prendeu os espíritos",
+    "Pseudo-Dionísio descreveu nove ordens de anjos",
+    "Os 72 são os nove coros",
+    "A tabela é única",
+    "Os espíritos existem"
+   ],
+   "a": 1,
+   "e": "Dado textual."
+  },
+  {
+   "id": "x04-05",
+   "q": "O Testamento de Salomão é:",
+   "o": [
+    "Edição de 1904",
+    "Texto de Weyer",
+    "Grimório de Scot",
+    "Texto antigo sobre Salomão e demônios",
+    "Tabela moderna"
+   ],
+   "a": 3,
+   "e": "Fonte antiga."
+  },
+  {
+   "id": "x04-06",
+   "q": "Quem defende correspondências com os 72 nomes divinos?",
+   "o": [
+    "Tradição moderna",
+    "Josefo",
+    "Agostinho",
+    "Jâmblico",
+    "Platão"
+   ],
+   "a": 0,
+   "e": "Camada recente."
+  },
+  {
+   "id": "x04-07",
+   "q": "Josefo relata:",
+   "o": [
+    "Os 72 espíritos",
+    "Selos",
+    "Exorcismos atribuídos a Salomão",
+    "Edição de 1904",
+    "Vaso de latão"
+   ],
+   "a": 2,
+   "e": "Antiguidades 8."
+  },
+  {
+   "id": "x04-08",
+   "q": "Qual afirmação é alegação?",
+   "o": [
+    "Pseudo-Dionísio descreveu nove ordens",
+    "A lenda consta no texto",
+    "Weyer era médico",
+    "A imprensa ampliou textos",
+    "A cosmologia da Goetia é revelação antiga intacta"
+   ],
+   "a": 4,
+   "e": "Sem comprovação."
+  },
+  {
+   "id": "x04-09",
+   "q": "As patentes dos catálogos refletem o modelo:",
+   "o": [
+    "Militar moderno",
+    "De corte e nobreza",
+    "Científico",
+    "Escolar",
+    "Industrial"
+   ],
+   "a": 1,
+   "e": "Leitura de estudiosos."
+  },
+  {
+   "id": "x04-10",
+   "q": "O que é um decanato?",
+   "o": [
+    "Um selo",
+    "Uma legião",
+    "Um manuscrito",
+    "Dez graus de um signo",
+    "Um instrumento"
+   ],
+   "a": 3,
+   "e": "Termo astrológico."
+  },
+  {
+   "id": "x04-11",
+   "q": "O que é a Teologia cristã medieval?",
+   "o": [
+    "Magia",
+    "Astrologia",
+    "Medicina",
+    "Poesia",
+    "Doutrina da Igreja da época"
+   ],
+   "a": 4,
+   "e": "Contexto."
+  },
+  {
+   "id": "x04-12",
+   "q": "O que são demônios na teologia cristã medieval?",
+   "o": [
+    "Deuses planetários",
+    "Animais",
+    "Anjos caídos",
+    "Humanos vivos",
+    "Ancestrais"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x04-13",
+   "q": "Hoje a cosmologia dos catálogos é lida como:",
+   "o": [
+    "Fonte histórica e simbólica",
+    "Ciência",
+    "Prova",
+    "Manual",
+    "Receita"
+   ],
+   "a": 0,
+   "e": "Postura do curso."
+  },
+  {
+   "id": "x04-14",
+   "q": "Qual a função da lenda do vaso?",
+   "o": [
+    "Provar fatos",
+    "Descrever geografia",
+    "Traduzir",
+    "Dar autoridade e explicar o número 72",
+    "Ensinar medicina"
+   ],
+   "a": 3,
+   "e": "Legitimação."
+  },
+  {
+   "id": "x04-15",
+   "q": "O que significa Pseudo-Dionísio?",
+   "o": [
+    "Rei",
+    "Autor que escreveu sob pseudônimo",
+    "Papa",
+    "Soldado",
+    "Editor de 1904"
+   ],
+   "a": 1,
+   "e": "Pseudepigrafia."
+  },
+  {
+   "id": "x04-16",
+   "q": "Os catálogos reaproveitam modelos:",
+   "o": [
+    "Apenas modernos",
+    "Apenas científicos",
+    "Cristãos e antigos",
+    "Apenas orientais",
+    "Nenhum"
+   ],
+   "a": 2,
+   "e": "Comparação."
+  },
+  {
+   "id": "x04-17",
+   "q": "A Igreja ensinava a invocar demônios?",
+   "o": [
+    "Sim",
+    "Sim, por decreto",
+    "Sim, em Roma",
+    "Sim, sempre",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Doutrina contrária."
+  },
+  {
+   "id": "x04-18",
+   "q": "Que ordem hierárquica tem o rei?",
+   "o": [
+    "Patente mais alta da corte",
+    "Menor patente",
+    "Neutra",
+    "Planeta",
+    "Selo"
+   ],
+   "a": 0,
+   "e": "Estrutura."
+  },
+  {
+   "id": "x04-19",
+   "q": "A hierarquia dos espíritos nos catálogos é:",
+   "o": [
+    "Alfabética apenas",
+    "Aleatória",
+    "Por cor",
+    "Organizada por patentes",
+    "Por peso"
+   ],
+   "a": 3,
+   "e": "Estrutura."
+  },
+  {
+   "id": "x04-20",
+   "q": "Qual pergunta é crítica?",
+   "o": [
+    "O texto é divino?",
+    "Que modelo anterior foi reaproveitado?",
+    "Isso funciona?",
+    "Quem tem mais seguidores?",
+    "Quanto custa?"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x04-21",
+   "q": "O que faz o pesquisador diante de uma cosmologia de grimório?",
+   "o": [
+    "Aceita tudo",
+    "Separa camadas históricas",
+    "Ignora fontes",
+    "Cria correspondências",
+    "Traduz sem notas"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x04-22",
+   "q": "Em que consiste a leitura simbólica da lenda?",
+   "o": [
+    "Provar sua veracidade",
+    "Datá-la a Salomão",
+    "Tradução literal",
+    "Ver a lenda como narrativa de poder e controle",
+    "Receita"
+   ],
+   "a": 3,
+   "e": "Interpretação."
+  },
+  {
+   "id": "x04-23",
+   "q": "Quantas ordens de anjos descreve Pseudo-Dionísio?",
+   "o": [
+    "Três",
+    "Sete",
+    "Nove",
+    "Doze",
+    "Setenta e duas"
+   ],
+   "a": 2,
+   "e": "Três tríades."
+  },
+  {
+   "id": "x04-24",
+   "q": "O número 72 na lenda serve para:",
+   "o": [
+    "Contar dias",
+    "Medir planetas",
+    "Marcar páginas",
+    "Indicar anos",
+    "Explicar a extensão da lista"
+   ],
+   "a": 4,
+   "e": "Função narrativa."
+  },
+  {
+   "id": "x04-25",
+   "q": "Um catálogo com nomes e patentes de espíritos é:",
+   "o": [
+    "Fonte para estudo histórico e simbólico",
+    "Prova científica",
+    "Manual do curso",
+    "Receita",
+    "Mapa"
+   ],
+   "a": 0,
+   "e": "Postura."
+  },
+  {
+   "id": "x04-26",
+   "q": "Existe tabela única e original de correspondências?",
+   "o": [
+    "Sim",
+    "Sim, por Weyer",
+    "Sim, por Scot",
+    "Não há comprovação",
+    "Sim, por Josefo"
+   ],
+   "a": 3,
+   "e": "Alegação."
+  },
+  {
+   "id": "x04-27",
+   "q": "Quem teria aberto o vaso, segundo a lenda?",
+   "o": [
+    "Romanos",
+    "Babilônios",
+    "Egípcios",
+    "Persas",
+    "Gregos"
+   ],
+   "a": 1,
+   "e": "Narrativa."
+  },
+  {
+   "id": "x04-28",
+   "q": "A lenda do vaso de latão consta em:",
+   "o": [
+    "Papiros Gregos",
+    "Pseudomonarchia",
+    "Texto da Ars Goetia",
+    "Heptameron",
+    "Picatrix"
+   ],
+   "a": 2,
+   "e": "Preâmbulo."
+  },
+  {
+   "id": "x04-29",
+   "q": "O que é a Shemhamphorasch?",
+   "o": [
+    "Lista dos 72 nomes divinos",
+    "Lista dos 72 espíritos",
+    "Edição de 1904",
+    "Texto de Weyer",
+    "Tabela de selos"
+   ],
+   "a": 0,
+   "e": "Tradição judaica e esotérica."
+  },
+  {
+   "id": "x04-30",
+   "q": "O que é cosmologia?",
+   "o": [
+    "Lista de preços",
+    "Tipo de papel",
+    "Receita",
+    "Edição",
+    "Visão de conjunto da ordem do mundo"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x04-31",
+   "q": "A tradição salomônica atribui a Salomão:",
+   "o": [
+    "Poder sobre espíritos",
+    "Poder sobre planetas",
+    "Domínio dos mares",
+    "Invenção da escrita",
+    "Autoria do Gênesis"
+   ],
+   "a": 0,
+   "e": "Crença."
+  },
+  {
+   "id": "x04-32",
+   "q": "Qual obra de Josefo cita exorcismos de Salomão?",
+   "o": [
+    "Guerra dos Judeus",
+    "Contra Apião",
+    "Vida",
+    "Confissões",
+    "Antiguidades Judaicas"
+   ],
+   "a": 4,
+   "e": "Livro 8."
+  },
+  {
+   "id": "x04-33",
+   "q": "O que é uma ficha comparativa?",
+   "o": [
+    "Selo",
+    "Oração",
+    "Mapa",
+    "Registro de camadas e fontes",
+    "Receita"
+   ],
+   "a": 3,
+   "e": "Ferramenta."
+  },
+  {
+   "id": "x04-34",
+   "q": "Quem escreveu A hierarquia celeste?",
+   "o": [
+    "Weyer",
+    "Pseudo-Dionísio",
+    "Scot",
+    "Agrippa",
+    "Crowley"
+   ],
+   "a": 1,
+   "e": "Fim do V ou início do VI."
+  },
+  {
+   "id": "x04-35",
+   "q": "A lenda explica por que os espíritos estão soltos?",
+   "o": [
+    "Não",
+    "Por Josefo",
+    "Segundo o texto, sim",
+    "Por Agostinho",
+    "Por Scot"
+   ],
+   "a": 2,
+   "e": "Função narrativa."
+  },
+  {
+   "id": "x04-36",
+   "q": "Quantos reis a lenda diz terem sido aprisionados?",
+   "o": [
+    "69",
+    "12",
+    "31",
+    "100",
+    "72"
+   ],
+   "a": 4,
+   "e": "Número da lista."
+  },
+  {
+   "id": "x04-37",
+   "q": "Qual espírito é exceção na lenda?",
+   "o": [
+    "Belial",
+    "Bael",
+    "Paimon",
+    "Asmoday",
+    "Beleth"
+   ],
+   "a": 0,
+   "e": "Narrativa."
+  },
+  {
+   "id": "x04-38",
+   "q": "O que é uma camada textual?",
+   "o": [
+    "Folha de papel",
+    "Acréscimo de uma época",
+    "Selo",
+    "Capa",
+    "Imagem"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x04-39",
+   "q": "Os 72 espíritos correspondem aos nove coros?",
+   "o": [
+    "Sim",
+    "Sim, por Dionísio",
+    "Sim, por Agrippa",
+    "Não há fundamento",
+    "Sim, por Scot"
+   ],
+   "a": 3,
+   "e": "Alegação infundada."
+  },
+  {
+   "id": "x04-40",
+   "q": "Qual afirmação é doutrina cristã?",
+   "o": [
+    "A lenda é histórica",
+    "A tabela é original",
+    "Demônios são anjos caídos",
+    "Weyer era mago",
+    "O vaso existe"
+   ],
+   "a": 2,
+   "e": "Crença."
+  }
+ ]
+}
