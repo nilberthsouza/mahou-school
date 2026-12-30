@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre orações e fórmulas",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: O uso de hebraico reflete o interesse renascentista.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: Existe uma forma única e original de cada fórmula.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Edições críticas registram variantes em aparato.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A tradição atribui valor ao som e à forma do nome.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: A tradição justifica a conjuração pelo poder divino.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A conjuração obriga seres de modo comprovado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Edições comparadas registram variantes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Algumas tradições restringem a circulação de fórmulas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: Os termos bárbaros têm significado oculto comprovado.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: O curso esconde conteúdo secreto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Manuscritos de uma mesma fórmula apresentam variantes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: Para a tradição, nomes divinos têm poder sobre espíritos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Filólogos buscam a origem dos termos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: Fórmulas de grimórios misturam latim, hebraico e termos incertos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: Quem quiser aprofundar consulta edições críticas.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: O curso cita edições para permitir conferência.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Variantes são parte da história do texto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: O domínio de nomes hebraicos prova poder.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: A escolha do curso é editorial e ética.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Justificativa."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: Oração, conjuração e bênção são gêneros distintos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Classificação."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: A conjuração é empréstimo do exorcismo cristão.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Manuscritos trazem o Tetragrama.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  }
+ ]
+}

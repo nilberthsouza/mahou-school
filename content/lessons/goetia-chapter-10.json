@@ -1,0 +1,824 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Analisar a linguagem das fórmulas como objeto filológico.",
+      "Reconhecer línguas misturadas.",
+      "Evitar reproduzir texto de rito."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A língua das fórmulas"
+    },
+    {
+     "type": "p",
+     "text": "Fórmulas de grimórios misturam latim, hebraico, grego e palavras de origem incerta, muitas vezes corrompidas na cópia. A filologia analisa a origem de cada termo e o processo de corrupção. O curso não transcreve fórmulas; discute como são estudadas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Característica",
+      "Exemplo de análise"
+     ],
+     "rows": [
+      [
+       "Latim",
+       "Língua litúrgica e de erudição"
+      ],
+      [
+       "Hebraico transliterado",
+       "Nomes divinos, com variantes"
+      ],
+      [
+       "Palavras de origem incerta",
+       "Chamadas 'palavras bárbaras'"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Filologia",
+       "Estudo de textos e línguas."
+      ],
+      [
+       "Transliteração",
+       "Escrita em outro alfabeto."
+      ],
+      [
+       "Corrupção",
+       "Alteração na cópia."
+      ],
+      [
+       "Palavras bárbaras",
+       "Termos de origem incerta nas fontes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As fórmulas de grimórios misturam latim, hebraico e termos de origem incerta, com corrupções."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição atribui valor ao som e à forma do nome."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Filólogos buscam a origem de cada termo e seu processo de corrupção."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso estuda a linguagem sem transcrever fórmulas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os termos 'bárbaros' têm significado oculto comprovado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é filologia?",
+     "o": [
+      "Estudo de textos e línguas",
+      "Estudo de planetas",
+      "Estudo de metais",
+      "Estudo de selos",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Filologia",
+       "Estudo de textos"
+      ],
+      [
+       "Transliteração",
+       "Outro alfabeto"
+      ],
+      [
+       "Corrupção",
+       "Alteração na cópia"
+      ],
+      [
+       "Palavras bárbaras",
+       "Termos incertos"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os termos bárbaros têm significado oculto comprovado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, em hebraico",
+      "Sim, em latim",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a fonte",
+      "Identificar a língua",
+      "Analisar a origem",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o uso de nomes divinos.",
+      "Reconhecer a influência da cabala cristã e do hebraico.",
+      "Distinguir erudição de transcrição."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Nomes divinos e hebraico"
+    },
+    {
+     "type": "p",
+     "text": "Nomes divinos, em forma hebraica ou latinizada, são recorrentes. Aparecem o Tetragrama (visível em manuscrito de 1572 na galeria) e nomes como Adonai. O uso reflete a aproximação entre cristãos eruditos e o hebraico no fim da Idade Média e no Renascimento, e a circulação de ideias da cabala cristã."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Tetragrama",
+       "Quatro letras hebraicas do nome de Deus"
+      ],
+      [
+       "Latinização",
+       "Adaptações em latim"
+      ],
+      [
+       "Cabala cristã",
+       "Interesse renascentista por textos judaicos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Tetragrama",
+       "Nome divino de quatro letras."
+      ],
+      [
+       "Latinização",
+       "Adaptação ao latim."
+      ],
+      [
+       "Cabala cristã",
+       "Leitura cristã de ideias cabalísticas."
+      ],
+      [
+       "Adonai",
+       "Nome divino hebraico."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuscritos trazem o Tetragrama e outros nomes divinos em hebraico ou latinizados."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Para a tradição, nomes divinos têm poder sobre espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos associam o uso ao interesse renascentista pelo hebraico."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso estuda o uso histórico, sem fornecer fórmulas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o domínio de nomes hebraicos prova poder é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é o Tetragrama?",
+     "o": [
+      "Nome divino de quatro letras",
+      "Selo",
+      "Legião",
+      "Patente",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Tetragrama",
+       "Quatro letras"
+      ],
+      [
+       "Latinização",
+       "Adaptação"
+      ],
+      [
+       "Cabala cristã",
+       "Leitura renascentista"
+      ],
+      [
+       "Adonai",
+       "Nome hebraico"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O domínio de nomes hebraicos prova poder?",
+     "o": [
+      "Sim",
+      "Sim, por tradição",
+      "Sim, por Scot",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte",
+      "Contexto renascentista",
+      "Interpretação",
+      "Ressalva"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a relação com salmos e orações.",
+      "Reconhecer a ambiguidade de 'oração' e 'conjuração'.",
+      "Aplicar análise de gênero."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Orações e conjurações como gênero"
+    },
+    {
+     "type": "p",
+     "text": "A diferença entre oração (pedido) e conjuração (comando) é central nas fontes: a oração se dirige a Deus; a conjuração, a seres que se supõe sujeitos ao poder divino. Os textos frequentemente combinam ambos, o que os aproxima de rituais de exorcismo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Gênero",
+      "Destinatário"
+     ],
+     "rows": [
+      [
+       "Oração",
+       "Deus"
+      ],
+      [
+       "Conjuração",
+       "Seres tidos como submetidos"
+      ],
+      [
+       "Bênção",
+       "Objetos ou lugares"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Oração",
+       "Pedido a Deus."
+      ],
+      [
+       "Conjuração",
+       "Ordem a seres, no texto."
+      ],
+      [
+       "Bênção",
+       "Consagração verbal."
+      ],
+      [
+       "Gênero",
+       "Tipo de texto."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Oração, conjuração e bênção são gêneros distintos nas fontes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição justifica a conjuração pelo poder divino."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem na conjuração um empréstimo do exorcismo cristão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso analisa os gêneros, sem transcrever textos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a conjuração obriga seres de modo comprovado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A oração se dirige a:",
+     "o": [
+      "Deus",
+      "Espíritos",
+      "Planetas",
+      "Editores",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Oração",
+       "Pedido"
+      ],
+      [
+       "Conjuração",
+       "Ordem no texto"
+      ],
+      [
+       "Bênção",
+       "Consagração"
+      ],
+      [
+       "Gênero",
+       "Tipo"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A conjuração obriga seres de modo comprovado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, se correta",
+      "Sim, se longa",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o gênero",
+      "Ver o destinatário",
+      "Comparar com exorcismo",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar fórmulas entre manuscritos.",
+      "Entender variantes e erros de cópia.",
+      "Aplicar aparato crítico."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Variantes e crítica textual"
+    },
+    {
+     "type": "p",
+     "text": "Fórmulas passam de cópia a cópia e mudam. Edições críticas registram variantes em aparato, o que permite reconstruir parte da história do texto. Não se pode afirmar que uma versão seja 'a correta' sem evidência de manuscritos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fenômeno",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Erro de cópia",
+       "Palavra alterada"
+      ],
+      [
+       "Correção do copista",
+       "Texto normalizado"
+      ],
+      [
+       "Aparato crítico",
+       "Registro de variantes"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Aparato crítico",
+       "Notas de variantes."
+      ],
+      [
+       "Erro de cópia",
+       "Alteração acidental."
+      ],
+      [
+       "Normalização",
+       "Correção do copista."
+      ],
+      [
+       "Edição crítica",
+       "Edição com variantes."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuscritos de uma mesma fórmula apresentam variantes, verificáveis por comparação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições fixam uma forma como a correta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos tratam variantes como parte da história do texto."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Edições comparadas registram variantes em aparato."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que existe uma forma única e original de cada fórmula é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que registra o aparato crítico?",
+     "o": [
+      "Preços",
+      "Cores",
+      "Variantes entre manuscritos",
+      "Fama",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Aparato",
+       "Variantes"
+      ],
+      [
+       "Erro de cópia",
+       "Alteração"
+      ],
+      [
+       "Normalização",
+       "Correção"
+      ],
+      [
+       "Edição crítica",
+       "Com variantes"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Existe uma forma única e original de cada fórmula?",
+     "o": [
+      "Sim",
+      "Sim, a mais antiga",
+      "Sim, a mais longa",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reunir manuscritos",
+      "Comparar",
+      "Registrar variantes",
+      "Concluir com ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer os limites éticos do estudo de fórmulas.",
+      "Justificar a decisão do curso.",
+      "Aplicar cuidado com fontes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Limites éticos e escolha do curso"
+    },
+    {
+     "type": "p",
+     "text": "O curso opta por estudar fórmulas de modo filológico e histórico, sem transcrevê-las nem orientar seu uso. Essa escolha é editorial e ética: o objetivo é ensinar a ler as fontes e a distinguir fato, doutrina, interpretação, prática e alegação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Escolha",
+      "Justificativa"
+     ],
+     "rows": [
+      [
+       "Não transcrever fórmulas",
+       "Foco histórico e filológico"
+      ],
+      [
+       "Citar edições",
+       "Permitir conferência"
+      ],
+      [
+       "Marcar tipos de afirmação",
+       "Evitar confusão entre fato e crença"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Escolha editorial",
+       "Decisão sobre o que incluir."
+      ],
+      [
+       "Filologia",
+       "Estudo dos textos."
+      ],
+      [
+       "Fonte",
+       "Documento estudado."
+      ],
+      [
+       "Conferência",
+       "Verificação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O curso cita edições e manuscritos para permitir conferência."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições restringem a circulação de fórmulas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A escolha do curso é editorial e ética."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Quem quiser estudar a fundo deve consultar edições críticas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o curso 'esconde' conteúdo secreto é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O curso transcreve fórmulas?",
+     "o": [
+      "Não",
+      "Sim",
+      "Sim, as curtas",
+      "Sim, as latinas",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Escolha editorial",
+       "Decisão"
+      ],
+      [
+       "Filologia",
+       "Estudo"
+      ],
+      [
+       "Fonte",
+       "Documento"
+      ],
+      [
+       "Conferência",
+       "Verificação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O curso esconde conteúdo secreto?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por ordem",
+      "Sim, por lei",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Decidir",
+      "Justificar",
+      "Citar edições",
+      "Marcar tipos de afirmação"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

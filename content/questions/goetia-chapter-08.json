@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch08",
+ "questions": [
+  {
+   "id": "x08-01",
+   "q": "O Heptameron enfatiza:",
+   "o": [
+    "Catálogo de 72",
+    "Patentes",
+    "Dias da semana e anjos",
+    "Legiões",
+    "Selos"
+   ],
+   "a": 2,
+   "e": "Ênfase."
+  },
+  {
+   "id": "x08-02",
+   "q": "Como classificar: \"Textos medievais associam pureza e horas a ritos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x08-03",
+   "q": "Quem guarda manuscritos para estudo?",
+   "o": [
+    "Lojas",
+    "Mercados",
+    "Cartórios",
+    "Escolas de culinária",
+    "Bibliotecas e museus"
+   ],
+   "a": 4,
+   "e": "Instituições."
+  },
+  {
+   "id": "x08-04",
+   "q": "Como classificar: \"Clavícula, Heptameron e Goetia compartilham elementos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Comparação."
+  },
+  {
+   "id": "x08-05",
+   "q": "A cultura material dos grimórios é estudada como:",
+   "o": [
+    "Prova de eficácia",
+    "Manual",
+    "Promessa",
+    "Objeto de pesquisa histórica",
+    "Receita"
+   ],
+   "a": 3,
+   "e": "Postura."
+  },
+  {
+   "id": "x08-06",
+   "q": "Réplicas comerciais têm valor documental?",
+   "o": [
+    "Baixo",
+    "Alto",
+    "Máximo",
+    "Igual ao original",
+    "Garantido"
+   ],
+   "a": 0,
+   "e": "Avaliação."
+  },
+  {
+   "id": "x08-07",
+   "q": "Como classificar: \"Um objeto antigo tem poder confirmado.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Sem base."
+  },
+  {
+   "id": "x08-08",
+   "q": "Como classificar: \"A pureza é condição do rito, segundo os grimórios.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x08-09",
+   "q": "Pergaminho é:",
+   "o": [
+    "Tipo de tinta",
+    "Suporte de escrita de pele",
+    "Tipo de metal",
+    "Tipo de selo",
+    "Tipo de incenso"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x08-10",
+   "q": "O que é um catálogo de biblioteca?",
+   "o": [
+    "Livro de receitas",
+    "Mapa",
+    "Selo",
+    "Registro de acervo com datação",
+    "Edição de 1904"
+   ],
+   "a": 3,
+   "e": "Fonte."
+  },
+  {
+   "id": "x08-11",
+   "q": "Como classificar: \"Objetos têm funções simbólicas, segundo cada tradição.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x08-12",
+   "q": "Que figura o texto da Ars Goetia associa à aparição do espírito?",
+   "o": [
+    "Círculo",
+    "Pentáculo",
+    "Triângulo",
+    "Selo",
+    "Livro"
+   ],
+   "a": 2,
+   "e": "Descrição textual."
+  },
+  {
+   "id": "x08-13",
+   "q": "Como classificar: \"Praticantes adaptam regras de materiais.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Prática."
+  },
+  {
+   "id": "x08-14",
+   "q": "O círculo na Clavícula é descrito como:",
+   "o": [
+    "Unidade de legiões",
+    "Patente",
+    "Planeta",
+    "Figura de delimitação no rito",
+    "Edição"
+   ],
+   "a": 3,
+   "e": "Descrição textual."
+  },
+  {
+   "id": "x08-15",
+   "q": "Como classificar: \"Há comércio de réplicas de grimórios.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "x08-16",
+   "q": "Como classificar: \"Bibliotecas digitalizam manuscritos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x08-17",
+   "q": "Como classificar: \"Cada obra apresenta seu aparato como o correto.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x08-18",
+   "q": "Como classificar: \"O resultado depende comprovadamente do material.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Sem base."
+  },
+  {
+   "id": "x08-19",
+   "q": "Como classificar: \"Edições comparadas ajudam a ver relações.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Prática."
+  },
+  {
+   "id": "x08-20",
+   "q": "Como classificar: \"As exigências de materiais são convenção textual.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura."
+  },
+  {
+   "id": "x08-21",
+   "q": "Como classificar: \"A edição de 1904 redesenha figuras.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "x08-22",
+   "q": "Como classificar: \"Um texto é a origem de todos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Sem base."
+  },
+  {
+   "id": "x08-23",
+   "q": "O que é uma lâmina nas fontes?",
+   "o": [
+    "Faca",
+    "Livro",
+    "Placa com inscrições",
+    "Mapa",
+    "Moeda"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "x08-24",
+   "q": "Como classificar: \"Museus e bibliotecas guardam acervos para estudo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Prática."
+  },
+  {
+   "id": "x08-25",
+   "q": "Como classificar: \"O pesquisador valoriza documentação.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "x08-26",
+   "q": "O que é empréstimo textual?",
+   "o": [
+    "Dívida",
+    "Prêmio",
+    "Cópia exata",
+    "Elemento tomado de outra obra",
+    "Tradução"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x08-27",
+   "q": "A edição de 1904 reproduz as figuras:",
+   "o": [
+    "Sem alteração",
+    "Com redesenho dos editores",
+    "Sem figuras",
+    "Em latim",
+    "Só em hebraico"
+   ],
+   "a": 1,
+   "e": "Crítica."
+  },
+  {
+   "id": "x08-28",
+   "q": "Que manuscrito de 1572 está na galeria?",
+   "o": [
+    "Lemegeton",
+    "Weyer",
+    "Chave de Salomão",
+    "Picatrix",
+    "Heptameron"
+   ],
+   "a": 2,
+   "e": "Dado da galeria."
+  },
+  {
+   "id": "x08-29",
+   "q": "Como classificar: \"Uma réplica é o objeto original de Salomão.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Sem base."
+  },
+  {
+   "id": "x08-30",
+   "q": "Como classificar: \"Manuscritos de 1572 da Chave de Salomão trazem figuras de círculo.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Dado."
+  },
+  {
+   "id": "x08-31",
+   "q": "Como classificar: \"As figuras protegem de modo comprovado.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Sem base."
+  },
+  {
+   "id": "x08-32",
+   "q": "Como classificar: \"Estudiosos veem empréstimos entre textos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "x08-33",
+   "q": "Como classificar: \"A figura é espaço simbólico que organiza o rito.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Leitura."
+  },
+  {
+   "id": "x08-34",
+   "q": "A pureza ritual nos grimórios é:",
+   "o": [
+    "Fato químico",
+    "Valor simbólico de herança litúrgica",
+    "Medida de saúde",
+    "Norma jurídica",
+    "Regra matemática"
+   ],
+   "a": 1,
+   "e": "Leitura."
+  },
+  {
+   "id": "x08-35",
+   "q": "Como classificar: \"O triângulo é a figura da aparição no texto da Goetia.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado textual."
+  },
+  {
+   "id": "x08-36",
+   "q": "Que obra enfatiza círculos e pentáculos?",
+   "o": [
+    "Pseudomonarchia",
+    "Picatrix",
+    "Discoverie",
+    "Scot",
+    "Clavícula de Salomão"
+   ],
+   "a": 4,
+   "e": "Ênfase."
+  },
+  {
+   "id": "x08-37",
+   "q": "O curso fornece medidas para montar as figuras?",
+   "o": [
+    "Não",
+    "Sim",
+    "Sim, no Cap. 8",
+    "Sim, no Cap. 9",
+    "Sim, por Weyer"
+   ],
+   "a": 0,
+   "e": "Limite."
+  },
+  {
+   "id": "x08-38",
+   "q": "Como classificar: \"As listas de objetos mostram a imaginação material de cada época.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura."
+  },
+  {
+   "id": "x08-39",
+   "q": "Que dado a pesquisa valoriza em um objeto?",
+   "o": [
+    "Preço",
+    "Promessa",
+    "Cor",
+    "Proveniência",
+    "Fama"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x08-40",
+   "q": "Como classificar: \"O círculo protege o operador, segundo a tradição.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Doutrina."
+  }
+ ]
+}

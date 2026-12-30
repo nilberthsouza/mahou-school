@@ -259,30 +259,146 @@
     {
       "id": "ch08",
       "title": "Instrumentos e espaço ritual",
-      "status": "planned",
+      "status": "ready",
       "summary": "Círculo, triângulo, pantáculo, vestimentas e sua função simbólica, comparando grimórios.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O espaço ritual nos grimórios",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Objetos mencionados nas fontes",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Materiais, pureza e convenção",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Comparação entre textos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Cultura material, réplicas e cuidado",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-08.json",
+      "questionsFile": "content/questions/goetia-chapter-08.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-08-classify.json"
     },
     {
       "id": "ch09",
       "title": "Estrutura de uma operação goética",
-      "status": "planned",
+      "status": "ready",
       "summary": "Etapas descritas nas fontes, estudadas como estrutura textual e histórica.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "A operação como gênero textual",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Preparação e herança cristã",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Abertura, chamado e despedida",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Paralelos litúrgicos",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Comparando rubricas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-09.json",
+      "questionsFile": "content/questions/goetia-chapter-09.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-09-classify.json"
     },
     {
       "id": "ch10",
       "title": "Orações, conjurações e fórmulas",
-      "status": "planned",
+      "status": "ready",
       "summary": "Vocabulário, nomes divinos, latim e hebraico nos grimórios e análise crítica de conjurações históricas.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "A língua das fórmulas",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Nomes divinos e hebraico",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Orações e conjurações como gênero",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Variantes e crítica textual",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Limites éticos e escolha do curso",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-10.json",
+      "questionsFile": "content/questions/goetia-chapter-10.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-10-classify.json"
     },
     {
       "id": "ch11",
       "title": "Métodos de evocação e interpretações",
-      "status": "planned",
+      "status": "ready",
       "summary": "Evocação e invocação, leituras religiosa, psicológica e simbólica, limites epistemológicos.",
-      "lessons": []
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Quatro leituras da evocação",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Evocação e invocação: categorias modernas",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Estudos acadêmicos",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Recepção moderna",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Avaliando afirmações",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/goetia-chapter-11.json",
+      "questionsFile": "content/questions/goetia-chapter-11.json",
+      "practicalFile": "content/practical-exams/goetia-chapter-11-classify.json"
     },
     {
       "id": "ch12",

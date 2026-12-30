@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch09",
+ "questions": [
+  {
+   "id": "x09-01",
+   "q": "O curso recomenda alguma prática de preparação?",
+   "o": [
+    "Sim",
+    "Sim, jejum",
+    "Não",
+    "Sim, confissão",
+    "Sim, oração"
+   ],
+   "a": 2,
+   "e": "Limite."
+  },
+  {
+   "id": "x09-02",
+   "q": "Como classificar: \"Salmos e nomes divinos aparecem em fórmulas medievais.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x09-03",
+   "q": "O que é gênero textual?",
+   "o": [
+    "Cor",
+    "Idioma",
+    "Tamanho",
+    "Preço",
+    "Tipo de texto com regras próprias"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x09-04",
+   "q": "Como classificar: \"A magia ritual medieval reaproveita salmos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-05",
+   "q": "A ordem textual garante resultado?",
+   "o": [
+    "Sim",
+    "Sim, se completa",
+    "Sim, se antiga",
+    "Não há comprovação",
+    "Sim, por tradição"
+   ],
+   "a": 3,
+   "e": "Alegação."
+  },
+  {
+   "id": "x09-06",
+   "q": "A magia ritual medieval reaproveita:",
+   "o": [
+    "Salmos e nomes divinos",
+    "Só números",
+    "Só mapas",
+    "Só selos",
+    "Só cores"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x09-07",
+   "q": "Como classificar: \"A preparação garante contato com seres.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-08",
+   "q": "Como classificar: \"A tradição trata cada parte do formulário como necessária.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-09",
+   "q": "O exorcismo cristão é:",
+   "o": [
+    "Tipo de selo",
+    "Rito de expulsão de demônios",
+    "Tipo de edição",
+    "Planeta",
+    "Patente"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x09-10",
+   "q": "O que é um formulário?",
+   "o": [
+    "Mapa",
+    "Receita",
+    "Selo",
+    "Texto-modelo de rito",
+    "Edição"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x09-11",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x09-12",
+   "q": "O que é um preâmbulo?",
+   "o": [
+    "Despedida",
+    "Selo",
+    "Abertura que justifica o texto",
+    "Edição",
+    "Patente"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "x09-13",
+   "q": "Como classificar: \"Edições comparadas permitem ver reaproveitamentos.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-14",
+   "q": "O que se registra numa ficha?",
+   "o": [
+    "Preço",
+    "Humor",
+    "Cor",
+    "Edição, página e data",
+    "Fama"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x09-15",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x09-16",
+   "q": "Como classificar: \"Grimórios repetem partes de preâmbulo, preparação, rito e despedida.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-17",
+   "q": "Como classificar: \"A Igreja condenava a nigromancia.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-18",
+   "q": "Como classificar: \"Dominar as partes dá poder comprovado.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-19",
+   "q": "Como classificar: \"O curso usa categorias apenas para análise.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-20",
+   "q": "Como classificar: \"Estudiosos veem adaptação do repertório clerical.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-21",
+   "q": "Como classificar: \"A Ars Notoria é tradição medieval.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-22",
+   "q": "Como classificar: \"O rito do grimório é liturgia autorizada.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-23",
+   "q": "Quem trabalhou a magia ritual medieval em Forbidden Rites?",
+   "o": [
+    "Josefo",
+    "Crowley",
+    "Kieckhefer",
+    "Scot",
+    "Weyer"
+   ],
+   "a": 2,
+   "e": "Obra de 1998."
+  },
+  {
+   "id": "x09-24",
+   "q": "Como classificar: \"Fichas comparativas são padrão de estudo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-25",
+   "q": "Como classificar: \"Pesquisadores separam declaração do texto e interpretação.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "x09-26",
+   "q": "A estrutura dos grimórios é lida como:",
+   "o": [
+    "Invenção moderna",
+    "Prova",
+    "Receita",
+    "Forma herdada de manuais litúrgicos",
+    "Lenda"
+   ],
+   "a": 3,
+   "e": "Leitura."
+  },
+  {
+   "id": "x09-27",
+   "q": "O Manual de Munique é do século:",
+   "o": [
+    "V",
+    "XV",
+    "X",
+    "XIX",
+    "XX"
+   ],
+   "a": 1,
+   "e": "Datação."
+  },
+  {
+   "id": "x09-28",
+   "q": "O que é rubrica?",
+   "o": [
+    "Cor do papel",
+    "Legião",
+    "Indicação de ação em formulário",
+    "Selo",
+    "Edição"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "x09-29",
+   "q": "Como classificar: \"Uma rubrica é a original.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-30",
+   "q": "Como classificar: \"O Manual de Munique é um manuscrito do século XV.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-31",
+   "q": "Como classificar: \"A ordem textual garante algum resultado.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-32",
+   "q": "Como classificar: \"Cada tradição apresenta sua versão como a correta.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x09-33",
+   "q": "Como classificar: \"A estrutura é forma literária herdada de manuais litúrgicos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-34",
+   "q": "O curso reproduz fórmulas de rito?",
+   "o": [
+    "Sim",
+    "Não",
+    "Sim, no Cap. 9",
+    "Sim, no Cap. 10",
+    "Sim, por Weyer"
+   ],
+   "a": 1,
+   "e": "Limite."
+  },
+  {
+   "id": "x09-35",
+   "q": "Como classificar: \"Kieckhefer estudou o Manual de Munique em Forbidden Rites (1998).\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x09-36",
+   "q": "Elementos de preparação nas fontes têm origem em:",
+   "o": [
+    "Ciência moderna",
+    "Direito romano",
+    "Matemática",
+    "Esportes",
+    "Prática cristã"
+   ],
+   "a": 4,
+   "e": "Contexto."
+  },
+  {
+   "id": "x09-37",
+   "q": "A Ars Notoria é de origem:",
+   "o": [
+    "Medieval",
+    "Do século XX",
+    "De Crowley",
+    "De Mathers",
+    "De Scot"
+   ],
+   "a": 0,
+   "e": "Tradição."
+  },
+  {
+   "id": "x09-38",
+   "q": "Como classificar: \"Há paralelos entre rubricas e liturgia.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x09-39",
+   "q": "A Igreja medieval sobre a nigromancia:",
+   "o": [
+    "Aprovava",
+    "Ignorava",
+    "Ensinava",
+    "Condenava, embora clérigos a copiassem",
+    "Exigia"
+   ],
+   "a": 3,
+   "e": "Contexto."
+  },
+  {
+   "id": "x09-40",
+   "q": "Como classificar: \"A tradição trata a preparação como condição do rito.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

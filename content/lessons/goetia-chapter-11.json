@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Distinguir leituras operacional, psicológica, cultural e performática.",
+      "Reconhecer a história das interpretações.",
+      "Evitar tomar uma leitura como fato."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Quatro leituras da evocação"
+    },
+    {
+     "type": "p",
+     "text": "Há várias maneiras de interpretar o que os textos descrevem. A leitura operacional (dos próprios textos) afirma contato com seres. A leitura psicológica (por exemplo, na introdução de Crowley à edição de 1904) trata os espíritos como aspectos da mente. A leitura cultural estuda o que os textos revelam sobre medos e saberes da época. A leitura performática vê o rito como teatro e linguagem simbólica. O curso não adota nenhuma como verdade, e as apresenta como interpretações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Leitura",
+      "Pergunta central"
+     ],
+     "rows": [
+      [
+       "Operacional",
+       "O que o texto afirma sobre seres?"
+      ],
+      [
+       "Psicológica",
+       "O que o rito revela sobre a mente?"
+      ],
+      [
+       "Cultural",
+       "O que o texto revela sobre a época?"
+      ],
+      [
+       "Performática",
+       "Como o rito funciona como encenação?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Leitura operacional",
+       "Segue a afirmação do texto."
+      ],
+      [
+       "Leitura psicológica",
+       "Vê aspectos da mente."
+      ],
+      [
+       "Leitura cultural",
+       "Foca em contexto histórico."
+      ],
+      [
+       "Leitura performática",
+       "Foca na encenação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A introdução da edição de 1904 propõe uma leitura psicológica dos espíritos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição operacional afirma a realidade dos seres, segundo seus textos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Cada leitura é interpretação; nenhuma é fato demonstrado pelo curso."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos adotam leituras variadas, da literal à simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma leitura foi comprovada pela ciência é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que leitura trata espíritos como aspectos da mente?",
+     "o": [
+      "Psicológica",
+      "Operacional",
+      "Cultural",
+      "Performática",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Operacional",
+       "Afirmação do texto"
+      ],
+      [
+       "Psicológica",
+       "Mente"
+      ],
+      [
+       "Cultural",
+       "Época"
+      ],
+      [
+       "Performática",
+       "Encenação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma leitura foi comprovada pela ciência?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a psicológica",
+      "Sim, a cultural",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler o texto",
+      "Identificar a leitura",
+      "Comparar",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever distinções modernas entre evocação e invocação.",
+      "Reconhecer que são categorias modernas.",
+      "Aplicar cuidado com termos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Evocação e invocação: categorias modernas"
+    },
+    {
+     "type": "p",
+     "text": "Em muitas fontes modernas, evocar é chamar um ser a manifestar-se diante do operador e invocar é chamá-lo para dentro dele. Essa distinção é de autores dos séculos XIX e XX, e não aparece assim nos grimórios medievais. Usá-la em fontes antigas é anacronismo."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Uso moderno"
+     ],
+     "rows": [
+      [
+       "Evocação",
+       "Chamar ao exterior"
+      ],
+      [
+       "Invocação",
+       "Chamar ao interior"
+      ],
+      [
+       "Anacronismo",
+       "Aplicar conceito de uma época a outra"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Evocação",
+       "Chamado a manifestar-se, no uso moderno."
+      ],
+      [
+       "Invocação",
+       "Chamado para o interior, no uso moderno."
+      ],
+      [
+       "Anacronismo",
+       "Aplicar conceito moderno ao antigo."
+      ],
+      [
+       "Categoria",
+       "Conceito de classificação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A distinção moderna entre evocar e invocar é de autores dos séculos XIX e XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Ordens modernas ensinam essa distinção como doutrina."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem anacronismo em aplicá-la aos grimórios medievais."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos a usam como vocabulário comum."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a distinção era usada na Idade Média é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A distinção evocação/invocação é de que época?",
+     "o": [
+      "Séculos XIX e XX",
+      "Antiguidade",
+      "Idade Média",
+      "Renascimento",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Evocação",
+       "Chamar ao exterior"
+      ],
+      [
+       "Invocação",
+       "Chamar ao interior"
+      ],
+      [
+       "Anacronismo",
+       "Conceito de outra época"
+      ],
+      [
+       "Categoria",
+       "Classificação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A distinção era usada na Idade Média?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por clérigos",
+      "Sim, em Munique",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o termo",
+      "Datar o uso",
+      "Verificar anacronismo",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever estudos acadêmicos sobre grimórios.",
+      "Citar Davies, Klaassen e Kieckhefer.",
+      "Aplicar leitura de bibliografia."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Estudos acadêmicos"
+    },
+    {
+     "type": "p",
+     "text": "Pesquisadores publicaram estudos sobre a magia ritual: Richard Kieckhefer (Forbidden Rites, 1998), Owen Davies (Grimoires: A History of Magic Books, 2009) e Frank Klaassen (The Transformations of Magic, 2013). Eles tratam da circulação de manuscritos, dos autores clericais e do modo como os textos eram copiados e usados. Para a bibliografia do curso, confira edições e datas antes de citar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Autor",
+      "Obra"
+     ],
+     "rows": [
+      [
+       "Kieckhefer",
+       "Forbidden Rites (1998)"
+      ],
+      [
+       "Davies",
+       "Grimoires (2009)"
+      ],
+      [
+       "Klaassen",
+       "The Transformations of Magic (2013)"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Kieckhefer",
+       "Historiador da magia medieval."
+      ],
+      [
+       "Davies",
+       "Historiador de grimórios."
+      ],
+      [
+       "Klaassen",
+       "Historiador da magia renascentista."
+      ],
+      [
+       "Bibliografia",
+       "Lista de obras citadas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Kieckhefer, Davies e Klaassen publicaram estudos de referência sobre magia ritual e grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição seleciona as fontes que valoriza."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os estudos discutem o grau de continuidade entre tradições."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje é possível ler esses estudos em bibliotecas e repositórios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um único estudo 'encerra' o assunto é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem escreveu Grimoires: A History of Magic Books?",
+     "o": [
+      "Owen Davies",
+      "Kieckhefer",
+      "Klaassen",
+      "Crowley",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Kieckhefer",
+       "Forbidden Rites"
+      ],
+      [
+       "Davies",
+       "Grimoires"
+      ],
+      [
+       "Klaassen",
+       "Transformations of Magic"
+      ],
+      [
+       "Bibliografia",
+       "Lista de obras"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um estudo encerra o assunto?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, o mais recente",
+      "Sim, o mais citado",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar o estudo",
+      "Conferir a edição",
+      "Ler",
+      "Citar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever recepções modernas.",
+      "Reconhecer a influência da Golden Dawn e de Crowley.",
+      "Distinguir recepção e história dos textos."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Recepção moderna"
+    },
+    {
+     "type": "p",
+     "text": "No fim do século XIX e no XX, ordens como a Golden Dawn e autores como Mathers e Crowley reinterpretaram o material dos grimórios. A edição de 1904 é um marco dessa recepção. Hoje há uma literatura de praticantes e uma literatura acadêmica, com objetivos diferentes. Este curso segue a segunda."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Corrente",
+      "Característica"
+     ],
+     "rows": [
+      [
+       "Golden Dawn",
+       "Ordem do fim do século XIX"
+      ],
+      [
+       "Crowley",
+       "Editor e intérprete de 1904"
+      ],
+      [
+       "Literatura acadêmica",
+       "Estudo histórico dos textos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Golden Dawn",
+       "Ordem hermética britânica."
+      ],
+      [
+       "Recepção",
+       "Uso e leitura posteriores."
+      ],
+      [
+       "Mathers",
+       "Tradutor atribuído em 1904."
+      ],
+      [
+       "Crowley",
+       "Organizador da edição de 1904."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Golden Dawn, Mathers e Crowley fizeram a Ars Goetia conhecida em inglês no início do século XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As ordens modernas apresentam sua leitura como continuidade da tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos distinguem a recepção moderna da história dos textos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há hoje literatura de praticantes e literatura acadêmica."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a edição de 1904 reproduz uma tradição ininterrupta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem organizou a edição de 1904?",
+     "o": [
+      "Aleister Crowley",
+      "Weyer",
+      "Scot",
+      "Josefo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Golden Dawn",
+       "Ordem hermética"
+      ],
+      [
+       "Mathers",
+       "Tradutor atribuído"
+      ],
+      [
+       "Crowley",
+       "Organizador"
+      ],
+      [
+       "Recepção",
+       "Uso posterior"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A edição de 1904 reproduz tradição ininterrupta?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Mathers",
+      "Sim, por Crowley",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Manuscritos do século XVII",
+      "Edição de 1904",
+      "Ordens modernas",
+      "Literatura acadêmica"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Aplicar critérios de avaliação de afirmações sobre a Goécia.",
+      "Reconhecer riscos de afirmações sem fonte.",
+      "Praticar a postura crítica do curso."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Avaliando afirmações"
+    },
+    {
+     "type": "p",
+     "text": "Ao ler uma afirmação sobre a Goécia, pergunte: qual a fonte? De que época? Que tipo de afirmação é (fato, doutrina, interpretação, prática, alegação)? Há outras leituras? O que a evidência permite concluir? Essa postura vale para livros acadêmicos, sites, vídeos e redes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "Qual a fonte?",
+       "Localizar a origem"
+      ],
+      [
+       "De que época?",
+       "Evitar anacronismo"
+      ],
+      [
+       "Que tipo de afirmação?",
+       "Separar fato de crença"
+      ],
+      [
+       "Há outras leituras?",
+       "Evitar dogmatismo"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Fonte",
+       "Origem da afirmação."
+      ],
+      [
+       "Época",
+       "Data do texto."
+      ],
+      [
+       "Tipo",
+       "Categoria da afirmação."
+      ],
+      [
+       "Leitura alternativa",
+       "Outra interpretação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Livros, sites e vídeos misturam fato, doutrina, interpretação e alegação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada comunidade tem seus critérios de autoridade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O estudo crítico exige distinguir esses tipos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje é útil manter fichas de fonte para o estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma afirmação é verdadeira porque está num livro antigo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual a primeira pergunta crítica?",
+     "o": [
+      "Qual a fonte?",
+      "Quanto custa?",
+      "Quem tem fama?",
+      "É bonito?",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Fonte",
+       "Origem"
+      ],
+      [
+       "Época",
+       "Data"
+      ],
+      [
+       "Tipo",
+       "Categoria"
+      ],
+      [
+       "Leitura alternativa",
+       "Outra interpretação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma afirmação é verdadeira por estar num livro antigo?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, se raro",
+      "Sim, se caro",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a fonte",
+      "Datar",
+      "Classificar",
+      "Buscar outras leituras"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

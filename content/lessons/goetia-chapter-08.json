@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever o espaço ritual como aparece nos textos.",
+      "Reconhecer círculo e triângulo como figuras documentadas.",
+      "Distinguir descrição textual de orientação de prática."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O espaço ritual nos grimórios"
+    },
+    {
+     "type": "p",
+     "text": "Nos grimórios salomônicos, o espaço do rito é descrito por figuras: um círculo, no qual o operador se coloca, e, na Ars Goetia, um triângulo separado, onde o texto diz que o espírito aparece. Manuscritos como os de 1572 da Chave de Salomão e a edição de 1904 trazem desenhos dessas figuras (Galeria de referência). O curso as analisa como documentos, sem dar medidas nem instruções de montagem."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Figura",
+      "Onde aparece"
+     ],
+     "rows": [
+      [
+       "Círculo",
+       "Chave de Salomão (manuscrito de 1572) e Ars Goetia"
+      ],
+      [
+       "Triângulo",
+       "Ars Goetia"
+      ],
+      [
+       "Hexagrama e pentagrama",
+       "Figuras associadas a Salomão nas edições modernas"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Círculo",
+       "Figura de delimitação nos grimórios."
+      ],
+      [
+       "Triângulo",
+       "Figura onde o texto situa a aparição."
+      ],
+      [
+       "Figura",
+       "Desenho do manuscrito."
+      ],
+      [
+       "Edição de 1904",
+       "Redesenho dos editores."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Manuscritos e edições trazem desenhos de círculo e triângulo, com variações entre cópias."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Na tradição, o círculo protege o operador; é doutrina dos grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem a figura como espaço simbólico que separa e organiza o rito."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso descreve as figuras como documentos, sem orientar o uso."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as figuras protegem de modo comprovado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Onde o texto da Goetia situa a aparição?",
+     "o": [
+      "No triângulo",
+      "No círculo",
+      "No livro",
+      "No espelho",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Círculo",
+       "Delimitação"
+      ],
+      [
+       "Triângulo",
+       "Aparição"
+      ],
+      [
+       "Figura",
+       "Desenho"
+      ],
+      [
+       "1904",
+       "Redesenho"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As figuras protegem de modo comprovado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Salomão",
+      "Sim, por Weyer",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Manuscrito",
+      "Cópia",
+      "Redesenho",
+      "Edição"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Listar os tipos de objeto mencionados nas fontes.",
+      "Entender objeto como parte da cultura material dos grimórios.",
+      "Evitar leitura de inventário como instrução."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Objetos mencionados nas fontes"
+    },
+    {
+     "type": "p",
+     "text": "Os textos mencionam objetos de tipos variados: anéis e lâminas gravadas, vestes, livros, lâmpadas e incensos, instrumentos de escrita. Cada fonte tem a sua lista e o seu vocabulário. Para o historiador, o conjunto indica o que os autores imaginavam como aparato ritual, e a relação com liturgia cristã e artesanato do período."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Categoria",
+      "Exemplos nas fontes"
+     ],
+     "rows": [
+      [
+       "Adorno",
+       "Anel ou lâmina gravada"
+      ],
+      [
+       "Veste",
+       "Roupas descritas como puras"
+      ],
+      [
+       "Luz e perfume",
+       "Lâmpadas e incensos"
+      ],
+      [
+       "Escrita",
+       "Penas, tintas e pergaminho"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Lâmina",
+       "Placa com inscrições."
+      ],
+      [
+       "Anel",
+       "Objeto associado a Salomão na lenda."
+      ],
+      [
+       "Incenso",
+       "Perfume ritual."
+      ],
+      [
+       "Pergaminho",
+       "Suporte de escrita de pele."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As fontes listam objetos de adorno, veste, luz, perfume e escrita."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição dá a seus objetos funções simbólicas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem nessas listas a imaginação material de cada época."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Museus e bibliotecas guardam objetos e manuscritos para estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um objeto antigo 'tem poder confirmado' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que categoria inclui o anel?",
+     "o": [
+      "Veste",
+      "Escrita",
+      "Adorno",
+      "Perfume",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Lâmina",
+       "Placa gravada"
+      ],
+      [
+       "Incenso",
+       "Perfume"
+      ],
+      [
+       "Pergaminho",
+       "Suporte"
+      ],
+      [
+       "Anel",
+       "Objeto lendário"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um objeto antigo tem poder confirmado?",
+     "o": [
+      "Sim",
+      "Sim, se antigo",
+      "Sim, se caro",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Listar",
+      "Classificar",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer o simbolismo atribuído a materiais.",
+      "Ver a relação entre pureza simbólica e convenção.",
+      "Distinguir convenção literária de exigência prática."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Materiais, pureza e convenção"
+    },
+    {
+     "type": "p",
+     "text": "Os grimórios insistem em materiais 'puros': pergaminho de pele de animal virgem, metais, cores, horas. Parte disso vem de modelos litúrgicos e médicos medievais. Estudiosos notam que muitas exigências funcionam como convenção textual que dá solenidade e autoridade ao rito."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Leitura"
+     ],
+     "rows": [
+      [
+       "Pureza",
+       "Valor simbólico, ligado à liturgia"
+      ],
+      [
+       "Metais e cores",
+       "Correspondências planetárias medievais"
+      ],
+      [
+       "Horas e dias",
+       "Astrologia e calendário"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Pureza",
+       "Valor simbólico de limpeza ritual."
+      ],
+      [
+       "Convenção",
+       "Regra textual de gênero."
+      ],
+      [
+       "Liturgia",
+       "Culto cristão formal."
+      ],
+      [
+       "Correspondência",
+       "Associação entre sistemas."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Textos medievais associam pureza, metais e horas a operações rituais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição afirma que a pureza é condição do rito."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem aí convenção textual e herança litúrgica."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos adaptam essas regras de modos diversos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o resultado depende comprovadamente do material é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A exigência de pureza tem origem:",
+     "o": [
+      "Simbólica e litúrgica",
+      "Matemática",
+      "Militar",
+      "Comercial",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Pureza",
+       "Valor simbólico"
+      ],
+      [
+       "Convenção",
+       "Regra de gênero"
+      ],
+      [
+       "Liturgia",
+       "Culto"
+      ],
+      [
+       "Correspondência",
+       "Associação"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O resultado depende comprovadamente do material?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, do ouro",
+      "Sim, da cor",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a fonte",
+      "Identificar a convenção",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar espaços e objetos em Clavícula, Heptameron e Goetia.",
+      "Reconhecer empréstimos entre textos.",
+      "Anotar diferenças na ficha."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparação entre textos"
+    },
+    {
+     "type": "p",
+     "text": "A Clavícula de Salomão detalha círculos, pentáculos e preparações; o Heptameron organiza o rito por dias e anjos; a Ars Goetia combina círculo e triângulo com o catálogo de espíritos. Os empréstimos mostram uma rede de textos, e não sistemas isolados."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Texto",
+      "Ênfase"
+     ],
+     "rows": [
+      [
+       "Clavícula",
+       "Círculos, pentáculos e preparações"
+      ],
+      [
+       "Heptameron",
+       "Dias da semana e anjos"
+      ],
+      [
+       "Ars Goetia",
+       "Círculo, triângulo e catálogo de 72 espíritos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Pentáculo",
+       "Disco mágico nas fontes."
+      ],
+      [
+       "Heptameron",
+       "Texto de ritos por dias."
+      ],
+      [
+       "Rede de textos",
+       "Obras que se copiam."
+      ],
+      [
+       "Empréstimo",
+       "Elemento tomado de outra obra."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Clavícula, Heptameron e Ars Goetia compartilham elementos, o que se verifica por comparação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada obra apresenta seu aparato como o correto."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos concluem que há empréstimos e adaptações entre elas."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje edições comparadas ajudam a ver as relações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que um texto é 'a origem de todos' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que obra organiza o rito por dias e anjos?",
+     "o": [
+      "Pseudomonarchia",
+      "Picatrix",
+      "Heptameron",
+      "Discoverie",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Clavícula",
+       "Pentáculos"
+      ],
+      [
+       "Heptameron",
+       "Dias e anjos"
+      ],
+      [
+       "Goetia",
+       "Catálogo"
+      ],
+      [
+       "Empréstimo",
+       "Elemento tomado"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Um texto é a origem de todos?",
+     "o": [
+      "Sim",
+      "Sim, a Clavícula",
+      "Sim, a Goetia",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler os textos",
+      "Comparar elementos",
+      "Notar empréstimos",
+      "Concluir com ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer a cultura material como objeto de pesquisa.",
+      "Aplicar cuidado com réplicas e comércio.",
+      "Registrar fonte e licença."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Cultura material, réplicas e cuidado"
+    },
+    {
+     "type": "p",
+     "text": "Réplicas de objetos de grimórios são vendidas hoje, muitas vezes com promessas. Para o estudo, interessam objetos documentados, manuscritos digitalizados e catálogos de bibliotecas. Registre sempre a fonte, a data e a licença do que usar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fonte",
+      "Valor para o estudo"
+     ],
+     "rows": [
+      [
+       "Manuscrito digitalizado",
+       "Alto, com proveniência"
+      ],
+      [
+       "Catálogo de biblioteca",
+       "Alto, com datação"
+      ],
+      [
+       "Réplica comercial",
+       "Baixo, sem documentação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Réplica",
+       "Cópia moderna."
+      ],
+      [
+       "Proveniência",
+       "Origem de um objeto."
+      ],
+      [
+       "Catálogo",
+       "Registro de acervo."
+      ],
+      [
+       "Licença",
+       "Condição de uso."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Bibliotecas digitalizam manuscritos e publicam catálogos com datação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições valorizam objetos consagrados."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador valoriza documentação, e não promessa."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje há comércio de réplicas de grimórios."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma réplica vendida 'é o objeto original de Salomão' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual fonte tem maior valor para o estudo?",
+     "o": [
+      "Manuscrito digitalizado com proveniência",
+      "Réplica comercial",
+      "Anúncio",
+      "Boato",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Réplica",
+       "Cópia moderna"
+      ],
+      [
+       "Proveniência",
+       "Origem"
+      ],
+      [
+       "Catálogo",
+       "Acervo"
+      ],
+      [
+       "Licença",
+       "Condição de uso"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma réplica é o objeto original de Salomão?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, se vendida",
+      "Sim, se antiga",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Localizar",
+      "Verificar a origem",
+      "Conferir a licença",
+      "Citar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
