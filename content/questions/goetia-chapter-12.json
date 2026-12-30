@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch12",
+ "questions": [
+  {
+   "id": "x12-01",
+   "q": "Quem difundiu a cabala cristã renascentista?",
+   "o": [
+    "Weyer",
+    "Scot",
+    "Reuchlin, entre outros",
+    "Crowley",
+    "Mathers"
+   ],
+   "a": 2,
+   "e": "Contexto."
+  },
+  {
+   "id": "x12-02",
+   "q": "Como classificar: \"Reuchlin difundiu a cabala cristã renascentista.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x12-03",
+   "q": "Que fonte mostra o que é acréscimo?",
+   "o": [
+    "Intuição",
+    "Popularidade",
+    "Preço",
+    "Aparência",
+    "Comparação com fontes antigas"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x12-04",
+   "q": "Como classificar: \"A maior parte das correspondências é posterior ao núcleo do texto.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-05",
+   "q": "O pesquisador diante de divergência:",
+   "o": [
+    "Escolhe sem fonte",
+    "Apaga uma",
+    "Inventa uma terceira",
+    "Registra as duas posições",
+    "Ignora"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x12-06",
+   "q": "Por que o número 72 atrai associações?",
+   "o": [
+    "Por coincidência numérica de várias tradições",
+    "Por prova de ligação",
+    "Por lei",
+    "Por decreto",
+    "Por tradição escrita"
+   ],
+   "a": 0,
+   "e": "Interpretação."
+  },
+  {
+   "id": "x12-07",
+   "q": "Como classificar: \"Os manuscritos já ligavam os 72 espíritos aos 72 nomes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-08",
+   "q": "Como classificar: \"A tradição esotérica associa cada nome a um anjo.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-09",
+   "q": "O Liber 777 reúne:",
+   "o": [
+    "Orações",
+    "Tabelas de correspondências",
+    "Selos",
+    "Biografias",
+    "Mapas"
+   ],
+   "a": 1,
+   "e": "Dado."
+  },
+  {
+   "id": "x12-10",
+   "q": "O que é uma tabela comparativa?",
+   "o": [
+    "Receita",
+    "Selo",
+    "Mapa",
+    "Quadro com fontes e datas",
+    "Edição"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "x12-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "x12-12",
+   "q": "De onde vem a maior parte das correspondências do catálogo?",
+   "o": [
+    "Dos manuscritos mais antigos",
+    "De Salomão",
+    "De autores posteriores",
+    "De Josefo",
+    "De Platão"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x12-13",
+   "q": "Como classificar: \"Tabelas comparativas tornam as associações conferíveis.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-14",
+   "q": "O núcleo do catálogo traz correspondências explícitas?",
+   "o": [
+    "Muitas",
+    "Todas",
+    "Nenhuma",
+    "Poucas",
+    "Só planetárias"
+   ],
+   "a": 3,
+   "e": "Dado."
+  },
+  {
+   "id": "x12-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x12-16",
+   "q": "Como classificar: \"A tradição dos 72 nomes deriva de Êxodo 14:19 a 21.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-17",
+   "q": "Como classificar: \"As ordens modernas apresentam suas sínteses como unidade da tradição.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-18",
+   "q": "Como classificar: \"A ligação entre quinários e espíritos é original e comprovada.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-19",
+   "q": "Como classificar: \"Publicam-se tabelas anotadas com fonte e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-20",
+   "q": "Como classificar: \"A ligação com os 72 espíritos é interpretação moderna.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-21",
+   "q": "Como classificar: \"O Liber 777 foi publicado em 1909.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-22",
+   "q": "Como classificar: \"As tabelas modernas são medievais.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-23",
+   "q": "O Liber 777 foi publicado em:",
+   "o": [
+    "1584",
+    "1904",
+    "1909",
+    "1998",
+    "1563"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x12-24",
+   "q": "Como classificar: \"Praticantes usam tabelas que ligam quinários e espíritos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x12-26",
+   "q": "A tabela mais completa é a mais verdadeira?",
+   "o": [
+    "Sim",
+    "Sim, a mais longa",
+    "Sim, a mais recente",
+    "Não há comprovação",
+    "Sim, a mais cara"
+   ],
+   "a": 3,
+   "e": "Alegação."
+  },
+  {
+   "id": "x12-27",
+   "q": "O que é quinário?",
+   "o": [
+    "Dez graus",
+    "Cinco graus de um signo",
+    "Um selo",
+    "Uma patente",
+    "Uma legião"
+   ],
+   "a": 1,
+   "e": "Termo."
+  },
+  {
+   "id": "x12-28",
+   "q": "O que é decanato?",
+   "o": [
+    "Cinco graus",
+    "Trinta graus",
+    "Dez graus de um signo",
+    "Um selo",
+    "Uma legião"
+   ],
+   "a": 2,
+   "e": "Termo."
+  },
+  {
+   "id": "x12-29",
+   "q": "Como classificar: \"A tabela mais completa é a mais verdadeira.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-30",
+   "q": "Como classificar: \"360 graus divididos em quinários de 5 graus dão 72 partes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-31",
+   "q": "Como classificar: \"Existe tabela única e original.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x12-33",
+   "q": "Como classificar: \"A coincidência numérica motiva associações posteriores.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-34",
+   "q": "A ligação entre os 72 espíritos e os 72 nomes é:",
+   "o": [
+    "Dado dos manuscritos",
+    "Construção moderna",
+    "Lei",
+    "Prova",
+    "Doutrina medieval comprovada"
+   ],
+   "a": 1,
+   "e": "Leitura."
+  },
+  {
+   "id": "x12-35",
+   "q": "Como classificar: \"O pesquisador registra divergências em vez de escolher.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "x12-36",
+   "q": "A tradição dos 72 nomes deriva de:",
+   "o": [
+    "Gênesis 1",
+    "Salmo 23",
+    "Jó 1",
+    "Mateus 5",
+    "Êxodo 14:19 a 21"
+   ],
+   "a": 4,
+   "e": "Exegese."
+  },
+  {
+   "id": "x12-37",
+   "q": "Quantos quinários há no zodíaco?",
+   "o": [
+    "72",
+    "36",
+    "12",
+    "360",
+    "144"
+   ],
+   "a": 0,
+   "e": "Aritmética."
+  },
+  {
+   "id": "x12-38",
+   "q": "Como classificar: \"Os quadros são camadas culturais sucessivas.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x12-39",
+   "q": "Tabelas modernas são:",
+   "o": [
+    "Fontes medievais",
+    "Papiros antigos",
+    "Textos de Salomão",
+    "Sínteses do início do século XX",
+    "Edições de Weyer"
+   ],
+   "a": 3,
+   "e": "Leitura."
+  },
+  {
+   "id": "x12-40",
+   "q": "Como classificar: \"Cada tradição defende seu quadro como o correto.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

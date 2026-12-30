@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever a recepção da Goécia no ocultismo do século XIX.",
+      "Situar a Golden Dawn, Mathers e Crowley.",
+      "Reconhecer a edição de 1904 como marco."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Do ocultismo vitoriano à edição de 1904"
+    },
+    {
+     "type": "p",
+     "text": "No século XIX, o interesse por magia cerimonial cresceu na Europa. A Golden Dawn (fundada em 1888) estudava manuscritos do Museu Britânico; Mathers, um de seus fundadores, traduziu textos salomônicos. Em 1904, a edição da Ars Goetia, organizada por Crowley, tornou o catálogo conhecido em inglês e influenciou a recepção posterior."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Ano",
+      "Marco"
+     ],
+     "rows": [
+      [
+       "1888",
+       "Fundação da Golden Dawn"
+      ],
+      [
+       "1904",
+       "Edição da Goetia por Mathers e Crowley"
+      ],
+      [
+       "1909",
+       "Liber 777 de Crowley"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Golden Dawn",
+       "Ordem hermética de 1888."
+      ],
+      [
+       "Mathers",
+       "Tradutor de textos salomônicos."
+      ],
+      [
+       "Crowley",
+       "Organizador da edição de 1904."
+      ],
+      [
+       "Museu Britânico",
+       "Acervo de manuscritos consultados."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A Golden Dawn foi fundada em 1888, e a edição de 1904 tornou a Ars Goetia conhecida em inglês."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "As ordens modernas se apresentam como herdeiras de uma tradição."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem a recepção moderna como reinterpretação criativa."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes usam a edição de 1904 como ponto de partida."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a edição de 1904 é neutra e livre de interpretação é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Em que ano foi fundada a Golden Dawn?",
+     "o": [
+      "1888",
+      "1904",
+      "1909",
+      "1563",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "1888",
+       "Golden Dawn"
+      ],
+      [
+       "1904",
+       "Edição da Goetia"
+      ],
+      [
+       "1909",
+       "Liber 777"
+      ],
+      [
+       "Crowley",
+       "Organizador"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A edição de 1904 é livre de interpretação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por Mathers",
+      "Sim, por Crowley",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "1888",
+      "1904",
+      "1909",
+      "Literatura recente"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever correntes contemporâneas.",
+      "Distinguir leituras literais e simbólicas.",
+      "Reconhecer a diversidade."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Correntes contemporâneas"
+    },
+    {
+     "type": "p",
+     "text": "Hoje há praticantes que leem a Goécia de modo literal, outros de modo psicológico ou simbólico, outros como arte performática. Há também abordagens da magia do caos (década de 1970 em diante) e usos em ficção. As publicações mais conhecidas são de praticantes; a pesquisa acadêmica é outra literatura."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Corrente",
+      "Leitura"
+     ],
+     "rows": [
+      [
+       "Literal",
+       "Contato com seres, segundo a doutrina"
+      ],
+      [
+       "Psicológica",
+       "Aspectos da mente"
+      ],
+      [
+       "Artística",
+       "Teatro, música e literatura"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Magia do caos",
+       "Corrente contemporânea eclética."
+      ],
+      [
+       "Literal",
+       "Leitura que afirma seres."
+      ],
+      [
+       "Simbólica",
+       "Leitura de símbolos."
+      ],
+      [
+       "Performática",
+       "Leitura de encenação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há leituras literal, psicológica e artística da Goécia hoje."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A leitura literal faz parte da doutrina dos praticantes que a adotam."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura simbólica é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Há publicações de praticantes e publicações acadêmicas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma corrente 'tem a leitura certa' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que leitura vê espíritos como aspectos da mente?",
+     "o": [
+      "Psicológica",
+      "Literal",
+      "Operacional",
+      "Doutrinal",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Literal",
+       "Seres"
+      ],
+      [
+       "Simbólica",
+       "Símbolos"
+      ],
+      [
+       "Performática",
+       "Encenação"
+      ],
+      [
+       "Magia do caos",
+       "Corrente eclética"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma corrente tem a leitura certa?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a literal",
+      "Sim, a simbólica",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Ler a corrente",
+      "Identificar a leitura",
+      "Comparar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever usos em cultura popular.",
+      "Reconhecer simplificações.",
+      "Distinguir referência e fonte."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Cultura popular e simplificações"
+    },
+    {
+     "type": "p",
+     "text": "Nomes do catálogo aparecem em jogos, animações, histórias em quadrinhos e música. Esses usos costumam simplificar e misturar fontes: um mesmo nome pode ter traços inventados pela obra. Para o estudo, a obra de ficção é testemunho da recepção, e não fonte sobre os textos antigos."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Uso",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Jogos e animações",
+       "Adaptações livres"
+      ],
+      [
+       "Música e quadrinhos",
+       "Imagens estilizadas"
+      ],
+      [
+       "Sites e vídeos",
+       "Citações sem fonte"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Adaptação",
+       "Reelaboração de um tema."
+      ],
+      [
+       "Simplificação",
+       "Redução de complexidade."
+      ],
+      [
+       "Recepção",
+       "Uso posterior."
+      ],
+      [
+       "Ficção",
+       "Obra imaginada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Nomes do catálogo aparecem em ficção, jogos e música."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas comunidades levam essas obras a sério como religião ou espiritualidade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos tratam a ficção como testemunho de recepção."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Fãs e criadores adaptam nomes livremente."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ficção reproduz fielmente o catálogo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ficção é fonte sobre os textos antigos?",
+     "o": [
+      "Não, é testemunho de recepção",
+      "Sim",
+      "Sim, fiel",
+      "Sim, completa",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Adaptação",
+       "Reelaboração"
+      ],
+      [
+       "Simplificação",
+       "Redução"
+      ],
+      [
+       "Recepção",
+       "Uso posterior"
+      ],
+      [
+       "Ficção",
+       "Obra imaginada"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ficção reproduz fielmente o catálogo?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, nos jogos",
+      "Sim, na música",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar a obra",
+      "Comparar com a fonte",
+      "Registrar diferenças",
+      "Concluir"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Analisar riscos de leitura e de prática.",
+      "Reconhecer a importância do cuidado com a saúde mental.",
+      "Respeitar a diversidade de crenças."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Riscos, saúde mental e respeito"
+    },
+    {
+     "type": "p",
+     "text": "Algumas leituras da Goécia envolvem experiências intensas, privação de sono ou uso de substâncias. Esses fatores podem fazer mal à saúde. O curso é histórico e não recomenda práticas; quem tem dificuldades emocionais deve procurar cuidado profissional. Também é preciso respeitar quem pratica ou rejeita essas ideias, sem ridicularizar ou perseguir."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tema",
+      "Postura do curso"
+     ],
+     "rows": [
+      [
+       "Saúde mental",
+       "Procurar cuidado profissional"
+      ],
+      [
+       "Substâncias e privação",
+       "Não recomendadas"
+      ],
+      [
+       "Crenças alheias",
+       "Respeito"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Saúde mental",
+       "Bem-estar psicológico."
+      ],
+      [
+       "Cuidado profissional",
+       "Apoio de profissional de saúde."
+      ],
+      [
+       "Respeito",
+       "Tratamento digno a crenças."
+      ],
+      [
+       "Risco",
+       "Possibilidade de dano."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Privação de sono, substâncias e isolamento são fatores de risco à saúde, segundo a medicina."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Algumas tradições impõem regras de conduta aos praticantes."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos discutem a relação entre experiência religiosa intensa e saúde."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Quem se sente mal deve procurar ajuda profissional."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a prática 'cura' doenças é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem passa mal deve:",
+     "o": [
+      "Procurar cuidado profissional",
+      "Ignorar",
+      "Intensificar",
+      "Isolar-se",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Saúde mental",
+       "Bem-estar"
+      ],
+      [
+       "Cuidado",
+       "Ajuda profissional"
+      ],
+      [
+       "Respeito",
+       "Tratamento digno"
+      ],
+      [
+       "Risco",
+       "Dano possível"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A prática cura doenças?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, as mentais",
+      "Sim, as físicas",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Reconhecer o risco",
+      "Buscar ajuda",
+      "Respeitar crenças",
+      "Estudar com fonte"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Resumir a recepção moderna.",
+      "Aplicar critérios de avaliação a materiais contemporâneos.",
+      "Preparar o laboratório."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Avaliando materiais contemporâneos"
+    },
+    {
+     "type": "p",
+     "text": "Livros, sites e vídeos de hoje misturam fato, doutrina, interpretação, prática e alegação. Aplique as perguntas: qual a fonte? Que época? Que tipo de afirmação? Há outras leituras? Que evidência há? Registre numa ficha. Esse é o treino que o laboratório do Cap. 14 pede."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Objetivo"
+     ],
+     "rows": [
+      [
+       "Qual a fonte?",
+       "Localizar a origem"
+      ],
+      [
+       "Que época?",
+       "Evitar anacronismo"
+      ],
+      [
+       "Que tipo de afirmação?",
+       "Separar fato de crença"
+      ],
+      [
+       "Que evidência há?",
+       "Limitar a conclusão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Ficha",
+       "Registro de fonte."
+      ],
+      [
+       "Evidência",
+       "Base de uma afirmação."
+      ],
+      [
+       "Anacronismo",
+       "Conceito fora de época."
+      ],
+      [
+       "Laboratório",
+       "Exercício de análise."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Materiais contemporâneos misturam tipos de afirmação."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada comunidade tem seus critérios de autoridade."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O estudo crítico exige separar esses tipos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Fichas de fonte ajudam a organizar a análise."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o que é popular é verdadeiro é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que fazer com materiais contemporâneos?",
+     "o": [
+      "Classificar cada afirmação",
+      "Aceitar",
+      "Ignorar",
+      "Copiar",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Ficha",
+       "Registro"
+      ],
+      [
+       "Evidência",
+       "Base"
+      ],
+      [
+       "Anacronismo",
+       "Fora de época"
+      ],
+      [
+       "Laboratório",
+       "Exercício"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é popular é verdadeiro?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, se antigo",
+      "Sim, se caro",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte",
+      "Época",
+      "Tipo",
+      "Evidência"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
