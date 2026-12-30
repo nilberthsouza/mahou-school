@@ -1,0 +1,828 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: palma, dorso, ossos e articulações.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Palma, dorso, ossos e articulações"
+    },
+    {
+     "type": "p",
+     "text": "A mão tem uma face palmar (palma) e uma dorsal (dorso). O esqueleto da mão tem 27 ossos: 8 do carpo (punho), 5 metacarpos (a palma) e 14 falanges. Cada dedo tem três falanges (proximal, média e distal), exceto o polegar, que tem duas. As articulações entre as falanges são as interfalângicas, e as que ligam os dedos ao metacarpo são as metacarpofalângicas. Essa é a camada anatômica: descreve o que existe em qualquer mão, antes de qualquer interpretação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Estrutura",
+      "Número"
+     ],
+     "rows": [
+      [
+       "Ossos do carpo",
+       "8"
+      ],
+      [
+       "Metacarpos",
+       "5"
+      ],
+      [
+       "Falanges",
+       "14"
+      ],
+      [
+       "Total",
+       "27"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Carpo",
+       "Ossos do punho."
+      ],
+      [
+       "Metacarpo",
+       "Ossos da palma."
+      ],
+      [
+       "Falange",
+       "Osso do dedo."
+      ],
+      [
+       "Articulação interfalângica",
+       "Entre falanges."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A mão humana tem 27 ossos."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição quiromântica usa a divisão em falanges para descrever dedos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Descrever a mão com vocabulário anatômico é o primeiro passo."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Livros de anatomia são a referência para a camada anatômica."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a anatomia da mão prova a validade das linhas é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quantos ossos tem a mão humana?",
+     "o": [
+      "14",
+      "8",
+      "32",
+      "27",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Carpo",
+       "Ossos do punho."
+      ],
+      [
+       "Metacarpo",
+       "Ossos da palma."
+      ],
+      [
+       "Falange",
+       "Osso do dedo."
+      ],
+      [
+       "Articulação interfalângica",
+       "Entre falanges."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A anatomia da mão prova a validade das linhas: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Carpo",
+      "Metacarpo",
+      "Falanges",
+      "Articulações"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: polegar, eminências tenar e hipotênar.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Polegar, eminências tenar e hipotênar"
+    },
+    {
+     "type": "p",
+     "text": "O polegar tem dois ossos de falange e grande mobilidade, por sua articulação carpometacarpal, que permite a oposição aos demais dedos. A eminência tenar é o volume muscular na base do polegar, e a hipotênar é o volume do lado oposto da palma, abaixo do dedo mínimo. Na quiromancia, o monte de Vênus corresponde aproximadamente à tenar e o da Lua à hipotênar, no sentido de região; mas a anatomia mede músculos, e a tradição lê símbolos. Variações de volume são normais e dependem de uso, genética, idade e atividade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Região",
+      "Anatomia"
+     ],
+     "rows": [
+      [
+       "Eminência tenar",
+       "Músculos da base do polegar"
+      ],
+      [
+       "Eminência hipotênar",
+       "Músculos do lado do dedo mínimo"
+      ],
+      [
+       "Oposição do polegar",
+       "Mobilidade própria do polegar"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Eminência tenar",
+       "Volume na base do polegar."
+      ],
+      [
+       "Eminência hipotênar",
+       "Volume do lado do mínimo."
+      ],
+      [
+       "Oposição",
+       "Polegar toca os outros dedos."
+      ],
+      [
+       "Variação individual",
+       "Diferença normal entre mãos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Eminência tenar e hipotênar são estruturas musculares."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A quiromancia associa regiões a montes planetários."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O volume depende de uso, genética, idade e atividade."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A comparação anatômica exige o mesmo critério para todas as mãos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o volume muscular da mão indica o caráter é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é a eminência tenar?",
+     "o": [
+      "Osso do punho",
+      "Prega da palma",
+      "Volume muscular na base do polegar",
+      "Unha do polegar",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Eminência tenar",
+       "Volume na base do polegar."
+      ],
+      [
+       "Eminência hipotênar",
+       "Volume do lado do mínimo."
+      ],
+      [
+       "Oposição",
+       "Polegar toca os outros dedos."
+      ],
+      [
+       "Variação individual",
+       "Diferença normal entre mãos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O volume muscular da mão indica o caráter: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Identificar o polegar",
+      "Ver a base",
+      "Ver o lado oposto",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: pregas palmares.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Pregas palmares"
+    },
+    {
+     "type": "p",
+     "text": "As pregas palmares são dobras da pele da palma que se formam sobretudo pela flexão da mão, desde a vida fetal, e que se mantêm por toda a vida com variações de profundidade. As principais, na descrição anatômica, são as pregas tenar, palmar proximal e palmar distal. Há grande variação entre indivíduos, incluindo a chamada prega simiesca, em que duas pregas se fundem; ela ocorre em parte da população saudável e também aparece em algumas condições genéticas, o que não permite diagnóstico a olho nu. A quiromancia dá nome e significado simbólico às pregas, mas isso é camada interpretativa."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prega anatômica",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Tenar",
+       "Em torno da eminência tenar"
+      ],
+      [
+       "Palmar proximal",
+       "Atravessa a palma"
+      ],
+      [
+       "Palmar distal",
+       "Atravessa a palma, perto dos dedos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Prega palmar",
+       "Dobra da pele da palma."
+      ],
+      [
+       "Prega simiesca",
+       "Fusão de duas pregas, variação."
+      ],
+      [
+       "Flexão",
+       "Movimento que forma as dobras."
+      ],
+      [
+       "Variação",
+       "Diferença normal entre mãos."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As pregas palmares se formam desde a vida fetal pela flexão da mão."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A quiromancia dá nomes simbólicos às pregas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A prega simiesca ocorre em parte da população saudável."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Só um profissional pode avaliar sinais clínicos."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a prega simiesca permite diagnosticar uma doença é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que forma as pregas palmares?",
+     "o": [
+      "O destino",
+      "O planeta regente",
+      "A sorte",
+      "A flexão da mão desde a vida fetal",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Prega palmar",
+       "Dobra da pele da palma."
+      ],
+      [
+       "Prega simiesca",
+       "Fusão de duas pregas, variação."
+      ],
+      [
+       "Flexão",
+       "Movimento que forma as dobras."
+      ],
+      [
+       "Variação",
+       "Diferença normal entre mãos."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A prega simiesca permite diagnosticar uma doença: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Flexão",
+      "Dobra da pele",
+      "Variação",
+      "Nome tradicional"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: unhas, pontas dos dedos e mobilidade.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Unhas, pontas dos dedos e mobilidade"
+    },
+    {
+     "type": "p",
+     "text": "Unhas e pontas dos dedos podem ser descritas com vocabulário próprio: formato da unha (curta, longa, larga, estreita), cor e textura, e formato da ponta (quadrada, cônica, espatulada, pontuda). A mobilidade e a flexibilidade (ângulo de abertura entre os dedos, extensão do polegar, hiperextensão de articulações) são características físicas que variam com idade, treino e condições clínicas, como artrose. Alterações de unha e de pele podem ter causas médicas e exigem profissionais, não interpretação simbólica."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Descrição neutra"
+     ],
+     "rows": [
+      [
+       "Unha",
+       "Formato, cor e textura"
+      ],
+      [
+       "Ponta do dedo",
+       "Quadrada, cônica, espatulada, pontuda"
+      ],
+      [
+       "Mobilidade",
+       "Abertura e flexibilidade das articulações"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Ponta espatulada",
+       "Larga na extremidade."
+      ],
+      [
+       "Ponta cônica",
+       "Afunila para a ponta."
+      ],
+      [
+       "Mobilidade",
+       "Amplitude de movimento."
+      ],
+      [
+       "Alteração clínica",
+       "Mudança que exige profissional."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Unhas e pontas podem ser descritas com termos neutros."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A quiromancia associa formatos de ponta a temperamentos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Mobilidade varia com idade, treino e saúde."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Alterações de unha ou pele podem ter causas médicas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a cor da unha prevê doenças futuras é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem avalia alterações de unha com causa médica?",
+     "o": [
+      "Um profissional de saúde",
+      "O quiromante",
+      "As linhas",
+      "Um oráculo",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Ponta espatulada",
+       "Larga na extremidade."
+      ],
+      [
+       "Ponta cônica",
+       "Afunila para a ponta."
+      ],
+      [
+       "Mobilidade",
+       "Amplitude de movimento."
+      ],
+      [
+       "Alteração clínica",
+       "Mudança que exige profissional."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A cor da unha prevê doenças futuras: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Descrever",
+      "Anotar mudanças",
+      "Encaminhar se clínica"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: variações individuais e diferença entre prega e linha.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Variações individuais e diferença entre prega e linha"
+    },
+    {
+     "type": "p",
+     "text": "Toda mão tem variações anatômicas: tamanho relativo dos dedos, número e profundidade das pregas, cicatrizes, calosidades, formatos de articulação. Uma prega anatômica é a dobra da pele medida e descrita pela anatomia. Uma linha quiromântica é o nome simbólico que uma escola dá a certas pregas ou marcas, com significados atribuídos. Por isso, o mesmo sinal tem nome e sentido diferentes em escolas diferentes. Antes de interpretar, descreva a estrutura em termos neutros."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Termo",
+      "Natureza"
+     ],
+     "rows": [
+      [
+       "Prega palmar",
+       "Anatômica"
+      ],
+      [
+       "Linha da Vida",
+       "Nome simbólico quiromântico"
+      ],
+      [
+       "Cicatriz",
+       "Marca adquirida, não é linha"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Prega",
+       "Dobra anatômica."
+      ],
+      [
+       "Linha",
+       "Nome simbólico de escola."
+      ],
+      [
+       "Cicatriz",
+       "Marca adquirida."
+      ],
+      [
+       "Descrição neutra",
+       "Linguagem sem interpretação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Pregas e linhas são conceitos de campos diferentes."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Escolas dão nomes e sentidos diferentes ao mesmo sinal."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A descrição anatômica vem antes da interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Cicatrizes e calosidades são marcas adquiridas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que toda prega palmar é uma linha com significado fixo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "A linha da Vida é:",
+     "o": [
+      "Osso",
+      "Músculo",
+      "Nome simbólico de uma escola",
+      "Articulação",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Prega",
+       "Dobra anatômica."
+      ],
+      [
+       "Linha",
+       "Nome simbólico de escola."
+      ],
+      [
+       "Cicatriz",
+       "Marca adquirida."
+      ],
+      [
+       "Descrição neutra",
+       "Linguagem sem interpretação."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Toda prega palmar é uma linha com significado fixo: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Descrever",
+      "Nomear",
+      "Interpretar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

@@ -79,3 +79,9 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 - [x] Módulo IV (Cap. 13 e 14) e decodificador de runas (`#/runes-decoder`).
 - [ ] Ferramentas restantes: construtor de bindrunes, diário rúnico e laboratório de consulta com correção automática.
 - [ ] Conferir datas e citações do Módulo I em fontes.
+
+## Quiromancia (branch feat/quiromancia) — **Em andamento (Cap. 1–3 prontos)**
+- [x] Curso `palmistry` com 14 capítulos; Módulo I (Cap. 1 a 3).
+- [ ] Módulo II (Cap. 4 a 7), III (Cap. 8 a 12) e IV (Cap. 13 e 14).
+- [ ] Ferramentas: atlas da mão, enciclopédia de linhas e marcas, construtor de mapas palmares, comparador de mãos, diário.
+- [ ] Conferir dados históricos e anatômicos do Módulo I.

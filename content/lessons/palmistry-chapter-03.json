@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: condições de observação.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Condições de observação"
+    },
+    {
+     "type": "p",
+     "text": "Uma boa observação começa pelas condições: luz natural ou branca difusa, sem sombras duras, mão relaxada e apoiada, palma voltada para cima, sem tensão e com os dedos levemente afastados. Peça que o consulente lave e seque as mãos, retire anéis e evite creme que apague detalhes. Padronizar essas condições permite comparar mãos e leituras. Escreva as condições no registro: data, luz, posição e mão observada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Condição",
+      "Orientação"
+     ],
+     "rows": [
+      [
+       "Luz",
+       "Difusa, sem sombras duras"
+      ],
+      [
+       "Posição",
+       "Mão relaxada, palma para cima"
+      ],
+      [
+       "Preparo",
+       "Mão limpa e seca, sem anéis"
+      ],
+      [
+       "Registro",
+       "Data, luz, posição e mão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Luz difusa",
+       "Sem sombras duras."
+      ],
+      [
+       "Relaxamento",
+       "Mão sem tensão."
+      ],
+      [
+       "Padronização",
+       "Mesmas condições para todas."
+      ],
+      [
+       "Registro",
+       "Anotação das condições."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Iluminação e tensão alteram a aparência das pregas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais recomendam condições padronizadas de observação."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Registrar as condições ajuda a comparar leituras."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A padronização é prática de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a luz não altera o que se vê na palma é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que luz é recomendada?",
+     "o": [
+      "Luz de vela apenas",
+      "Escuridão",
+      "Difusa, sem sombras duras",
+      "Luz direta forte",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Luz difusa",
+       "Sem sombras duras."
+      ],
+      [
+       "Relaxamento",
+       "Mão sem tensão."
+      ],
+      [
+       "Padronização",
+       "Mesmas condições para todas."
+      ],
+      [
+       "Registro",
+       "Anotação das condições."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A luz não altera o que se vê na palma: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Preparar a mão",
+      "Posicionar",
+      "Iluminar",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: as duas mãos e a mão dominante.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "As duas mãos e a mão dominante"
+    },
+    {
+     "type": "p",
+     "text": "Observe as duas mãos. Chama-se mão dominante a usada para escrever e para as tarefas principais; a outra é a não dominante. Há mãos com diferenças naturais de tamanho, de volume e de pregas, e o desgaste do uso cotidiano influencia a mão dominante. Algumas escolas privilegiam uma das mãos (por exemplo, a dominante como 'vida vivida' e a não dominante como 'potencial'); essas associações são interpretações, e não fatos comprovados. Registre qual é a mão dominante antes de começar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Aspecto",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Mão dominante",
+       "A usada para escrever"
+      ],
+      [
+       "Mão não dominante",
+       "A outra mão"
+      ],
+      [
+       "Escolas",
+       "Algumas privilegiam uma das mãos"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Mão dominante",
+       "A usada na escrita."
+      ],
+      [
+       "Mão não dominante",
+       "A outra."
+      ],
+      [
+       "Desgaste",
+       "Marcas do uso."
+      ],
+      [
+       "Interpretação por mão",
+       "Convenção de escola."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "As duas mãos têm diferenças naturais."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Escolas diferem quanto à mão privilegiada."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura 'potencial versus vivido' é interpretação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Registrar a dominância faz parte do protocolo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a mão não dominante mostra o destino de nascença é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que registrar antes de ler?",
+     "o": [
+      "A cor do esmalte",
+      "Qual é a mão dominante",
+      "O signo",
+      "A hora do dia",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Mão dominante",
+       "A usada na escrita."
+      ],
+      [
+       "Mão não dominante",
+       "A outra."
+      ],
+      [
+       "Desgaste",
+       "Marcas do uso."
+      ],
+      [
+       "Interpretação por mão",
+       "Convenção de escola."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A mão não dominante mostra o destino de nascença: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Perguntar a dominância",
+      "Observar uma mão",
+      "Observar a outra",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: registro, fotografia e limites.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Registro, fotografia e limites"
+    },
+    {
+     "type": "p",
+     "text": "Um registro pode ser feito por fotografia ou desenho esquemático, sempre com consentimento claro, e as imagens devem ser guardadas com cuidado e apagadas a pedido. Fotografias têm limites: distorção de perspectiva, reflexos, resolução e ausência de relevo; por isso, leituras apenas por foto são menos confiáveis do que a observação direta, e o curso recomenda declarar essa limitação. Na primeira versão da plataforma, imagens de terceiros não são armazenadas."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Recurso",
+      "Limite"
+     ],
+     "rows": [
+      [
+       "Fotografia",
+       "Distorção, reflexo, sem relevo"
+      ],
+      [
+       "Desenho esquemático",
+       "Perde detalhes"
+      ],
+      [
+       "Armazenamento",
+       "Com consentimento e sob controle"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Consentimento",
+       "Autorização clara."
+      ],
+      [
+       "Distorção",
+       "Alteração de perspectiva."
+      ],
+      [
+       "Desenho esquemático",
+       "Mapa simplificado."
+      ],
+      [
+       "Apagar a pedido",
+       "Direito do consulente."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Fotografias distorcem proporções e perdem o relevo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais recomendam consentimento para registro."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A leitura por foto deve declarar suas limitações."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Imagens de terceiros não são guardadas pela plataforma."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma foto de celular substitui a observação direta é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que se deve obter antes de fotografar?",
+     "o": [
+      "Consentimento claro",
+      "Uma previsão",
+      "Uma assinatura de terceiros",
+      "Um pagamento",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Consentimento",
+       "Autorização clara."
+      ],
+      [
+       "Distorção",
+       "Alteração de perspectiva."
+      ],
+      [
+       "Desenho esquemático",
+       "Mapa simplificado."
+      ],
+      [
+       "Apagar a pedido",
+       "Direito do consulente."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma foto de celular substitui a observação direta: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Pedir consentimento",
+      "Fotografar",
+      "Guardar",
+      "Apagar a pedido"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: alterações temporárias e cicatrizes.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Alterações temporárias e cicatrizes"
+    },
+    {
+     "type": "p",
+     "text": "Cicatrizes, calosidades, bolhas, cortes, ressecamento, inchaço e tinta são alterações temporárias ou adquiridas, que mudam a aparência da mão. Elas não são 'linhas' da tradição e devem ser anotadas à parte. Não se interpretam cicatrizes como sinais de destino. Quem tem lesões ou condições de pele deve ser orientado a procurar um profissional quando houver preocupação clínica; a leitura simbólica nunca substitui avaliação médica."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Alteração",
+      "Conduta"
+     ],
+     "rows": [
+      [
+       "Cicatriz",
+       "Anotar à parte; não interpretar como linha"
+      ],
+      [
+       "Calosidade",
+       "Registrar como sinal de uso"
+      ],
+      [
+       "Lesão de pele",
+       "Orientar a buscar profissional"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Cicatriz",
+       "Marca adquirida."
+      ],
+      [
+       "Calosidade",
+       "Espessamento por uso."
+      ],
+      [
+       "Alteração temporária",
+       "Muda com o tempo."
+      ],
+      [
+       "Encaminhar",
+       "Orientar a busca de profissional."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Cicatrizes e calosidades são marcas adquiridas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Certas escolas descrevem marcas de forma simbólica."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Anotar alterações à parte evita confusão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Preocupação clínica deve ir a um profissional."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que cicatrizes indicam acontecimentos futuros é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar cicatrizes na observação?",
+     "o": [
+      "Ler como destino",
+      "Anotar à parte, sem interpretar como linha",
+      "Ignorar a mão",
+      "Apagar a mão",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Cicatriz",
+       "Marca adquirida."
+      ],
+      [
+       "Calosidade",
+       "Espessamento por uso."
+      ],
+      [
+       "Alteração temporária",
+       "Muda com o tempo."
+      ],
+      [
+       "Encaminhar",
+       "Orientar a busca de profissional."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Cicatrizes indicam acontecimentos futuros: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Distinguir adquirida de linha",
+      "Anotar à parte",
+      "Encaminhar se clínica"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: consentimento e privacidade.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Consentimento e privacidade"
+    },
+    {
+     "type": "p",
+     "text": "O consentimento deve ser livre, informado e revogável: o consulente sabe o que será feito, que a leitura é simbólica e não prevê nada, que pode parar a qualquer momento e que as informações serão tratadas com sigilo. Crianças e adolescentes exigem autorização de responsáveis. Não se expõem leituras de terceiros, nem se compartilha imagem de mão identificável (por exemplo, com cicatriz ou anel característico) sem autorização. A plataforma só guarda registros localmente no navegador do estudante, sem servidor."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Princípio",
+      "Em prática"
+     ],
+     "rows": [
+      [
+       "Livre e informado",
+       "Explicar o que será feito e seus limites"
+      ],
+      [
+       "Revogável",
+       "Pode parar quando quiser"
+      ],
+      [
+       "Sigilo",
+       "Não expor a leitura"
+      ],
+      [
+       "Menores",
+       "Autorização dos responsáveis"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Consentimento livre",
+       "Sem pressão."
+      ],
+      [
+       "Informado",
+       "Com explicação dos limites."
+      ],
+      [
+       "Revogável",
+       "Pode ser retirado."
+      ],
+      [
+       "Sigilo",
+       "Proteção da privacidade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O consentimento deve ser livre, informado e revogável."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Manuais éticos recomendam sigilo da leitura."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Crianças e adolescentes exigem autorização de responsáveis."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso guarda registros apenas localmente."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que é aceitável publicar a mão de um consulente sem avisar é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O consentimento pode ser retirado?",
+     "o": [
+      "Não",
+      "Só no início",
+      "Sim, a qualquer momento",
+      "Só por escrito",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Consentimento livre",
+       "Sem pressão."
+      ],
+      [
+       "Informado",
+       "Com explicação dos limites."
+      ],
+      [
+       "Revogável",
+       "Pode ser retirado."
+      ],
+      [
+       "Sigilo",
+       "Proteção da privacidade."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "É aceitável publicar a mão de um consulente sem avisar: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Explicar",
+      "Pedir consentimento",
+      "Realizar",
+      "Respeitar a revogação"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

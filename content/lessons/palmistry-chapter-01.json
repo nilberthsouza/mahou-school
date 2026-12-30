@@ -1,0 +1,836 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: o que é quiromancia.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "O que é quiromancia"
+    },
+    {
+     "type": "p",
+     "text": "Quiromancia é a prática de interpretar simbolicamente as mãos, em especial as linhas da palma, os montes, os dedos e o formato. O termo vem do grego (cheir, 'mão', e manteia, 'adivinhação'). A palavra quirologia é usada por alguns autores modernos para um estudo mais amplo e descritivo da mão, e a distinção entre os dois termos varia entre escolas. O curso separa sempre três campos: anatomia e observação (o que se vê), história e tradição (o que autores propuseram) e interpretação esotérica (o que se atribui)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Campo",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Anatomia e observação",
+       "O que existe na mão?"
+      ],
+      [
+       "História e tradição",
+       "Quem propôs, quando?"
+      ],
+      [
+       "Interpretação esotérica",
+       "O que se atribui a isso?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Quiromancia",
+       "Interpretação simbólica das mãos."
+      ],
+      [
+       "Quirologia",
+       "Termo moderno para estudo descritivo, de uso variável."
+      ],
+      [
+       "Observação",
+       "O que se vê na mão."
+      ],
+      [
+       "Interpretação",
+       "O que a tradição atribui."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Não há evidência científica robusta de que as linhas da mão prevejam personalidade, saúde ou destino."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição quiromântica atribui significados a linhas, montes e formatos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "As atribuições simbólicas são interpretações de autores."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Praticantes modernos usam a leitura como exercício simbólico."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que as linhas da mão revelam o destino comprovadamente é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a palavra quiromancia significa na origem?",
+     "o": [
+      "Adivinhação pela mão",
+      "Estudo dos ossos",
+      "Medicina das mãos",
+      "Cuidado das unhas",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Quiromancia",
+       "Interpretação simbólica das mãos."
+      ],
+      [
+       "Quirologia",
+       "Termo moderno para estudo descritivo, de uso variável."
+      ],
+      [
+       "Observação",
+       "O que se vê na mão."
+      ],
+      [
+       "Interpretação",
+       "O que a tradição atribui."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "As linhas da mão revelam o destino comprovadamente: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Observar",
+      "Descrever",
+      "Consultar a tradição",
+      "Interpretar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: práticas antigas e limites das evidências.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Práticas antigas e limites das evidências"
+    },
+    {
+     "type": "p",
+     "text": "Há registros de interesse pela mão e por marcas do corpo em várias culturas: tradições indianas de leitura de sinais do corpo, textos chineses de fisiognomonia, referências gregas e do Oriente Médio. Costuma-se citar Aristóteles (Historia Animalium) como referência antiga a linhas da mão, mas a passagem trata de linhas associadas à duração da vida de modo breve, e as atribuições posteriores a ele de tratados de quiromancia são questionadas pelos estudiosos. Outras origens, como supostos textos de Hermes ou de sábios míticos, são narrativas de origem sem comprovação. A regra é nunca atribuir a uma única cultura ou época uma origem que não esteja demonstrada."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tradição",
+      "Situação"
+     ],
+     "rows": [
+      [
+       "Índia",
+       "Leitura de sinais do corpo, com textos próprios"
+      ],
+      [
+       "China",
+       "Fisiognomonia e leitura de traços"
+      ],
+      [
+       "Grécia",
+       "Referências antigas, de alcance discutido"
+      ],
+      [
+       "Narrativas míticas",
+       "Sem comprovação"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Fisiognomonia",
+       "Leitura do caráter pelos traços do corpo."
+      ],
+      [
+       "Narrativa de origem",
+       "Relato sem comprovação documental."
+      ],
+      [
+       "Aristóteles",
+       "Citado como referência antiga; contexto discutido."
+      ],
+      [
+       "Evidência histórica",
+       "Fonte documentada."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Há registros de leitura de sinais do corpo em várias culturas antigas."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Tradições atribuem a quiromancia a figuras míticas."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A atribuição de tratados a Aristóteles é questionada por estudiosos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Historiadores analisam as fontes com cuidado."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a quiromancia nasceu em uma única civilização é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Como tratar narrativas de origem mítica?",
+     "o": [
+      "Como relatos sem comprovação",
+      "Como fatos históricos",
+      "Como ciência",
+      "Como dados anatômicos",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Fisiognomonia",
+       "Leitura do caráter pelos traços do corpo."
+      ],
+      [
+       "Narrativa de origem",
+       "Relato sem comprovação documental."
+      ],
+      [
+       "Aristóteles",
+       "Citado como referência antiga; contexto discutido."
+      ],
+      [
+       "Evidência histórica",
+       "Fonte documentada."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A quiromancia nasceu em uma única civilização: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Achar a narrativa",
+      "Buscar a fonte",
+      "Avaliar a evidência",
+      "Concluir com cautela"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: circulação medieval e renascimento.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Circulação medieval e Renascimento"
+    },
+    {
+     "type": "p",
+     "text": "Textos de leitura de sinais do corpo circularam na Idade Média, em manuscritos latinos e vernáculos, ligados à fisiognomonia, à astrologia e à medicina de época. No Renascimento, a quiromancia aparece em tratados de autores europeus (como os de Bartolomeo della Rocca, o Cocles, no início do século XVI) e é discutida por críticos, que a condenavam, e por defensores. A Igreja e juristas da época frequentemente a reprovaram. Esse período fixa muitos nomes de linhas e montes ligados a planetas, vindos da astrologia."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Período",
+      "Observação"
+     ],
+     "rows": [
+      [
+       "Idade Média",
+       "Manuscritos de fisiognomonia e astrologia"
+      ],
+      [
+       "Renascimento",
+       "Tratados impressos, discussões e condenações"
+      ],
+      [
+       "Nomes planetários",
+       "Herança da astrologia"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Cocles",
+       "Autor renascentista de tratado de quiromancia."
+      ],
+      [
+       "Manuscrito",
+       "Texto copiado à mão."
+      ],
+      [
+       "Influência astrológica",
+       "Planetas nos nomes dos montes."
+      ],
+      [
+       "Condenação",
+       "Crítica de autoridades da época."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "No Renascimento, tratados de quiromancia foram impressos na Europa."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição liga cada monte a um planeta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Os nomes planetários vêm da astrologia, e não da anatomia."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A prática foi criticada por autoridades da época."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que os nomes dos montes são anatômicos é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "De onde vêm os nomes planetários dos montes?",
+     "o": [
+      "Da astrologia",
+      "Da anatomia",
+      "Da cirurgia",
+      "Da botânica",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Cocles",
+       "Autor renascentista de tratado de quiromancia."
+      ],
+      [
+       "Manuscrito",
+       "Texto copiado à mão."
+      ],
+      [
+       "Influência astrológica",
+       "Planetas nos nomes dos montes."
+      ],
+      [
+       "Condenação",
+       "Crítica de autoridades da época."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Os nomes dos montes são anatômicos: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Manuscritos",
+      "Astrologia",
+      "Tratados impressos",
+      "Sistematização"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: séculos xviii a xx e escolas modernas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Séculos XVIII a XX e escolas modernas"
+    },
+    {
+     "type": "p",
+     "text": "No século XIX, autores como Casimir d'Arpentigny (que classificou formatos de mão) e Adrien Desbarolles influenciaram a quiromancia francesa, e William Benham e Cheiro (William John Warner) popularizaram a prática de língua inglesa no fim do século XIX e início do século XX. Benham usa a expressão 'leitura científica da mão' em seu título, o que não demonstra validação científica. No século XX, a quiromancia se mistura à psicologia popular e a escolas contemporâneas, com sistemas diferentes entre si. A popularização moderna gerou muitas simplificações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Autor",
+      "Contribuição"
+     ],
+     "rows": [
+      [
+       "d'Arpentigny",
+       "Classificação de formatos de mão"
+      ],
+      [
+       "Desbarolles",
+       "Quiromancia francesa do século XIX"
+      ],
+      [
+       "Benham",
+       "The Laws of Scientific Hand Reading"
+      ],
+      [
+       "Cheiro",
+       "Language of the Hand, popularização"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "d'Arpentigny",
+       "Classificou formatos de mão."
+      ],
+      [
+       "Benham",
+       "Autor de The Laws of Scientific Hand Reading."
+      ],
+      [
+       "Cheiro",
+       "Nome de William John Warner."
+      ],
+      [
+       "Leitura científica",
+       "Expressão do título; não prova validade."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Benham e Cheiro publicaram obras populares no fim do século XIX e início do XX."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Escolas modernas organizam a quiromancia de modos distintos."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O uso da palavra 'científica' no título não demonstra validação."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A popularização gerou simplificações."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o título 'leitura científica' prova que a quiromancia é ciência é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O título de Benham prova validade científica?",
+     "o": [
+      "Sim",
+      "Não",
+      "Sim, por ser inglês",
+      "Sim, por ter leis",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "d'Arpentigny",
+       "Classificou formatos de mão."
+      ],
+      [
+       "Benham",
+       "Autor de The Laws of Scientific Hand Reading."
+      ],
+      [
+       "Cheiro",
+       "Nome de William John Warner."
+      ],
+      [
+       "Leitura científica",
+       "Expressão do título; não prova validade."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O título 'leitura científica' prova que a quiromancia é ciência: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Tratados clássicos",
+      "Autores do século XIX",
+      "Popularização",
+      "Escolas modernas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Explicar: tradição documentada e narrativas não comprovadas.",
+      "Separar as camadas histórica, mitológica e esotérica moderna.",
+      "Aplicar o tema com leitura crítica."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Tradição documentada e narrativas não comprovadas"
+    },
+    {
+     "type": "p",
+     "text": "Para avaliar uma afirmação sobre a história da quiromancia: há fonte primária? Qual a data e a edição? Quem a interpreta? A afirmação distingue o que o texto diz do que se atribui a ele? Exemplos de afirmações não comprovadas: 'a quiromancia é a ciência mais antiga do mundo', 'foi revelada por um sábio mítico', 'os ciganos a trouxeram da Índia'. Tais frases são narrativas de origem, não fatos documentados. Registre sempre autor, obra, edição e data."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pergunta",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "Há fonte primária?",
+       "Evita invenção"
+      ],
+      [
+       "Qual data e edição?",
+       "Evita anacronismo"
+      ],
+      [
+       "Quem interpreta?",
+       "Identifica a camada"
+      ],
+      [
+       "Distingue texto e atribuição?",
+       "Evita confusão"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc",
+     "cards": [
+      [
+       "Fonte primária",
+       "Texto ou objeto original."
+      ],
+      [
+       "Edição",
+       "Versão consultada da obra."
+      ],
+      [
+       "Anacronismo",
+       "Atribuir a uma época algo posterior."
+      ],
+      [
+       "Narrativa não comprovada",
+       "Origem sem documentação."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Citar autor, obra, edição e data é prática de rigor."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Narrativas de origem circulam em manuais populares."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "A rota exata da circulação entre culturas é discutida."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "A bibliografia do curso rotula a natureza de cada obra."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a quiromancia é a ciência mais antiga do mundo é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que registrar de cada fonte?",
+     "o": [
+      "Só o título",
+      "Só o autor",
+      "Autor, obra, edição e data",
+      "Só o preço",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Fonte primária",
+       "Texto ou objeto original."
+      ],
+      [
+       "Edição",
+       "Versão consultada da obra."
+      ],
+      [
+       "Anacronismo",
+       "Atribuir a uma época algo posterior."
+      ],
+      [
+       "Narrativa não comprovada",
+       "Origem sem documentação."
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A quiromancia é a ciência mais antiga do mundo: há comprovação?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, por tradição",
+      "Sim, na prática moderna",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Achar a afirmação",
+      "Pedir fonte",
+      "Checar data",
+      "Registrar"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}

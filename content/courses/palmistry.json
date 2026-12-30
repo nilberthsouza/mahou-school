@@ -1,0 +1,193 @@
+{
+  "id": "palmistry",
+  "title": "Quiromancia — História, Anatomia da Mão e Interpretação Simbólica",
+  "description": "Quiromancia como tradição histórica e simbólica: anatomia da mão, formatos, montes, linhas e método de leitura, sem tratá-la como método diagnóstico ou preditivo validado.",
+  "level": "Iniciante",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "História da quiromancia",
+      "status": "ready",
+      "summary": "Definição, práticas em várias culturas, limites das evidências, Renascimento, tratados impressos e escolas modernas.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "O que é quiromancia",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Práticas antigas e limites das evidências",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Circulação medieval e Renascimento",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Séculos XVIII a XX e escolas modernas",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Tradição documentada e narrativas não comprovadas",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-01.json",
+      "questionsFile": "content/questions/palmistry-chapter-01.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-01-classify.json"
+    },
+    {
+      "id": "ch02",
+      "title": "Anatomia básica da mão",
+      "status": "ready",
+      "summary": "Palma, dedos, falanges, polegar, eminências, pregas palmares e variações individuais, antes de qualquer interpretação.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Palma, dorso, ossos e articulações",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "Polegar, eminências tenar e hipotênar",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Pregas palmares",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Unhas, pontas dos dedos e mobilidade",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Variações individuais e diferença entre prega e linha",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-02.json",
+      "questionsFile": "content/questions/palmistry-chapter-02.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-02-classify.json"
+    },
+    {
+      "id": "ch03",
+      "title": "Preparação para uma leitura",
+      "status": "ready",
+      "summary": "Iluminação, observação das duas mãos, registro com consentimento, limites de fotografias e privacidade.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Condições de observação",
+          "required": true
+        },
+        {
+          "id": "l2",
+          "title": "As duas mãos e a mão dominante",
+          "required": true
+        },
+        {
+          "id": "l3",
+          "title": "Registro, fotografia e limites",
+          "required": true
+        },
+        {
+          "id": "l4",
+          "title": "Alterações temporárias e cicatrizes",
+          "required": true
+        },
+        {
+          "id": "l5",
+          "title": "Consentimento e privacidade",
+          "required": true
+        }
+      ],
+      "lessonsFile": "content/lessons/palmistry-chapter-03.json",
+      "questionsFile": "content/questions/palmistry-chapter-03.json",
+      "practicalFile": "content/practical-exams/palmistry-chapter-03-classify.json"
+    },
+    {
+      "id": "ch04",
+      "title": "Formatos de mão",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch05",
+      "title": "Dedos e polegar",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch06",
+      "title": "Montes da mão",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch07",
+      "title": "As principais linhas da mão",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch08",
+      "title": "Linhas secundárias e marcas",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch09",
+      "title": "As duas mãos e a comparação",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch10",
+      "title": "Sistemas e escolas de quiromancia",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch11",
+      "title": "Método integrado de leitura",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch12",
+      "title": "Interpretação avançada e estudos comparativos",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch13",
+      "title": "Laboratório de quiromancia",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    },
+    {
+      "id": "ch14",
+      "title": "Ética, limites e avaliação final",
+      "status": "planned",
+      "summary": "Em planejamento.",
+      "lessons": []
+    }
+  ]
+}

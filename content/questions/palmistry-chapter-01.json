@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch01",
+ "questions": [
+  {
+   "id": "q01-01",
+   "q": "Quem classificou formatos de mão no século XIX?",
+   "o": [
+    "Aristóteles",
+    "Tácito",
+    "D'Arpentigny",
+    "Cocles",
+    "Odin"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-02",
+   "q": "Como classificar: \"Os nomes planetários dos montes vêm da astrologia.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "q01-03",
+   "q": "Qual campo trata do significado atribuído?",
+   "o": [
+    "Anatomia",
+    "Observação",
+    "Medicina",
+    "Fisiologia",
+    "Interpretação esotérica"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-04",
+   "q": "Como classificar: \"Benham publicou The Laws of Scientific Hand Reading.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-05",
+   "q": "Para avaliar uma afirmação histórica, pergunte:",
+   "o": [
+    "Quantos curtiram",
+    "Quanto custa",
+    "Quem postou",
+    "Qual é a fonte e a data",
+    "Qual a cor"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-06",
+   "q": "Narrativas de origem mítica devem ser tratadas como:",
+   "o": [
+    "Relatos sem comprovação",
+    "Fatos",
+    "Ciência",
+    "Dados anatômicos",
+    "Leis"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-07",
+   "q": "Como classificar: \"A quiromancia nasceu em uma única civilização.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-08",
+   "q": "Como classificar: \"Os autores clássicos atribuem significados às linhas.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-09",
+   "q": "Benham escreveu:",
+   "o": [
+    "Language of the Hand",
+    "The Laws of Scientific Hand Reading",
+    "Historia Animalium",
+    "Runelore",
+    "Gray's Anatomy"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-10",
+   "q": "Qual campo trata do que se vê na mão?",
+   "o": [
+    "Interpretação",
+    "Tradição",
+    "Mito",
+    "Anatomia e observação",
+    "Astrologia"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-11",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "q01-12",
+   "q": "O que significa quiromancia?",
+   "o": [
+    "Medicina da mão",
+    "Estudo dos ossos",
+    "Adivinhação pela mão",
+    "Cuidado das unhas",
+    "Massagem"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-13",
+   "q": "Como classificar: \"Citar autor, obra, edição e data é prática de rigor.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-14",
+   "q": "A quiromancia nasceu em uma única civilização?",
+   "o": [
+    "Sim",
+    "Sim, na Índia",
+    "Sim, na Grécia",
+    "Não há comprovação",
+    "Sim, na China"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-15",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q01-16",
+   "q": "Como classificar: \"No Renascimento, tratados de quiromancia foram impressos na Europa.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-17",
+   "q": "Como classificar: \"A tradição divide as linhas em principais e secundárias.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-18",
+   "q": "Como classificar: \"O título 'leitura científica' prova que a quiromancia é ciência.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-19",
+   "q": "Como classificar: \"Escolas contemporâneas organizam a quiromancia de modos distintos.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-20",
+   "q": "Como classificar: \"A rota da circulação entre culturas é discutida pelos historiadores.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-21",
+   "q": "Como classificar: \"Há registros de leitura de sinais do corpo em várias culturas antigas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-22",
+   "q": "Como classificar: \"A quiromancia é a ciência mais antiga do mundo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-23",
+   "q": "Cheiro é o nome de:",
+   "o": [
+    "William Benham",
+    "Casimir d'Arpentigny",
+    "William John Warner",
+    "Aristóteles",
+    "Adrien Desbarolles"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-24",
+   "q": "Como classificar: \"Praticantes modernos usam a leitura como exercício simbólico.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-25",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q01-26",
+   "q": "Fisiognomonia é:",
+   "o": [
+    "Estudo de ossos",
+    "Medicina da face",
+    "Pintura",
+    "Leitura do caráter pelos traços do corpo",
+    "Escultura"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-27",
+   "q": "Existe evidência científica robusta de que as linhas da mão prevejam o destino?",
+   "o": [
+    "Sim",
+    "Não",
+    "Sim, nos dedos",
+    "Sim, na Vida",
+    "Sim, no coração"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-28",
+   "q": "A palavra vem do grego:",
+   "o": [
+    "Pedra e oráculo",
+    "Estrela e sorte",
+    "Cheir (mão) e manteia (adivinhação)",
+    "Mão e osso",
+    "Dedo e linha"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-29",
+   "q": "Como classificar: \"A quiromancia foi revelada por um sábio mítico.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-30",
+   "q": "A quirologia é termo de uso:",
+   "o": [
+    "Único e fixo",
+    "Técnico oficial",
+    "Médico",
+    "Jurídico",
+    "Variável entre autores"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-31",
+   "q": "Como classificar: \"As linhas da mão revelam o destino comprovadamente.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-32",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "q01-33",
+   "q": "Como classificar: \"A atribuição de tratados a Aristóteles é questionada por estudiosos.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-34",
+   "q": "Qual é um autor de tratado renascentista?",
+   "o": [
+    "Cheiro",
+    "Cocles",
+    "Benham",
+    "Desbarolles",
+    "Hermes"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-35",
+   "q": "Como classificar: \"D'Arpentigny classificou formatos de mão no século XIX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "q01-36",
+   "q": "Os nomes planetários dos montes vêm:",
+   "o": [
+    "Da anatomia",
+    "Da cirurgia",
+    "Da botânica",
+    "Da zoologia",
+    "Da astrologia"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-37",
+   "q": "Aristóteles é citado na tradição, mas:",
+   "o": [
+    "A atribuição de tratados a ele é questionada",
+    "Provou a quiromancia",
+    "Escreveu um manual completo",
+    "Criou os montes",
+    "Definiu as linhas"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-38",
+   "q": "Como classificar: \"As atribuições simbólicas são interpretações de autores.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-39",
+   "q": "O uso de 'científica' no título:",
+   "o": [
+    "Prova validade",
+    "Garante rigor",
+    "Substitui fontes",
+    "Não demonstra validação científica",
+    "É lei"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q01-40",
+   "q": "Como classificar: \"A tradição quiromântica liga cada monte a um planeta.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

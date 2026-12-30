@@ -48,10 +48,10 @@
     },
     {
       "id": "palmistry",
-      "title": "Quiromancia",
-      "description": "Em planejamento. Conteúdo ainda não publicado.",
+      "title": "Quiromancia — História, Anatomia da Mão e Interpretação Simbólica",
+      "description": "Quiromancia como tradição histórica e simbólica: anatomia da mão, formatos, montes, linhas e método de leitura, sem tratá-la como método diagnóstico ou preditivo validado.",
       "level": "Iniciante",
-      "status": "planned",
+      "status": "ready",
       "prerequisites": []
     },
     {

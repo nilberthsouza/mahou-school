@@ -480,3 +480,11 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - **Pendentes da especificação:** Construtor de bindrunes e Diário rúnico (a aula 5 do Cap. 13 avisa que o diário ainda não existe); laboratório de consulta com correção automática.
 - **A conferir** (de memória): emblema da SS com Sowilo em duplicata (nas aulas do Cap. 14), natureza e título das obras citadas, e as marcações de "a conferir" dos módulos anteriores.
 - 476 testes passando.
+
+## 2026-12-30 (54) — Quiromancia: Módulo I (Cap. 1–3) (branch feat/quiromancia)
+- Curso `palmistry` (Trilha Divinação) com os 14 capítulos da especificação (`Downloads/estrutura_curricular_quiromancia.md`). Cap. 1 (história), Cap. 2 (anatomia básica da mão) e Cap. 3 (preparação para uma leitura, consentimento e privacidade) `ready`; Cap. 4 a 14 `planned`. Cada capítulo pronto: 5 aulas com 4 exercícios, 40 questões e prática de classificação.
+- Diretriz da especificação aplicada: três campos separados (anatomia e observação, história e tradição, interpretação esotérica) e limite científico explícito (não há evidência robusta de que linhas prevejam personalidade, saúde ou destino). Na prática de classificação, a primeira categoria passou a se chamar "Fato histórico ou anatômico", para abrigar a camada anatômica.
+- Narrativas de origem (Aristóteles, Hermes, ciganos) tratadas como não comprovadas; Benham ("leitura científica") com a nota de que o título não prova validade, como pede a especificação.
+- Correção de interface: os exercícios de associação estouravam a largura da tela quando as opções eram longas (`.matchrow` com colunas `minmax(0,1fr)` em `css/app.css`).
+- **A conferir** (escrito de memória, sem fonte): Aristóteles (Historia Animalium) e a avaliação sobre a passagem; Cocles (Bartolomeo della Rocca) e a data; d'Arpentigny e Desbarolles; datas de Benham e Cheiro; contagem de 27 ossos e demais dados anatômicos (conferir em livro de anatomia); prega simiesca e relações clínicas.
+- Pendente: Módulos II a IV; Atlas interativo, enciclopédia de linhas e marcas, construtor de mapas palmares, comparador de mãos e diário (imagens didáticas precisam de autoria livre).

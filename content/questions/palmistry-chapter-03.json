@@ -1,0 +1,526 @@
+{
+ "courseId": "palmistry",
+ "chapterId": "ch03",
+ "questions": [
+  {
+   "id": "q03-01",
+   "q": "Uma cicatriz é:",
+   "o": [
+    "Linha de destino",
+    "Monte",
+    "Marca adquirida",
+    "Linha do Sol",
+    "Anel de Vênus"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-02",
+   "q": "Para menores é necessário:",
+   "o": [
+    "Autorização dos responsáveis",
+    "Nada",
+    "Pagamento",
+    "Segredo",
+    "Assinatura do quiromante"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-03",
+   "q": "Como classificar: \"Algumas escolas privilegiam uma das mãos na leitura.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-04",
+   "q": "Como classificar: \"Interpretar uma mão exige registrar antes as condições de observação.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-05",
+   "q": "Como classificar: \"A leitura por foto deve declarar suas limitações.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-06",
+   "q": "Que luz é indicada para observar a mão?",
+   "o": [
+    "Difusa, sem sombras duras",
+    "Luz de vela",
+    "Escuro",
+    "Luz direta forte",
+    "Luz colorida"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-07",
+   "q": "Fotografias de mãos:",
+   "o": [
+    "Substituem a observação",
+    "São exatas",
+    "Distorcem e perdem relevo",
+    "Mostram tudo",
+    "Dispensam consentimento"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-08",
+   "q": "Como classificar: \"Fotografias distorcem proporções e perdem o relevo.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-09",
+   "q": "Como classificar: \"O curso guarda registros apenas localmente.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-10",
+   "q": "Como classificar: \"Cicatrizes e calosidades são marcas adquiridas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-11",
+   "q": "O que se deve obter antes de fotografar?",
+   "o": [
+    "Previsão",
+    "Pagamento",
+    "Assinatura de terceiros",
+    "Autorização de um quiromante",
+    "Consentimento"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-12",
+   "q": "Como classificar: \"Padronizar a observação é prática de estudo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-13",
+   "q": "Como classificar: \"A luz não altera o que se vê na palma.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-14",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "q03-15",
+   "q": "Como classificar: \"Escolas diferem quanto à mão privilegiada.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-16",
+   "q": "Como classificar: \"Cicatrizes indicam acontecimentos futuros.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-17",
+   "q": "Como classificar: \"Registrar as condições ajuda a comparar leituras.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-18",
+   "q": "Que posição a mão deve ter?",
+   "o": [
+    "Relaxada, palma para cima",
+    "Fechada",
+    "Tensa",
+    "Apertada",
+    "Com anéis"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-19",
+   "q": "Como classificar: \"A mão não dominante mostra o destino de nascença.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-20",
+   "q": "Como classificar: \"Registrar as condições de observação é prática de estudo.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "q03-21",
+   "q": "Escolas diferem quanto a:",
+   "o": [
+    "Quantos ossos há",
+    "Qual mão privilegiar",
+    "Quantos dedos há",
+    "Onde ficam os músculos",
+    "Que luz usar"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-22",
+   "q": "Preocupação clínica deve ir a:",
+   "o": [
+    "Um oráculo",
+    "Um quiromante",
+    "Uma linha",
+    "Um profissional",
+    "Um monte"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-23",
+   "q": "Como classificar: \"A iluminação altera a aparência das pregas.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "q03-24",
+   "q": "A plataforma guarda registros:",
+   "o": [
+    "Em servidor",
+    "Em e-mail",
+    "Na nuvem",
+    "Em redes sociais",
+    "Localmente, no navegador"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-25",
+   "q": "O curso recomenda declarar sobre leituras por foto:",
+   "o": [
+    "Suas limitações",
+    "Que são melhores",
+    "Que são exatas",
+    "Que prevêem",
+    "Que são secretas"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-26",
+   "q": "Qual é a mão dominante?",
+   "o": [
+    "A esquerda sempre",
+    "A direita sempre",
+    "A maior",
+    "A usada para escrever",
+    "A mais forte"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-27",
+   "q": "O que fazer antes da leitura?",
+   "o": [
+    "Passar creme",
+    "Mão limpa e seca, sem anéis",
+    "Usar luvas",
+    "Pintar a mão",
+    "Não lavar"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-28",
+   "q": "Como classificar: \"É aceitável publicar a mão de um consulente sem avisar.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-29",
+   "q": "Calosidades indicam:",
+   "o": [
+    "Sinal de uso",
+    "Destino",
+    "Planeta",
+    "Elemento",
+    "Sorte"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-30",
+   "q": "Imagens de terceiros na plataforma:",
+   "o": [
+    "São publicadas",
+    "São vendidas",
+    "São enviadas",
+    "São públicas",
+    "Não são armazenadas"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-31",
+   "q": "Como classificar: \"O estudo crítico exige distinguir tipos de afirmação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Leitura."
+  },
+  {
+   "id": "q03-32",
+   "q": "Como classificar: \"Certas escolas descrevem marcas de forma simbólica.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-33",
+   "q": "Como classificar: \"Uma foto de celular substitui a observação direta.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-34",
+   "q": "Como classificar: \"Cada comunidade tem seus critérios de autoridade.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "q03-35",
+   "q": "A leitura 'potencial versus vivido' é:",
+   "o": [
+    "Dado anatômico",
+    "Fato comprovado",
+    "Interpretação de escola",
+    "Lei",
+    "Diagnóstico"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-36",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico ou anatômico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "q03-37",
+   "q": "O consentimento deve ser:",
+   "o": [
+    "Livre, informado e revogável",
+    "Obrigatório e secreto",
+    "Verbal sem explicação",
+    "Único para tudo",
+    "Dado por terceiros"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-38",
+   "q": "Qual é um motivo de padronizar a observação?",
+   "o": [
+    "Prever",
+    "Permitir comparar mãos e leituras",
+    "Impressionar",
+    "Cobrar",
+    "Evitar registros"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-39",
+   "q": "Como classificar: \"O consentimento deve ser livre, informado e revogável.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico ou anatômico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "q03-40",
+   "q": "Como classificar: \"A leitura potencial versus vivido é interpretação de escola.\"",
+   "o": [
+    "Fato histórico ou anatômico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}
