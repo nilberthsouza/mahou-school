@@ -1,0 +1,320 @@
+{
+ "kind": "classify",
+ "title": "Prática: classificar afirmações sobre métodos e interpretações",
+ "instructions": "Classifique cada afirmação como fato histórico, doutrina da tradição, interpretação, prática contemporânea ou alegação sem comprovação. Mínimo de 70%.",
+ "count": 10,
+ "items": [
+  {
+   "id": "p01",
+   "q": "Classifique a afirmação: O curso segue a literatura acadêmica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Escolha."
+  },
+  {
+   "id": "p02",
+   "q": "Classifique a afirmação: A distinção era usada na Idade Média.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p03",
+   "q": "Classifique a afirmação: Praticantes adotam leituras da literal à simbólica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p04",
+   "q": "Classifique a afirmação: A edição de 1904 reproduz tradição ininterrupta.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p05",
+   "q": "Classifique a afirmação: Uma leitura foi comprovada pela ciência.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p06",
+   "q": "Classifique a afirmação: A tradição operacional afirma a realidade dos seres.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p07",
+   "q": "Classifique a afirmação: Aplicar a distinção aos grimórios medievais é anacronismo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p08",
+   "q": "Classifique a afirmação: Há literatura de praticantes e acadêmica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p09",
+   "q": "Classifique a afirmação: A introdução da edição de 1904 propõe leitura psicológica.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p10",
+   "q": "Classifique a afirmação: Estudiosos distinguem recepção moderna e história dos textos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p11",
+   "q": "Classifique a afirmação: Ordens modernas ensinam a distinção como doutrina.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p12",
+   "q": "Classifique a afirmação: Uma afirmação é verdadeira por estar num livro antigo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p13",
+   "q": "Classifique a afirmação: A leitura cultural estuda contexto histórico.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Leitura."
+  },
+  {
+   "id": "p14",
+   "q": "Classifique a afirmação: Cada leitura é interpretação.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p15",
+   "q": "Classifique a afirmação: A leitura operacional segue a afirmação dos textos.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "p16",
+   "q": "Classifique a afirmação: A Golden Dawn foi uma ordem hermética do fim do século XIX.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p17",
+   "q": "Classifique a afirmação: Ordens modernas apresentam sua leitura como continuidade.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p18",
+   "q": "Classifique a afirmação: Kieckhefer, Davies e Klaassen publicaram estudos de referência.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p19",
+   "q": "Classifique a afirmação: A edição de 1904 tornou a Ars Goetia conhecida em inglês.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "p20",
+   "q": "Classifique a afirmação: Um único estudo encerra o assunto.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p21",
+   "q": "Classifique a afirmação: A distinção evocar/invocar é de autores dos séculos XIX e XX.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "p22",
+   "q": "Classifique a afirmação: Fichas de fonte registram edição, página e data.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Método."
+  },
+  {
+   "id": "p23",
+   "q": "Classifique a afirmação: Documentos de época e estudos modernos são tipos de fonte diferentes.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "p24",
+   "q": "Classifique a afirmação: Fichas de fonte são úteis ao estudo.",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch11",
+ "questions": [
+  {
+   "id": "x11-01",
+   "q": "O curso adota qual leitura como verdade?",
+   "o": [
+    "A operacional",
+    "A psicológica",
+    "Nenhuma, todas são interpretações",
+    "A cultural",
+    "A performática"
+   ],
+   "a": 2,
+   "e": "Postura."
+  },
+  {
+   "id": "x11-02",
+   "q": "Como classificar: \"A distinção evocar/invocar é de autores dos séculos XIX e XX.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-03",
+   "q": "O que é leitura cultural?",
+   "o": [
+    "Prova de eficácia",
+    "Manual",
+    "Receita",
+    "Lei",
+    "Estudo do que o texto revela sobre a época"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x11-04",
+   "q": "Como classificar: \"Uma leitura foi comprovada pela ciência.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-05",
+   "q": "Como classificar: \"A leitura operacional segue a afirmação dos textos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x11-06",
+   "q": "Qual afirmação é alegação?",
+   "o": [
+    "A edição de 1904 reproduz tradição ininterrupta",
+    "Crowley organizou a edição de 1904",
+    "Klaassen publicou em 2013",
+    "Weyer era médico",
+    "Scot publicou em 1584"
+   ],
+   "a": 0,
+   "e": "Sem base."
+  },
+  {
+   "id": "x11-07",
+   "q": "Como classificar: \"A edição de 1904 tornou a Ars Goetia conhecida em inglês.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Dado."
+  },
+  {
+   "id": "x11-08",
+   "q": "Como classificar: \"Praticantes adotam leituras da literal à simbólica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-09",
+   "q": "A Golden Dawn foi:",
+   "o": [
+    "Seita medieval",
+    "Ordem hermética britânica do fim do século XIX",
+    "Escola grega",
+    "Banco",
+    "Universidade"
+   ],
+   "a": 1,
+   "e": "Contexto."
+  },
+  {
+   "id": "x11-10",
+   "q": "Como classificar: \"A introdução da edição de 1904 propõe leitura psicológica.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-11",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x11-12",
+   "q": "Quem escreveu Forbidden Rites?",
+   "o": [
+    "Davies",
+    "Klaassen",
+    "Kieckhefer",
+    "Crowley",
+    "Mathers"
+   ],
+   "a": 2,
+   "e": "1998."
+  },
+  {
+   "id": "x11-13",
+   "q": "Como classificar: \"Cada leitura é interpretação.\"",
+   "o": [
+    "Interpretação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-14",
+   "q": "Como classificar: \"A Golden Dawn foi uma ordem hermética do fim do século XIX.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-15",
+   "q": "Como classificar: \"A edição de 1904 reproduz tradição ininterrupta.\"",
+   "o": [
+    "Fato histórico",
+    "Alegação sem comprovação",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-16",
+   "q": "Como classificar: \"Uma afirmação é verdadeira por estar num livro antigo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-17",
+   "q": "Como classificar: \"A distinção era usada na Idade Média.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-18",
+   "q": "A postura crítica vale para:",
+   "o": [
+    "Livros, sites, vídeos e redes",
+    "Só livros",
+    "Só sites",
+    "Só vídeos",
+    "Só redes"
+   ],
+   "a": 0,
+   "e": "Método."
+  },
+  {
+   "id": "x11-19",
+   "q": "Quem propõe leitura psicológica dos espíritos na edição de 1904?",
+   "o": [
+    "Weyer",
+    "Scot",
+    "Josefo",
+    "Crowley, na introdução",
+    "Agostinho"
+   ],
+   "a": 3,
+   "e": "Dado da edição."
+  },
+  {
+   "id": "x11-20",
+   "q": "Como classificar: \"A tradição operacional afirma a realidade dos seres.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-21",
+   "q": "Como classificar: \"A leitura cultural estuda contexto histórico.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Leitura."
+  },
+  {
+   "id": "x11-22",
+   "q": "Como classificar: \"Aplicar a distinção aos grimórios medievais é anacronismo.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-23",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Método."
+  },
+  {
+   "id": "x11-24",
+   "q": "O que é leitura performática?",
+   "o": [
+    "Prova",
+    "Receita",
+    "Lei",
+    "Edição",
+    "Vê o rito como encenação simbólica"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x11-25",
+   "q": "A distinção evocar/invocar é de que época?",
+   "o": [
+    "Séculos XIX e XX",
+    "Antiguidade",
+    "Idade Média",
+    "Renascimento",
+    "Século XVII"
+   ],
+   "a": 0,
+   "e": "Anacronismo."
+  },
+  {
+   "id": "x11-26",
+   "q": "Quem escreveu The Transformations of Magic?",
+   "o": [
+    "Kieckhefer",
+    "Davies",
+    "Crowley",
+    "Klaassen",
+    "Scot"
+   ],
+   "a": 3,
+   "e": "2013."
+  },
+  {
+   "id": "x11-27",
+   "q": "Que pergunta ajuda a evitar anacronismo?",
+   "o": [
+    "Quanto custa?",
+    "De que época é o termo?",
+    "É bonito?",
+    "Quem tem fama?",
+    "É popular?"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x11-28",
+   "q": "Como classificar: \"Ordens modernas ensinam a distinção como doutrina.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-29",
+   "q": "A literatura acadêmica difere da de praticantes por:",
+   "o": [
+    "Objetivo de estudo histórico",
+    "Não difere",
+    "Idioma",
+    "Preço",
+    "Tamanho"
+   ],
+   "a": 0,
+   "e": "Postura."
+  },
+  {
+   "id": "x11-30",
+   "q": "Qual afirmação é interpretação?",
+   "o": [
+    "Crowley organizou a edição",
+    "Davies publicou em 2009",
+    "A Golden Dawn existiu",
+    "A edição é de 1904",
+    "Os espíritos são aspectos da mente"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "x11-31",
+   "q": "Como classificar: \"Ordens modernas apresentam sua leitura como continuidade.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-32",
+   "q": "Como classificar: \"O curso segue a literatura acadêmica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Escolha."
+  },
+  {
+   "id": "x11-33",
+   "q": "Como classificar: \"Há literatura de praticantes e acadêmica.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-34",
+   "q": "Quem escreveu Grimoires: A History of Magic Books?",
+   "o": [
+    "Kieckhefer",
+    "Davies",
+    "Klaassen",
+    "Crowley",
+    "Weyer"
+   ],
+   "a": 1,
+   "e": "2009."
+  },
+  {
+   "id": "x11-35",
+   "q": "Como classificar: \"Kieckhefer, Davies e Klaassen publicaram estudos de referência.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Fato histórico",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-36",
+   "q": "Como classificar: \"Estudiosos distinguem recepção moderna e história dos textos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-37",
+   "q": "Como classificar: \"Fichas de fonte são úteis ao estudo.\"",
+   "o": [
+    "Prática contemporânea",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x11-38",
+   "q": "A edição de 1904 é:",
+   "o": [
+    "Manuscrito medieval",
+    "Marco da recepção moderna",
+    "Texto de Weyer",
+    "Papiro",
+    "Tradução de Josefo"
+   ],
+   "a": 1,
+   "e": "Contexto."
+  },
+  {
+   "id": "x11-39",
+   "q": "O que é anacronismo?",
+   "o": [
+    "Cópia",
+    "Edição",
+    "Tradução",
+    "Aplicar conceito de uma época a outra",
+    "Selo"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x11-40",
+   "q": "Como classificar: \"Um único estudo encerra o assunto.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

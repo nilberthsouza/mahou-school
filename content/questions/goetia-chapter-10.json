@@ -1,0 +1,526 @@
+{
+ "courseId": "goetia",
+ "chapterId": "ch10",
+ "questions": [
+  {
+   "id": "x10-01",
+   "q": "Por que o curso não transcreve fórmulas?",
+   "o": [
+    "Falta de fontes",
+    "Proibição legal",
+    "Escolha editorial e ética, com foco filológico",
+    "Preço",
+    "Desconhecimento"
+   ],
+   "a": 2,
+   "e": "Justificativa."
+  },
+  {
+   "id": "x10-02",
+   "q": "Existe forma única e original de cada fórmula?",
+   "o": [
+    "Não há comprovação",
+    "Sim",
+    "Sim, a latina",
+    "Sim, a hebraica",
+    "Sim, a mais antiga"
+   ],
+   "a": 0,
+   "e": "Alegação."
+  },
+  {
+   "id": "x10-03",
+   "q": "Como classificar: \"A tradição atribui valor ao som e à forma do nome.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-04",
+   "q": "Como classificar: \"A conjuração é empréstimo do exorcismo cristão.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-05",
+   "q": "Como classificar: \"O uso de hebraico reflete o interesse renascentista.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-06",
+   "q": "O que são palavras bárbaras nas fontes?",
+   "o": [
+    "Termos de origem incerta",
+    "Palavras gregas comuns",
+    "Nomes de editores",
+    "Datas",
+    "Selos"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "x10-07",
+   "q": "Aparato crítico serve para:",
+   "o": [
+    "Dar autoridade divina",
+    "Esconder fontes",
+    "Registrar variantes",
+    "Vender",
+    "Ilustrar"
+   ],
+   "a": 2,
+   "e": "Edição."
+  },
+  {
+   "id": "x10-08",
+   "q": "Como classificar: \"Manuscritos trazem o Tetragrama.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Fato histórico"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-09",
+   "q": "Como classificar: \"Quem quiser aprofundar consulta edições críticas.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-10",
+   "q": "Como classificar: \"Manuscritos de uma mesma fórmula apresentam variantes.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-11",
+   "q": "O curso transcreve fórmulas?",
+   "o": [
+    "Sim",
+    "Sim, as curtas",
+    "Sim, as latinas",
+    "Sim, por Weyer",
+    "Não"
+   ],
+   "a": 4,
+   "e": "Escolha."
+  },
+  {
+   "id": "x10-12",
+   "q": "Como classificar: \"O curso cita edições para permitir conferência.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-13",
+   "q": "Como classificar: \"Os termos bárbaros têm significado oculto comprovado.\"",
+   "o": [
+    "Alegação sem comprovação",
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-14",
+   "q": "Como classificar: \"Oração, conjuração e bênção são gêneros distintos.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Classificação."
+  },
+  {
+   "id": "x10-15",
+   "q": "Como classificar: \"A tradição justifica a conjuração pelo poder divino.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-16",
+   "q": "Como classificar: \"Existe uma forma única e original de cada fórmula.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-17",
+   "q": "Como classificar: \"Edições comparadas registram variantes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-18",
+   "q": "Que línguas se misturam nas fórmulas?",
+   "o": [
+    "Latim, hebraico, grego e termos incertos",
+    "Só latim",
+    "Só inglês",
+    "Só árabe",
+    "Só grego"
+   ],
+   "a": 0,
+   "e": "Dado."
+  },
+  {
+   "id": "x10-19",
+   "q": "Como classificar: \"O domínio de nomes hebraicos prova poder.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-20",
+   "q": "Como classificar: \"Algumas tradições restringem a circulação de fórmulas.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Doutrina."
+  },
+  {
+   "id": "x10-21",
+   "q": "Qual a diferença entre oração e conjuração?",
+   "o": [
+    "Nenhuma",
+    "Pedido a Deus e ordem a seres, no texto",
+    "Língua",
+    "Preço",
+    "Data"
+   ],
+   "a": 1,
+   "e": "Gêneros."
+  },
+  {
+   "id": "x10-22",
+   "q": "Variantes de fórmulas indicam:",
+   "o": [
+    "Prova de eficácia",
+    "Erro do curso",
+    "Lei",
+    "Parte da história do texto",
+    "Segredo"
+   ],
+   "a": 3,
+   "e": "Leitura."
+  },
+  {
+   "id": "x10-23",
+   "q": "Como classificar: \"A escolha do curso é editorial e ética.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Justificativa."
+  },
+  {
+   "id": "x10-24",
+   "q": "Quem quiser aprofundar deve consultar:",
+   "o": [
+    "Anúncios",
+    "Fóruns",
+    "Boatos",
+    "Réplicas",
+    "Edições críticas"
+   ],
+   "a": 4,
+   "e": "Método."
+  },
+  {
+   "id": "x10-25",
+   "q": "Como classificar: \"Fórmulas de grimórios misturam latim, hebraico e termos incertos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-26",
+   "q": "O que é cabala cristã?",
+   "o": [
+    "Doutrina oficial",
+    "Lista de espíritos",
+    "Edição",
+    "Leitura cristã de ideias cabalísticas",
+    "Tipo de selo"
+   ],
+   "a": 3,
+   "e": "Termo."
+  },
+  {
+   "id": "x10-27",
+   "q": "O Tetragrama aparece em manuscrito:",
+   "o": [
+    "Só de 1904",
+    "De 1572, na galeria",
+    "De Weyer",
+    "De Scot",
+    "Do Picatrix"
+   ],
+   "a": 1,
+   "e": "Dado da galeria."
+  },
+  {
+   "id": "x10-28",
+   "q": "Como classificar: \"O curso esconde conteúdo secreto.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Alegação sem comprovação",
+    "Interpretação",
+    "Prática contemporânea"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-29",
+   "q": "O que é transliteração?",
+   "o": [
+    "Escrita em outro alfabeto",
+    "Tradução",
+    "Cópia",
+    "Edição",
+    "Selo"
+   ],
+   "a": 0,
+   "e": "Termo."
+  },
+  {
+   "id": "x10-30",
+   "q": "O que é normalização do copista?",
+   "o": [
+    "Edição de 1904",
+    "Selo",
+    "Patente",
+    "Legião",
+    "Correção do texto na cópia"
+   ],
+   "a": 4,
+   "e": "Termo."
+  },
+  {
+   "id": "x10-31",
+   "q": "Como classificar: \"Documentos de época e estudos modernos são tipos de fonte diferentes.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 0,
+   "e": "Distinção básica."
+  },
+  {
+   "id": "x10-32",
+   "q": "Como classificar: \"Para a tradição, nomes divinos têm poder sobre espíritos.\"",
+   "o": [
+    "Fato histórico",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Doutrina da tradição"
+   ],
+   "a": 4,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-33",
+   "q": "Como classificar: \"A conjuração obriga seres de modo comprovado.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação",
+    "Prática contemporânea"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-34",
+   "q": "Como classificar: \"Fichas de fonte registram edição, página e data.\"",
+   "o": [
+    "Fato histórico",
+    "Prática contemporânea",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Alegação sem comprovação"
+   ],
+   "a": 1,
+   "e": "Método."
+  },
+  {
+   "id": "x10-35",
+   "q": "A conjuração é empréstimo de:",
+   "o": [
+    "Medicina",
+    "Astronomia",
+    "Exorcismo cristão",
+    "Direito",
+    "Música"
+   ],
+   "a": 2,
+   "e": "Leitura de estudiosos."
+  },
+  {
+   "id": "x10-36",
+   "q": "Como classificar: \"Variantes são parte da história do texto.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Prática contemporânea",
+    "Alegação sem comprovação",
+    "Interpretação"
+   ],
+   "a": 4,
+   "e": "Leitura."
+  },
+  {
+   "id": "x10-37",
+   "q": "Qual é o objetivo do curso ao estudar fórmulas?",
+   "o": [
+    "Ensinar a ler fontes e classificar afirmações",
+    "Ensinar a usá-las",
+    "Vender",
+    "Provar",
+    "Converter"
+   ],
+   "a": 0,
+   "e": "Postura."
+  },
+  {
+   "id": "x10-38",
+   "q": "O domínio de nomes hebraicos prova poder?",
+   "o": [
+    "Sim",
+    "Não há comprovação",
+    "Sim, por tradição",
+    "Sim, por Scot",
+    "Sim, por Weyer"
+   ],
+   "a": 1,
+   "e": "Alegação."
+  },
+  {
+   "id": "x10-39",
+   "q": "Como classificar: \"Edições críticas registram variantes em aparato.\"",
+   "o": [
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Fato histórico",
+    "Alegação sem comprovação"
+   ],
+   "a": 3,
+   "e": "Ver aula."
+  },
+  {
+   "id": "x10-40",
+   "q": "Como classificar: \"Filólogos buscam a origem dos termos.\"",
+   "o": [
+    "Fato histórico",
+    "Doutrina da tradição",
+    "Interpretação",
+    "Prática contemporânea",
+    "Alegação sem comprovação"
+   ],
+   "a": 2,
+   "e": "Ver aula."
+  }
+ ]
+}

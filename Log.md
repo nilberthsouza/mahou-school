@@ -415,3 +415,9 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - Novo: `content/data/goetia-spirits.json` (72 entradas: nome, variantes, patente, legiões e resumo neutro da atribuição), `js/core/goetia-catalog.js` (filtros puros), rota `#/goetia-spirits` com busca e filtro por patente, testes em `tests/goetia-catalog.test.mjs`. Sem selos reproduzidos, sem fórmulas e sem instruções de operação.
 - **Pendente e importante:** os dados do catálogo foram transcritos da memória do editor e NÃO foram conferidos contra Mathers e Crowley (1904), Peterson (2001) e Weyer. Patentes, legiões, variantes de nome e os resumos das atribuições devem ser conferidos entrada por entrada antes de publicar. O arquivo declara isso no campo `source`, e a página mostra o aviso. As questões do Cap. 5 e 6 geradas desses dados herdam a mesma ressalva.
 - Decisão: selos não são reproduzidos nem desenhados; as imagens da galeria são figuras de manuscritos e edições com licença livre.
+
+## 2026-12-31 (47) — Goécia: Módulo III (Cap. 8–11) (branch feat/goecia)
+- Cap. 8 (instrumentos e espaço ritual), Cap. 9 (estrutura de uma operação), Cap. 10 (orações, conjurações e fórmulas) e Cap. 11 (métodos de evocação e interpretações) `ready`. Cap. 12 a 14 `planned`.
+- Decisão de escopo (Content_standards): os quatro capítulos tratam o material como **história, filologia e análise de gênero**. Não trazem fórmulas transcritas, medidas de círculo ou triângulo, ordem de procedimento, preparações recomendadas nem instruções de uso de selos. Os testes barram frases operacionais.
+- Cada capítulo: 5 aulas, 40 questões (parte delas gerada das afirmações classificadas) e prática de classificação com 24 itens.
+- Referências citadas e a conferir: Kieckhefer (Forbidden Rites, 1998), Davies (Grimoires, 2009), Klaassen (The Transformations of Magic, 2013), Manual de Munique (Clm 849), introdução de Crowley à edição de 1904. Conferir datas e títulos antes de publicar.

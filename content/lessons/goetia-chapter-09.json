@@ -1,0 +1,832 @@
+{
+ "lessons": {
+  "l1": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Analisar a estrutura textual de uma operação como gênero.",
+      "Distinguir descrição de fonte e instrução.",
+      "Reconhecer as partes recorrentes."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "A operação como gênero textual"
+    },
+    {
+     "type": "p",
+     "text": "Os grimórios descrevem operações com partes recorrentes: um preâmbulo com a justificativa, a preparação, o rito propriamente dito, a despedida. O curso analisa essa estrutura como o historiador analisa um formulário litúrgico: o que o texto declara, qual a sua origem e quem o lê. Não reproduz fórmulas nem fornece sequência de uso."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Parte do texto",
+      "Função na obra"
+     ],
+     "rows": [
+      [
+       "Preâmbulo",
+       "Dar autoridade e contexto"
+      ],
+      [
+       "Preparação",
+       "Estabelecer solenidade e pureza"
+      ],
+      [
+       "Corpo do rito",
+       "Descrever a ação central"
+      ],
+      [
+       "Despedida",
+       "Encerrar a cena textual"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc1",
+     "cards": [
+      [
+       "Preâmbulo",
+       "Abertura que justifica o texto."
+      ],
+      [
+       "Rubrica",
+       "Indicação de ação no formulário."
+      ],
+      [
+       "Formulário",
+       "Texto-modelo de rito."
+      ],
+      [
+       "Gênero",
+       "Tipo de texto com regras."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Textos de grimórios tendem a repetir partes: preâmbulo, preparação, rito e despedida."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição apresenta o rito como sequência obrigatória."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos leem a estrutura como forma literária herdada de manuais litúrgicos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso descreve a estrutura sem fornecer procedimento."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a ordem textual garante algum resultado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Qual parte justifica e dá autoridade?",
+     "o": [
+      "Preâmbulo",
+      "Despedida",
+      "Rubrica",
+      "Ficha",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Preâmbulo",
+       "Autoridade"
+      ],
+      [
+       "Preparação",
+       "Solenidade"
+      ],
+      [
+       "Corpo",
+       "Ação central"
+      ],
+      [
+       "Despedida",
+       "Encerramento"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A ordem textual garante algum resultado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, se completa",
+      "Sim, se antiga",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Preâmbulo",
+      "Preparação",
+      "Rito",
+      "Despedida"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l2": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reconhecer jejum, confissão e oração como elementos da preparação em fontes medievais.",
+      "Entender o vínculo com a prática cristã.",
+      "Evitar leitura como orientação de saúde ou de prática."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Preparação e herança cristã"
+    },
+    {
+     "type": "p",
+     "text": "Fontes medievais, como o Manual de Munique (Clm 849, século XV) e a Ars Notoria, mencionam confissão, oração e abstinências. Isso mostra o vínculo dos textos com o meio clerical e a prática cristã. É dado histórico sobre os textos, e não recomendação."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento",
+      "Origem provável"
+     ],
+     "rows": [
+      [
+       "Confissão",
+       "Prática cristã"
+      ],
+      [
+       "Oração",
+       "Liturgia e devoção"
+      ],
+      [
+       "Abstinências",
+       "Tradição ascética cristã"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc2",
+     "cards": [
+      [
+       "Ars Notoria",
+       "Tradição medieval de orações."
+      ],
+      [
+       "Manual de Munique",
+       "Clm 849, século XV."
+      ],
+      [
+       "Ascese",
+       "Disciplina religiosa."
+      ],
+      [
+       "Clérigo",
+       "Membro do clero."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "O Manual de Munique e a Ars Notoria mencionam confissão, oração e abstinências."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição trata a preparação como condição do rito."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem o meio clerical como origem desses elementos."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso não recomenda nenhuma prática de preparação."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que a preparação garante contato com seres é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Que fonte do século XV menciona confissão e oração?",
+     "o": [
+      "Pseudomonarchia",
+      "Picatrix",
+      "Manual de Munique",
+      "Discoverie",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Confissão",
+       "Prática cristã"
+      ],
+      [
+       "Oração",
+       "Devoção"
+      ],
+      [
+       "Abstinência",
+       "Ascese"
+      ],
+      [
+       "Clérigo",
+       "Meio de origem"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "A preparação garante contato com seres?",
+     "o": [
+      "Sim",
+      "Sim, se longa",
+      "Sim, se rigorosa",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Fonte",
+      "Contexto clerical",
+      "Interpretação",
+      "Ressalva"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l3": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Descrever os elementos de abertura, chamado e despedida como categorias de formulário.",
+      "Reconhecer analogias com o ofício litúrgico.",
+      "Evitar reproduzir fórmulas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Abertura, chamado e despedida"
+    },
+    {
+     "type": "p",
+     "text": "Em termos de gênero, os formulários têm uma abertura (invocação de autoridade), um chamado ao destinatário e uma despedida ou licença. A estrutura lembra rubricas litúrgicas e exorcismos cristãos. O curso trata essas partes como categorias de análise e não transcreve textos de rito."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Categoria",
+      "Função no formulário"
+     ],
+     "rows": [
+      [
+       "Abertura",
+       "Invocar autoridade"
+      ],
+      [
+       "Chamado",
+       "Dirigir-se ao destinatário"
+      ],
+      [
+       "Despedida",
+       "Encerrar com licença"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc3",
+     "cards": [
+      [
+       "Abertura",
+       "Início do formulário."
+      ],
+      [
+       "Chamado",
+       "Parte dirigida ao destinatário."
+      ],
+      [
+       "Licença",
+       "Despedida formal."
+      ],
+      [
+       "Exorcismo",
+       "Rito cristão de expulsão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "Formulários de grimórios têm abertura, chamado e despedida, como categorias de análise."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A tradição trata cada parte como necessária."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem paralelos com liturgia e exorcismo cristão."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "O curso usa as categorias só para análise."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que dominar as partes dá poder comprovado é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que é licença no formulário?",
+     "o": [
+      "Despedida formal",
+      "Abertura",
+      "Selo",
+      "Edição",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Abertura",
+       "Autoridade"
+      ],
+      [
+       "Chamado",
+       "Destinatário"
+      ],
+      [
+       "Licença",
+       "Despedida"
+      ],
+      [
+       "Exorcismo",
+       "Rito cristão"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Dominar as partes dá poder comprovado?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, aos clérigos",
+      "Sim, aos copistas",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Abertura",
+      "Chamado",
+      "Licença",
+      "Análise"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l4": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar rubricas com a liturgia e os rituais de exorcismo.",
+      "Reconhecer inversão e reaproveitamento.",
+      "Aplicar comparação textual."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Paralelos litúrgicos"
+    },
+    {
+     "type": "p",
+     "text": "Pesquisadores como Richard Kieckhefer notam que a magia ritual medieval usa vocabulário de missa, orações e exorcismo. Há reaproveitamento de salmos e nomes divinos. A leitura histórica é de que clérigos adaptaram o repertório que conheciam."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Elemento litúrgico",
+      "Reaproveitamento"
+     ],
+     "rows": [
+      [
+       "Salmos",
+       "Citados em fórmulas"
+      ],
+      [
+       "Nomes divinos",
+       "Reaproveitados"
+      ],
+      [
+       "Estrutura de exorcismo",
+       "Imitada"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc4",
+     "cards": [
+      [
+       "Salmo",
+       "Poema bíblico usado na liturgia."
+      ],
+      [
+       "Exorcismo",
+       "Rito de expulsão."
+      ],
+      [
+       "Reaproveitamento",
+       "Uso de material anterior."
+      ],
+      [
+       "Missa",
+       "Liturgia cristã central."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A magia ritual medieval reaproveita salmos, nomes divinos e estruturas de exorcismo."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "A Igreja condenava a nigromancia, embora clérigos a copiassem."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "Estudiosos veem adaptação do repertório clerical."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje se estuda esse reaproveitamento em edições comparadas."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que o rito do grimório é 'liturgia cristã autorizada' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "Quem estudou a magia ritual medieval e o repertório clerical?",
+     "o": [
+      "Josefo",
+      "Weyer",
+      "Richard Kieckhefer",
+      "Scot",
+      "Depende do manuscrito"
+     ],
+     "a": 2,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Salmo",
+       "Poema litúrgico"
+      ],
+      [
+       "Exorcismo",
+       "Rito de expulsão"
+      ],
+      [
+       "Missa",
+       "Liturgia"
+      ],
+      [
+       "Reaproveitamento",
+       "Uso anterior"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "O rito do grimório é liturgia autorizada?",
+     "o": [
+      "Sim",
+      "Sim, pela Igreja",
+      "Sim, por Roma",
+      "Não há comprovação",
+      "Depende do manuscrito"
+     ],
+     "a": 3,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Liturgia",
+      "Adaptação clerical",
+      "Manuscrito",
+      "Estudo moderno"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  },
+  "l5": {
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Objetivos de aprendizagem"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Comparar rubricas de fontes diferentes.",
+      "Aplicar critérios de análise.",
+      "Registrar ressalvas."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Comparando rubricas"
+    },
+    {
+     "type": "p",
+     "text": "Para comparar rubricas, observe a estrutura, o vocabulário, as fontes citadas e a relação com a liturgia. Anote o que cada texto declara e o que depende de sua interpretação. A ficha comparativa deve citar edição, página e data."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Critério",
+      "Pergunta"
+     ],
+     "rows": [
+      [
+       "Estrutura",
+       "Quais partes aparecem?"
+      ],
+      [
+       "Vocabulário",
+       "Quais termos se repetem?"
+      ],
+      [
+       "Fontes citadas",
+       "Quais modelos?"
+      ],
+      [
+       "Datação",
+       "De que época?"
+      ]
+     ]
+    },
+    {
+     "type": "flashcards",
+     "id": "fc5",
+     "cards": [
+      [
+       "Rubrica",
+       "Indicação de ação."
+      ],
+      [
+       "Ficha",
+       "Registro comparativo."
+      ],
+      [
+       "Citação",
+       "Referência precisa."
+      ],
+      [
+       "Ressalva",
+       "Limite da conclusão."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "fact",
+     "text": "A comparação de rubricas é feita por estrutura, vocabulário e fonte."
+    },
+    {
+     "type": "note",
+     "kind": "doctrine",
+     "text": "Cada tradição apresenta a sua versão como a correta."
+    },
+    {
+     "type": "note",
+     "kind": "interpretation",
+     "text": "O pesquisador separa o que o texto declara do que se interpreta."
+    },
+    {
+     "type": "note",
+     "kind": "practice",
+     "text": "Hoje fichas comparativas são padrão de estudo."
+    },
+    {
+     "type": "note",
+     "kind": "claim",
+     "text": "Dizer que uma rubrica é 'a original' é alegação sem comprovação."
+    },
+    {
+     "type": "exercise",
+     "id": "e1",
+     "ex": "mcq",
+     "required": true,
+     "q": "O que a ficha comparativa deve citar?",
+     "o": [
+      "Edição, página e data",
+      "Preço",
+      "Cor",
+      "Fama",
+      "Depende do manuscrito"
+     ],
+     "a": 0,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e2",
+     "ex": "match",
+     "required": true,
+     "q": "Associe os itens:",
+     "pairs": [
+      [
+       "Rubrica",
+       "Indicação de ação"
+      ],
+      [
+       "Ficha",
+       "Registro"
+      ],
+      [
+       "Citação",
+       "Referência precisa"
+      ],
+      [
+       "Ressalva",
+       "Limite"
+      ]
+     ],
+     "e": "Vocabulário da aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e3",
+     "ex": "mcq",
+     "required": true,
+     "q": "Uma rubrica é a original?",
+     "o": [
+      "Sim",
+      "Não há comprovação",
+      "Sim, a mais antiga",
+      "Sim, a mais longa",
+      "Depende do manuscrito"
+     ],
+     "a": 1,
+     "e": "Ver aula."
+    },
+    {
+     "type": "exercise",
+     "id": "e4",
+     "ex": "order",
+     "required": true,
+     "q": "Ordene:",
+     "items": [
+      "Selecionar textos",
+      "Comparar estrutura",
+      "Notar diferenças",
+      "Registrar ressalvas"
+     ],
+     "e": "Sequência da aula."
+    }
+   ]
+  }
+ }
+}
