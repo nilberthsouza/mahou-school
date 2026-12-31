@@ -57,7 +57,7 @@ Regras: testes antes do código; Log.md após cada etapa; nada é "concluído" s
 ## Fila de disciplinas (após Geomancia)
 1. M9 — Runas (`Downloads/estrutura_curricular_runas.md`)
 2. M10 — Quiromancia (`Downloads/estrutura_curricular_quiromancia.md`)
-3. M11 — Bibliomancia (`Downloads/estrutura_curricular_bibliomancia.md`)
+3. ~~M11 — Bibliomancia~~ — **retirada do escopo em 2026-12-30** (ver Log.md)
 4. M12 — Goécia (`docs/goecia-spec.md`; 14 capítulos, 4 módulos, 72 espíritos da Ars Goetia; estudo histórico, textual e simbólico, sem instruções operacionais de evocação)
 
 ## Kimbanda (branch feat/kimbanda) — **Em andamento (Cap. 1–2 prontos)**

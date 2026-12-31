@@ -513,3 +513,7 @@ O usuário pediu repositório público e publicação no GitHub Pages. Criado gi
 - **Pendentes da especificação:** atlas interativo da mão, construtor de mapas palmares, comparador visual de mãos, laboratório de leitura com correção automática e diário (dependem de esquemas de mão com autoria livre, ou de desenho em SVG feito pelo projeto). A enciclopédia da mão (42 verbetes) e seu comparador de verbetes estão prontos.
 - **A conferir** (de memória): conteúdo histórico do Cap. 1 (Aristóteles, Cocles, d'Arpentigny, Benham, Cheiro), dados anatômicos do Cap. 2, localizações e atribuições dos Cap. 4–8 e a descrição das escolas do Cap. 10.
 - 484 testes passando.
+
+## 2026-12-30 (58) — Decisão: Bibliomancia retirada do escopo
+- A pedido do usuário, a disciplina Bibliomancia sai do escopo do projeto. Removido o espaço reservado `bibliomancy` (status `planned`) da trilha Divinação (`content/tracks/divination.json` e `tools/build-tracks.mjs`); a especificação em `Downloads/estrutura_curricular_bibliomancia.md` não foi usada e não entrou no repositório.
+- Fila de disciplinas atualizada: Goécia, Runas, Quiromancia e Geomancia concluídas; sem disciplina pendente na fila.
